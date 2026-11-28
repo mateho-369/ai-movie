@@ -1,0 +1,1094 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SECOND CHOICE (ជម្រើសទីពីរ) — 16-Episode Director's Cut Cinema Player</title>
+  <style>
+    :root {
+      --bg: #080a0e;
+      --panel: #10141d;
+      --panel-2: #161c28;
+      --border: rgba(255, 255, 255, 0.09);
+      --gold: #f5c869;
+      --gold-soft: rgba(245, 200, 105, 0.16);
+      --emerald: #4ade80;
+      --cyan: #38bdf8;
+      --rose: #fb7185;
+      --text: #f3f6fc;
+      --muted: #9aa6bc;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      height: 100%;
+      background: radial-gradient(circle at 50% 15%, #171e2e 0%, #07090d 70%);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans Khmer", sans-serif;
+      overflow: hidden;
+    }
+    .app {
+      display: grid;
+      grid-template-columns: 300px minmax(0, 1fr) 340px;
+      height: 100vh;
+      width: 100vw;
+    }
+    /* Left Sidebar: Episode List */
+    .sidebar {
+      background: rgba(13, 17, 25, 0.94);
+      border-right: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+    }
+    .brand {
+      padding: 16px 18px 14px;
+      border-bottom: 1px solid var(--border);
+      background: linear-gradient(180deg, rgba(245,200,105,0.09), transparent);
+    }
+    .brand-kicker {
+      font-size: 10px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--gold);
+      font-weight: 700;
+    }
+    .brand-title {
+      font-size: 18px;
+      font-weight: 800;
+      margin-top: 3px;
+      display: flex;
+      align-items: baseline;
+      gap: 8px;
+    }
+    .brand-title span {
+      font-size: 13px;
+      color: var(--muted);
+      font-weight: 500;
+    }
+    .brand-stats {
+      margin-top: 6px;
+      font-size: 11px;
+      color: var(--muted);
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .stat-pill {
+      padding: 2px 7px;
+      border-radius: 99px;
+      background: rgba(255,255,255,0.05);
+      border: 1px solid var(--border);
+    }
+    .ep-list {
+      flex: 1;
+      overflow-y: auto;
+      padding: 10px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .ep-card {
+      padding: 10px 12px;
+      border-radius: 10px;
+      background: rgba(255,255,255,0.025);
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: all 0.16s ease;
+      text-align: left;
+      color: inherit;
+    }
+    .ep-card:hover {
+      background: rgba(255,255,255,0.06);
+      border-color: rgba(255,255,255,0.12);
+    }
+    .ep-card.active {
+      background: var(--gold-soft);
+      border-color: rgba(245, 200, 105, 0.55);
+      box-shadow: 0 4px 18px rgba(0,0,0,0.35);
+    }
+    .ep-card-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 11px;
+      color: var(--gold);
+      font-weight: 700;
+    }
+    .era-tag {
+      font-size: 10px;
+      padding: 1px 6px;
+      border-radius: 99px;
+      background: rgba(255,255,255,0.08);
+      color: var(--text);
+      font-weight: 600;
+    }
+    .ep-card-title {
+      font-size: 13px;
+      font-weight: 700;
+      margin-top: 3px;
+      color: #fff;
+    }
+    .ep-card-km {
+      font-size: 11.5px;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+
+    /* Center Stage: 9:16 Vertical Cinema Screen */
+    .stage {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 12px 16px;
+      position: relative;
+      min-width: 0;
+    }
+    .top-bar {
+      width: 100%;
+      max-width: 520px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 8px;
+      gap: 8px;
+    }
+    .btn {
+      background: rgba(255,255,255,0.07);
+      border: 1px solid var(--border);
+      color: var(--text);
+      padding: 6px 11px;
+      border-radius: 8px;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s ease;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+    .btn:hover { background: rgba(255,255,255,0.13); }
+    .btn.gold {
+      background: rgba(245, 200, 105, 0.18);
+      border-color: rgba(245, 200, 105, 0.55);
+      color: var(--gold);
+    }
+    .btn.active-sound {
+      background: rgba(74, 222, 128, 0.18);
+      border-color: rgba(74, 222, 128, 0.55);
+      color: var(--emerald);
+    }
+
+    .phone-frame {
+      position: relative;
+      height: calc(100vh - 122px);
+      max-height: 830px;
+      aspect-ratio: 9 / 16;
+      background: #000;
+      border-radius: 22px;
+      overflow: hidden;
+      box-shadow: 0 24px 70px rgba(0, 0, 0, 0.85), 0 0 0 1px rgba(255,255,255,0.14);
+      user-select: none;
+    }
+    .frame-layer {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      will-change: transform, opacity;
+      transform-origin: center center;
+      transition: opacity 0.42s ease;
+    }
+    #fxCanvas {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 4;
+    }
+    .cinema-vignette {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(
+        180deg,
+        rgba(0,0,0,0.52) 0%,
+        rgba(0,0,0,0.04) 22%,
+        rgba(0,0,0,0.06) 56%,
+        rgba(0,0,0,0.84) 86%,
+        rgba(0,0,0,0.95) 100%
+      );
+      pointer-events: none;
+      z-index: 5;
+    }
+    /* Story-segment progress bars at top of 9:16 screen */
+    .story-bars {
+      position: absolute;
+      top: 10px;
+      left: 12px;
+      right: 12px;
+      display: flex;
+      gap: 4px;
+      z-index: 10;
+    }
+    .story-seg {
+      flex: 1;
+      height: 3px;
+      background: rgba(255,255,255,0.24);
+      border-radius: 99px;
+      overflow: hidden;
+      cursor: pointer;
+    }
+    .story-seg-fill {
+      height: 100%;
+      width: 0%;
+      background: var(--gold);
+      border-radius: 99px;
+    }
+    /* Top HUD inside 9:16 screen */
+    .screen-hud-top {
+      position: absolute;
+      top: 20px;
+      left: 14px;
+      right: 14px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      z-index: 10;
+      pointer-events: none;
+    }
+    .ep-pill {
+      background: rgba(8, 10, 15, 0.68);
+      backdrop-filter: blur(8px);
+      border: 1px solid rgba(255,255,255,0.15);
+      padding: 4px 10px;
+      border-radius: 99px;
+      font-size: 11px;
+      font-weight: 700;
+      color: #fff;
+    }
+    .ep-pill em {
+      font-style: normal;
+      color: var(--gold);
+      margin-right: 5px;
+    }
+    .cam-pill {
+      background: rgba(8, 10, 15, 0.68);
+      backdrop-filter: blur(8px);
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      padding: 4px 9px;
+      border-radius: 99px;
+      font-size: 10px;
+      font-weight: 700;
+      color: var(--cyan);
+      letter-spacing: 0.04em;
+    }
+
+    /* Episode Title Splash Banner */
+    .ep-splash {
+      position: absolute;
+      top: 62px;
+      left: 16px;
+      right: 16px;
+      text-align: center;
+      z-index: 9;
+      pointer-events: none;
+      opacity: 0;
+      transform: translateY(-6px);
+      transition: all 0.45s ease;
+    }
+    .ep-splash.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    .ep-splash-era {
+      display: inline-block;
+      padding: 2px 10px;
+      border-radius: 99px;
+      background: rgba(245, 200, 105, 0.22);
+      border: 1px solid rgba(245, 200, 105, 0.6);
+      color: var(--gold);
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.1em;
+    }
+    .ep-splash-name {
+      margin-top: 5px;
+      font-size: 17px;
+      font-weight: 800;
+      text-shadow: 0 2px 14px rgba(0,0,0,0.95);
+    }
+
+    /* Subtitle Box at Bottom of 9:16 Screen */
+    .subtitle-zone {
+      position: absolute;
+      left: 14px;
+      right: 14px;
+      bottom: 16px;
+      z-index: 10;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      gap: 6px;
+      pointer-events: none;
+    }
+    .speaker-badge {
+      padding: 3px 11px;
+      border-radius: 99px;
+      font-size: 10.5px;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      background: rgba(245, 200, 105, 0.22);
+      border: 1px solid rgba(245, 200, 105, 0.65);
+      color: var(--gold);
+      box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+    }
+    .sub-card {
+      width: 100%;
+      background: rgba(7, 9, 14, 0.76);
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(255,255,255,0.13);
+      border-radius: 14px;
+      padding: 10px 13px;
+      box-shadow: 0 8px 28px rgba(0,0,0,0.65);
+    }
+    .sub-km {
+      font-size: 14px;
+      line-height: 1.5;
+      font-weight: 600;
+      color: #fff8e7;
+      text-shadow: 0 1px 4px rgba(0,0,0,0.9);
+    }
+    .sub-en {
+      font-size: 12.5px;
+      line-height: 1.42;
+      color: #d7e0f2;
+      margin-top: 5px;
+      font-weight: 500;
+    }
+    .action-caption {
+      font-size: 10.5px;
+      color: #9fb0cc;
+      font-style: italic;
+      margin-top: 5px;
+      border-top: 1px solid rgba(255,255,255,0.08);
+      padding-top: 4px;
+    }
+
+    /* Bottom Transport Controls */
+    .controls {
+      margin-top: 9px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    /* Right Inspector: Director's Continuity, Camera & Detail Panel */
+    .inspector {
+      background: rgba(13, 17, 25, 0.94);
+      border-left: 1px solid var(--border);
+      padding: 16px;
+      overflow-y: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .ins-card {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px 14px;
+    }
+    .ins-label {
+      font-size: 10px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.11em;
+      color: var(--gold);
+      margin-bottom: 6px;
+    }
+    .ins-row {
+      font-size: 12.5px;
+      line-height: 1.48;
+      color: #dfe6f4;
+    }
+    .meta-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 7px;
+      margin-top: 6px;
+    }
+    .meta-box {
+      background: var(--panel-2);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 7px 9px;
+    }
+    .meta-box small {
+      display: block;
+      font-size: 9.5px;
+      color: var(--muted);
+      text-transform: uppercase;
+    }
+    .meta-box strong {
+      font-size: 12px;
+      color: #fff;
+    }
+    .qc-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--emerald);
+      background: rgba(74, 222, 128, 0.12);
+      border: 1px solid rgba(74, 222, 128, 0.35);
+      padding: 4px 10px;
+      border-radius: 99px;
+    }
+    .shot-strip {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 6px;
+      margin-top: 6px;
+    }
+    .shot-thumb {
+      position: relative;
+      aspect-ratio: 9 / 16;
+      border-radius: 7px;
+      overflow: hidden;
+      border: 2px solid transparent;
+      cursor: pointer;
+      opacity: 0.68;
+      transition: all 0.15s ease;
+    }
+    .shot-thumb:hover { opacity: 0.95; }
+    .shot-thumb.active {
+      border-color: var(--gold);
+      opacity: 1;
+      box-shadow: 0 0 12px rgba(245,200,105,0.4);
+    }
+    .shot-thumb img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    .shot-thumb span {
+      position: absolute;
+      bottom: 3px;
+      left: 3px;
+      right: 3px;
+      background: rgba(0,0,0,0.75);
+      font-size: 9px;
+      font-weight: 700;
+      padding: 1px 4px;
+      border-radius: 4px;
+      text-align: center;
+      color: #fff;
+    }
+
+    /* Modal for Full Storyboard / Series Overview */
+    .modal {
+      position: fixed;
+      inset: 0;
+      background: rgba(4, 6, 10, 0.88);
+      backdrop-filter: blur(10px);
+      z-index: 100;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+    }
+    .modal.open { display: flex; }
+    .modal-inner {
+      max-width: 94vw;
+      max-height: 92vh;
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .modal-inner img {
+      max-height: calc(92vh - 70px);
+      max-width: 100%;
+      object-fit: contain;
+      border-radius: 10px;
+    }
+
+    @media (max-width: 1080px) {
+      .app { grid-template-columns: 240px minmax(0, 1fr); }
+      .inspector { display: none; }
+    }
+    @media (max-width: 720px) {
+      .app { grid-template-columns: 1fr; }
+      .sidebar { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="app">
+    <!-- Left Sidebar: All 16 Director's Cut Episodes -->
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-kicker">Director's Cut · Vertical 9:16 Movie</div>
+        <div class="brand-title">SECOND CHOICE <span>ជម្រើសទីពីរ</span></div>
+        <div class="brand-stats">
+          <span class="stat-pill">16 Episodes</span>
+          <span class="stat-pill">144 Multi-Angle Shots</span>
+          <span class="stat-pill">12/12 QC</span>
+        </div>
+      </div>
+      <div class="ep-list" id="epList"></div>
+    </aside>
+
+    <!-- Center 9:16 Vertical Cinema Screening Stage -->
+    <main class="stage">
+      <div class="top-bar">
+        <div style="display:flex; gap:6px;">
+          <button class="btn gold" id="soundBtn" title="Toggle WebAudio Cinema Score & Rain/Chime Ambience">🔇 Enable Sound</button>
+          <button class="btn" id="langBtn" title="Switch Subtitle Language Mode">🌐 KM + EN</button>
+        </div>
+        <div style="display:flex; gap:6px;">
+          <button class="btn" id="sbBtn">🎞️ EP Storyboard</button>
+          <button class="btn" id="overviewBtn">🗺️ All 16 EPs</button>
+        </div>
+      </div>
+
+      <div class="phone-frame" id="phoneFrame">
+        <img id="imgBack" class="frame-layer" alt="Previous shot" />
+        <img id="imgFront" class="frame-layer" alt="Active cinema keyframe" />
+        <canvas id="fxCanvas" width="450" height="800"></canvas>
+        <div class="cinema-vignette"></div>
+
+        <div class="story-bars" id="storyBars"></div>
+
+        <div class="screen-hud-top">
+          <div class="ep-pill" id="hudEp"><em id="hudEpCode">EP01</em> <span id="hudEpTitle">5:00 PM on the Stairs</span></div>
+          <div class="cam-pill" id="hudCam">EWS · Eye-Level</div>
+        </div>
+
+        <div class="ep-splash" id="epSplash">
+          <div class="ep-splash-era" id="splashEra">2018</div>
+          <div class="ep-splash-name" id="splashName">EP01 — 5:00 PM on the Stairs</div>
+        </div>
+
+        <div class="subtitle-zone">
+          <div class="speaker-badge" id="speakerBadge">MATHARO (VO)</div>
+          <div class="sub-card">
+            <div class="sub-km" id="subKm"></div>
+            <div class="sub-en" id="subEn"></div>
+            <div class="action-caption" id="subAction"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="controls">
+        <button class="btn" id="prevEpBtn">⏮ Prev EP</button>
+        <button class="btn" id="prevShotBtn">◀ Shot</button>
+        <button class="btn gold" id="playPauseBtn">⏸ Pause</button>
+        <button class="btn" id="nextShotBtn">Shot ▶</button>
+        <button class="btn" id="nextEpBtn">Next EP ⏭</button>
+        <button class="btn" id="speedBtn">⏱ 1.0x</button>
+      </div>
+    </main>
+
+    <!-- Right Inspector: Camera Lens, Continuity Prop Detail & Episode 9-Shot Strip -->
+    <aside class="inspector">
+      <div class="ins-card">
+        <div style="display:flex; justify-content:space-between; align-items:center;">
+          <div class="ins-label" style="margin:0;">Continuity & Camera Gate</div>
+          <span class="qc-badge">✓ 12/12 QC PASS</span>
+        </div>
+        <div class="meta-grid">
+          <div class="meta-box"><small>Shot ID</small><strong id="insShotId">EP01_SC01_SH01</strong></div>
+          <div class="meta-box"><small>Global Seq</small><strong id="insSeq">#001 / 144</strong></div>
+          <div class="meta-box"><small>Lens / Size</small><strong id="insSize">EWS</strong></div>
+          <div class="meta-box"><small>Location</small><strong id="insLoc">LOC_01</strong></div>
+        </div>
+        <div class="ins-row" style="margin-top:8px; font-size:11.5px; color:var(--muted);">
+          <strong style="color:#fff;">Camera Move:</strong> <span id="insMove"></span>
+        </div>
+      </div>
+
+      <div class="ins-card">
+        <div class="ins-label">Micro-Detail & Continuity Lock</div>
+        <div class="ins-row" id="insDetail"></div>
+      </div>
+
+      <div class="ins-card">
+        <div class="ins-label">Episode Story Arc & Cliffhanger</div>
+        <div class="ins-row" id="insSummary" style="font-size:12px;"></div>
+        <div class="ins-row" style="margin-top:7px; font-size:11.5px; color:var(--gold); font-weight:600;" id="insCliff"></div>
+      </div>
+
+      <div class="ins-card">
+        <div class="ins-label">9-Shot Multi-Angle Coverage (Tap to Jump)</div>
+        <div class="shot-strip" id="shotStrip"></div>
+      </div>
+    </aside>
+  </div>
+
+  <!-- Storyboard / Master Overview Modal -->
+  <div class="modal" id="imgModal">
+    <div class="modal-inner">
+      <div style="display:flex; justify-content:space-between; align-items:center; gap:16px;">
+        <strong id="modalTitle" style="color:var(--gold); font-size:14px;">Storyboard</strong>
+        <button class="btn" id="closeModalBtn">✕ Close</button>
+      </div>
+      <img id="modalImg" src="" alt="Sheet preview" />
+    </div>
+  </div>
+
+  <script>
+    let DATA = null;
+    let epShots = [];
+    let curEpIdx = 0;
+    let curShotIdx = 0;
+    let isPlaying = true;
+    let speedMult = 1.0;
+    let langMode = "BOTH"; // BOTH | KM | EN
+    let shotElapsed = 0;
+    let lastTs = performance.now();
+
+    // Procedural WebAudio Cinema Score & Rain/Chime Ambience
+    let audioCtx = null;
+    let soundOn = false;
+    let rainGain = null;
+    let chordTimer = null;
+
+    const SPEAKER_COLORS = {
+      "MATHARO": ["#38bdf8", "rgba(56,189,248,0.18)"],
+      "ANEYA": ["#fb7185", "rgba(251,113,133,0.18)"],
+      "PISETH": ["#f87171", "rgba(248,113,113,0.20)"],
+      "CHARIYA": ["#fde047", "rgba(253,224,71,0.18)"],
+      "VUTHY": ["#4ade80", "rgba(74,222,128,0.18)"],
+      "SREYMOM": ["#c084fc", "rgba(192,132,252,0.18)"],
+    };
+
+    function styleSpeakerBadge(speaker) {
+      const el = document.getElementById("speakerBadge");
+      el.textContent = speaker;
+      for (const [k, [fg, bg]] of Object.entries(SPEAKER_COLORS)) {
+        if (speaker.startsWith(k) && !speaker.includes("(VO)")) {
+          el.style.color = fg;
+          el.style.background = bg;
+          el.style.borderColor = fg;
+          return;
+        }
+      }
+      el.style.color = "#f5c869";
+      el.style.background = "rgba(245,200,105,0.20)";
+      el.style.borderColor = "rgba(245,200,105,0.65)";
+    }
+
+    function computeMotionPreset(shot) {
+      const m = (shot.camera_move + " " + shot.shot_size + " " + shot.camera_angle).toLowerCase();
+      if (shot.shot_size === "GRAPHIC") return { s0: 1.0, s1: 1.03, x0: 0, x1: 0, y0: 0, y1: 0 };
+      if (m.includes("pull-back") || m.includes("pull-focus")) return { s0: 1.12, s1: 1.01, x0: 0, x1: 0, y0: -1.5, y1: 1.0 };
+      if (m.includes("upward") || m.includes("climb")) return { s0: 1.06, s1: 1.14, x0: 0, x1: 0, y0: 2.2, y1: -2.2 };
+      if (m.includes("lateral") || m.includes("pan") || m.includes("orbit")) return { s0: 1.08, s1: 1.12, x0: -2.0, x1: 2.0, y0: 0, y1: 0 };
+      if (m.includes("tracking")) return { s0: 1.04, s1: 1.13, x0: 1.5, x1: -1.5, y0: 1.0, y1: -1.0 };
+      return { s0: 1.01, s1: 1.11, x0: 0, x1: 0, y0: 0.8, y1: -1.2 };
+    }
+
+    let activeMotion = { s0: 1.01, s1: 1.10, x0: 0, x1: 0, y0: 0, y1: 0 };
+
+    function preloadUrl(url) {
+      const im = new Image();
+      im.src = "/" + url;
+    }
+
+    function getShotDurationMs(shot) {
+      // Give generous cinema reading time so every Khmer + English dialogue line & action registers clearly
+      const words = (shot.dialogue_en || "").split(/\s+/).length;
+      const baseSec = Math.max(shot.duration_sec + 1.4, 4.8 + words * 0.12);
+      return (baseSec * 1000) / speedMult;
+    }
+
+    function renderSidebar() {
+      const list = document.getElementById("epList");
+      list.innerHTML = "";
+      DATA.episodes.forEach((ep, idx) => {
+        const btn = document.createElement("button");
+        btn.className = "ep-card" + (idx === curEpIdx ? " active" : "");
+        btn.innerHTML = `
+          <div class="ep-card-top">
+            <span>${ep.episode} · 9 SHOTS</span>
+            <span class="era-tag">${ep.era}</span>
+          </div>
+          <div class="ep-card-title">${ep.title_en}</div>
+          <div class="ep-card-km">${ep.title_km}</div>
+        `;
+        btn.onclick = () => loadEpisode(idx, 0, true);
+        list.appendChild(btn);
+      });
+    }
+
+    function renderStoryBars() {
+      const wrap = document.getElementById("storyBars");
+      wrap.innerHTML = "";
+      const shots = epShots[curEpIdx];
+      shots.forEach((s, i) => {
+        const seg = document.createElement("div");
+        seg.className = "story-seg";
+        const fill = document.createElement("div");
+        fill.className = "story-seg-fill";
+        fill.id = "segFill_" + i;
+        fill.style.width = i < curShotIdx ? "100%" : "0%";
+        seg.appendChild(fill);
+        seg.onclick = (e) => { e.stopPropagation(); loadShot(i); };
+        wrap.appendChild(seg);
+      });
+    }
+
+    function renderShotStrip() {
+      const strip = document.getElementById("shotStrip");
+      strip.innerHTML = "";
+      epShots[curEpIdx].forEach((s, i) => {
+        const d = document.createElement("div");
+        d.className = "shot-thumb" + (i === curShotIdx ? " active" : "");
+        d.id = "thumb_" + i;
+        d.innerHTML = `<img src="/${s.keyframe_file}" loading="lazy" alt="${s.shot_id}"/><span>SH0${i+1} · ${s.shot_size}</span>`;
+        d.onclick = () => loadShot(i);
+        strip.appendChild(d);
+      });
+    }
+
+    function loadEpisode(epIdx, shotIdx = 0, showSplash = true) {
+      curEpIdx = (epIdx + DATA.episodes.length) % DATA.episodes.length;
+      renderSidebar();
+      renderStoryBars();
+      renderShotStrip();
+
+      const ep = DATA.episodes[curEpIdx];
+      document.getElementById("hudEpCode").textContent = ep.episode;
+      document.getElementById("hudEpTitle").textContent = ep.title_en;
+      document.getElementById("insSummary").textContent = ep.summary;
+      document.getElementById("insCliff").textContent = "Cliffhanger: " + ep.cliffhanger;
+
+      if (showSplash) {
+        const sp = document.getElementById("epSplash");
+        document.getElementById("splashEra").textContent = "ERA · " + ep.era;
+        document.getElementById("splashName").textContent = `${ep.episode} — ${ep.title_en}`;
+        sp.classList.add("visible");
+        setTimeout(() => sp.classList.remove("visible"), 2600);
+      }
+
+      loadShot(shotIdx);
+      updateSoundscapeMood();
+    }
+
+    function loadShot(shotIdx) {
+      const shots = epShots[curEpIdx];
+      curShotIdx = Math.max(0, Math.min(shots.length - 1, shotIdx));
+      shotElapsed = 0;
+
+      const shot = shots[curShotIdx];
+      const imgFront = document.getElementById("imgFront");
+      const imgBack = document.getElementById("imgBack");
+
+      if (imgFront.src) {
+        imgBack.src = imgFront.src;
+        imgBack.style.transform = imgFront.style.transform;
+      }
+      imgFront.style.opacity = "0";
+      imgFront.onload = () => { imgFront.style.opacity = "1"; };
+      imgFront.src = "/" + shot.keyframe_file;
+
+      activeMotion = computeMotionPreset(shot);
+
+      // Preload next 2 shots
+      if (shots[curShotIdx + 1]) preloadUrl(shots[curShotIdx + 1].keyframe_file);
+      if (shots[curShotIdx + 2]) preloadUrl(shots[curShotIdx + 2].keyframe_file);
+
+      // Update HUD & Subtitles
+      document.getElementById("hudCam").textContent = `${shot.shot_size} · ${shot.camera_angle}`;
+      styleSpeakerBadge(shot.speaker);
+
+      const kmEl = document.getElementById("subKm");
+      const enEl = document.getElementById("subEn");
+      kmEl.textContent = shot.dialogue_km;
+      enEl.textContent = shot.dialogue_en;
+      kmEl.style.display = (langMode === "EN") ? "none" : "block";
+      enEl.style.display = (langMode === "KM") ? "none" : "block";
+      document.getElementById("subAction").textContent = "🎬 " + shot.action_and_emotion;
+
+      // Update Inspector
+      document.getElementById("insShotId").textContent = shot.shot_id;
+      document.getElementById("insSeq").textContent = `#${String(shot.sequence_index).padStart(3, "0")} / 144`;
+      document.getElementById("insSize").textContent = `${shot.shot_size} (${shot.duration_sec}s)`;
+      document.getElementById("insLoc").textContent = shot.location_id;
+      document.getElementById("insMove").textContent = shot.camera_move;
+      document.getElementById("insDetail").textContent = shot.continuity_detail;
+
+      // Update story progress bars & strip active state
+      shots.forEach((_, i) => {
+        const fill = document.getElementById("segFill_" + i);
+        if (fill) fill.style.width = i < curShotIdx ? "100%" : "0%";
+        const th = document.getElementById("thumb_" + i);
+        if (th) th.classList.toggle("active", i === curShotIdx);
+      });
+
+      // Subtle notification chime on phone shots if sound enabled
+      if (soundOn && (shot.shot_size === "MACRO" || shot.shot_size === "GRAPHIC") && shot.action_and_emotion.toLowerCase().includes("phone")) {
+        playChime();
+      }
+    }
+
+    // Atmospheric Particle Overlay (Golden Dust / Rain / Championship Confetti)
+    const canvas = document.getElementById("fxCanvas");
+    const ctx = canvas.getContext("2d");
+    const particles = Array.from({ length: 58 }, () => ({
+      x: Math.random() * 450,
+      y: Math.random() * 800,
+      v: 0.4 + Math.random() * 1.4,
+      s: 1 + Math.random() * 2.2,
+      a: 0.2 + Math.random() * 0.55,
+    }));
+
+    function drawAtmosphere(shot, mood) {
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+      if (!shot) return;
+      const act = (shot.action_and_emotion + " " + mood).toLowerCase();
+      const isRain = act.includes("rain") || act.includes("storm") || act.includes("umbrella");
+      const isConfetti = act.includes("confetti");
+      const isGold = mood.includes("2018") || mood.includes("sacred") || mood.includes("catharsis") || mood.includes("finale") || act.includes("golden");
+
+      if (isRain) {
+        const goldRain = act.includes("sun-shower") || act.includes("golden rain");
+        ctx.strokeStyle = goldRain ? "rgba(255, 218, 130, 0.36)" : "rgba(185, 215, 255, 0.28)";
+        ctx.lineWidth = 1.2;
+        particles.forEach((p) => {
+          p.y += p.v * 9.5;
+          p.x -= p.v * 1.6;
+          if (p.y > 800) { p.y = -20; p.x = Math.random() * 480; }
+          ctx.beginPath();
+          ctx.moveTo(p.x, p.y);
+          ctx.lineTo(p.x - 3, p.y + 15);
+          ctx.stroke();
+        });
+      } else if (isConfetti) {
+        particles.slice(0, 32).forEach((p, idx) => {
+          p.y += p.v * 1.8;
+          p.x += Math.sin(p.y * 0.03 + idx) * 0.8;
+          if (p.y > 800) { p.y = -10; p.x = Math.random() * 450; }
+          ctx.fillStyle = idx % 2 === 0 ? "rgba(245, 204, 96, 0.65)" : "rgba(56, 189, 248, 0.45)";
+          ctx.fillRect(p.x, p.y, 4, 2.5);
+        });
+      } else if (isGold) {
+        particles.slice(0, 34).forEach((p) => {
+          p.y -= p.v * 0.35;
+          p.x += Math.sin(p.y * 0.02) * 0.3;
+          if (p.y < 0) { p.y = 800; p.x = Math.random() * 450; }
+          ctx.beginPath();
+          ctx.fillStyle = `rgba(255, 216, 135, ${p.a * 0.55})`;
+          ctx.arc(p.x, p.y, p.s, 0, Math.PI * 2);
+          ctx.fill();
+        });
+      }
+    }
+
+    function tick(now) {
+      const dt = Math.min(100, now - lastTs);
+      lastTs = now;
+
+      if (DATA && epShots.length) {
+        const shots = epShots[curEpIdx];
+        const shot = shots[curShotIdx];
+        const durMs = getShotDurationMs(shot);
+
+        if (isPlaying) {
+          shotElapsed += dt;
+          if (shotElapsed >= durMs) {
+            if (curShotIdx < shots.length - 1) {
+              loadShot(curShotIdx + 1);
+            } else {
+              loadEpisode((curEpIdx + 1) % DATA.episodes.length, 0, true);
+            }
+          }
+        }
+
+        const t = Math.min(1, shotElapsed / durMs);
+        const ease = t * (2 - t);
+        const sc = activeMotion.s0 + (activeMotion.s1 - activeMotion.s0) * ease;
+        const tx = activeMotion.x0 + (activeMotion.x1 - activeMotion.x0) * ease;
+        const ty = activeMotion.y0 + (activeMotion.y1 - activeMotion.y0) * ease;
+        document.getElementById("imgFront").style.transform = `scale(${sc.toFixed(4)}) translate(${tx.toFixed(2)}%, ${ty.toFixed(2)}%)`;
+
+        const curFill = document.getElementById("segFill_" + curShotIdx);
+        if (curFill) curFill.style.width = `${(t * 100).toFixed(1)}%`;
+
+        drawAtmosphere(shot, DATA.episodes[curEpIdx].mood);
+      }
+
+      requestAnimationFrame(tick);
+    }
+
+    // Procedural WebAudio Score
+    function initAudio() {
+      if (audioCtx) return;
+      audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+
+      // Gentle filtered rain noise channel
+      const bufferSize = audioCtx.sampleRate * 2;
+      const noiseBuffer = audioCtx.createBuffer(1, bufferSize, audioCtx.sampleRate);
+      const output = noiseBuffer.getChannelData(0);
+      for (let i = 0; i < bufferSize; i++) output[i] = Math.random() * 2 - 1;
+      const whiteNoise = audioCtx.createBufferSource();
+      whiteNoise.buffer = noiseBuffer;
+      whiteNoise.loop = true;
+      const filter = audioCtx.createBiquadFilter();
+      filter.type = "lowpass";
+      filter.frequency.value = 900;
+      rainGain = audioCtx.createGain();
+      rainGain.gain.value = 0.0;
+      whiteNoise.connect(filter);
+      filter.connect(rainGain);
+      rainGain.connect(audioCtx.destination);
+      whiteNoise.start(0);
+    }
+
+    const MOOD_CHORDS = {
+      nostalgic_2018: [[261.6, 329.6, 392.0, 493.9], [220.0, 261.6, 329.6, 392.0]],
+      heartbreak_storm_2024: [[146.8, 174.6, 220.0, 261.6], [130.8, 164.8, 196.0, 246.9]],
+      cold_rain_2026: [[164.8, 196.0, 246.9, 293.7], [146.8, 174.6, 220.0, 261.6]],
+      default: [[261.6, 329.6, 392.0, 523.3], [196.0, 246.9, 293.7, 392.0]],
+    };
+    let chordStep = 0;
+
+    function playSoftPadChord() {
+      if (!soundOn || !audioCtx) return;
+      const mood = DATA.episodes[curEpIdx].mood;
+      const bank = MOOD_CHORDS[mood] || MOOD_CHORDS.default;
+      const notes = bank[chordStep++ % bank.length];
+      const now = audioCtx.currentTime;
+      notes.forEach((freq, i) => {
+        const osc = audioCtx.createOscillator();
+        const g = audioCtx.createGain();
+        osc.type = "sine";
+        osc.frequency.setValueAtTime(freq, now + i * 0.14);
+        g.gain.setValueAtTime(0.0001, now + i * 0.14);
+        g.gain.linearRampToValueAtTime(0.024, now + i * 0.14 + 0.5);
+        g.gain.exponentialRampToValueAtTime(0.0001, now + i * 0.14 + 3.4);
+        osc.connect(g);
+        g.connect(audioCtx.destination);
+        osc.start(now + i * 0.14);
+        osc.stop(now + i * 0.14 + 3.6);
+      });
+    }
+
+    function playChime() {
+      if (!soundOn || !audioCtx) return;
+      const now = audioCtx.currentTime;
+      [880, 1174.7].forEach((f, i) => {
+        const osc = audioCtx.createOscillator();
+        const g = audioCtx.createGain();
+        osc.type = "triangle";
+        osc.frequency.value = f;
+        g.gain.setValueAtTime(0.04, now + i * 0.09);
+        g.gain.exponentialRampToValueAtTime(0.0001, now + i * 0.09 + 0.45);
+        osc.connect(g);
+        g.connect(audioCtx.destination);
+        osc.start(now + i * 0.09);
+        osc.stop(now + i * 0.09 + 0.5);
+      });
+    }
+
+    function updateSoundscapeMood() {
+      if (!rainGain || !audioCtx) return;
+      const mood = DATA.episodes[curEpIdx].mood;
+      const wantRain = soundOn && (mood.includes("rain") || mood.includes("storm") || mood === "romantic_2024");
+      rainGain.gain.setTargetAtTime(wantRain ? 0.028 : 0.0, audioCtx.currentTime, 0.4);
+    }
+
+    // Controls Binding
+    document.getElementById("playPauseBtn").onclick = () => {
+      isPlaying = !isPlaying;
+      document.getElementById("playPauseBtn").textContent = isPlaying ? "⏸ Pause" : "▶ Play";
+    };
+    document.getElementById("phoneFrame").onclick = () => document.getElementById("playPauseBtn").click();
+    document.getElementById("prevShotBtn").onclick = () => {
+      if (curShotIdx > 0) loadShot(curShotIdx - 1);
+      else loadEpisode(curEpIdx - 1, 8, true);
+    };
+    document.getElementById("nextShotBtn").onclick = () => {
+      if (curShotIdx < epShots[curEpIdx].length - 1) loadShot(curShotIdx + 1);
+      else loadEpisode(curEpIdx + 1, 0, true);
+    };
+    document.getElementById("prevEpBtn").onclick = () => loadEpisode(curEpIdx - 1, 0, true);
+    document.getElementById("nextEpBtn").onclick = () => loadEpisode(curEpIdx + 1, 0, true);
+
+    const SPEEDS = [0.75, 1.0, 1.35];
+    let speedIdx = 1;
+    document.getElementById("speedBtn").onclick = () => {
+      speedIdx = (speedIdx + 1) % SPEEDS.length;
+      speedMult = SPEEDS[speedIdx];
+      document.getElementById("speedBtn").textContent = `⏱ ${speedMult}x`;
+    };
+
+    const LANGS = ["BOTH", "KM", "EN"];
+    let langIdx = 0;
+    document.getElementById("langBtn").onclick = () => {
+      langIdx = (langIdx + 1) % LANGS.length;
+      langMode = LANGS[langIdx];
+      document.getElementById("langBtn").textContent = langMode === "BOTH" ? "🌐 KM + EN" : `🌐 ${langMode} Only`;
+      loadShot(curShotIdx);
+    };
+
+    document.getElementById("soundBtn").onclick = () => {
+      initAudio();
+      if (audioCtx.state === "suspended") audioCtx.resume();
+      soundOn = !soundOn;
+      const btn = document.getElementById("soundBtn");
+      btn.textContent = soundOn ? "🔊 Sound On" : "🔇 Enable Sound";
+      btn.classList.toggle("active-sound", soundOn);
+      updateSoundscapeMood();
+      if (chordTimer) clearInterval(chordTimer);
+      if (soundOn) {
+        playSoftPadChord();
+        chordTimer = setInterval(playSoftPadChord, 4200);
+      }
+    };
+
+    function openModal(title, src) {
+      document.getElementById("modalTitle").textContent = title;
+      document.getElementById("modalImg").src = "/" + src;
+      document.getElementById("imgModal").classList.add("open");
+    }
+    document.getElementById("sbBtn").onclick = () => {
+      const ep = DATA.episodes[curEpIdx];
+      openModal(`${ep.episode} — ${ep.title_en} (3x3 Multi-Angle Storyboard)`, ep.storyboard);
+    };
+    document.getElementById("overviewBtn").onclick = () => {
+      openModal("SECOND CHOICE — All 16 Episodes Master Overview (144 Shots)", DATA.overview_sheet);
+    };
+    document.getElementById("closeModalBtn").onclick = () => document.getElementById("imgModal").classList.remove("open");
+    document.getElementById("imgModal").onclick = (e) => {
+      if (e.target.id === "imgModal") document.getElementById("imgModal").classList.remove("open");
+    };
+
+    window.addEventListener("keydown", (e) => {
+      if (e.code === "Space") { e.preventDefault(); document.getElementById("playPauseBtn").click(); }
+      if (e.code === "ArrowRight") document.getElementById("nextShotBtn").click();
+      if (e.code === "ArrowLeft") document.getElementById("prevShotBtn").click();
+    });
+
+    fetch("/MASTER_SHOT_LIST.json")
+      .then((r) => r.json())
+      .then((json) => {
+        DATA = json;
+        epShots = DATA.episodes.map((ep) => DATA.shots.filter((s) => s.episode === ep.episode));
+        loadEpisode(0, 0, true);
+        requestAnimationFrame(tick);
+      });
+  </script>
+</body>
+</html>

@@ -1,87 +1,36 @@
-# 🤖 AI VIDEO AGENT — HANDOFF DOCUMENT
-**Series:** SECOND CHOICE (ជម្រើសទីពីរ) · TikTok AI Movie Series · Khmer · 12 Episodes × 1.5–2 min
+# 🤖 AI VIDEO AGENT — MASTER HANDOFF DOCUMENT (16-EPISODE DIRECTOR'S CUT)
+**Series:** SECOND CHOICE (ជម្រើសទីពីរ) · Vertical `9:16` 35mm K-Drama Movie · Khmer + English · **16 Episodes × 9 Multi-Angle Shots (`144` Total Keyframes)**
 
 ---
 
-## 📁 FOLDER STRUCTURE
+## 📁 PRODUCTION PACKAGE OVERVIEW
 
-```
-/series/
-├── 00_HANDOFF_AI_VIDEO_AGENT.md   ← this file (read me first!)
-├── 01_STORY_MASTER.md             ← the complete story, start to end
-├── EP01_the_stairs/
-│   ├── script.md                  ← full episode script + shot list + VO lines
-│   └── shots/scene_01.png …       ← generated frames (one per shot)
-├── EP02_the_message/
-│   ├── script.md
-│   └── shots/scene_01.png …
-├── EP03 … EP12                    ← same structure (scripts complete, images generating in batches)
-└── (character masters live in /characters/ — see below)
-```
+- **Master Shot Manifest:** `/MASTER_SHOT_LIST.md` & `/MASTER_SHOT_LIST.json` (`144` chronological shots `#001` → `#144`)
+- **Locked Continuity Bible:** `/STORY_BIBLE.md` (`CHAR_01`–`CHAR_06`, `LOC_01`–`LOC_10`, `PROP_01`–`PROP_10`)
+- **Master Overview Sheet:** `/series/SECOND_CHOICE_ALL_16_EPISODES_OVERVIEW.png`
+- **Live Watchable Preview:** `/cinema_player/server.py` (`http://0.0.0.0:8080`)
 
 ---
 
-## 🎬 PRODUCTION PIPELINE (per episode)
+## 🗂️ 16-EPISODE DIRECTOR'S CUT INDEX (`9` Multi-Angle Shots / Episode)
 
-1. **READ** `script.md` — it contains the shot list, timing, story beats, cliffhanger, CTA.
-2. **FOR EACH SHOT** (in order):
-   - Attach the **reference image(s)** listed in the script's "REFERENCE FILES" table
-     (from `/characters/` AND the episode's own `shots/` folder — previous scenes keep faces consistent)
-   - Use the shot's **REGENERATION PROMPT** in your image-to-video tool (Kling / Runway / Veo / Hailuo)
-   - Animate 8–15 seconds: slow push-in, subtle motion, wind, light flicker
-3. **VOICEOVER:** record the `VO (KM)` lines with a Khmer TTS voice (or Khmer narrator).
-   One warm male narrator = Matharo's POV. Slow, emotional delivery.
-4. **EDIT (CapCut or similar):**
-   - Vertical 9:16, 1080×1920
-   - Put the `CAPTION` text on screen exactly where the script says (year cards, dialogue lines)
-   - Music: per-episode mood listed in script · SFX: bell, rain, phone buzz, keyboard
-   - Final frame = CLIFFHANGER + freeze + "EP 02 ➡️"
-5. **POST:** caption + hashtags: #KhmerDrama #AISeries #ជម្រើសទីពីរ #SecondChoice + CTA comment.
-
----
-
-## 🔒 FACE-LOCK RULES (critical!)
-
-| Character | MASTER file | Extra angles | Flashback eras |
-|---|---|---|---|
-| MATHARO (male lead) | `/characters/matharo_2026_master.png` | left/right/back in `/characters/` | `matharo_2024_gamer.png` (2024) · `matharo_2018_nerd.png` (2018) |
-| ANEYA (female lead) | `/characters/aneya_2026_master.png` | left/right/back in `/characters/` | `aneya_2024_student.png` (2024/2018 school look) |
-| PISETH (rival) | `/characters/piseth_master.png` | — | — |
-| CHARIYA (pure heart) | `/characters/chariya_master.png` | — | — |
-| VUTHY (best friend) | `/characters/vuthy_master.png` | — | — |
-| SREYMOM (truth teller) | `/characters/sreymom_master.png` | — | — |
-
-**Rules:**
-- 2026 scenes → attach MASTER (+ angle shots if body position needed)
-- 2018/2024 scenes → attach the FLASHBACK era file instead (never the 2026 master for past eras)
-- Two-character scenes → attach BOTH era-correct files
-- Model sheets with outfit specs: `/characters/FULL_CAST_MODEL_SHEETS.png`, `/characters/CAST_SHEET.png`
-
----
-
-## 🎨 STYLE RULES (every frame)
-
-- Vertical 9:16 · K-Drama poster aesthetic · photorealistic · 35mm film grain
-- **Color timeline:** 2018 = warm pastel gold → 2024 = soft warm → Ep4 breakup = gray-blue → 2026 = cold black-teal → Ep11–12 = golden hour warm again
-- 1 episode = 6–9 shots · each 10–15s · last shot always freezes on the cliffhanger
-
----
-
-## 🗂️ EPISODE INDEX
-
-| EP | Folder | Title | Era | Cliffhanger |
+| EP | Folder | Title (EN / KM) | Era | Key Dramatic Payoff / Cliffhanger |
 |---|---|---|---|---|
-| 01 | `EP01_the_stairs` | The Stairs | 2018→2024 | Her friend request appears |
-| 02 | `EP02_the_message` | The Message | 2024 | Piseth's name on her phone |
-| 03 | `EP03_three_months_of_heaven` | Three Months of Heaven | 2024 | She smiles at her phone — not at him |
-| 04 | `EP04_second_choice` | Second Choice 💔 | 2024 | "You were my second choice" — breakup |
-| 05 | `EP05_the_rebuild` | The Rebuild | 2024–2026 | Her comment: "hi 🙂" |
-| 06 | `EP06_she_came_back` | She Came Back | 2026 | "One chance. My rules." |
-| 07 | `EP07_the_tests_part1` | The Tests (Part 1) | 2026 | "That was the easy part." |
-| 08 | `EP08_the_tests_part2` | The Tests (Part 2) | 2026 | Chariya confesses — Aneya overhears |
-| 09 | `EP09_5pm` | 5PM | 2026 | He watches her — and says nothing |
-| 10 | `EP10_the_last_test` | The Last Test | 2026 | He shows up with two milk teas |
-| 11 | `EP11_full_circle` | Full Circle | 2026 | — |
-| 12 | `EP12_new_choice` | New Choice (FINALE) | 2026 | Season 2 tease |
+| `EP01` | `EP01_five_pm_stairs` | **5:00 PM on the Stairs** (ជណ្តើរម៉ោង៥ល្ងាច) | `2018` | Six months climbing at 5PM — whispering `"Hello"` only after she's gone |
+| `EP02` | `EP02_six_years_later` | **Six Years Later: The Request** (៦ឆ្នាំក្រោយ៖ សំណើមិត្តភាព) | `2024` | Midnight friend request; typing/deleting 100x; her 3-second reply |
+| `EP03` | `EP03_under_one_umbrella` | **Under One Umbrella** (ក្រោមឆ័ត្រតែមួយ) | `2024` | Two milk teas -> one rain umbrella -> stairs `"Yes!"` -> `Piseth: Miss me yet?` |
+| `EP04` | `EP04_three_months_of_heaven` | **Three Months of Heaven** (ឋានសួគ៌បីខែ) | `2024` | Campus, RGB gaming, 1 cup 2 straws, rain run, saving lunch money in envelope |
+| `EP05` | `EP05_the_rich_rival` | **The Rich Rival's Trap** (អន្ទាក់អ្នកមាន) | `2024` | Piseth's luxury sedan temptation -> late smile at phone -> overheard corner call |
+| `EP06` | `EP06_second_choice` | **Second Choice** (ជម្រើសទីពីរ) | `2024` | Rainstorm gift box -> `"You were my second choice"` -> frame face-down -> resolve |
+| `EP07` | `EP07_karma_and_grind` | **Instant Karma & The Grind** (កម្មផល និងការតស៊ូ) | `2024–25` | Aneya catches Piseth cheating through rain glass; Matharo's dawn grind + Chariya |
+| `EP08` | `EP08_the_glow_up` | **The Glow-Up: 2026** (ការផ្លាស់ប្តូរឆ្នាំ២០២៦) | `2025–26` | Championship stage win -> 2026 skyline -> `"Aneya: hi 🙂"` -> stunned café reunion |
+| `EP09` | `EP09_one_chance_my_rules` | **One Chance, My Rules** (ឱកាសតែមួយ តាមក្បួនរបស់បង) | `2026` | Cold laptop dismissal -> Sreymom's warning -> two umbrellas: `"One chance. My rules."` |
+| `EP10` | `EP10_the_tests_truth` | **Trial 1 & 2: Consistency and Truth** (វិញ្ញាសាទី១ និងទី២៖ ការពិត) | `2026` | 10 mornings of coffee -> full unedited bench confession -> `"That was the easy part."` |
+| `EP11` | `EP11_his_world` | **Trial 3: Entering His World** (វិញ្ញាសាទី៣៖ ចូលក្នុងពិភពរបស់គាត់) | `2026` | Late-night strategy notes -> clutch `VICTORY` + micro-smile -> sunset rooftop call |
+| `EP12` | `EP12_two_hearts_at_sunset` | **Two Hearts at Sunset** (បេះដូងពីរពេលថ្ងៃលិច) | `2026` | Chariya's pure confession overheard -> photo frame turned face-up -> honest closure |
+| `EP13` | `EP13_five_pm_ritual` | **Her 5:00 PM Ritual** (ពិធីម៉ោង៥ល្ងាចរបស់នាង) | `2026` | Her daily silent vigil on the 2018 stairs -> milk tea left on post -> `"Why me, why now?"` |
+| `EP14` | `EP14_the_last_test` | **The Last Test: I Already Chose** (វិញ្ញាសាចុងក្រោយ៖ ខ្ញុំបានជ្រើសរើសរួចហើយ) | `2026` | Earned answer -> Piseth publicly rejected forever -> two pearl milk teas |
+| `EP15` | `EP15_full_circle` | **Full Circle in Golden Rain** (រង្វង់ពេញលេញក្រោមភ្លៀងមាស) | `2026` | Climbing up by choice -> `"Never stopped loving you"` -> warm golden sun-shower rain |
+| `EP16` | `EP16_only_choice_finale` | **Her Only Choice — Grand Finale** (ជម្រើសតែមួយគត់ — ភាគបញ្ចប់) | `2026` | Equals gaming + `"Hello"` healed + Vuthy × Chariya milk tea + `"Her only choice"` + S2 tease |
 
-**Image status:** EP01–EP04 = 27/27 scenes generated & director re-audited (10 defects regenerated & verified) ✅ · EP05–EP12 = prompts ready in scripts, generating episode by episode.
+**Status:** ALL 16 EPISODES (`144 / 144` keyframes, `16 / 16` storyboards, `16 / 16` MD+JSON episode files, `MASTER_SHOT_LIST.md/.json`, and Live `9:16` Cinema Player) 100% 12-point QC-verified ✅.
