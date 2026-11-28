@@ -1,0 +1,396 @@
+{
+  "episode": "EP10",
+  "title_en": "Trial 1 & 2: Consistency and Truth",
+  "title_km": "វិញ្ញាសាទី១ និងទី២៖ ការពិត",
+  "era": "2026",
+  "mood": "amber_trial_2026",
+  "protocol": "Read /AGENTS.md and /VOICE_AND_LIPSYNC_BIBLE.md before generating clips.",
+  "shots": [
+    {
+      "shot_id": "EP10_SC01_SH01",
+      "keyframe_file": "series/EP10_the_tests_truth/shots/EP10_SC01_SH01.png",
+      "references_used": [
+        "locations/LOC_03_aneya_bedroom.png",
+        "characters/aneya_2026_master.png"
+      ],
+      "duration_sec": 4.0,
+      "lip_sync_mode": "ON_CAMERA_SPEAKING",
+      "on_screen_speaker": "ANEYA",
+      "voice_id": "VOICE_02C",
+      "voice_delivery": "Humbled, sincere, emotionally grounded mature mezzo voice with soft vulnerability (116 WPM).",
+      "dialogue_km": "«ក្បួនទី១៖ ម៉ោង៨ព្រឹករាល់ថ្ងៃ កុំយឺតសូម្បីមួយនាទី។» — អូននឹងមិនឱ្យបងខកបំណងទៀតទេ ម៉ាថារ៉ូ។",
+      "dialogue_en": "'Rule 1: 8:00 AM sharp every morning. Zero excuses.' — I won't break a single word again, Matharo.",
+      "character_movement_arc": "0.0s–1.2s: Start cleanly from keyframe posture and initiate live-action motion (natural hand-and-forearm prop interaction, smooth wrist tilt, subtle upper-body posture shift, authentic head turn and eye focus between prop and partner); 1.2s–3.1s: By sunlit sheer curtains, Aneya in her black velvet dress reads his message calmly on her phone, nodding to herself. Combine simultaneous natural lip-sync speech articulation and subtle speaking head gestures from ANEYA; 3.1s–4.0s: Hold final emotional eye-line cleanly for seamless edit cut.",
+      "on_camera_mouth_rule": "Animate subtle, photorealistic lip & jaw speech syllables ONLY on ANEYA (<35% natural jaw drop) with expressive head/eye micro-acting; any other visible character listens with closed lips.",
+      "sfx_and_bgm_cue": "Quiet night park crickets, distant river breeze, intimate bare-voice room presence with minimal warm strings.",
+      "i2v_visual_prompt": "Real live-action 35mm vertical 9:16 K-drama movie clip (4.0s) converted from the start keyframe with REAL MOVING CHARACTERS (not a static photo zoom). MCU (Morning Window Backlit Profile), 85mm portrait cinema prime, creamy bokeh, crisp eye catchlights. Camera movement: Soft golden morning drift. CHARACTER MOVEMENT CHOREOGRAPHY: 0.0s–1.2s: Start cleanly from keyframe posture and initiate live-action motion (natural hand-and-forearm prop interaction, smooth wrist tilt, subtle upper-body posture shift, authentic head turn and eye focus between prop and partner); 1.2s–3.1s: By sunlit sheer curtains, Aneya in her black velvet dress reads his message calmly on her phone, nodding to herself. Combine simultaneous natural lip-sync speech articulation and subtle speaking head gestures from ANEYA; 3.1s–4.0s: Hold final emotional eye-line cleanly for seamless edit cut. MOUTH & LIP-SYNC LOCK: Animate subtle, photorealistic lip & jaw speech syllables ONLY on ANEYA (<35% natural jaw drop) with expressive head/eye micro-acting; any other visible character listens with closed lips. Preserve exact facial identity, hair, outfit, and prop continuity (Morning daylight clarity shows sober, mature resolve.), natural 24fps motion blur and 35mm cinema grain.",
+      "veo3_native_talking_prompt": "Real live-action 35mm vertical 9:16 K-drama movie clip (4.0s) converted from the start keyframe with REAL MOVING CHARACTERS (not a static photo zoom). MCU (Morning Window Backlit Profile), 85mm portrait cinema prime, creamy bokeh, crisp eye catchlights. Camera movement: Soft golden morning drift. CHARACTER MOVEMENT CHOREOGRAPHY: 0.0s–1.2s: Start cleanly from keyframe posture and initiate live-action motion (natural hand-and-forearm prop interaction, smooth wrist tilt, subtle upper-body posture shift, authentic head turn and eye focus between prop and partner); 1.2s–3.1s: By sunlit sheer curtains, Aneya in her black velvet dress reads his message calmly on her phone, nodding to herself. Combine simultaneous natural lip-sync speech articulation and subtle speaking head gestures from ANEYA; 3.1s–4.0s: Hold final emotional eye-line cleanly for seamless edit cut. MOUTH & LIP-SYNC LOCK: Animate subtle, photorealistic lip & jaw speech syllables ONLY on ANEYA (<35% natural jaw drop) with expressive head/eye micro-acting; any other visible character listens with closed lips. Preserve exact facial identity, hair, outfit, and prop continuity (Morning daylight clarity shows sober, mature resolve.), natural 24fps motion blur and 35mm cinema grain. AUDIO & SPEECH: ON-CAMERA SPOKEN DIALOGUE (VOICE_02C — Humbled, sincere, emotionally grounded mature mezzo voice with soft vulnerability (116 WPM).): ANEYA speaks aloud on camera with natural synchronized lip movement: \"'Rule 1: 8:00 AM sharp every morning. Zero excuses.' — I won't break a single word again, Matharo.\" (Khmer line: \"«ក្បួនទី១៖ ម៉ោង៨ព្រឹករាល់ថ្ងៃ កុំយឺតសូម្បីមួយនាទី។» — អូននឹងមិនឱ្យបងខកបំណងទៀតទេ ម៉ាថារ៉ូ។\"). SOUNDTRACK & FOLEY: Quiet night park crickets, distant river breeze, intimate bare-voice room presence with minimal warm strings.",
+      "kling_seedance_params": {
+        "mode": "image_to_video",
+        "start_image": "series/EP10_the_tests_truth/shots/EP10_SC01_SH01.png",
+        "character_element_refs": [
+          "locations/LOC_03_aneya_bedroom.png",
+          "characters/aneya_2026_master.png"
+        ],
+        "aspect_ratio": "9:16",
+        "fps": 24,
+        "duration_sec": 5,
+        "cfg_scale": 0.5,
+        "motion_intensity_1_to_10": 4,
+        "camera_vector": {
+          "pan_x": 0.0,
+          "tilt_y": 0.0,
+          "zoom_z": 0.12
+        },
+        "lip_sync_required": true,
+        "lip_sync_target_character": "ANEYA",
+        "tts_voice_id": "VOICE_02C",
+        "negative_motion_prompt": "static frozen slideshow, Ken-Burns-only photo zoom with frozen body, face morphing, identity drift, exaggerated wide cartoon mouth, talking during voiceover, extra fingers, warping hands, duplicate umbrella, camera whip-pan, jitter, text garbling, looking directly into camera lens (except EP06_SC02_SH09), outfit color shift"
+      }
+    },
+    {
+      "shot_id": "EP10_SC02_SH02",
+      "keyframe_file": "series/EP10_the_tests_truth/shots/EP10_SC02_SH02.png",
+      "references_used": [
+        "locations/LOC_07_esports_practice_arena.png",
+        "characters/aneya_2026_master.png",
+        "characters/matharo_2026_master.png"
+      ],
+      "duration_sec": 4.5,
+      "lip_sync_mode": "VOICEOVER_LIPS_CLOSED",
+      "on_screen_speaker": "NONE",
+      "voice_id": "VOICE_01_VO",
+      "voice_delivery": "Warm intimate male K-drama narrator baritone, unhurried emotional pacing with gentle breath pauses (118 WPM).",
+      "dialogue_km": "ថ្ងៃទី១ ដល់ថ្ងៃទី១០។ មិនថាមេឃក្តៅ ឬភ្លៀង នាងមកមុនម៉ោងជានិច្ច ដោយមិនទាមទារសូម្បីពាក្យអរគុណ។",
+      "dialogue_en": "Day 1 through Day 10. Sun or rain, she stood at the glass lobby door five minutes early holding two coffees.",
+      "character_movement_arc": "0.0s–1.2s: Start cleanly from keyframe posture and initiate live-action motion (natural full-body weight transfer, smooth footstep cadence, subtle shoulder and arm swing, realistic fabric folds and hair movement in air); 1.2s–3.6s: At the modern glass entrance, Aneya hands Matharo a warm coffee cup as he steps out with his black shoulder bag. Combine expressive silent eye/brow emotion and breathing with lips kept naturally closed; 3.6s–4.5s: Hold final emotional eye-line cleanly for seamless edit cut.",
+      "on_camera_mouth_rule": "CRITICAL: Internal narration / thought ONLY — keep every character's lips CLOSED on screen while their body, eyes, hands, and hair move naturally in live action!",
+      "sfx_and_bgm_cue": "Quiet night park crickets, distant river breeze, intimate bare-voice room presence with minimal warm strings.",
+      "i2v_visual_prompt": "Real live-action 35mm vertical 9:16 K-drama movie clip (4.5s) converted from the start keyframe with REAL MOVING CHARACTERS (not a static photo zoom). MFS (Glass-Lobby Doorway Two-Shot), 50mm standard cinema prime, waist-to-feet natural perspective. Camera movement: Crisp lateral tracking. CHARACTER MOVEMENT CHOREOGRAPHY: 0.0s–1.2s: Start cleanly from keyframe posture and initiate live-action motion (natural full-body weight transfer, smooth footstep cadence, subtle shoulder and arm swing, realistic fabric folds and hair movement in air); 1.2s–3.6s: At the modern glass entrance, Aneya hands Matharo a warm coffee cup as he steps out with his black shoulder bag. Combine expressive silent eye/brow emotion and breathing with lips kept naturally closed; 3.6s–4.5s: Hold final emotional eye-line cleanly for seamless edit cut. MOUTH & LIP-SYNC LOCK: CRITICAL: Internal narration / thought ONLY — keep every character's lips CLOSED on screen while their body, eyes, hands, and hair move naturally in live action! Preserve exact facial identity, hair, outfit, and prop continuity (Trial 1 (Consistency) passed through action, not promises.), natural 24fps motion blur and 35mm cinema grain.",
+      "veo3_native_talking_prompt": "Real live-action 35mm vertical 9:16 K-drama movie clip (4.5s) converted from the start keyframe with REAL MOVING CHARACTERS (not a static photo zoom). MFS (Glass-Lobby Doorway Two-Shot), 50mm standard cinema prime, waist-to-feet natural perspective. Camera movement: Crisp lateral tracking. CHARACTER MOVEMENT CHOREOGRAPHY: 0.0s–1.2s: Start cleanly from keyframe posture and initiate live-action motion (natural full-body weight transfer, smooth footstep cadence, subtle shoulder and arm swing, realistic fabric folds and hair movement in air); 1.2s–3.6s: At the modern glass entrance, Aneya hands Matharo a warm coffee cup as he steps out with his black shoulder bag. Combine expressive silent eye/brow emotion and breathing with lips kept naturally closed; 3.6s–4.5s: Hold final emotional eye-line cleanly for seamless edit cut. MOUTH & LIP-SYNC LOCK: CRITICAL: Internal narration / thought ONLY — keep every character's lips CLOSED on screen while their body, eyes, hands, and hair move naturally in live action! Preserve exact facial identity, hair, outfit, and prop continuity (Trial 1 (Consistency) passed through action, not promises.), natural 24fps motion blur and 35mm cinema grain. AUDIO & SPEECH: OFF-CAMERA VOICEOVER (VOICE_01_VO — Warm intimate male K-drama narrator baritone, unhurried emotional pacing with gentle breath pauses (118 WPM).; characters on screen move naturally but keep lips CLOSED): \"Day 1 through Day 10. Sun or rain, she stood at the glass lobby door five minutes early holding two coffees.\" (Khmer VO: \"ថ្ងៃទី១ ដល់ថ្ងៃទី១០។ មិនថាមេឃក្តៅ ឬភ្លៀង នាងមកមុនម៉ោងជានិច្ច ដោយមិនទាមទារសូម្បីពាក្យអរគុណ។\"). SOUNDTRACK & FOLEY: Quiet night park crickets, distant river breeze, intimate bare-voice room presence with minimal warm strings.",
+      "kling_seedance_params": {
+        "mode": "image_to_video",
+        "start_image": "series/EP10_the_tests_truth/shots/EP10_SC02_SH02.png",
+        "character_element_refs": [
+          "locations/LOC_07_esports_practice_arena.png",
+          "characters/aneya_2026_master.png",
+          "characters/matharo_2026_master.png"
+        ],
+        "aspect_ratio": "9:16",
+        "fps": 24,
+        "duration_sec": 5,
+        "cfg_scale": 0.5,
+        "motion_intensity_1_to_10": 5,
+        "camera_vector": {
+          "pan_x": 0.15,
+          "tilt_y": 0.0,
+          "zoom_z": 0.12
+        },
+        "lip_sync_required": false,
+        "lip_sync_target_character": "NONE",
+        "tts_voice_id": "VOICE_01_VO",
+        "negative_motion_prompt": "static frozen slideshow, Ken-Burns-only photo zoom with frozen body, face morphing, identity drift, exaggerated wide cartoon mouth, talking during voiceover, extra fingers, warping hands, duplicate umbrella, camera whip-pan, jitter, text garbling, looking directly into camera lens (except EP06_SC02_SH09), outfit color shift"
+      }
+    },
+    {
+      "shot_id": "EP10_SC02_SH03",
+      "keyframe_file": "series/EP10_the_tests_truth/shots/EP10_SC02_SH03.png",
+      "references_used": [
+        "locations/LOC_07_esports_practice_arena.png",
+        "characters/aneya_2026_master.png",
+        "characters/matharo_2026_master.png"
+      ],
+      "duration_sec": 4.0,
+      "lip_sync_mode": "ON_CAMERA_SPEAKING",
+      "on_screen_speaker": "ANEYA",
+      "voice_id": "VOICE_02C",
+      "voice_delivery": "Humbled, sincere, emotionally grounded mature mezzo voice with soft vulnerability (116 WPM).",
+      "dialogue_km": "«កាហ្វេខ្មៅអត់ស្ករ សម្រាប់មុនម៉ោងហ្វឹកហាត់។ សូមឱ្យថ្ងៃនេះឈ្នះការប្រកួតណា៎។»",
+      "dialogue_en": "'Black americano, no sugar—just how you take it before scrims. Have a good practice today.'",
+      "character_movement_arc": "0.0s–1.2s: Start cleanly from keyframe posture and initiate live-action motion (natural hand-and-forearm prop interaction, smooth wrist tilt, subtle upper-body posture shift, authentic head turn and eye focus between prop and partner); 1.2s–3.1s: Close framing on Aneya looking up earnestly with two takeaway cups while Matharo studies her quiet persistence. Combine simultaneous natural lip-sync speech articulation and subtle speaking head gestures from ANEYA; 3.1s–4.0s: Hold final emotional eye-line cleanly for seamless edit cut.",
+      "on_camera_mouth_rule": "Animate subtle, photorealistic lip & jaw speech syllables ONLY on ANEYA (<35% natural jaw drop) with expressive head/eye micro-acting; any other visible character listens with closed lips.",
+      "sfx_and_bgm_cue": "Quiet night park crickets, distant river breeze, intimate bare-voice room presence with minimal warm strings.",
+      "i2v_visual_prompt": "Real live-action 35mm vertical 9:16 K-drama movie clip (4.0s) converted from the start keyframe with REAL MOVING CHARACTERS (not a static photo zoom). MCU (Tight Two-Cup Exchange), 85mm portrait cinema prime, creamy bokeh, crisp eye catchlights. Camera movement: Subtle glance between them. CHARACTER MOVEMENT CHOREOGRAPHY: 0.0s–1.2s: Start cleanly from keyframe posture and initiate live-action motion (natural hand-and-forearm prop interaction, smooth wrist tilt, subtle upper-body posture shift, authentic head turn and eye focus between prop and partner); 1.2s–3.1s: Close framing on Aneya looking up earnestly with two takeaway cups while Matharo studies her quiet persistence. Combine simultaneous natural lip-sync speech articulation and subtle speaking head gestures from ANEYA; 3.1s–4.0s: Hold final emotional eye-line cleanly for seamless edit cut. MOUTH & LIP-SYNC LOCK: Animate subtle, photorealistic lip & jaw speech syllables ONLY on ANEYA (<35% natural jaw drop) with expressive head/eye micro-acting; any other visible character listens with closed lips. Preserve exact facial identity, hair, outfit, and prop continuity (She remembered his exact 2026 routine without asking.), natural 24fps motion blur and 35mm cinema grain.",
+      "veo3_native_talking_prompt": "Real live-action 35mm vertical 9:16 K-drama movie clip (4.0s) converted from the start keyframe with REAL MOVING CHARACTERS (not a static photo zoom). MCU (Tight Two-Cup Exchange), 85mm portrait cinema prime, creamy bokeh, crisp eye catchlights. Camera movement: Subtle glance between them. CHARACTER MOVEMENT CHOREOGRAPHY: 0.0s–1.2s: Start cleanly from keyframe posture and initiate live-action motion (natural hand-and-forearm prop interaction, smooth wrist tilt, subtle upper-body posture shift, authentic head turn and eye focus between prop and partner); 1.2s–3.1s: Close framing on Aneya looking up earnestly with two takeaway cups while Matharo studies her quiet persistence. Combine simultaneous natural lip-sync speech articulation and subtle speaking head gestures from ANEYA; 3.1s–4.0s: Hold final emotional eye-line cleanly for seamless edit cut. MOUTH & LIP-SYNC LOCK: Animate subtle, photorealistic lip & jaw speech syllables ONLY on ANEYA (<35% natural jaw drop) with expressive head/eye micro-acting; any other visible character listens with closed lips. Preserve exact facial identity, hair, outfit, and prop continuity (She remembered his exact 2026 routine without asking.), natural 24fps motion blur and 35mm cinema grain. AUDIO & SPEECH: ON-CAMERA SPOKEN DIALOGUE (VOICE_02C — Humbled, sincere, emotionally grounded mature mezzo voice with soft vulnerability (116 WPM).): ANEYA speaks aloud on camera with natural synchronized lip movement: \"'Black americano, no sugar—just how you take it before scrims. Have a good practice today.'\" (Khmer line: \"«កាហ្វេខ្មៅអត់ស្ករ សម្រាប់មុនម៉ោងហ្វឹកហាត់។ សូមឱ្យថ្ងៃនេះឈ្នះការប្រកួតណា៎។»\"). SOUNDTRACK & FOLEY: Quiet night park crickets, distant river breeze, intimate bare-voice room presence with minimal warm strings.",
+      "kling_seedance_params": {
+        "mode": "image_to_video",
+        "start_image": "series/EP10_the_tests_truth/shots/EP10_SC02_SH03.png",
+        "character_element_refs": [
+          "locations/LOC_07_esports_practice_arena.png",
+          "characters/aneya_2026_master.png",
+          "characters/matharo_2026_master.png"
+        ],
+        "aspect_ratio": "9:16",
+        "fps": 24,
+        "duration_sec": 5,
+        "cfg_scale": 0.5,
+        "motion_intensity_1_to_10": 4,
+        "camera_vector": {
+          "pan_x": 0.0,
+          "tilt_y": 0.0,
+          "zoom_z": 0.12
+        },
+        "lip_sync_required": true,
+        "lip_sync_target_character": "ANEYA",
+        "tts_voice_id": "VOICE_02C",
+        "negative_motion_prompt": "static frozen slideshow, Ken-Burns-only photo zoom with frozen body, face morphing, identity drift, exaggerated wide cartoon mouth, talking during voiceover, extra fingers, warping hands, duplicate umbrella, camera whip-pan, jitter, text garbling, looking directly into camera lens (except EP06_SC02_SH09), outfit color shift"
+      }
+    },
+    {
+      "shot_id": "EP10_SC03_SH04",
+      "keyframe_file": "series/EP10_the_tests_truth/shots/EP10_SC03_SH04.png",
+      "references_used": [
+        "locations/LOC_06_riverside_park_bench.png"
+      ],
+      "duration_sec": 3.5,
+      "lip_sync_mode": "VOICEOVER_LIPS_CLOSED",
+      "on_screen_speaker": "NONE",
+      "voice_id": "VOICE_01_VO",
+      "voice_delivery": "Warm intimate male K-drama narrator baritone, unhurried emotional pacing with gentle breath pauses (118 WPM).",
+      "dialogue_km": "យប់ថ្ងៃទីដប់ បងហៅនាងមកសួនច្បារមាត់ទន្លេ សម្រាប់វិញ្ញាសាទីពីរ៖ «ការពិតទាំងអស់»។",
+      "dialogue_en": "On night ten, I brought her to a quiet riverside park bench for Trial 2: Every Unfiltered Truth.",
+      "character_movement_arc": "0.0s–5.0s: Real-time environmental cinema plate — floating golden dust motes, swaying tropical leaves, drifting clouds or falling rain droplets across wet Phnom Penh surfaces.",
+      "on_camera_mouth_rule": "CRITICAL: Internal narration / thought ONLY — keep every character's lips CLOSED on screen while their body, eyes, hands, and hair move naturally in live action!",
+      "sfx_and_bgm_cue": "Quiet night park crickets, distant river breeze, intimate bare-voice room presence with minimal warm strings.",
+      "i2v_visual_prompt": "Real live-action 35mm vertical 9:16 K-drama movie clip (3.5s) converted from the start keyframe with REAL MOVING CHARACTERS (not a static photo zoom). EWS (Night Park Walkway Establishing), 24mm wide-angle cinema lens, deep architectural focus. Camera movement: Slow glide toward wooden bench. CHARACTER MOVEMENT CHOREOGRAPHY: 0.0s–5.0s: Real-time environmental cinema plate — floating golden dust motes, swaying tropical leaves, drifting clouds or falling rain droplets across wet Phnom Penh surfaces. MOUTH & LIP-SYNC LOCK: CRITICAL: Internal narration / thought ONLY — keep every character's lips CLOSED on screen while their body, eyes, hands, and hair move naturally in live action! Preserve exact facial identity, hair, outfit, and prop continuity (LOC_06 architectural lock established.), natural 24fps motion blur and 35mm cinema grain.",
+      "veo3_native_talking_prompt": "Real live-action 35mm vertical 9:16 K-drama movie clip (3.5s) converted from the start keyframe with REAL MOVING CHARACTERS (not a static photo zoom). EWS (Night Park Walkway Establishing), 24mm wide-angle cinema lens, deep architectural focus. Camera movement: Slow glide toward wooden bench. CHARACTER MOVEMENT CHOREOGRAPHY: 0.0s–5.0s: Real-time environmental cinema plate — floating golden dust motes, swaying tropical leaves, drifting clouds or falling rain droplets across wet Phnom Penh surfaces. MOUTH & LIP-SYNC LOCK: CRITICAL: Internal narration / thought ONLY — keep every character's lips CLOSED on screen while their body, eyes, hands, and hair move naturally in live action! Preserve exact facial identity, hair, outfit, and prop continuity (LOC_06 architectural lock established.), natural 24fps motion blur and 35mm cinema grain. AUDIO & SPEECH: OFF-CAMERA VOICEOVER (VOICE_01_VO — Warm intimate male K-drama narrator baritone, unhurried emotional pacing with gentle breath pauses (118 WPM).; characters on screen move naturally but keep lips CLOSED): \"On night ten, I brought her to a quiet riverside park bench for Trial 2: Every Unfiltered Truth.\" (Khmer VO: \"យប់ថ្ងៃទីដប់ បងហៅនាងមកសួនច្បារមាត់ទន្លេ សម្រាប់វិញ្ញាសាទីពីរ៖ «ការពិតទាំងអស់»។\"). SOUNDTRACK & FOLEY: Quiet night park crickets, distant river breeze, intimate bare-voice room presence with minimal warm strings.",
+      "kling_seedance_params": {
+        "mode": "image_to_video",
+        "start_image": "series/EP10_the_tests_truth/shots/EP10_SC03_SH04.png",
+        "character_element_refs": [
+          "locations/LOC_06_riverside_park_bench.png"
+        ],
+        "aspect_ratio": "9:16",
+        "fps": 24,
+        "duration_sec": 5,
+        "cfg_scale": 0.5,
+        "motion_intensity_1_to_10": 5,
+        "camera_vector": {
+          "pan_x": 0.0,
+          "tilt_y": 0.0,
+          "zoom_z": 0.12
+        },
+        "lip_sync_required": false,
+        "lip_sync_target_character": "NONE",
+        "tts_voice_id": "VOICE_01_VO",
+        "negative_motion_prompt": "static frozen slideshow, Ken-Burns-only photo zoom with frozen body, face morphing, identity drift, exaggerated wide cartoon mouth, talking during voiceover, extra fingers, warping hands, duplicate umbrella, camera whip-pan, jitter, text garbling, looking directly into camera lens (except EP06_SC02_SH09), outfit color shift"
+      }
+    },
+    {
+      "shot_id": "EP10_SC03_SH05",
+      "keyframe_file": "series/EP10_the_tests_truth/shots/EP10_SC03_SH05.png",
+      "references_used": [
+        "locations/LOC_06_riverside_park_bench.png",
+        "characters/aneya_2026_master.png",
+        "characters/matharo_2026_master.png"
+      ],
+      "duration_sec": 4.5,
+      "lip_sync_mode": "ON_CAMERA_SPEAKING",
+      "on_screen_speaker": "MATHARO",
+      "voice_id": "VOICE_01C",
+      "voice_delivery": "Deep, calm, composed 2026 baritone; unhurried authority and quiet emotional weight (114 WPM).",
+      "dialogue_km": "«ប្រាប់បងឱ្យអស់ ដោយកុំកែលម្អសូម្បីមួយម៉ាត់។ កាលពីឆ្នាំ២០២៤ ហេតុអ្វីអូនទុកបងជាជម្រើសទីពីរ?»",
+      "dialogue_en": "'Tell me everything without softening a single word. In 2024, why did you use me as your backup?'",
+      "character_movement_arc": "0.0s–1.2s: Start cleanly from keyframe posture and initiate live-action motion (lifelike upper-body breathing, subtle head tilt and weight shift, natural eye-blink every 3 seconds, expressive brow and gaze micro-acting, gentle hair strand motion); 1.2s–3.6s: Aneya (left) and Matharo (right) sit two feet apart on the wooden bench under amber lamp bokeh, hands clasped on knees. Combine simultaneous natural lip-sync speech articulation and subtle speaking head gestures from MATHARO; 3.6s–4.5s: Hold final emotional eye-line cleanly for seamless edit cut.",
+      "on_camera_mouth_rule": "Animate subtle, photorealistic lip & jaw speech syllables ONLY on MATHARO (<35% natural jaw drop) with expressive head/eye micro-acting; any other visible character listens with closed lips.",
+      "sfx_and_bgm_cue": "Quiet night park crickets, distant river breeze, intimate bare-voice room presence with minimal warm strings.",
+      "i2v_visual_prompt": "Real live-action 35mm vertical 9:16 K-drama movie clip (4.5s) converted from the start keyframe with REAL MOVING CHARACTERS (not a static photo zoom). MS (Balanced Bench Two-Shot), 50mm prime lens, shallow background bokeh. Camera movement: Static theatrical stillness. CHARACTER MOVEMENT CHOREOGRAPHY: 0.0s–1.2s: Start cleanly from keyframe posture and initiate live-action motion (lifelike upper-body breathing, subtle head tilt and weight shift, natural eye-blink every 3 seconds, expressive brow and gaze micro-acting, gentle hair strand motion); 1.2s–3.6s: Aneya (left) and Matharo (right) sit two feet apart on the wooden bench under amber lamp bokeh, hands clasped on knees. Combine simultaneous natural lip-sync speech articulation and subtle speaking head gestures from MATHARO; 3.6s–4.5s: Hold final emotional eye-line cleanly for seamless edit cut. MOUTH & LIP-SYNC LOCK: Animate subtle, photorealistic lip & jaw speech syllables ONLY on MATHARO (<35% natural jaw drop) with expressive head/eye micro-acting; any other visible character listens with closed lips. Preserve exact facial identity, hair, outfit, and prop continuity (180-degree bench axis locked: Aneya left, Matharo right.), natural 24fps motion blur and 35mm cinema grain.",
+      "veo3_native_talking_prompt": "Real live-action 35mm vertical 9:16 K-drama movie clip (4.5s) converted from the start keyframe with REAL MOVING CHARACTERS (not a static photo zoom). MS (Balanced Bench Two-Shot), 50mm prime lens, shallow background bokeh. Camera movement: Static theatrical stillness. CHARACTER MOVEMENT CHOREOGRAPHY: 0.0s–1.2s: Start cleanly from keyframe posture and initiate live-action motion (lifelike upper-body breathing, subtle head tilt and weight shift, natural eye-blink every 3 seconds, expressive brow and gaze micro-acting, gentle hair strand motion); 1.2s–3.6s: Aneya (left) and Matharo (right) sit two feet apart on the wooden bench under amber lamp bokeh, hands clasped on knees. Combine simultaneous natural lip-sync speech articulation and subtle speaking head gestures from MATHARO; 3.6s–4.5s: Hold final emotional eye-line cleanly for seamless edit cut. MOUTH & LIP-SYNC LOCK: Animate subtle, photorealistic lip & jaw speech syllables ONLY on MATHARO (<35% natural jaw drop) with expressive head/eye micro-acting; any other visible character listens with closed lips. Preserve exact facial identity, hair, outfit, and prop continuity (180-degree bench axis locked: Aneya left, Matharo right.), natural 24fps motion blur and 35mm cinema grain. AUDIO & SPEECH: ON-CAMERA SPOKEN DIALOGUE (VOICE_01C — Deep, calm, composed 2026 baritone; unhurried authority and quiet emotional weight (114 WPM).): MATHARO speaks aloud on camera with natural synchronized lip movement: \"'Tell me everything without softening a single word. In 2024, why did you use me as your backup?'\" (Khmer line: \"«ប្រាប់បងឱ្យអស់ ដោយកុំកែលម្អសូម្បីមួយម៉ាត់។ កាលពីឆ្នាំ២០២៤ ហេតុអ្វីអូនទុកបងជាជម្រើសទីពីរ?»\"). SOUNDTRACK & FOLEY: Quiet night park crickets, distant river breeze, intimate bare-voice room presence with minimal warm strings.",
+      "kling_seedance_params": {
+        "mode": "image_to_video",
+        "start_image": "series/EP10_the_tests_truth/shots/EP10_SC03_SH05.png",
+        "character_element_refs": [
+          "locations/LOC_06_riverside_park_bench.png",
+          "characters/aneya_2026_master.png",
+          "characters/matharo_2026_master.png"
+        ],
+        "aspect_ratio": "9:16",
+        "fps": 24,
+        "duration_sec": 5,
+        "cfg_scale": 0.5,
+        "motion_intensity_1_to_10": 3,
+        "camera_vector": {
+          "pan_x": 0.0,
+          "tilt_y": 0.0,
+          "zoom_z": 0.05
+        },
+        "lip_sync_required": true,
+        "lip_sync_target_character": "MATHARO",
+        "tts_voice_id": "VOICE_01C",
+        "negative_motion_prompt": "static frozen slideshow, Ken-Burns-only photo zoom with frozen body, face morphing, identity drift, exaggerated wide cartoon mouth, talking during voiceover, extra fingers, warping hands, duplicate umbrella, camera whip-pan, jitter, text garbling, looking directly into camera lens (except EP06_SC02_SH09), outfit color shift"
+      }
+    },
+    {
+      "shot_id": "EP10_SC03_SH06",
+      "keyframe_file": "series/EP10_the_tests_truth/shots/EP10_SC03_SH06.png",
+      "references_used": [
+        "locations/LOC_06_riverside_park_bench.png",
+        "characters/aneya_2026_master.png"
+      ],
+      "duration_sec": 5.0,
+      "lip_sync_mode": "ON_CAMERA_SPEAKING",
+      "on_screen_speaker": "ANEYA",
+      "voice_id": "VOICE_02C",
+      "voice_delivery": "Humbled, sincere, emotionally grounded mature mezzo voice with soft vulnerability (116 WPM).",
+      "dialogue_km": "«ព្រោះអូនល្ងង់ ហើយអាត្មានិយម។ អូនចង់ឈ្នះចិត្តពិសិដ្ឋ ហើយយកក្តីស្រលាញ់ដ៏បរិសុទ្ធរបស់បង មកធ្វើជាកន្លែងសុវត្ថិភាពរបស់ខ្លួនឯង។ កំហុសទាំងអស់ គឺជារបស់អូនតែម្នាក់គត់។»",
+      "dialogue_en": "'Because I was vain and selfish. I chased Piseth's status while using your pure heart as my safety net. None of it was fate—every bit of it was my fault.'",
+      "character_movement_arc": "0.0s–1.2s: Start cleanly from keyframe posture and initiate live-action motion (lifelike upper-body breathing, subtle head tilt and weight shift, natural eye-blink every 3 seconds, expressive brow and gaze micro-acting, gentle hair strand motion); 1.2s–4.1s: Tight close-up on Aneya looking straight at him without hiding her shame or making a single excuse. Combine simultaneous natural lip-sync speech articulation and subtle speaking head gestures from ANEYA; 4.1s–5.0s: Hold final emotional eye-line cleanly for seamless edit cut.",
+      "on_camera_mouth_rule": "Animate subtle, photorealistic lip & jaw speech syllables ONLY on ANEYA (<35% natural jaw drop) with expressive head/eye micro-acting; any other visible character listens with closed lips.",
+      "sfx_and_bgm_cue": "Quiet night park crickets, distant river breeze, intimate bare-voice room presence with minimal warm strings.",
+      "i2v_visual_prompt": "Real live-action 35mm vertical 9:16 K-drama movie clip (5.0s) converted from the start keyframe with REAL MOVING CHARACTERS (not a static photo zoom). CU (Speaking Close-Up — Aneya's Accountability), 85mm close-up prime, razor-sharp iris & lip micro-detail, f/1.8 shallow DOF. Camera movement: Slow push-in on trembling honesty. CHARACTER MOVEMENT CHOREOGRAPHY: 0.0s–1.2s: Start cleanly from keyframe posture and initiate live-action motion (lifelike upper-body breathing, subtle head tilt and weight shift, natural eye-blink every 3 seconds, expressive brow and gaze micro-acting, gentle hair strand motion); 1.2s–4.1s: Tight close-up on Aneya looking straight at him without hiding her shame or making a single excuse. Combine simultaneous natural lip-sync speech articulation and subtle speaking head gestures from ANEYA; 4.1s–5.0s: Hold final emotional eye-line cleanly for seamless edit cut. MOUTH & LIP-SYNC LOCK: Animate subtle, photorealistic lip & jaw speech syllables ONLY on ANEYA (<35% natural jaw drop) with expressive head/eye micro-acting; any other visible character listens with closed lips. Preserve exact facial identity, hair, outfit, and prop continuity (Complete accountability — the exact opposite of gaslighting.), natural 24fps motion blur and 35mm cinema grain.",
+      "veo3_native_talking_prompt": "Real live-action 35mm vertical 9:16 K-drama movie clip (5.0s) converted from the start keyframe with REAL MOVING CHARACTERS (not a static photo zoom). CU (Speaking Close-Up — Aneya's Accountability), 85mm close-up prime, razor-sharp iris & lip micro-detail, f/1.8 shallow DOF. Camera movement: Slow push-in on trembling honesty. CHARACTER MOVEMENT CHOREOGRAPHY: 0.0s–1.2s: Start cleanly from keyframe posture and initiate live-action motion (lifelike upper-body breathing, subtle head tilt and weight shift, natural eye-blink every 3 seconds, expressive brow and gaze micro-acting, gentle hair strand motion); 1.2s–4.1s: Tight close-up on Aneya looking straight at him without hiding her shame or making a single excuse. Combine simultaneous natural lip-sync speech articulation and subtle speaking head gestures from ANEYA; 4.1s–5.0s: Hold final emotional eye-line cleanly for seamless edit cut. MOUTH & LIP-SYNC LOCK: Animate subtle, photorealistic lip & jaw speech syllables ONLY on ANEYA (<35% natural jaw drop) with expressive head/eye micro-acting; any other visible character listens with closed lips. Preserve exact facial identity, hair, outfit, and prop continuity (Complete accountability — the exact opposite of gaslighting.), natural 24fps motion blur and 35mm cinema grain. AUDIO & SPEECH: ON-CAMERA SPOKEN DIALOGUE (VOICE_02C — Humbled, sincere, emotionally grounded mature mezzo voice with soft vulnerability (116 WPM).): ANEYA speaks aloud on camera with natural synchronized lip movement: \"'Because I was vain and selfish. I chased Piseth's status while using your pure heart as my safety net. None of it was fate—every bit of it was my fault.'\" (Khmer line: \"«ព្រោះអូនល្ងង់ ហើយអាត្មានិយម។ អូនចង់ឈ្នះចិត្តពិសិដ្ឋ ហើយយកក្តីស្រលាញ់ដ៏បរិសុទ្ធរបស់បង មកធ្វើជាកន្លែងសុវត្ថិភាពរបស់ខ្លួនឯង។ កំហុសទាំងអស់ គឺជារបស់អូនតែម្នាក់គត់។»\"). SOUNDTRACK & FOLEY: Quiet night park crickets, distant river breeze, intimate bare-voice room presence with minimal warm strings.",
+      "kling_seedance_params": {
+        "mode": "image_to_video",
+        "start_image": "series/EP10_the_tests_truth/shots/EP10_SC03_SH06.png",
+        "character_element_refs": [
+          "locations/LOC_06_riverside_park_bench.png",
+          "characters/aneya_2026_master.png"
+        ],
+        "aspect_ratio": "9:16",
+        "fps": 24,
+        "duration_sec": 5,
+        "cfg_scale": 0.5,
+        "motion_intensity_1_to_10": 3,
+        "camera_vector": {
+          "pan_x": 0.0,
+          "tilt_y": 0.0,
+          "zoom_z": 0.12
+        },
+        "lip_sync_required": true,
+        "lip_sync_target_character": "ANEYA",
+        "tts_voice_id": "VOICE_02C",
+        "negative_motion_prompt": "static frozen slideshow, Ken-Burns-only photo zoom with frozen body, face morphing, identity drift, exaggerated wide cartoon mouth, talking during voiceover, extra fingers, warping hands, duplicate umbrella, camera whip-pan, jitter, text garbling, looking directly into camera lens (except EP06_SC02_SH09), outfit color shift"
+      }
+    },
+    {
+      "shot_id": "EP10_SC03_SH07",
+      "keyframe_file": "series/EP10_the_tests_truth/shots/EP10_SC03_SH07.png",
+      "references_used": [
+        "locations/LOC_06_riverside_park_bench.png",
+        "characters/aneya_2026_master.png",
+        "characters/matharo_2026_master.png"
+      ],
+      "duration_sec": 4.5,
+      "lip_sync_mode": "VOICEOVER_LIPS_CLOSED",
+      "on_screen_speaker": "NONE",
+      "voice_id": "VOICE_01_VO",
+      "voice_delivery": "Warm intimate male K-drama narrator baritone, unhurried emotional pacing with gentle breath pauses (118 WPM).",
+      "dialogue_km": "បងស្តាប់ដោយមិនព្រិចភ្នែក។ នាងមិនបានយំទាមទារការអាណិត នាងទទួលកំហុសគ្រប់យ៉ាង។",
+      "dialogue_en": "I listened without blinking. She didn't cry for pity—she owned every ugly piece of it.",
+      "character_movement_arc": "0.0s–1.2s: Start cleanly from keyframe posture and initiate live-action motion (lifelike upper-body breathing, subtle head tilt and weight shift, natural eye-blink every 3 seconds, expressive brow and gaze micro-acting, gentle hair strand motion); 1.2s–3.6s: Over Aneya's dark hair on frame-left, sharp 85mm close-up on Matharo's stone-still face under warm amber rim light. Combine expressive silent eye/brow emotion and breathing with lips kept naturally closed; 3.6s–4.5s: Hold final emotional eye-line cleanly for seamless edit cut.",
+      "on_camera_mouth_rule": "CRITICAL: Internal narration / thought ONLY — keep every character's lips CLOSED on screen while their body, eyes, hands, and hair move naturally in live action!",
+      "sfx_and_bgm_cue": "Quiet night park crickets, distant river breeze, intimate bare-voice room presence with minimal warm strings.",
+      "i2v_visual_prompt": "Real live-action 35mm vertical 9:16 K-drama movie clip (4.5s) converted from the start keyframe with REAL MOVING CHARACTERS (not a static photo zoom). OTS (Over-Shoulder Close-Up on Matharo), 85mm over-the-shoulder prime, foreground shoulder soft, speaker face tack-sharp. Camera movement: Hold on unblinking eyes. CHARACTER MOVEMENT CHOREOGRAPHY: 0.0s–1.2s: Start cleanly from keyframe posture and initiate live-action motion (lifelike upper-body breathing, subtle head tilt and weight shift, natural eye-blink every 3 seconds, expressive brow and gaze micro-acting, gentle hair strand motion); 1.2s–3.6s: Over Aneya's dark hair on frame-left, sharp 85mm close-up on Matharo's stone-still face under warm amber rim light. Combine expressive silent eye/brow emotion and breathing with lips kept naturally closed; 3.6s–4.5s: Hold final emotional eye-line cleanly for seamless edit cut. MOUTH & LIP-SYNC LOCK: CRITICAL: Internal narration / thought ONLY — keep every character's lips CLOSED on screen while their body, eyes, hands, and hair move naturally in live action! Preserve exact facial identity, hair, outfit, and prop continuity (Subtle jaw tension shows her honesty actually reached him.), natural 24fps motion blur and 35mm cinema grain.",
+      "veo3_native_talking_prompt": "Real live-action 35mm vertical 9:16 K-drama movie clip (4.5s) converted from the start keyframe with REAL MOVING CHARACTERS (not a static photo zoom). OTS (Over-Shoulder Close-Up on Matharo), 85mm over-the-shoulder prime, foreground shoulder soft, speaker face tack-sharp. Camera movement: Hold on unblinking eyes. CHARACTER MOVEMENT CHOREOGRAPHY: 0.0s–1.2s: Start cleanly from keyframe posture and initiate live-action motion (lifelike upper-body breathing, subtle head tilt and weight shift, natural eye-blink every 3 seconds, expressive brow and gaze micro-acting, gentle hair strand motion); 1.2s–3.6s: Over Aneya's dark hair on frame-left, sharp 85mm close-up on Matharo's stone-still face under warm amber rim light. Combine expressive silent eye/brow emotion and breathing with lips kept naturally closed; 3.6s–4.5s: Hold final emotional eye-line cleanly for seamless edit cut. MOUTH & LIP-SYNC LOCK: CRITICAL: Internal narration / thought ONLY — keep every character's lips CLOSED on screen while their body, eyes, hands, and hair move naturally in live action! Preserve exact facial identity, hair, outfit, and prop continuity (Subtle jaw tension shows her honesty actually reached him.), natural 24fps motion blur and 35mm cinema grain. AUDIO & SPEECH: OFF-CAMERA VOICEOVER (VOICE_01_VO — Warm intimate male K-drama narrator baritone, unhurried emotional pacing with gentle breath pauses (118 WPM).; characters on screen move naturally but keep lips CLOSED): \"I listened without blinking. She didn't cry for pity—she owned every ugly piece of it.\" (Khmer VO: \"បងស្តាប់ដោយមិនព្រិចភ្នែក។ នាងមិនបានយំទាមទារការអាណិត នាងទទួលកំហុសគ្រប់យ៉ាង។\"). SOUNDTRACK & FOLEY: Quiet night park crickets, distant river breeze, intimate bare-voice room presence with minimal warm strings.",
+      "kling_seedance_params": {
+        "mode": "image_to_video",
+        "start_image": "series/EP10_the_tests_truth/shots/EP10_SC03_SH07.png",
+        "character_element_refs": [
+          "locations/LOC_06_riverside_park_bench.png",
+          "characters/aneya_2026_master.png",
+          "characters/matharo_2026_master.png"
+        ],
+        "aspect_ratio": "9:16",
+        "fps": 24,
+        "duration_sec": 5,
+        "cfg_scale": 0.5,
+        "motion_intensity_1_to_10": 3,
+        "camera_vector": {
+          "pan_x": 0.0,
+          "tilt_y": 0.0,
+          "zoom_z": 0.05
+        },
+        "lip_sync_required": false,
+        "lip_sync_target_character": "NONE",
+        "tts_voice_id": "VOICE_01_VO",
+        "negative_motion_prompt": "static frozen slideshow, Ken-Burns-only photo zoom with frozen body, face morphing, identity drift, exaggerated wide cartoon mouth, talking during voiceover, extra fingers, warping hands, duplicate umbrella, camera whip-pan, jitter, text garbling, looking directly into camera lens (except EP06_SC02_SH09), outfit color shift"
+      }
+    },
+    {
+      "shot_id": "EP10_SC03_SH08",
+      "keyframe_file": "series/EP10_the_tests_truth/shots/EP10_SC03_SH08.png",
+      "references_used": [
+        "locations/LOC_06_riverside_park_bench.png",
+        "characters/aneya_2026_master.png",
+        "characters/matharo_2026_master.png"
+      ],
+      "duration_sec": 4.5,
+      "lip_sync_mode": "ON_CAMERA_SPEAKING",
+      "on_screen_speaker": "ANEYA",
+      "voice_id": "VOICE_02C",
+      "voice_delivery": "Humbled, sincere, emotionally grounded mature mezzo voice with soft vulnerability (116 WPM).",
+      "dialogue_km": "«ឥឡូវបងបានឮការពិតអស់ហើយ... អូនយល់ហើយ បើបងមិនអាចអភ័យទោសឱ្យអូនបាន។ លាសិនហើយ ម៉ាថារ៉ូ។»",
+      "dialogue_en": "'Now you've heard the whole ugly truth... I understand if you never want to see me again. Goodbye, Matharo.'",
+      "character_movement_arc": "0.0s–1.2s: Start cleanly from keyframe posture and initiate live-action motion (lifelike upper-body breathing, subtle head tilt and weight shift, natural eye-blink every 3 seconds, expressive brow and gaze micro-acting, gentle hair strand motion); 1.2s–3.6s: Misreading his long silence as final rejection, Aneya rises quietly from the bench, bowing her head to walk away. Combine simultaneous natural lip-sync speech articulation and subtle speaking head gestures from ANEYA; 3.6s–4.5s: Hold final emotional eye-line cleanly for seamless edit cut.",
+      "on_camera_mouth_rule": "Animate subtle, photorealistic lip & jaw speech syllables ONLY on ANEYA (<35% natural jaw drop) with expressive head/eye micro-acting; any other visible character listens with closed lips.",
+      "sfx_and_bgm_cue": "Quiet night park crickets, distant river breeze, intimate bare-voice room presence with minimal warm strings.",
+      "i2v_visual_prompt": "Real live-action 35mm vertical 9:16 K-drama movie clip (4.5s) converted from the start keyframe with REAL MOVING CHARACTERS (not a static photo zoom). MFS (Side-Profile Bench Stand), 50mm standard cinema prime, waist-to-feet natural perspective. Camera movement: Aneya rises slowly to leave. CHARACTER MOVEMENT CHOREOGRAPHY: 0.0s–1.2s: Start cleanly from keyframe posture and initiate live-action motion (lifelike upper-body breathing, subtle head tilt and weight shift, natural eye-blink every 3 seconds, expressive brow and gaze micro-acting, gentle hair strand motion); 1.2s–3.6s: Misreading his long silence as final rejection, Aneya rises quietly from the bench, bowing her head to walk away. Combine simultaneous natural lip-sync speech articulation and subtle speaking head gestures from ANEYA; 3.6s–4.5s: Hold final emotional eye-line cleanly for seamless edit cut. MOUTH & LIP-SYNC LOCK: Animate subtle, photorealistic lip & jaw speech syllables ONLY on ANEYA (<35% natural jaw drop) with expressive head/eye micro-acting; any other visible character listens with closed lips. Preserve exact facial identity, hair, outfit, and prop continuity (Accepting rejection gracefully proves she isn't manipulating him.), natural 24fps motion blur and 35mm cinema grain.",
+      "veo3_native_talking_prompt": "Real live-action 35mm vertical 9:16 K-drama movie clip (4.5s) converted from the start keyframe with REAL MOVING CHARACTERS (not a static photo zoom). MFS (Side-Profile Bench Stand), 50mm standard cinema prime, waist-to-feet natural perspective. Camera movement: Aneya rises slowly to leave. CHARACTER MOVEMENT CHOREOGRAPHY: 0.0s–1.2s: Start cleanly from keyframe posture and initiate live-action motion (lifelike upper-body breathing, subtle head tilt and weight shift, natural eye-blink every 3 seconds, expressive brow and gaze micro-acting, gentle hair strand motion); 1.2s–3.6s: Misreading his long silence as final rejection, Aneya rises quietly from the bench, bowing her head to walk away. Combine simultaneous natural lip-sync speech articulation and subtle speaking head gestures from ANEYA; 3.6s–4.5s: Hold final emotional eye-line cleanly for seamless edit cut. MOUTH & LIP-SYNC LOCK: Animate subtle, photorealistic lip & jaw speech syllables ONLY on ANEYA (<35% natural jaw drop) with expressive head/eye micro-acting; any other visible character listens with closed lips. Preserve exact facial identity, hair, outfit, and prop continuity (Accepting rejection gracefully proves she isn't manipulating him.), natural 24fps motion blur and 35mm cinema grain. AUDIO & SPEECH: ON-CAMERA SPOKEN DIALOGUE (VOICE_02C — Humbled, sincere, emotionally grounded mature mezzo voice with soft vulnerability (116 WPM).): ANEYA speaks aloud on camera with natural synchronized lip movement: \"'Now you've heard the whole ugly truth... I understand if you never want to see me again. Goodbye, Matharo.'\" (Khmer line: \"«ឥឡូវបងបានឮការពិតអស់ហើយ... អូនយល់ហើយ បើបងមិនអាចអភ័យទោសឱ្យអូនបាន។ លាសិនហើយ ម៉ាថារ៉ូ។»\"). SOUNDTRACK & FOLEY: Quiet night park crickets, distant river breeze, intimate bare-voice room presence with minimal warm strings.",
+      "kling_seedance_params": {
+        "mode": "image_to_video",
+        "start_image": "series/EP10_the_tests_truth/shots/EP10_SC03_SH08.png",
+        "character_element_refs": [
+          "locations/LOC_06_riverside_park_bench.png",
+          "characters/aneya_2026_master.png",
+          "characters/matharo_2026_master.png"
+        ],
+        "aspect_ratio": "9:16",
+        "fps": 24,
+        "duration_sec": 5,
+        "cfg_scale": 0.5,
+        "motion_intensity_1_to_10": 5,
+        "camera_vector": {
+          "pan_x": 0.0,
+          "tilt_y": 0.0,
+          "zoom_z": 0.12
+        },
+        "lip_sync_required": true,
+        "lip_sync_target_character": "ANEYA",
+        "tts_voice_id": "VOICE_02C",
+        "negative_motion_prompt": "static frozen slideshow, Ken-Burns-only photo zoom with frozen body, face morphing, identity drift, exaggerated wide cartoon mouth, talking during voiceover, extra fingers, warping hands, duplicate umbrella, camera whip-pan, jitter, text garbling, looking directly into camera lens (except EP06_SC02_SH09), outfit color shift"
+      }
+    },
+    {
+      "shot_id": "EP10_SC03_SH09",
+      "keyframe_file": "series/EP10_the_tests_truth/shots/EP10_SC03_SH09.png",
+      "references_used": [
+        "locations/LOC_06_riverside_park_bench.png",
+        "characters/matharo_2026_master.png"
+      ],
+      "duration_sec": 4.5,
+      "lip_sync_mode": "ON_CAMERA_SPEAKING",
+      "on_screen_speaker": "MATHARO",
+      "voice_id": "VOICE_01C",
+      "voice_delivery": "Deep, calm, composed 2026 baritone; unhurried authority and quiet emotional weight (114 WPM).",
+      "dialogue_km": "«អ្នកណាឱ្យអូនទៅ? អង្គុយចុះ។ នោះគ្រាន់តែជាផ្នែកងាយស្រួលប៉ុណ្ណោះ។»",
+      "dialogue_en": "'Who told you to leave? Sit back down. Telling the truth... was the easy part.'",
+      "character_movement_arc": "0.0s–1.2s: Start cleanly from keyframe posture and initiate live-action motion (lifelike upper-body breathing, subtle head tilt and weight shift, natural eye-blink every 3 seconds, expressive brow and gaze micro-acting, gentle hair strand motion); 1.2s–3.6s: Tight close-up on Matharo seated on the bench looking calmly up toward her, hands resting on his knees with silver bracelet catching amber light. Combine simultaneous natural lip-sync speech articulation and subtle speaking head gestures from MATHARO; 3.6s–4.5s: Hold final emotional eye-line cleanly for seamless edit cut.",
+      "on_camera_mouth_rule": "Animate subtle, photorealistic lip & jaw speech syllables ONLY on MATHARO (<35% natural jaw drop) with expressive head/eye micro-acting; any other visible character listens with closed lips.",
+      "sfx_and_bgm_cue": "Quiet night park crickets, distant river breeze, intimate bare-voice room presence with minimal warm strings.",
+      "i2v_visual_prompt": "Real live-action 35mm vertical 9:16 K-drama movie clip (4.5s) converted from the start keyframe with REAL MOVING CHARACTERS (not a static photo zoom). CU (Low-Angle Speaking Cliffhanger — Matharo), 85mm close-up prime, razor-sharp iris & lip micro-detail, f/1.8 shallow DOF. Camera movement: He tilts head up -> freeze. CHARACTER MOVEMENT CHOREOGRAPHY: 0.0s–1.2s: Start cleanly from keyframe posture and initiate live-action motion (lifelike upper-body breathing, subtle head tilt and weight shift, natural eye-blink every 3 seconds, expressive brow and gaze micro-acting, gentle hair strand motion); 1.2s–3.6s: Tight close-up on Matharo seated on the bench looking calmly up toward her, hands resting on his knees with silver bracelet catching amber light. Combine simultaneous natural lip-sync speech articulation and subtle speaking head gestures from MATHARO; 3.6s–4.5s: Hold final emotional eye-line cleanly for seamless edit cut. MOUTH & LIP-SYNC LOCK: Animate subtle, photorealistic lip & jaw speech syllables ONLY on MATHARO (<35% natural jaw drop) with expressive head/eye micro-acting; any other visible character listens with closed lips. Preserve exact facial identity, hair, outfit, and prop continuity (Distinct tight close-up framing (eliminating wide-shot duplication!).), natural 24fps motion blur and 35mm cinema grain.",
+      "veo3_native_talking_prompt": "Real live-action 35mm vertical 9:16 K-drama movie clip (4.5s) converted from the start keyframe with REAL MOVING CHARACTERS (not a static photo zoom). CU (Low-Angle Speaking Cliffhanger — Matharo), 85mm close-up prime, razor-sharp iris & lip micro-detail, f/1.8 shallow DOF. Camera movement: He tilts head up -> freeze. CHARACTER MOVEMENT CHOREOGRAPHY: 0.0s–1.2s: Start cleanly from keyframe posture and initiate live-action motion (lifelike upper-body breathing, subtle head tilt and weight shift, natural eye-blink every 3 seconds, expressive brow and gaze micro-acting, gentle hair strand motion); 1.2s–3.6s: Tight close-up on Matharo seated on the bench looking calmly up toward her, hands resting on his knees with silver bracelet catching amber light. Combine simultaneous natural lip-sync speech articulation and subtle speaking head gestures from MATHARO; 3.6s–4.5s: Hold final emotional eye-line cleanly for seamless edit cut. MOUTH & LIP-SYNC LOCK: Animate subtle, photorealistic lip & jaw speech syllables ONLY on MATHARO (<35% natural jaw drop) with expressive head/eye micro-acting; any other visible character listens with closed lips. Preserve exact facial identity, hair, outfit, and prop continuity (Distinct tight close-up framing (eliminating wide-shot duplication!).), natural 24fps motion blur and 35mm cinema grain. AUDIO & SPEECH: ON-CAMERA SPOKEN DIALOGUE (VOICE_01C — Deep, calm, composed 2026 baritone; unhurried authority and quiet emotional weight (114 WPM).): MATHARO speaks aloud on camera with natural synchronized lip movement: \"'Who told you to leave? Sit back down. Telling the truth... was the easy part.'\" (Khmer line: \"«អ្នកណាឱ្យអូនទៅ? អង្គុយចុះ។ នោះគ្រាន់តែជាផ្នែកងាយស្រួលប៉ុណ្ណោះ។»\"). SOUNDTRACK & FOLEY: Quiet night park crickets, distant river breeze, intimate bare-voice room presence with minimal warm strings.",
+      "kling_seedance_params": {
+        "mode": "image_to_video",
+        "start_image": "series/EP10_the_tests_truth/shots/EP10_SC03_SH09.png",
+        "character_element_refs": [
+          "locations/LOC_06_riverside_park_bench.png",
+          "characters/matharo_2026_master.png"
+        ],
+        "aspect_ratio": "9:16",
+        "fps": 24,
+        "duration_sec": 5,
+        "cfg_scale": 0.5,
+        "motion_intensity_1_to_10": 3,
+        "camera_vector": {
+          "pan_x": 0.0,
+          "tilt_y": 0.0,
+          "zoom_z": 0.05
+        },
+        "lip_sync_required": true,
+        "lip_sync_target_character": "MATHARO",
+        "tts_voice_id": "VOICE_01C",
+        "negative_motion_prompt": "static frozen slideshow, Ken-Burns-only photo zoom with frozen body, face morphing, identity drift, exaggerated wide cartoon mouth, talking during voiceover, extra fingers, warping hands, duplicate umbrella, camera whip-pan, jitter, text garbling, looking directly into camera lens (except EP06_SC02_SH09), outfit color shift"
+      }
+    }
+  ]
+}

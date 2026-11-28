@@ -554,6 +554,7 @@
       <div class="top-bar">
         <div style="display:flex; gap:6px;">
           <button class="btn gold" id="soundBtn" title="Toggle WebAudio Cinema Score & Rain/Chime Ambience">🔇 Enable Sound</button>
+          <button class="btn" id="voiceBtn" title="Toggle Spoken Dialogue Voice Preview">🗣️ Voice Off</button>
           <button class="btn" id="langBtn" title="Switch Subtitle Language Mode">🌐 KM + EN</button>
         </div>
         <div style="display:flex; gap:6px;">
@@ -621,6 +622,21 @@
       <div class="ins-card">
         <div class="ins-label">Micro-Detail & Continuity Lock</div>
         <div class="ins-row" id="insDetail"></div>
+      </div>
+
+      <div class="ins-card">
+        <div style="display:flex; justify-content:space-between; align-items:center; gap:6px;">
+          <div class="ins-label" style="margin:0;">AI Video & Moving Character</div>
+          <span class="qc-badge" id="insLipBadge" style="font-size:10px; padding:2px 8px;">LIP-SYNC</span>
+        </div>
+        <div class="ins-row" style="margin-top:6px; font-size:11px; color:var(--muted);">
+          <strong style="color:#fff;">Voice:</strong> <span id="insVoice">VOICE_01_VO</span>
+        </div>
+        <div class="ins-row" id="insCharMove" style="margin-top:5px; font-size:11px; color:#cbd5e1;"></div>
+        <div style="display:flex; gap:6px; margin-top:8px; flex-wrap:wrap;">
+          <button class="btn gold" id="copyVeoBtn" style="font-size:11px; padding:5px 9px;">📋 Copy Veo 3 + Talk</button>
+          <button class="btn" id="copyKlingBtn" style="font-size:11px; padding:5px 9px;">📋 Copy Kling I2V</button>
+        </div>
       </div>
 
       <div class="ins-card">
@@ -828,6 +844,16 @@
       document.getElementById("insLoc").textContent = shot.location_id;
       document.getElementById("insMove").textContent = shot.camera_move;
       document.getElementById("insDetail").textContent = shot.continuity_detail;
+      const lipEl = document.getElementById("insLipBadge");
+      const modeLabel = shot.lip_sync_mode === "ON_CAMERA_SPEAKING"
+        ? "🗣️ LIP-SYNC TALK"
+        : shot.lip_sync_mode === "VOICEOVER_LIPS_CLOSED"
+          ? "🎙️ VO (LIPS CLOSED)"
+          : "🌧️ AMBIENT MOTION";
+      lipEl.textContent = modeLabel;
+      document.getElementById("insVoice").textContent = `${shot.voice_id || "NONE"} — ${shot.voice_delivery || ""}`;
+      document.getElementById("insCharMove").textContent = shot.character_movement_arc || shot.video_motion_note;
+      speakShotDialogue(shot);
 
       // Update story progress bars & strip active state
       shots.forEach((_, i) => {
@@ -1041,6 +1067,57 @@
       langMode = LANGS[langIdx];
       document.getElementById("langBtn").textContent = langMode === "BOTH" ? "🌐 KM + EN" : `🌐 ${langMode} Only`;
       loadShot(curShotIdx);
+    };
+
+    let voicePreviewOn = false;
+    function speakShotDialogue(shot) {
+      if (!voicePreviewOn || !("speechSynthesis" in window)) return;
+      window.speechSynthesis.cancel();
+      if (shot.lip_sync_mode === "NO_SPEECH_AMBIENT" || !shot.dialogue_en) return;
+      const cleaned = shot.dialogue_en.replace(/^['"]|['"]$/g, "").replace(/\([^)]*\)/g, "").trim();
+      if (!cleaned) return;
+      const utt = new SpeechSynthesisUtterance(cleaned);
+      utt.lang = "en-US";
+      const spk = shot.speaker || "";
+      if (spk.startsWith("ANEYA") || spk.startsWith("CHARIYA") || spk.startsWith("SREYMOM")) {
+        utt.pitch = 1.18;
+        utt.rate = 0.96;
+      } else if (spk.startsWith("PISETH")) {
+        utt.pitch = 0.92;
+        utt.rate = 0.95;
+      } else if (spk.startsWith("VUTHY")) {
+        utt.pitch = 1.05;
+        utt.rate = 1.06;
+      } else {
+        utt.pitch = 0.88;
+        utt.rate = 0.94;
+      }
+      window.speechSynthesis.speak(utt);
+    }
+
+    document.getElementById("voiceBtn").onclick = () => {
+      voicePreviewOn = !voicePreviewOn;
+      const btn = document.getElementById("voiceBtn");
+      btn.textContent = voicePreviewOn ? "🗣️ Voice On" : "🗣️ Voice Off";
+      btn.classList.toggle("active-sound", voicePreviewOn);
+      if (voicePreviewOn && epShots[curEpIdx]) speakShotDialogue(epShots[curEpIdx][curShotIdx]);
+      else if ("speechSynthesis" in window) window.speechSynthesis.cancel();
+    };
+
+    document.getElementById("copyVeoBtn").onclick = async () => {
+      const s = epShots[curEpIdx][curShotIdx];
+      await navigator.clipboard.writeText(s.veo3_native_talking_prompt || "");
+      const b = document.getElementById("copyVeoBtn");
+      b.textContent = "✓ Copied Veo 3!";
+      setTimeout(() => { b.textContent = "📋 Copy Veo 3 + Talk"; }, 1400);
+    };
+
+    document.getElementById("copyKlingBtn").onclick = async () => {
+      const s = epShots[curEpIdx][curShotIdx];
+      await navigator.clipboard.writeText(s.i2v_visual_prompt || "");
+      const b = document.getElementById("copyKlingBtn");
+      b.textContent = "✓ Copied Kling!";
+      setTimeout(() => { b.textContent = "📋 Copy Kling I2V"; }, 1400);
     };
 
     document.getElementById("soundBtn").onclick = () => {

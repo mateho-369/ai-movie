@@ -1,0 +1,392 @@
+{
+  "episode": "EP12",
+  "title_en": "Two Hearts at Sunset",
+  "title_km": "បេះដូងពីរពេលថ្ងៃលិច",
+  "era": "2026",
+  "mood": "sunset_confession_2026",
+  "protocol": "Read /AGENTS.md and /VOICE_AND_LIPSYNC_BIBLE.md before generating clips.",
+  "shots": [
+    {
+      "shot_id": "EP12_SC01_SH01",
+      "keyframe_file": "series/EP12_two_hearts_at_sunset/shots/EP12_SC01_SH01.png",
+      "references_used": [
+        "locations/LOC_10_campus_sunset_rooftop.png",
+        "characters/chariya_master.png"
+      ],
+      "duration_sec": 5.0,
+      "lip_sync_mode": "ON_CAMERA_SPEAKING",
+      "on_screen_speaker": "CHARIYA",
+      "voice_id": "VOICE_04",
+      "voice_delivery": "Gentle, pure-hearted lyric soprano; brave emotional sincerity with warm softness (122 WPM).",
+      "dialogue_km": "«ខ្ញុំស្រលាញ់បង ម៉ាថារ៉ូ។ ខ្ញុំស្រលាញ់បងតាំងពីថ្ងៃដែលបងអង្គុយស្ងៀមស្ងាត់ក្នុងបណ្ណាល័យ មិនមែនទើបតែពេលបងល្បីនោះទេ។ សម្រាប់ខ្ញុំ បងគឺជាជម្រើសទីមួយជានិច្ច។»",
+      "dialogue_en": "'I love you, Matharo. I loved you when you were quiet and broken in the library—not because you're a champion now. To me, you were always first.'",
+      "character_movement_arc": "0.0s–1.2s: Start cleanly from keyframe posture and initiate live-action motion (lifelike upper-body breathing, subtle head tilt and weight shift, natural eye-blink every 3 seconds, expressive brow and gaze micro-acting, gentle hair strand motion); 1.2s–4.1s: Tight golden-hour close-up on Chariya's sincere, trembling smile and bright eyes. Combine simultaneous natural lip-sync speech articulation and subtle speaking head gestures from CHARIYA; 4.1s–5.0s: Hold final emotional eye-line cleanly for seamless edit cut.",
+      "on_camera_mouth_rule": "Animate subtle, photorealistic lip & jaw speech syllables ONLY on CHARIYA (<35% natural jaw drop) with expressive head/eye micro-acting; any other visible character listens with closed lips.",
+      "sfx_and_bgm_cue": "Warm golden rooftop wind, tender emotional piano solo, midnight desk-lamp quietude and soft wooden frame click.",
+      "i2v_visual_prompt": "Real live-action 35mm vertical 9:16 K-drama movie clip (5.0s) converted from the start keyframe with REAL MOVING CHARACTERS (not a static photo zoom). CU (Speaking Close-Up — Chariya's Pure Heart), 85mm close-up prime, razor-sharp iris & lip micro-detail, f/1.8 shallow DOF. Camera movement: Golden wind in hair tendrils. CHARACTER MOVEMENT CHOREOGRAPHY: 0.0s–1.2s: Start cleanly from keyframe posture and initiate live-action motion (lifelike upper-body breathing, subtle head tilt and weight shift, natural eye-blink every 3 seconds, expressive brow and gaze micro-acting, gentle hair strand motion); 1.2s–4.1s: Tight golden-hour close-up on Chariya's sincere, trembling smile and bright eyes. Combine simultaneous natural lip-sync speech articulation and subtle speaking head gestures from CHARIYA; 4.1s–5.0s: Hold final emotional eye-line cleanly for seamless edit cut. MOUTH & LIP-SYNC LOCK: Animate subtle, photorealistic lip & jaw speech syllables ONLY on CHARIYA (<35% natural jaw drop) with expressive head/eye micro-acting; any other visible character listens with closed lips. Preserve exact facial identity, hair, outfit, and prop continuity (Mirrors the title theme: Chariya offers 'first choice' love without pain.), natural 24fps motion blur and 35mm cinema grain.",
+      "veo3_native_talking_prompt": "Real live-action 35mm vertical 9:16 K-drama movie clip (5.0s) converted from the start keyframe with REAL MOVING CHARACTERS (not a static photo zoom). CU (Speaking Close-Up — Chariya's Pure Heart), 85mm close-up prime, razor-sharp iris & lip micro-detail, f/1.8 shallow DOF. Camera movement: Golden wind in hair tendrils. CHARACTER MOVEMENT CHOREOGRAPHY: 0.0s–1.2s: Start cleanly from keyframe posture and initiate live-action motion (lifelike upper-body breathing, subtle head tilt and weight shift, natural eye-blink every 3 seconds, expressive brow and gaze micro-acting, gentle hair strand motion); 1.2s–4.1s: Tight golden-hour close-up on Chariya's sincere, trembling smile and bright eyes. Combine simultaneous natural lip-sync speech articulation and subtle speaking head gestures from CHARIYA; 4.1s–5.0s: Hold final emotional eye-line cleanly for seamless edit cut. MOUTH & LIP-SYNC LOCK: Animate subtle, photorealistic lip & jaw speech syllables ONLY on CHARIYA (<35% natural jaw drop) with expressive head/eye micro-acting; any other visible character listens with closed lips. Preserve exact facial identity, hair, outfit, and prop continuity (Mirrors the title theme: Chariya offers 'first choice' love without pain.), natural 24fps motion blur and 35mm cinema grain. AUDIO & SPEECH: ON-CAMERA SPOKEN DIALOGUE (VOICE_04 — Gentle, pure-hearted lyric soprano; brave emotional sincerity with warm softness (122 WPM).): CHARIYA speaks aloud on camera with natural synchronized lip movement: \"'I love you, Matharo. I loved you when you were quiet and broken in the library—not because you're a champion now. To me, you were always first.'\" (Khmer line: \"«ខ្ញុំស្រលាញ់បង ម៉ាថារ៉ូ។ ខ្ញុំស្រលាញ់បងតាំងពីថ្ងៃដែលបងអង្គុយស្ងៀមស្ងាត់ក្នុងបណ្ណាល័យ មិនមែនទើបតែពេលបងល្បីនោះទេ។ សម្រាប់ខ្ញុំ បងគឺជាជម្រើសទីមួយជានិច្ច។»\"). SOUNDTRACK & FOLEY: Warm golden rooftop wind, tender emotional piano solo, midnight desk-lamp quietude and soft wooden frame click.",
+      "kling_seedance_params": {
+        "mode": "image_to_video",
+        "start_image": "series/EP12_two_hearts_at_sunset/shots/EP12_SC01_SH01.png",
+        "character_element_refs": [
+          "locations/LOC_10_campus_sunset_rooftop.png",
+          "characters/chariya_master.png"
+        ],
+        "aspect_ratio": "9:16",
+        "fps": 24,
+        "duration_sec": 5,
+        "cfg_scale": 0.5,
+        "motion_intensity_1_to_10": 3,
+        "camera_vector": {
+          "pan_x": 0.0,
+          "tilt_y": 0.0,
+          "zoom_z": 0.12
+        },
+        "lip_sync_required": true,
+        "lip_sync_target_character": "CHARIYA",
+        "tts_voice_id": "VOICE_04",
+        "negative_motion_prompt": "static frozen slideshow, Ken-Burns-only photo zoom with frozen body, face morphing, identity drift, exaggerated wide cartoon mouth, talking during voiceover, extra fingers, warping hands, duplicate umbrella, camera whip-pan, jitter, text garbling, looking directly into camera lens (except EP06_SC02_SH09), outfit color shift"
+      }
+    },
+    {
+      "shot_id": "EP12_SC01_SH02",
+      "keyframe_file": "series/EP12_two_hearts_at_sunset/shots/EP12_SC01_SH02.png",
+      "references_used": [
+        "locations/LOC_10_campus_sunset_rooftop.png",
+        "characters/matharo_2026_master.png"
+      ],
+      "duration_sec": 4.0,
+      "lip_sync_mode": "VOICEOVER_LIPS_CLOSED",
+      "on_screen_speaker": "NONE",
+      "voice_id": "VOICE_01_VO",
+      "voice_delivery": "Warm intimate male K-drama narrator baritone, unhurried emotional pacing with gentle breath pauses (118 WPM).",
+      "dialogue_km": "«ចរិយា មិនដែលធ្វើឱ្យបងឈឺចាប់សូម្បីម្តង។ បើបងជ្រើសរើសនាង ជីវិតបងនឹងគ្មានព្យុះភ្លៀងទៀតទេ...»",
+      "dialogue_en": "'Chariya never hurt me once. Choosing her would be safe, peaceful, painless...'",
+      "character_movement_arc": "0.0s–1.2s: Start cleanly from keyframe posture and initiate live-action motion (lifelike upper-body breathing, subtle head tilt and weight shift, natural eye-blink every 3 seconds, expressive brow and gaze micro-acting, gentle hair strand motion); 1.2s–3.1s: Close-up on Matharo's profile silhouetted by warm sunset clouds, eyes heavy with respect and inner conflict. Combine expressive silent eye/brow emotion and breathing with lips kept naturally closed; 3.1s–4.0s: Hold final emotional eye-line cleanly for seamless edit cut.",
+      "on_camera_mouth_rule": "CRITICAL: Internal narration / thought ONLY — keep every character's lips CLOSED on screen while their body, eyes, hands, and hair move naturally in live action!",
+      "sfx_and_bgm_cue": "Warm golden rooftop wind, tender emotional piano solo, midnight desk-lamp quietude and soft wooden frame click.",
+      "i2v_visual_prompt": "Real live-action 35mm vertical 9:16 K-drama movie clip (4.0s) converted from the start keyframe with REAL MOVING CHARACTERS (not a static photo zoom). CU (Reaction Close-Up — Matharo Moved), 85mm close-up prime, razor-sharp iris & lip micro-detail, f/1.8 shallow DOF. Camera movement: Quiet breath in sunset light. CHARACTER MOVEMENT CHOREOGRAPHY: 0.0s–1.2s: Start cleanly from keyframe posture and initiate live-action motion (lifelike upper-body breathing, subtle head tilt and weight shift, natural eye-blink every 3 seconds, expressive brow and gaze micro-acting, gentle hair strand motion); 1.2s–3.1s: Close-up on Matharo's profile silhouetted by warm sunset clouds, eyes heavy with respect and inner conflict. Combine expressive silent eye/brow emotion and breathing with lips kept naturally closed; 3.1s–4.0s: Hold final emotional eye-line cleanly for seamless edit cut. MOUTH & LIP-SYNC LOCK: CRITICAL: Internal narration / thought ONLY — keep every character's lips CLOSED on screen while their body, eyes, hands, and hair move naturally in live action! Preserve exact facial identity, hair, outfit, and prop continuity (Now Matharo faces the exact mirror of Aneya's 2024 choice: safe comfort vs true love.), natural 24fps motion blur and 35mm cinema grain.",
+      "veo3_native_talking_prompt": "Real live-action 35mm vertical 9:16 K-drama movie clip (4.0s) converted from the start keyframe with REAL MOVING CHARACTERS (not a static photo zoom). CU (Reaction Close-Up — Matharo Moved), 85mm close-up prime, razor-sharp iris & lip micro-detail, f/1.8 shallow DOF. Camera movement: Quiet breath in sunset light. CHARACTER MOVEMENT CHOREOGRAPHY: 0.0s–1.2s: Start cleanly from keyframe posture and initiate live-action motion (lifelike upper-body breathing, subtle head tilt and weight shift, natural eye-blink every 3 seconds, expressive brow and gaze micro-acting, gentle hair strand motion); 1.2s–3.1s: Close-up on Matharo's profile silhouetted by warm sunset clouds, eyes heavy with respect and inner conflict. Combine expressive silent eye/brow emotion and breathing with lips kept naturally closed; 3.1s–4.0s: Hold final emotional eye-line cleanly for seamless edit cut. MOUTH & LIP-SYNC LOCK: CRITICAL: Internal narration / thought ONLY — keep every character's lips CLOSED on screen while their body, eyes, hands, and hair move naturally in live action! Preserve exact facial identity, hair, outfit, and prop continuity (Now Matharo faces the exact mirror of Aneya's 2024 choice: safe comfort vs true love.), natural 24fps motion blur and 35mm cinema grain. AUDIO & SPEECH: OFF-CAMERA VOICEOVER (VOICE_01_VO — Warm intimate male K-drama narrator baritone, unhurried emotional pacing with gentle breath pauses (118 WPM).; characters on screen move naturally but keep lips CLOSED): \"'Chariya never hurt me once. Choosing her would be safe, peaceful, painless...'\" (Khmer VO: \"«ចរិយា មិនដែលធ្វើឱ្យបងឈឺចាប់សូម្បីម្តង។ បើបងជ្រើសរើសនាង ជីវិតបងនឹងគ្មានព្យុះភ្លៀងទៀតទេ...»\"). SOUNDTRACK & FOLEY: Warm golden rooftop wind, tender emotional piano solo, midnight desk-lamp quietude and soft wooden frame click.",
+      "kling_seedance_params": {
+        "mode": "image_to_video",
+        "start_image": "series/EP12_two_hearts_at_sunset/shots/EP12_SC01_SH02.png",
+        "character_element_refs": [
+          "locations/LOC_10_campus_sunset_rooftop.png",
+          "characters/matharo_2026_master.png"
+        ],
+        "aspect_ratio": "9:16",
+        "fps": 24,
+        "duration_sec": 5,
+        "cfg_scale": 0.5,
+        "motion_intensity_1_to_10": 3,
+        "camera_vector": {
+          "pan_x": 0.0,
+          "tilt_y": 0.0,
+          "zoom_z": 0.12
+        },
+        "lip_sync_required": false,
+        "lip_sync_target_character": "NONE",
+        "tts_voice_id": "VOICE_01_VO",
+        "negative_motion_prompt": "static frozen slideshow, Ken-Burns-only photo zoom with frozen body, face morphing, identity drift, exaggerated wide cartoon mouth, talking during voiceover, extra fingers, warping hands, duplicate umbrella, camera whip-pan, jitter, text garbling, looking directly into camera lens (except EP06_SC02_SH09), outfit color shift"
+      }
+    },
+    {
+      "shot_id": "EP12_SC01_SH03",
+      "keyframe_file": "series/EP12_two_hearts_at_sunset/shots/EP12_SC01_SH03.png",
+      "references_used": [
+        "locations/LOC_10_campus_sunset_rooftop.png",
+        "characters/aneya_2026_master.png"
+      ],
+      "duration_sec": 4.5,
+      "lip_sync_mode": "NO_SPEECH_AMBIENT",
+      "on_screen_speaker": "NONE",
+      "voice_id": "NONE",
+      "voice_delivery": "No spoken voice — pure environmental foley and musical score.",
+      "dialogue_km": "(នៅមាត់ទ្វារដែកលើដំបូល អានីយ៉ាឈរកាន់តែគុជ ឮគ្រប់ពាក្យសម្តីទាំងអស់)",
+      "dialogue_en": "(Half-hidden inside the steel stairwell doorway, Aneya freezes holding a pearl milk tea—hearing every word)",
+      "character_movement_arc": "0.0s–1.2s: Start cleanly from keyframe posture and initiate live-action motion (natural hand-and-forearm prop interaction, smooth wrist tilt, subtle upper-body posture shift, authentic head turn and eye focus between prop and partner); 1.2s–3.6s: Aneya stands motionless in the shadowed steel doorway wearing the gaming headset on her neck and holding one iced pearl milk tea cup. Combine expressive silent eye/brow emotion and breathing with lips kept naturally closed; 3.6s–4.5s: Hold final emotional eye-line cleanly for seamless edit cut.",
+      "on_camera_mouth_rule": "Keep all visible characters' mouths naturally closed; animate realistic body movement, breathing, eye gaze, and environment.",
+      "sfx_and_bgm_cue": "Warm golden rooftop wind, tender emotional piano solo, midnight desk-lamp quietude and soft wooden frame click.",
+      "i2v_visual_prompt": "Real live-action 35mm vertical 9:16 K-drama movie clip (4.5s) converted from the start keyframe with REAL MOVING CHARACTERS (not a static photo zoom). MS (Framed Steel-Doorway Reveal), 50mm prime lens, shallow background bokeh. Camera movement: Abrupt freeze at half-open door. CHARACTER MOVEMENT CHOREOGRAPHY: 0.0s–1.2s: Start cleanly from keyframe posture and initiate live-action motion (natural hand-and-forearm prop interaction, smooth wrist tilt, subtle upper-body posture shift, authentic head turn and eye focus between prop and partner); 1.2s–3.6s: Aneya stands motionless in the shadowed steel doorway wearing the gaming headset on her neck and holding one iced pearl milk tea cup. Combine expressive silent eye/brow emotion and breathing with lips kept naturally closed; 3.6s–4.5s: Hold final emotional eye-line cleanly for seamless edit cut. MOUTH & LIP-SYNC LOCK: Keep all visible characters' mouths naturally closed; animate realistic body movement, breathing, eye gaze, and environment. Preserve exact facial identity, hair, outfit, and prop continuity (PROP_06 milk tea + gaming headset from Trial 3 carried straight up from LOC_07!), natural 24fps motion blur and 35mm cinema grain.",
+      "veo3_native_talking_prompt": "Real live-action 35mm vertical 9:16 K-drama movie clip (4.5s) converted from the start keyframe with REAL MOVING CHARACTERS (not a static photo zoom). MS (Framed Steel-Doorway Reveal), 50mm prime lens, shallow background bokeh. Camera movement: Abrupt freeze at half-open door. CHARACTER MOVEMENT CHOREOGRAPHY: 0.0s–1.2s: Start cleanly from keyframe posture and initiate live-action motion (natural hand-and-forearm prop interaction, smooth wrist tilt, subtle upper-body posture shift, authentic head turn and eye focus between prop and partner); 1.2s–3.6s: Aneya stands motionless in the shadowed steel doorway wearing the gaming headset on her neck and holding one iced pearl milk tea cup. Combine expressive silent eye/brow emotion and breathing with lips kept naturally closed; 3.6s–4.5s: Hold final emotional eye-line cleanly for seamless edit cut. MOUTH & LIP-SYNC LOCK: Keep all visible characters' mouths naturally closed; animate realistic body movement, breathing, eye gaze, and environment. Preserve exact facial identity, hair, outfit, and prop continuity (PROP_06 milk tea + gaming headset from Trial 3 carried straight up from LOC_07!), natural 24fps motion blur and 35mm cinema grain. AUDIO & SPEECH: NO SPOKEN DIALOGUE — characters/environment move naturally with mouths closed; ambient foley and score only. SOUNDTRACK & FOLEY: Warm golden rooftop wind, tender emotional piano solo, midnight desk-lamp quietude and soft wooden frame click.",
+      "kling_seedance_params": {
+        "mode": "image_to_video",
+        "start_image": "series/EP12_two_hearts_at_sunset/shots/EP12_SC01_SH03.png",
+        "character_element_refs": [
+          "locations/LOC_10_campus_sunset_rooftop.png",
+          "characters/aneya_2026_master.png"
+        ],
+        "aspect_ratio": "9:16",
+        "fps": 24,
+        "duration_sec": 5,
+        "cfg_scale": 0.5,
+        "motion_intensity_1_to_10": 3,
+        "camera_vector": {
+          "pan_x": 0.0,
+          "tilt_y": 0.0,
+          "zoom_z": 0.05
+        },
+        "lip_sync_required": false,
+        "lip_sync_target_character": "NONE",
+        "tts_voice_id": "NONE",
+        "negative_motion_prompt": "static frozen slideshow, Ken-Burns-only photo zoom with frozen body, face morphing, identity drift, exaggerated wide cartoon mouth, talking during voiceover, extra fingers, warping hands, duplicate umbrella, camera whip-pan, jitter, text garbling, looking directly into camera lens (except EP06_SC02_SH09), outfit color shift"
+      }
+    },
+    {
+      "shot_id": "EP12_SC01_SH04",
+      "keyframe_file": "series/EP12_two_hearts_at_sunset/shots/EP12_SC01_SH04.png",
+      "references_used": [
+        "locations/LOC_10_campus_sunset_rooftop.png",
+        "characters/aneya_2026_master.png"
+      ],
+      "duration_sec": 4.5,
+      "lip_sync_mode": "VOICEOVER_LIPS_CLOSED",
+      "on_screen_speaker": "NONE",
+      "voice_id": "VOICE_02C",
+      "voice_delivery": "Soft internal female monologue, intimate breathy closeness, emotional and reflective (118 WPM).",
+      "dialogue_km": "«នាងស្រលាញ់គាត់តាំងពីគាត់នៅលំបាក... ចំណែកអូនវិញ ធ្លាប់បោះបង់គាត់ចោល។ អូនមានសិទ្ធិអ្វីទៅដណ្តើមគាត់?»",
+      "dialogue_en": "'She stood by him when I broke him... What right do I have to ask him to choose me over her?'",
+      "character_movement_arc": "0.0s–1.2s: Start cleanly from keyframe posture and initiate live-action motion (natural hand-and-forearm prop interaction, smooth wrist tilt, subtle upper-body posture shift, authentic head turn and eye focus between prop and partner); 1.2s–3.6s: Close-up on Aneya's glistening eyes and parted lips framed by cold grey steel doorjambs, stepping back silently without interrupting. Combine expressive silent eye/brow emotion and breathing with lips kept naturally closed; 3.6s–4.5s: Hold final emotional eye-line cleanly for seamless edit cut.",
+      "on_camera_mouth_rule": "CRITICAL: Internal narration / thought ONLY — keep every character's lips CLOSED on screen while their body, eyes, hands, and hair move naturally in live action!",
+      "sfx_and_bgm_cue": "Warm golden rooftop wind, tender emotional piano solo, midnight desk-lamp quietude and soft wooden frame click.",
+      "i2v_visual_prompt": "Real live-action 35mm vertical 9:16 K-drama movie clip (4.5s) converted from the start keyframe with REAL MOVING CHARACTERS (not a static photo zoom). CU (Tight Heartbreak Close-Up — Aneya), 85mm close-up prime, razor-sharp iris & lip micro-detail, f/1.8 shallow DOF. Camera movement: Slow pull-focus into shadowed doorway. CHARACTER MOVEMENT CHOREOGRAPHY: 0.0s–1.2s: Start cleanly from keyframe posture and initiate live-action motion (natural hand-and-forearm prop interaction, smooth wrist tilt, subtle upper-body posture shift, authentic head turn and eye focus between prop and partner); 1.2s–3.6s: Close-up on Aneya's glistening eyes and parted lips framed by cold grey steel doorjambs, stepping back silently without interrupting. Combine expressive silent eye/brow emotion and breathing with lips kept naturally closed; 3.6s–4.5s: Hold final emotional eye-line cleanly for seamless edit cut. MOUTH & LIP-SYNC LOCK: CRITICAL: Internal narration / thought ONLY — keep every character's lips CLOSED on screen while their body, eyes, hands, and hair move naturally in live action! Preserve exact facial identity, hair, outfit, and prop continuity (Selfless restraint — instead of making a scene, she steps back silently.), natural 24fps motion blur and 35mm cinema grain.",
+      "veo3_native_talking_prompt": "Real live-action 35mm vertical 9:16 K-drama movie clip (4.5s) converted from the start keyframe with REAL MOVING CHARACTERS (not a static photo zoom). CU (Tight Heartbreak Close-Up — Aneya), 85mm close-up prime, razor-sharp iris & lip micro-detail, f/1.8 shallow DOF. Camera movement: Slow pull-focus into shadowed doorway. CHARACTER MOVEMENT CHOREOGRAPHY: 0.0s–1.2s: Start cleanly from keyframe posture and initiate live-action motion (natural hand-and-forearm prop interaction, smooth wrist tilt, subtle upper-body posture shift, authentic head turn and eye focus between prop and partner); 1.2s–3.6s: Close-up on Aneya's glistening eyes and parted lips framed by cold grey steel doorjambs, stepping back silently without interrupting. Combine expressive silent eye/brow emotion and breathing with lips kept naturally closed; 3.6s–4.5s: Hold final emotional eye-line cleanly for seamless edit cut. MOUTH & LIP-SYNC LOCK: CRITICAL: Internal narration / thought ONLY — keep every character's lips CLOSED on screen while their body, eyes, hands, and hair move naturally in live action! Preserve exact facial identity, hair, outfit, and prop continuity (Selfless restraint — instead of making a scene, she steps back silently.), natural 24fps motion blur and 35mm cinema grain. AUDIO & SPEECH: OFF-CAMERA VOICEOVER (VOICE_02C — Soft internal female monologue, intimate breathy closeness, emotional and reflective (118 WPM).; characters on screen move naturally but keep lips CLOSED): \"'She stood by him when I broke him... What right do I have to ask him to choose me over her?'\" (Khmer VO: \"«នាងស្រលាញ់គាត់តាំងពីគាត់នៅលំបាក... ចំណែកអូនវិញ ធ្លាប់បោះបង់គាត់ចោល។ អូនមានសិទ្ធិអ្វីទៅដណ្តើមគាត់?»\"). SOUNDTRACK & FOLEY: Warm golden rooftop wind, tender emotional piano solo, midnight desk-lamp quietude and soft wooden frame click.",
+      "kling_seedance_params": {
+        "mode": "image_to_video",
+        "start_image": "series/EP12_two_hearts_at_sunset/shots/EP12_SC01_SH04.png",
+        "character_element_refs": [
+          "locations/LOC_10_campus_sunset_rooftop.png",
+          "characters/aneya_2026_master.png"
+        ],
+        "aspect_ratio": "9:16",
+        "fps": 24,
+        "duration_sec": 5,
+        "cfg_scale": 0.5,
+        "motion_intensity_1_to_10": 3,
+        "camera_vector": {
+          "pan_x": 0.0,
+          "tilt_y": 0.0,
+          "zoom_z": 0.12
+        },
+        "lip_sync_required": false,
+        "lip_sync_target_character": "NONE",
+        "tts_voice_id": "VOICE_02C",
+        "negative_motion_prompt": "static frozen slideshow, Ken-Burns-only photo zoom with frozen body, face morphing, identity drift, exaggerated wide cartoon mouth, talking during voiceover, extra fingers, warping hands, duplicate umbrella, camera whip-pan, jitter, text garbling, looking directly into camera lens (except EP06_SC02_SH09), outfit color shift"
+      }
+    },
+    {
+      "shot_id": "EP12_SC01_SH05",
+      "keyframe_file": "series/EP12_two_hearts_at_sunset/shots/EP12_SC01_SH05.png",
+      "references_used": [
+        "locations/LOC_10_campus_sunset_rooftop.png",
+        "characters/matharo_2026_master.png",
+        "characters/chariya_master.png"
+      ],
+      "duration_sec": 4.5,
+      "lip_sync_mode": "VOICEOVER_LIPS_CLOSED",
+      "on_screen_speaker": "NONE",
+      "voice_id": "VOICE_01_VO",
+      "voice_delivery": "Warm intimate male K-drama narrator baritone, unhurried emotional pacing with gentle breath pauses (118 WPM).",
+      "dialogue_km": "ល្ងាចនោះ បងសុំពេលគិតមួយយប់។ ព្រោះបងមិនចង់ធ្វើដាក់ចរិយា ដូចអ្វីដែលអានីយ៉ាធ្លាប់ធ្វើដាក់បងឡើយ។",
+      "dialogue_en": "That evening I asked Chariya for one night to answer honestly—refusing to ever make a good heart my second choice.",
+      "character_movement_arc": "0.0s–1.2s: Start cleanly from keyframe posture and initiate live-action motion (lifelike upper-body breathing, subtle head tilt and weight shift, natural eye-blink every 3 seconds, expressive brow and gaze micro-acting, gentle hair strand motion); 1.2s–3.6s: Matharo stands in sharp foreground facing away from Chariya behind him at the railing, torn between safety and truth. Combine expressive silent eye/brow emotion and breathing with lips kept naturally closed; 3.6s–4.5s: Hold final emotional eye-line cleanly for seamless edit cut.",
+      "on_camera_mouth_rule": "CRITICAL: Internal narration / thought ONLY — keep every character's lips CLOSED on screen while their body, eyes, hands, and hair move naturally in live action!",
+      "sfx_and_bgm_cue": "Warm golden rooftop wind, tender emotional piano solo, midnight desk-lamp quietude and soft wooden frame click.",
+      "i2v_visual_prompt": "Real live-action 35mm vertical 9:16 K-drama movie clip (4.5s) converted from the start keyframe with REAL MOVING CHARACTERS (not a static photo zoom). MS (Foreground/Background Torn-Heart Split), 50mm prime lens, shallow background bokeh. Camera movement: Slow push-in on Matharo's troubled eyes. CHARACTER MOVEMENT CHOREOGRAPHY: 0.0s–1.2s: Start cleanly from keyframe posture and initiate live-action motion (lifelike upper-body breathing, subtle head tilt and weight shift, natural eye-blink every 3 seconds, expressive brow and gaze micro-acting, gentle hair strand motion); 1.2s–3.6s: Matharo stands in sharp foreground facing away from Chariya behind him at the railing, torn between safety and truth. Combine expressive silent eye/brow emotion and breathing with lips kept naturally closed; 3.6s–4.5s: Hold final emotional eye-line cleanly for seamless edit cut. MOUTH & LIP-SYNC LOCK: CRITICAL: Internal narration / thought ONLY — keep every character's lips CLOSED on screen while their body, eyes, hands, and hair move naturally in live action! Preserve exact facial identity, hair, outfit, and prop continuity (Moral core of the protagonist: he refuses to use Chariya as a backup.), natural 24fps motion blur and 35mm cinema grain.",
+      "veo3_native_talking_prompt": "Real live-action 35mm vertical 9:16 K-drama movie clip (4.5s) converted from the start keyframe with REAL MOVING CHARACTERS (not a static photo zoom). MS (Foreground/Background Torn-Heart Split), 50mm prime lens, shallow background bokeh. Camera movement: Slow push-in on Matharo's troubled eyes. CHARACTER MOVEMENT CHOREOGRAPHY: 0.0s–1.2s: Start cleanly from keyframe posture and initiate live-action motion (lifelike upper-body breathing, subtle head tilt and weight shift, natural eye-blink every 3 seconds, expressive brow and gaze micro-acting, gentle hair strand motion); 1.2s–3.6s: Matharo stands in sharp foreground facing away from Chariya behind him at the railing, torn between safety and truth. Combine expressive silent eye/brow emotion and breathing with lips kept naturally closed; 3.6s–4.5s: Hold final emotional eye-line cleanly for seamless edit cut. MOUTH & LIP-SYNC LOCK: CRITICAL: Internal narration / thought ONLY — keep every character's lips CLOSED on screen while their body, eyes, hands, and hair move naturally in live action! Preserve exact facial identity, hair, outfit, and prop continuity (Moral core of the protagonist: he refuses to use Chariya as a backup.), natural 24fps motion blur and 35mm cinema grain. AUDIO & SPEECH: OFF-CAMERA VOICEOVER (VOICE_01_VO — Warm intimate male K-drama narrator baritone, unhurried emotional pacing with gentle breath pauses (118 WPM).; characters on screen move naturally but keep lips CLOSED): \"That evening I asked Chariya for one night to answer honestly—refusing to ever make a good heart my second choice.\" (Khmer VO: \"ល្ងាចនោះ បងសុំពេលគិតមួយយប់។ ព្រោះបងមិនចង់ធ្វើដាក់ចរិយា ដូចអ្វីដែលអានីយ៉ាធ្លាប់ធ្វើដាក់បងឡើយ។\"). SOUNDTRACK & FOLEY: Warm golden rooftop wind, tender emotional piano solo, midnight desk-lamp quietude and soft wooden frame click.",
+      "kling_seedance_params": {
+        "mode": "image_to_video",
+        "start_image": "series/EP12_two_hearts_at_sunset/shots/EP12_SC01_SH05.png",
+        "character_element_refs": [
+          "locations/LOC_10_campus_sunset_rooftop.png",
+          "characters/matharo_2026_master.png",
+          "characters/chariya_master.png"
+        ],
+        "aspect_ratio": "9:16",
+        "fps": 24,
+        "duration_sec": 5,
+        "cfg_scale": 0.5,
+        "motion_intensity_1_to_10": 4,
+        "camera_vector": {
+          "pan_x": 0.0,
+          "tilt_y": 0.0,
+          "zoom_z": 0.12
+        },
+        "lip_sync_required": false,
+        "lip_sync_target_character": "NONE",
+        "tts_voice_id": "VOICE_01_VO",
+        "negative_motion_prompt": "static frozen slideshow, Ken-Burns-only photo zoom with frozen body, face morphing, identity drift, exaggerated wide cartoon mouth, talking during voiceover, extra fingers, warping hands, duplicate umbrella, camera whip-pan, jitter, text garbling, looking directly into camera lens (except EP06_SC02_SH09), outfit color shift"
+      }
+    },
+    {
+      "shot_id": "EP12_SC02_SH06",
+      "keyframe_file": "series/EP12_two_hearts_at_sunset/shots/EP12_SC02_SH06.png",
+      "references_used": [
+        "locations/LOC_02_matharo_gamer_room.png",
+        "characters/matharo_2026_master.png"
+      ],
+      "duration_sec": 4.5,
+      "lip_sync_mode": "VOICEOVER_LIPS_CLOSED",
+      "on_screen_speaker": "NONE",
+      "voice_id": "VOICE_01_VO",
+      "voice_delivery": "Warm intimate male K-drama narrator baritone, unhurried emotional pacing with gentle breath pauses (118 WPM).",
+      "dialogue_km": "ម៉ោង១២យប់។ បងលើករូបថតចាស់ដែលផ្កាប់ទុកពីរឆ្នាំ មកដាក់បញ្ឈរឡើងវិញ។ ពេលនោះបងយល់គ្រប់យ៉ាង។",
+      "dialogue_en": "Midnight. Lifting the wooden photo frame I'd kept face-down for two years, the truth finally hit me.",
+      "character_movement_arc": "0.0s–1.2s: Start cleanly from keyframe posture and initiate live-action motion (lifelike upper-body breathing, subtle head tilt and weight shift, natural eye-blink every 3 seconds, expressive brow and gaze micro-acting, gentle hair strand motion); 1.2s–3.6s: At his wooden desk in LOC_02 under warm amber lamp glow, 2026 Matharo holds PROP_08 upright with both hands, gazing quietly at their old photo. Combine expressive silent eye/brow emotion and breathing with lips kept naturally closed; 3.6s–4.5s: Hold final emotional eye-line cleanly for seamless edit cut.",
+      "on_camera_mouth_rule": "CRITICAL: Internal narration / thought ONLY — keep every character's lips CLOSED on screen while their body, eyes, hands, and hair move naturally in live action!",
+      "sfx_and_bgm_cue": "Warm golden rooftop wind, tender emotional piano solo, midnight desk-lamp quietude and soft wooden frame click.",
+      "i2v_visual_prompt": "Real live-action 35mm vertical 9:16 K-drama movie clip (4.5s) converted from the start keyframe with REAL MOVING CHARACTERS (not a static photo zoom). MS (Midnight Amber Desk-Lamp Side Shot), 50mm prime lens, shallow background bokeh. Camera movement: Hands slowly lift wooden frame upright. CHARACTER MOVEMENT CHOREOGRAPHY: 0.0s–1.2s: Start cleanly from keyframe posture and initiate live-action motion (lifelike upper-body breathing, subtle head tilt and weight shift, natural eye-blink every 3 seconds, expressive brow and gaze micro-acting, gentle hair strand motion); 1.2s–3.6s: At his wooden desk in LOC_02 under warm amber lamp glow, 2026 Matharo holds PROP_08 upright with both hands, gazing quietly at their old photo. Combine expressive silent eye/brow emotion and breathing with lips kept naturally closed; 3.6s–4.5s: Hold final emotional eye-line cleanly for seamless edit cut. MOUTH & LIP-SYNC LOCK: CRITICAL: Internal narration / thought ONLY — keep every character's lips CLOSED on screen while their body, eyes, hands, and hair move naturally in live action! Preserve exact facial identity, hair, outfit, and prop continuity (PROP_08 state #3: turned FACE-UP at last!), natural 24fps motion blur and 35mm cinema grain.",
+      "veo3_native_talking_prompt": "Real live-action 35mm vertical 9:16 K-drama movie clip (4.5s) converted from the start keyframe with REAL MOVING CHARACTERS (not a static photo zoom). MS (Midnight Amber Desk-Lamp Side Shot), 50mm prime lens, shallow background bokeh. Camera movement: Hands slowly lift wooden frame upright. CHARACTER MOVEMENT CHOREOGRAPHY: 0.0s–1.2s: Start cleanly from keyframe posture and initiate live-action motion (lifelike upper-body breathing, subtle head tilt and weight shift, natural eye-blink every 3 seconds, expressive brow and gaze micro-acting, gentle hair strand motion); 1.2s–3.6s: At his wooden desk in LOC_02 under warm amber lamp glow, 2026 Matharo holds PROP_08 upright with both hands, gazing quietly at their old photo. Combine expressive silent eye/brow emotion and breathing with lips kept naturally closed; 3.6s–4.5s: Hold final emotional eye-line cleanly for seamless edit cut. MOUTH & LIP-SYNC LOCK: CRITICAL: Internal narration / thought ONLY — keep every character's lips CLOSED on screen while their body, eyes, hands, and hair move naturally in live action! Preserve exact facial identity, hair, outfit, and prop continuity (PROP_08 state #3: turned FACE-UP at last!), natural 24fps motion blur and 35mm cinema grain. AUDIO & SPEECH: OFF-CAMERA VOICEOVER (VOICE_01_VO — Warm intimate male K-drama narrator baritone, unhurried emotional pacing with gentle breath pauses (118 WPM).; characters on screen move naturally but keep lips CLOSED): \"Midnight. Lifting the wooden photo frame I'd kept face-down for two years, the truth finally hit me.\" (Khmer VO: \"ម៉ោង១២យប់។ បងលើករូបថតចាស់ដែលផ្កាប់ទុកពីរឆ្នាំ មកដាក់បញ្ឈរឡើងវិញ។ ពេលនោះបងយល់គ្រប់យ៉ាង។\"). SOUNDTRACK & FOLEY: Warm golden rooftop wind, tender emotional piano solo, midnight desk-lamp quietude and soft wooden frame click.",
+      "kling_seedance_params": {
+        "mode": "image_to_video",
+        "start_image": "series/EP12_two_hearts_at_sunset/shots/EP12_SC02_SH06.png",
+        "character_element_refs": [
+          "locations/LOC_02_matharo_gamer_room.png",
+          "characters/matharo_2026_master.png"
+        ],
+        "aspect_ratio": "9:16",
+        "fps": 24,
+        "duration_sec": 5,
+        "cfg_scale": 0.5,
+        "motion_intensity_1_to_10": 4,
+        "camera_vector": {
+          "pan_x": 0.0,
+          "tilt_y": 0.0,
+          "zoom_z": 0.12
+        },
+        "lip_sync_required": false,
+        "lip_sync_target_character": "NONE",
+        "tts_voice_id": "VOICE_01_VO",
+        "negative_motion_prompt": "static frozen slideshow, Ken-Burns-only photo zoom with frozen body, face morphing, identity drift, exaggerated wide cartoon mouth, talking during voiceover, extra fingers, warping hands, duplicate umbrella, camera whip-pan, jitter, text garbling, looking directly into camera lens (except EP06_SC02_SH09), outfit color shift"
+      }
+    },
+    {
+      "shot_id": "EP12_SC02_SH07",
+      "keyframe_file": "series/EP12_two_hearts_at_sunset/shots/EP12_SC02_SH07.png",
+      "references_used": [
+        "locations/LOC_02_matharo_gamer_room.png",
+        "characters/matharo_2026_master.png"
+      ],
+      "duration_sec": 4.0,
+      "lip_sync_mode": "VOICEOVER_LIPS_CLOSED",
+      "on_screen_speaker": "NONE",
+      "voice_id": "VOICE_01_VO",
+      "voice_delivery": "Warm intimate male K-drama narrator baritone, unhurried emotional pacing with gentle breath pauses (118 WPM).",
+      "dialogue_km": "ប្រសិនបើបងពិតជាឈប់ស្រលាញ់អានីយ៉ាមែន បងមិនបាច់បង្កើតវិញ្ញាសាទាំងបីនោះទេ។ បងគ្រាន់តែដើរចេញបាត់ទៅហើយ។",
+      "dialogue_en": "If I didn't still love Aneya with everything in me, I never would have tested her—I would have just walked away.",
+      "character_movement_arc": "0.0s–1.5s: Hands/fingers hold the start keyframe pose with real skin micro-tremor and breathing pulse; 1.5s–3.8s: Macro close-up on Matharo's hands and silver link bracelet holding the upright wooden photo frame under warm golden desk light. Smooth tactile finger articulation, realistic prop physics (condensation drops, rain splash, or phone screen glow); 3.8s–4.0s: Settle into a clean, steady emotional hold.",
+      "on_camera_mouth_rule": "CRITICAL: Internal narration / thought ONLY — keep every character's lips CLOSED on screen while their body, eyes, hands, and hair move naturally in live action!",
+      "sfx_and_bgm_cue": "Warm golden rooftop wind, tender emotional piano solo, midnight desk-lamp quietude and soft wooden frame click.",
+      "i2v_visual_prompt": "Real live-action 35mm vertical 9:16 K-drama movie clip (4.0s) converted from the start keyframe with REAL MOVING CHARACTERS (not a static photo zoom). MACRO (Macro Hands & Upright Frame Insert), 100mm cinema macro insert lens, crisp tactile prop & hand detail. Camera movement: Thumb brushes wooden frame edge. CHARACTER MOVEMENT CHOREOGRAPHY: 0.0s–1.5s: Hands/fingers hold the start keyframe pose with real skin micro-tremor and breathing pulse; 1.5s–3.8s: Macro close-up on Matharo's hands and silver link bracelet holding the upright wooden photo frame under warm golden desk light. Smooth tactile finger articulation, realistic prop physics (condensation drops, rain splash, or phone screen glow); 3.8s–4.0s: Settle into a clean, steady emotional hold. MOUTH & LIP-SYNC LOCK: CRITICAL: Internal narration / thought ONLY — keep every character's lips CLOSED on screen while their body, eyes, hands, and hair move naturally in live action! Preserve exact facial identity, hair, outfit, and prop continuity (Self-awareness breakthrough.), natural 24fps motion blur and 35mm cinema grain.",
+      "veo3_native_talking_prompt": "Real live-action 35mm vertical 9:16 K-drama movie clip (4.0s) converted from the start keyframe with REAL MOVING CHARACTERS (not a static photo zoom). MACRO (Macro Hands & Upright Frame Insert), 100mm cinema macro insert lens, crisp tactile prop & hand detail. Camera movement: Thumb brushes wooden frame edge. CHARACTER MOVEMENT CHOREOGRAPHY: 0.0s–1.5s: Hands/fingers hold the start keyframe pose with real skin micro-tremor and breathing pulse; 1.5s–3.8s: Macro close-up on Matharo's hands and silver link bracelet holding the upright wooden photo frame under warm golden desk light. Smooth tactile finger articulation, realistic prop physics (condensation drops, rain splash, or phone screen glow); 3.8s–4.0s: Settle into a clean, steady emotional hold. MOUTH & LIP-SYNC LOCK: CRITICAL: Internal narration / thought ONLY — keep every character's lips CLOSED on screen while their body, eyes, hands, and hair move naturally in live action! Preserve exact facial identity, hair, outfit, and prop continuity (Self-awareness breakthrough.), natural 24fps motion blur and 35mm cinema grain. AUDIO & SPEECH: OFF-CAMERA VOICEOVER (VOICE_01_VO — Warm intimate male K-drama narrator baritone, unhurried emotional pacing with gentle breath pauses (118 WPM).; characters on screen move naturally but keep lips CLOSED): \"If I didn't still love Aneya with everything in me, I never would have tested her—I would have just walked away.\" (Khmer VO: \"ប្រសិនបើបងពិតជាឈប់ស្រលាញ់អានីយ៉ាមែន បងមិនបាច់បង្កើតវិញ្ញាសាទាំងបីនោះទេ។ បងគ្រាន់តែដើរចេញបាត់ទៅហើយ។\"). SOUNDTRACK & FOLEY: Warm golden rooftop wind, tender emotional piano solo, midnight desk-lamp quietude and soft wooden frame click.",
+      "kling_seedance_params": {
+        "mode": "image_to_video",
+        "start_image": "series/EP12_two_hearts_at_sunset/shots/EP12_SC02_SH07.png",
+        "character_element_refs": [
+          "locations/LOC_02_matharo_gamer_room.png",
+          "characters/matharo_2026_master.png"
+        ],
+        "aspect_ratio": "9:16",
+        "fps": 24,
+        "duration_sec": 5,
+        "cfg_scale": 0.5,
+        "motion_intensity_1_to_10": 3,
+        "camera_vector": {
+          "pan_x": 0.0,
+          "tilt_y": 0.0,
+          "zoom_z": 0.12
+        },
+        "lip_sync_required": false,
+        "lip_sync_target_character": "NONE",
+        "tts_voice_id": "VOICE_01_VO",
+        "negative_motion_prompt": "static frozen slideshow, Ken-Burns-only photo zoom with frozen body, face morphing, identity drift, exaggerated wide cartoon mouth, talking during voiceover, extra fingers, warping hands, duplicate umbrella, camera whip-pan, jitter, text garbling, looking directly into camera lens (except EP06_SC02_SH09), outfit color shift"
+      }
+    },
+    {
+      "shot_id": "EP12_SC03_SH08",
+      "keyframe_file": "series/EP12_two_hearts_at_sunset/shots/EP12_SC03_SH08.png",
+      "references_used": [
+        "locations/LOC_10_campus_sunset_rooftop.png",
+        "characters/chariya_master.png",
+        "characters/matharo_2026_master.png"
+      ],
+      "duration_sec": 4.5,
+      "lip_sync_mode": "ON_CAMERA_SPEAKING",
+      "on_screen_speaker": "MATHARO",
+      "voice_id": "VOICE_01C",
+      "voice_delivery": "Deep, calm, composed 2026 baritone; unhurried authority and quiet emotional weight (114 WPM).",
+      "dialogue_km": "«ចរិយា... ឯងសមនឹងទទួលបានមនុស្សប្រុសដែលមើលឃើញឯងមុនគេតាំងពីថ្ងៃដំបូង។ បងមិនអាចយកឯងធ្វើជាជម្រើសទីពីរ ព្រោះបេះដូងបងនៅតែជារបស់នាង។»",
+      "dialogue_en": "'Chariya... you deserve a man whose heart starts with you on page one. I will never make you my second choice—because my heart still belongs to her.'",
+      "character_movement_arc": "0.0s–1.2s: Start cleanly from keyframe posture and initiate live-action motion (lifelike upper-body breathing, subtle head tilt and weight shift, natural eye-blink every 3 seconds, expressive brow and gaze micro-acting, gentle hair strand motion); 1.2s–3.6s: Back on LOC_10 sunset rooftop, Matharo speaks gently and honestly to Chariya with warm respect. Combine simultaneous natural lip-sync speech articulation and subtle speaking head gestures from MATHARO; 3.6s–4.5s: Hold final emotional eye-line cleanly for seamless edit cut.",
+      "on_camera_mouth_rule": "Animate subtle, photorealistic lip & jaw speech syllables ONLY on MATHARO (<35% natural jaw drop) with expressive head/eye micro-acting; any other visible character listens with closed lips.",
+      "sfx_and_bgm_cue": "Warm golden rooftop wind, tender emotional piano solo, midnight desk-lamp quietude and soft wooden frame click.",
+      "i2v_visual_prompt": "Real live-action 35mm vertical 9:16 K-drama movie clip (4.5s) converted from the start keyframe with REAL MOVING CHARACTERS (not a static photo zoom). MFS (Golden Rooftop Two-Shot — Honest Closure), 50mm standard cinema prime, waist-to-feet natural perspective. Camera movement: Warm respectful stillness. CHARACTER MOVEMENT CHOREOGRAPHY: 0.0s–1.2s: Start cleanly from keyframe posture and initiate live-action motion (lifelike upper-body breathing, subtle head tilt and weight shift, natural eye-blink every 3 seconds, expressive brow and gaze micro-acting, gentle hair strand motion); 1.2s–3.6s: Back on LOC_10 sunset rooftop, Matharo speaks gently and honestly to Chariya with warm respect. Combine simultaneous natural lip-sync speech articulation and subtle speaking head gestures from MATHARO; 3.6s–4.5s: Hold final emotional eye-line cleanly for seamless edit cut. MOUTH & LIP-SYNC LOCK: Animate subtle, photorealistic lip & jaw speech syllables ONLY on MATHARO (<35% natural jaw drop) with expressive head/eye micro-acting; any other visible character listens with closed lips. Preserve exact facial identity, hair, outfit, and prop continuity (Cycle of 'second choice' broken through honesty.), natural 24fps motion blur and 35mm cinema grain.",
+      "veo3_native_talking_prompt": "Real live-action 35mm vertical 9:16 K-drama movie clip (4.5s) converted from the start keyframe with REAL MOVING CHARACTERS (not a static photo zoom). MFS (Golden Rooftop Two-Shot — Honest Closure), 50mm standard cinema prime, waist-to-feet natural perspective. Camera movement: Warm respectful stillness. CHARACTER MOVEMENT CHOREOGRAPHY: 0.0s–1.2s: Start cleanly from keyframe posture and initiate live-action motion (lifelike upper-body breathing, subtle head tilt and weight shift, natural eye-blink every 3 seconds, expressive brow and gaze micro-acting, gentle hair strand motion); 1.2s–3.6s: Back on LOC_10 sunset rooftop, Matharo speaks gently and honestly to Chariya with warm respect. Combine simultaneous natural lip-sync speech articulation and subtle speaking head gestures from MATHARO; 3.6s–4.5s: Hold final emotional eye-line cleanly for seamless edit cut. MOUTH & LIP-SYNC LOCK: Animate subtle, photorealistic lip & jaw speech syllables ONLY on MATHARO (<35% natural jaw drop) with expressive head/eye micro-acting; any other visible character listens with closed lips. Preserve exact facial identity, hair, outfit, and prop continuity (Cycle of 'second choice' broken through honesty.), natural 24fps motion blur and 35mm cinema grain. AUDIO & SPEECH: ON-CAMERA SPOKEN DIALOGUE (VOICE_01C — Deep, calm, composed 2026 baritone; unhurried authority and quiet emotional weight (114 WPM).): MATHARO speaks aloud on camera with natural synchronized lip movement: \"'Chariya... you deserve a man whose heart starts with you on page one. I will never make you my second choice—because my heart still belongs to her.'\" (Khmer line: \"«ចរិយា... ឯងសមនឹងទទួលបានមនុស្សប្រុសដែលមើលឃើញឯងមុនគេតាំងពីថ្ងៃដំបូង។ បងមិនអាចយកឯងធ្វើជាជម្រើសទីពីរ ព្រោះបេះដូងបងនៅតែជារបស់នាង។»\"). SOUNDTRACK & FOLEY: Warm golden rooftop wind, tender emotional piano solo, midnight desk-lamp quietude and soft wooden frame click.",
+      "kling_seedance_params": {
+        "mode": "image_to_video",
+        "start_image": "series/EP12_two_hearts_at_sunset/shots/EP12_SC03_SH08.png",
+        "character_element_refs": [
+          "locations/LOC_10_campus_sunset_rooftop.png",
+          "characters/chariya_master.png",
+          "characters/matharo_2026_master.png"
+        ],
+        "aspect_ratio": "9:16",
+        "fps": 24,
+        "duration_sec": 5,
+        "cfg_scale": 0.5,
+        "motion_intensity_1_to_10": 5,
+        "camera_vector": {
+          "pan_x": 0.0,
+          "tilt_y": 0.0,
+          "zoom_z": 0.12
+        },
+        "lip_sync_required": true,
+        "lip_sync_target_character": "MATHARO",
+        "tts_voice_id": "VOICE_01C",
+        "negative_motion_prompt": "static frozen slideshow, Ken-Burns-only photo zoom with frozen body, face morphing, identity drift, exaggerated wide cartoon mouth, talking during voiceover, extra fingers, warping hands, duplicate umbrella, camera whip-pan, jitter, text garbling, looking directly into camera lens (except EP06_SC02_SH09), outfit color shift"
+      }
+    },
+    {
+      "shot_id": "EP12_SC03_SH09",
+      "keyframe_file": "series/EP12_two_hearts_at_sunset/shots/EP12_SC03_SH09.png",
+      "references_used": [
+        "locations/LOC_10_campus_sunset_rooftop.png",
+        "characters/chariya_master.png"
+      ],
+      "duration_sec": 4.5,
+      "lip_sync_mode": "ON_CAMERA_SPEAKING",
+      "on_screen_speaker": "CHARIYA",
+      "voice_id": "VOICE_04",
+      "voice_delivery": "Gentle, pure-hearted lyric soprano; brave emotional sincerity with warm softness (122 WPM).",
+      "dialogue_km": "«អរគុណដែលប្រាប់ការពិត ម៉ាថារ៉ូ។ អ៊ីចឹង... ឆាប់ទៅរកនាងទៅ មុនពេលនាងគិតថាបងលែងត្រូវការនាងហើយ!»",
+      "dialogue_en": "'Thank you for never lying to me, Matharo. Now hurry—go find her before she gives up for good!'",
+      "character_movement_arc": "0.0s–1.2s: Start cleanly from keyframe posture and initiate live-action motion (lifelike upper-body breathing, subtle head tilt and weight shift, natural eye-blink every 3 seconds, expressive brow and gaze micro-acting, gentle hair strand motion); 1.2s–3.6s: Close-up on Chariya smiling bravely with misty eyes, letting him go with pure kindness. Combine simultaneous natural lip-sync speech articulation and subtle speaking head gestures from CHARIYA; 3.6s–4.5s: Hold final emotional eye-line cleanly for seamless edit cut.",
+      "on_camera_mouth_rule": "Animate subtle, photorealistic lip & jaw speech syllables ONLY on CHARIYA (<35% natural jaw drop) with expressive head/eye micro-acting; any other visible character listens with closed lips.",
+      "sfx_and_bgm_cue": "Warm golden rooftop wind, tender emotional piano solo, midnight desk-lamp quietude and soft wooden frame click.",
+      "i2v_visual_prompt": "Real live-action 35mm vertical 9:16 K-drama movie clip (4.5s) converted from the start keyframe with REAL MOVING CHARACTERS (not a static photo zoom). MCU (Close-Up — Chariya's Graceful Release), 85mm portrait cinema prime, creamy bokeh, crisp eye catchlights. Camera movement: Warm sunset flare as she nods. CHARACTER MOVEMENT CHOREOGRAPHY: 0.0s–1.2s: Start cleanly from keyframe posture and initiate live-action motion (lifelike upper-body breathing, subtle head tilt and weight shift, natural eye-blink every 3 seconds, expressive brow and gaze micro-acting, gentle hair strand motion); 1.2s–3.6s: Close-up on Chariya smiling bravely with misty eyes, letting him go with pure kindness. Combine simultaneous natural lip-sync speech articulation and subtle speaking head gestures from CHARIYA; 3.6s–4.5s: Hold final emotional eye-line cleanly for seamless edit cut. MOUTH & LIP-SYNC LOCK: Animate subtle, photorealistic lip & jaw speech syllables ONLY on CHARIYA (<35% natural jaw drop) with expressive head/eye micro-acting; any other visible character listens with closed lips. Preserve exact facial identity, hair, outfit, and prop continuity (Sets up Vuthy's secret reveal in EP13.), natural 24fps motion blur and 35mm cinema grain.",
+      "veo3_native_talking_prompt": "Real live-action 35mm vertical 9:16 K-drama movie clip (4.5s) converted from the start keyframe with REAL MOVING CHARACTERS (not a static photo zoom). MCU (Close-Up — Chariya's Graceful Release), 85mm portrait cinema prime, creamy bokeh, crisp eye catchlights. Camera movement: Warm sunset flare as she nods. CHARACTER MOVEMENT CHOREOGRAPHY: 0.0s–1.2s: Start cleanly from keyframe posture and initiate live-action motion (lifelike upper-body breathing, subtle head tilt and weight shift, natural eye-blink every 3 seconds, expressive brow and gaze micro-acting, gentle hair strand motion); 1.2s–3.6s: Close-up on Chariya smiling bravely with misty eyes, letting him go with pure kindness. Combine simultaneous natural lip-sync speech articulation and subtle speaking head gestures from CHARIYA; 3.6s–4.5s: Hold final emotional eye-line cleanly for seamless edit cut. MOUTH & LIP-SYNC LOCK: Animate subtle, photorealistic lip & jaw speech syllables ONLY on CHARIYA (<35% natural jaw drop) with expressive head/eye micro-acting; any other visible character listens with closed lips. Preserve exact facial identity, hair, outfit, and prop continuity (Sets up Vuthy's secret reveal in EP13.), natural 24fps motion blur and 35mm cinema grain. AUDIO & SPEECH: ON-CAMERA SPOKEN DIALOGUE (VOICE_04 — Gentle, pure-hearted lyric soprano; brave emotional sincerity with warm softness (122 WPM).): CHARIYA speaks aloud on camera with natural synchronized lip movement: \"'Thank you for never lying to me, Matharo. Now hurry—go find her before she gives up for good!'\" (Khmer line: \"«អរគុណដែលប្រាប់ការពិត ម៉ាថារ៉ូ។ អ៊ីចឹង... ឆាប់ទៅរកនាងទៅ មុនពេលនាងគិតថាបងលែងត្រូវការនាងហើយ!»\"). SOUNDTRACK & FOLEY: Warm golden rooftop wind, tender emotional piano solo, midnight desk-lamp quietude and soft wooden frame click.",
+      "kling_seedance_params": {
+        "mode": "image_to_video",
+        "start_image": "series/EP12_two_hearts_at_sunset/shots/EP12_SC03_SH09.png",
+        "character_element_refs": [
+          "locations/LOC_10_campus_sunset_rooftop.png",
+          "characters/chariya_master.png"
+        ],
+        "aspect_ratio": "9:16",
+        "fps": 24,
+        "duration_sec": 5,
+        "cfg_scale": 0.5,
+        "motion_intensity_1_to_10": 4,
+        "camera_vector": {
+          "pan_x": 0.0,
+          "tilt_y": 0.0,
+          "zoom_z": 0.12
+        },
+        "lip_sync_required": true,
+        "lip_sync_target_character": "CHARIYA",
+        "tts_voice_id": "VOICE_04",
+        "negative_motion_prompt": "static frozen slideshow, Ken-Burns-only photo zoom with frozen body, face morphing, identity drift, exaggerated wide cartoon mouth, talking during voiceover, extra fingers, warping hands, duplicate umbrella, camera whip-pan, jitter, text garbling, looking directly into camera lens (except EP06_SC02_SH09), outfit color shift"
+      }
+    }
+  ]
+}

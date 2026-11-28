@@ -40,7 +40,7 @@
         "locations/LOC_02_matharo_gamer_room.png",
         "characters/matharo_2024_gamer.png"
       ],
-      "video_motion_note": "Tight focus on crumpled notes (4.0s). Maintain strict face, hair, and prop lock.",
+      "video_motion_note": "[VOICEOVER_LIPS_CLOSED | Voice: VOICE_01B | Motion 3/10] Tight focus on crumpled notes (4.0s). 0.0s–1.5s: Hands/fingers hold the start keyframe pose with real skin micro-tremor and breathing pulse; 1.5s–3.8s: Macro close-up on Matharo's fingers sliding his hard-saved bills into the brown kraft envelope under warm lamp light. Smooth tactile finger articulation, realistic prop physics (condensation drops, rain splash, or phone screen glow); 3.8s–4.0s: Settle into a clean, steady emotional hold.",
       "qc_12_point_checklist": {
         "01_character_face_match": "PASS",
         "02_hair_era_match": "PASS",
@@ -55,7 +55,38 @@
         "11_zero_ai_hand_or_text_errors": "PASS",
         "12_image_to_video_motion_ready": "PASS"
       },
-      "qc_status": "12/12 PASS"
+      "qc_status": "12/12 PASS",
+      "lip_sync_mode": "VOICEOVER_LIPS_CLOSED",
+      "on_screen_speaker": "MATHARO",
+      "voice_id": "VOICE_01B",
+      "voice_delivery": "Soft off-camera murmured line spoken quietly by character while camera focuses on moving hands/prop.",
+      "on_camera_mouth_rule": "Macro insert on hands/prop — animate realistic finger tension, grip shift, raindrops or condensation droplets while voice plays off-screen.",
+      "character_movement_arc": "0.0s–1.5s: Hands/fingers hold the start keyframe pose with real skin micro-tremor and breathing pulse; 1.5s–3.8s: Macro close-up on Matharo's fingers sliding his hard-saved bills into the brown kraft envelope under warm lamp light. Smooth tactile finger articulation, realistic prop physics (condensation drops, rain splash, or phone screen glow); 3.8s–4.0s: Settle into a clean, steady emotional hold.",
+      "sfx_and_bgm_cue": "Low pulsing sub-bass tension drone, muffled street traffic, luxury car door thud, hollow ringing silence as betrayal lands.",
+      "i2v_visual_prompt": "Real live-action 35mm vertical 9:16 K-drama movie clip (4.0s) converted from the start keyframe with REAL MOVING CHARACTERS (not a static photo zoom). MACRO (High-Angle Hands & Envelope Insert), 100mm cinema macro insert lens, crisp tactile prop & hand detail. Camera movement: Tight focus on crumpled notes. CHARACTER MOVEMENT CHOREOGRAPHY: 0.0s–1.5s: Hands/fingers hold the start keyframe pose with real skin micro-tremor and breathing pulse; 1.5s–3.8s: Macro close-up on Matharo's fingers sliding his hard-saved bills into the brown kraft envelope under warm lamp light. Smooth tactile finger articulation, realistic prop physics (condensation drops, rain splash, or phone screen glow); 3.8s–4.0s: Settle into a clean, steady emotional hold. MOUTH & LIP-SYNC LOCK: Macro insert on hands/prop — animate realistic finger tension, grip shift, raindrops or condensation droplets while voice plays off-screen. Preserve exact facial identity, hair, outfit, and prop continuity (Small crumpled student bills directly contrast Piseth's gold watch in the very next cut.), natural 24fps motion blur and 35mm cinema grain.",
+      "veo3_native_talking_prompt": "Real live-action 35mm vertical 9:16 K-drama movie clip (4.0s) converted from the start keyframe with REAL MOVING CHARACTERS (not a static photo zoom). MACRO (High-Angle Hands & Envelope Insert), 100mm cinema macro insert lens, crisp tactile prop & hand detail. Camera movement: Tight focus on crumpled notes. CHARACTER MOVEMENT CHOREOGRAPHY: 0.0s–1.5s: Hands/fingers hold the start keyframe pose with real skin micro-tremor and breathing pulse; 1.5s–3.8s: Macro close-up on Matharo's fingers sliding his hard-saved bills into the brown kraft envelope under warm lamp light. Smooth tactile finger articulation, realistic prop physics (condensation drops, rain splash, or phone screen glow); 3.8s–4.0s: Settle into a clean, steady emotional hold. MOUTH & LIP-SYNC LOCK: Macro insert on hands/prop — animate realistic finger tension, grip shift, raindrops or condensation droplets while voice plays off-screen. Preserve exact facial identity, hair, outfit, and prop continuity (Small crumpled student bills directly contrast Piseth's gold watch in the very next cut.), natural 24fps motion blur and 35mm cinema grain. AUDIO & SPEECH: OFF-CAMERA VOICEOVER (VOICE_01B — Soft off-camera murmured line spoken quietly by character while camera focuses on moving hands/prop.; characters on screen move naturally but keep lips CLOSED): \"'Just enough now... Tomorrow is our three-month anniversary. She's going to love this.'\" (Khmer VO: \"«ខ្វះតែបន្តិចទៀតទេ... ថ្ងៃស្អែកគម្រប់បីខែ អូនប្រាកដជាសប្បាយចិត្ត។»\"). SOUNDTRACK & FOLEY: Low pulsing sub-bass tension drone, muffled street traffic, luxury car door thud, hollow ringing silence as betrayal lands.",
+      "kling_seedance_params": {
+        "mode": "image_to_video",
+        "start_image": "series/EP05_the_rich_rival/shots/EP05_SC01_SH01.png",
+        "character_element_refs": [
+          "locations/LOC_02_matharo_gamer_room.png",
+          "characters/matharo_2024_gamer.png"
+        ],
+        "aspect_ratio": "9:16",
+        "fps": 24,
+        "duration_sec": 5,
+        "cfg_scale": 0.5,
+        "motion_intensity_1_to_10": 3,
+        "camera_vector": {
+          "pan_x": 0.0,
+          "tilt_y": 0.0,
+          "zoom_z": 0.12
+        },
+        "lip_sync_required": false,
+        "lip_sync_target_character": "MATHARO",
+        "tts_voice_id": "VOICE_01B",
+        "negative_motion_prompt": "static frozen slideshow, Ken-Burns-only photo zoom with frozen body, face morphing, identity drift, exaggerated wide cartoon mouth, talking during voiceover, extra fingers, warping hands, duplicate umbrella, camera whip-pan, jitter, text garbling, looking directly into camera lens (except EP06_SC02_SH09), outfit color shift"
+      }
     },
     {
       "sequence_index": 38,
@@ -88,7 +119,7 @@
         "characters/aneya_2024_student.png",
         "characters/piseth_master.png"
       ],
-      "video_motion_note": "Slow tense push-in (5.0s). Maintain strict face, hair, and prop lock.",
+      "video_motion_note": "[VOICEOVER_LIPS_CLOSED | Voice: VOICE_01_VO | Motion 5/10] Slow tense push-in (5.0s). 0.0s–1.2s: Start cleanly from keyframe posture and initiate live-action motion (natural hand-and-forearm prop interaction, smooth wrist tilt, subtle upper-body posture shift, authentic head turn and eye focus between prop and partner); 1.2s–4.1s: Piseth in a tailored light-grey designer suit and gold watch leans smoothly against his glossy black sedan with the door open facing conflicted Aneya. Combine expressive silent eye/brow emotion and breathing with lips kept naturally closed; 4.1s–5.0s: Hold final emotional eye-line cleanly for seamless edit cut.",
       "qc_12_point_checklist": {
         "01_character_face_match": "PASS",
         "02_hair_era_match": "PASS",
@@ -103,7 +134,39 @@
         "11_zero_ai_hand_or_text_errors": "PASS",
         "12_image_to_video_motion_ready": "PASS"
       },
-      "qc_status": "12/12 PASS"
+      "qc_status": "12/12 PASS",
+      "lip_sync_mode": "VOICEOVER_LIPS_CLOSED",
+      "on_screen_speaker": "NONE",
+      "voice_id": "VOICE_01_VO",
+      "voice_delivery": "Warm intimate male K-drama narrator baritone, unhurried emotional pacing with gentle breath pauses (118 WPM).",
+      "on_camera_mouth_rule": "CRITICAL: Internal narration / thought ONLY — keep every character's lips CLOSED on screen while their body, eyes, hands, and hair move naturally in live action!",
+      "character_movement_arc": "0.0s–1.2s: Start cleanly from keyframe posture and initiate live-action motion (natural hand-and-forearm prop interaction, smooth wrist tilt, subtle upper-body posture shift, authentic head turn and eye focus between prop and partner); 1.2s–4.1s: Piseth in a tailored light-grey designer suit and gold watch leans smoothly against his glossy black sedan with the door open facing conflicted Aneya. Combine expressive silent eye/brow emotion and breathing with lips kept naturally closed; 4.1s–5.0s: Hold final emotional eye-line cleanly for seamless edit cut.",
+      "sfx_and_bgm_cue": "Low pulsing sub-bass tension drone, muffled street traffic, luxury car door thud, hollow ringing silence as betrayal lands.",
+      "i2v_visual_prompt": "Real live-action 35mm vertical 9:16 K-drama movie clip (5.0s) converted from the start keyframe with REAL MOVING CHARACTERS (not a static photo zoom). MFS (Low-Angle Luxury Car Confrontation), 50mm standard cinema prime, waist-to-feet natural perspective. Camera movement: Slow tense push-in. CHARACTER MOVEMENT CHOREOGRAPHY: 0.0s–1.2s: Start cleanly from keyframe posture and initiate live-action motion (natural hand-and-forearm prop interaction, smooth wrist tilt, subtle upper-body posture shift, authentic head turn and eye focus between prop and partner); 1.2s–4.1s: Piseth in a tailored light-grey designer suit and gold watch leans smoothly against his glossy black sedan with the door open facing conflicted Aneya. Combine expressive silent eye/brow emotion and breathing with lips kept naturally closed; 4.1s–5.0s: Hold final emotional eye-line cleanly for seamless edit cut. MOUTH & LIP-SYNC LOCK: CRITICAL: Internal narration / thought ONLY — keep every character's lips CLOSED on screen while their body, eyes, hands, and hair move naturally in live action! Preserve exact facial identity, hair, outfit, and prop continuity (NEW MASTER PLATE: Viewers visually meet CHAR_03 Piseth & PROP_10 sedan in 2024!), natural 24fps motion blur and 35mm cinema grain.",
+      "veo3_native_talking_prompt": "Real live-action 35mm vertical 9:16 K-drama movie clip (5.0s) converted from the start keyframe with REAL MOVING CHARACTERS (not a static photo zoom). MFS (Low-Angle Luxury Car Confrontation), 50mm standard cinema prime, waist-to-feet natural perspective. Camera movement: Slow tense push-in. CHARACTER MOVEMENT CHOREOGRAPHY: 0.0s–1.2s: Start cleanly from keyframe posture and initiate live-action motion (natural hand-and-forearm prop interaction, smooth wrist tilt, subtle upper-body posture shift, authentic head turn and eye focus between prop and partner); 1.2s–4.1s: Piseth in a tailored light-grey designer suit and gold watch leans smoothly against his glossy black sedan with the door open facing conflicted Aneya. Combine expressive silent eye/brow emotion and breathing with lips kept naturally closed; 4.1s–5.0s: Hold final emotional eye-line cleanly for seamless edit cut. MOUTH & LIP-SYNC LOCK: CRITICAL: Internal narration / thought ONLY — keep every character's lips CLOSED on screen while their body, eyes, hands, and hair move naturally in live action! Preserve exact facial identity, hair, outfit, and prop continuity (NEW MASTER PLATE: Viewers visually meet CHAR_03 Piseth & PROP_10 sedan in 2024!), natural 24fps motion blur and 35mm cinema grain. AUDIO & SPEECH: OFF-CAMERA VOICEOVER (VOICE_01_VO — Warm intimate male K-drama narrator baritone, unhurried emotional pacing with gentle breath pauses (118 WPM).; characters on screen move naturally but keep lips CLOSED): \"I had no idea that outside the university gate, Piseth—the rich crush who once ignored her—had pulled up in a luxury sedan.\" (Khmer VO: \"បងមិនបានដឹងទេ ថានៅមុខរបងសាកលវិទ្យាល័យ ពិសិដ្ឋ—បុរសអ្នកមានដែលនាងធ្លាប់លួចស្រលាញ់—បានបើកឡានទំនើបមកចាំនាង។\"). SOUNDTRACK & FOLEY: Low pulsing sub-bass tension drone, muffled street traffic, luxury car door thud, hollow ringing silence as betrayal lands.",
+      "kling_seedance_params": {
+        "mode": "image_to_video",
+        "start_image": "series/EP05_the_rich_rival/shots/EP05_SC02_SH02.png",
+        "character_element_refs": [
+          "locations/LOC_04_university_library_campus.png",
+          "characters/aneya_2024_student.png",
+          "characters/piseth_master.png"
+        ],
+        "aspect_ratio": "9:16",
+        "fps": 24,
+        "duration_sec": 5,
+        "cfg_scale": 0.5,
+        "motion_intensity_1_to_10": 5,
+        "camera_vector": {
+          "pan_x": 0.0,
+          "tilt_y": 0.0,
+          "zoom_z": 0.12
+        },
+        "lip_sync_required": false,
+        "lip_sync_target_character": "NONE",
+        "tts_voice_id": "VOICE_01_VO",
+        "negative_motion_prompt": "static frozen slideshow, Ken-Burns-only photo zoom with frozen body, face morphing, identity drift, exaggerated wide cartoon mouth, talking during voiceover, extra fingers, warping hands, duplicate umbrella, camera whip-pan, jitter, text garbling, looking directly into camera lens (except EP06_SC02_SH09), outfit color shift"
+      }
     },
     {
       "sequence_index": 39,
@@ -134,7 +197,7 @@
         "locations/LOC_04_university_library_campus.png",
         "characters/piseth_master.png"
       ],
-      "video_motion_note": "Subtle predatory push-in (4.5s). Maintain strict face, hair, and prop lock.",
+      "video_motion_note": "[ON_CAMERA_SPEAKING | Voice: VOICE_03 | Motion 3/10] Subtle predatory push-in (4.5s). 0.0s–1.2s: Start cleanly from keyframe posture and initiate live-action motion (lifelike upper-body breathing, subtle head tilt and weight shift, natural eye-blink every 3 seconds, expressive brow and gaze micro-acting, gentle hair strand motion); 1.2s–3.6s: Close-up on Piseth's arrogant, charming smirk, slick-back fade, unbuttoned black silk shirt, and gleaming gold watch. Combine simultaneous natural lip-sync speech articulation and subtle speaking head gestures from PISETH; 3.6s–4.5s: Hold final emotional eye-line cleanly for seamless edit cut.",
       "qc_12_point_checklist": {
         "01_character_face_match": "PASS",
         "02_hair_era_match": "PASS",
@@ -149,7 +212,38 @@
         "11_zero_ai_hand_or_text_errors": "PASS",
         "12_image_to_video_motion_ready": "PASS"
       },
-      "qc_status": "12/12 PASS"
+      "qc_status": "12/12 PASS",
+      "lip_sync_mode": "ON_CAMERA_SPEAKING",
+      "on_screen_speaker": "PISETH",
+      "voice_id": "VOICE_03",
+      "voice_delivery": "Smooth, charmingly arrogant wealthy-playboy low tenor, unbothered smirk in tone (122 WPM).",
+      "on_camera_mouth_rule": "Animate subtle, photorealistic lip & jaw speech syllables ONLY on PISETH (<35% natural jaw drop) with expressive head/eye micro-acting; any other visible character listens with closed lips.",
+      "character_movement_arc": "0.0s–1.2s: Start cleanly from keyframe posture and initiate live-action motion (lifelike upper-body breathing, subtle head tilt and weight shift, natural eye-blink every 3 seconds, expressive brow and gaze micro-acting, gentle hair strand motion); 1.2s–3.6s: Close-up on Piseth's arrogant, charming smirk, slick-back fade, unbuttoned black silk shirt, and gleaming gold watch. Combine simultaneous natural lip-sync speech articulation and subtle speaking head gestures from PISETH; 3.6s–4.5s: Hold final emotional eye-line cleanly for seamless edit cut.",
+      "sfx_and_bgm_cue": "Low pulsing sub-bass tension drone, muffled street traffic, luxury car door thud, hollow ringing silence as betrayal lands.",
+      "i2v_visual_prompt": "Real live-action 35mm vertical 9:16 K-drama movie clip (4.5s) converted from the start keyframe with REAL MOVING CHARACTERS (not a static photo zoom). CU (Speaking Single — Piseth), 85mm close-up prime, razor-sharp iris & lip micro-detail, f/1.8 shallow DOF. Camera movement: Subtle predatory push-in. CHARACTER MOVEMENT CHOREOGRAPHY: 0.0s–1.2s: Start cleanly from keyframe posture and initiate live-action motion (lifelike upper-body breathing, subtle head tilt and weight shift, natural eye-blink every 3 seconds, expressive brow and gaze micro-acting, gentle hair strand motion); 1.2s–3.6s: Close-up on Piseth's arrogant, charming smirk, slick-back fade, unbuttoned black silk shirt, and gleaming gold watch. Combine simultaneous natural lip-sync speech articulation and subtle speaking head gestures from PISETH; 3.6s–4.5s: Hold final emotional eye-line cleanly for seamless edit cut. MOUTH & LIP-SYNC LOCK: Animate subtle, photorealistic lip & jaw speech syllables ONLY on PISETH (<35% natural jaw drop) with expressive head/eye micro-acting; any other visible character listens with closed lips. Preserve exact facial identity, hair, outfit, and prop continuity (CHAR_03 lock: smooth player energy; zero sincere warmth.), natural 24fps motion blur and 35mm cinema grain.",
+      "veo3_native_talking_prompt": "Real live-action 35mm vertical 9:16 K-drama movie clip (4.5s) converted from the start keyframe with REAL MOVING CHARACTERS (not a static photo zoom). CU (Speaking Single — Piseth), 85mm close-up prime, razor-sharp iris & lip micro-detail, f/1.8 shallow DOF. Camera movement: Subtle predatory push-in. CHARACTER MOVEMENT CHOREOGRAPHY: 0.0s–1.2s: Start cleanly from keyframe posture and initiate live-action motion (lifelike upper-body breathing, subtle head tilt and weight shift, natural eye-blink every 3 seconds, expressive brow and gaze micro-acting, gentle hair strand motion); 1.2s–3.6s: Close-up on Piseth's arrogant, charming smirk, slick-back fade, unbuttoned black silk shirt, and gleaming gold watch. Combine simultaneous natural lip-sync speech articulation and subtle speaking head gestures from PISETH; 3.6s–4.5s: Hold final emotional eye-line cleanly for seamless edit cut. MOUTH & LIP-SYNC LOCK: Animate subtle, photorealistic lip & jaw speech syllables ONLY on PISETH (<35% natural jaw drop) with expressive head/eye micro-acting; any other visible character listens with closed lips. Preserve exact facial identity, hair, outfit, and prop continuity (CHAR_03 lock: smooth player energy; zero sincere warmth.), natural 24fps motion blur and 35mm cinema grain. AUDIO & SPEECH: ON-CAMERA SPOKEN DIALOGUE (VOICE_03 — Smooth, charmingly arrogant wealthy-playboy low tenor, unbothered smirk in tone (122 WPM).): PISETH speaks aloud on camera with natural synchronized lip movement: \"'Aneya... still walking in the rain with that broke gamer? Get in. Let me take you somewhere worthy of you.'\" (Khmer line: \"«អានីយ៉ា... អូននៅតែដើរហាលភ្លៀងជាមួយក្មេងលេងហ្គេមក្រីក្រនោះទៀតឬ? ឡើងឡានបងមក បងជូនទៅកន្លែងដែលសមនឹងអូន។»\"). SOUNDTRACK & FOLEY: Low pulsing sub-bass tension drone, muffled street traffic, luxury car door thud, hollow ringing silence as betrayal lands.",
+      "kling_seedance_params": {
+        "mode": "image_to_video",
+        "start_image": "series/EP05_the_rich_rival/shots/EP05_SC02_SH03.png",
+        "character_element_refs": [
+          "locations/LOC_04_university_library_campus.png",
+          "characters/piseth_master.png"
+        ],
+        "aspect_ratio": "9:16",
+        "fps": 24,
+        "duration_sec": 5,
+        "cfg_scale": 0.5,
+        "motion_intensity_1_to_10": 3,
+        "camera_vector": {
+          "pan_x": 0.0,
+          "tilt_y": 0.0,
+          "zoom_z": 0.12
+        },
+        "lip_sync_required": true,
+        "lip_sync_target_character": "PISETH",
+        "tts_voice_id": "VOICE_03",
+        "negative_motion_prompt": "static frozen slideshow, Ken-Burns-only photo zoom with frozen body, face morphing, identity drift, exaggerated wide cartoon mouth, talking during voiceover, extra fingers, warping hands, duplicate umbrella, camera whip-pan, jitter, text garbling, looking directly into camera lens (except EP06_SC02_SH09), outfit color shift"
+      }
     },
     {
       "sequence_index": 40,
@@ -180,7 +274,7 @@
         "locations/LOC_04_university_library_campus.png",
         "characters/aneya_2024_student.png"
       ],
-      "video_motion_note": "Hold on wavering eyes (4.0s). Maintain strict face, hair, and prop lock.",
+      "video_motion_note": "[ON_CAMERA_SPEAKING | Voice: VOICE_02A | Motion 3/10] Hold on wavering eyes (4.0s). 0.0s–1.2s: Start cleanly from keyframe posture and initiate live-action motion (natural hand-and-forearm prop interaction, smooth wrist tilt, subtle upper-body posture shift, authentic head turn and eye focus between prop and partner); 1.2s–3.1s: Close-up on Aneya clutching her phone tightly against her sky-blue dress, looking sideways at Piseth in guilty temptation. Combine simultaneous natural lip-sync speech articulation and subtle speaking head gestures from ANEYA; 3.1s–4.0s: Hold final emotional eye-line cleanly for seamless edit cut.",
       "qc_12_point_checklist": {
         "01_character_face_match": "PASS",
         "02_hair_era_match": "PASS",
@@ -195,7 +289,38 @@
         "11_zero_ai_hand_or_text_errors": "PASS",
         "12_image_to_video_motion_ready": "PASS"
       },
-      "qc_status": "12/12 PASS"
+      "qc_status": "12/12 PASS",
+      "lip_sync_mode": "ON_CAMERA_SPEAKING",
+      "on_screen_speaker": "ANEYA",
+      "voice_id": "VOICE_02A",
+      "voice_delivery": "Trembling, guilty, tear-choked mezzo voice breaking softly in the rain (112 WPM).",
+      "on_camera_mouth_rule": "Animate subtle, photorealistic lip & jaw speech syllables ONLY on ANEYA (<35% natural jaw drop) with expressive head/eye micro-acting; any other visible character listens with closed lips.",
+      "character_movement_arc": "0.0s–1.2s: Start cleanly from keyframe posture and initiate live-action motion (natural hand-and-forearm prop interaction, smooth wrist tilt, subtle upper-body posture shift, authentic head turn and eye focus between prop and partner); 1.2s–3.1s: Close-up on Aneya clutching her phone tightly against her sky-blue dress, looking sideways at Piseth in guilty temptation. Combine simultaneous natural lip-sync speech articulation and subtle speaking head gestures from ANEYA; 3.1s–4.0s: Hold final emotional eye-line cleanly for seamless edit cut.",
+      "sfx_and_bgm_cue": "Low pulsing sub-bass tension drone, muffled street traffic, luxury car door thud, hollow ringing silence as betrayal lands.",
+      "i2v_visual_prompt": "Real live-action 35mm vertical 9:16 K-drama movie clip (4.0s) converted from the start keyframe with REAL MOVING CHARACTERS (not a static photo zoom). CU (Reaction Close-Up — Aneya's Hesitation), 85mm close-up prime, razor-sharp iris & lip micro-detail, f/1.8 shallow DOF. Camera movement: Hold on wavering eyes. CHARACTER MOVEMENT CHOREOGRAPHY: 0.0s–1.2s: Start cleanly from keyframe posture and initiate live-action motion (natural hand-and-forearm prop interaction, smooth wrist tilt, subtle upper-body posture shift, authentic head turn and eye focus between prop and partner); 1.2s–3.1s: Close-up on Aneya clutching her phone tightly against her sky-blue dress, looking sideways at Piseth in guilty temptation. Combine simultaneous natural lip-sync speech articulation and subtle speaking head gestures from ANEYA; 3.1s–4.0s: Hold final emotional eye-line cleanly for seamless edit cut. MOUTH & LIP-SYNC LOCK: Animate subtle, photorealistic lip & jaw speech syllables ONLY on ANEYA (<35% natural jaw drop) with expressive head/eye micro-acting; any other visible character listens with closed lips. Preserve exact facial identity, hair, outfit, and prop continuity (Explains clearly WHY she wavers before EP06's confession.), natural 24fps motion blur and 35mm cinema grain.",
+      "veo3_native_talking_prompt": "Real live-action 35mm vertical 9:16 K-drama movie clip (4.0s) converted from the start keyframe with REAL MOVING CHARACTERS (not a static photo zoom). CU (Reaction Close-Up — Aneya's Hesitation), 85mm close-up prime, razor-sharp iris & lip micro-detail, f/1.8 shallow DOF. Camera movement: Hold on wavering eyes. CHARACTER MOVEMENT CHOREOGRAPHY: 0.0s–1.2s: Start cleanly from keyframe posture and initiate live-action motion (natural hand-and-forearm prop interaction, smooth wrist tilt, subtle upper-body posture shift, authentic head turn and eye focus between prop and partner); 1.2s–3.1s: Close-up on Aneya clutching her phone tightly against her sky-blue dress, looking sideways at Piseth in guilty temptation. Combine simultaneous natural lip-sync speech articulation and subtle speaking head gestures from ANEYA; 3.1s–4.0s: Hold final emotional eye-line cleanly for seamless edit cut. MOUTH & LIP-SYNC LOCK: Animate subtle, photorealistic lip & jaw speech syllables ONLY on ANEYA (<35% natural jaw drop) with expressive head/eye micro-acting; any other visible character listens with closed lips. Preserve exact facial identity, hair, outfit, and prop continuity (Explains clearly WHY she wavers before EP06's confession.), natural 24fps motion blur and 35mm cinema grain. AUDIO & SPEECH: ON-CAMERA SPOKEN DIALOGUE (VOICE_02A — Trembling, guilty, tear-choked mezzo voice breaking softly in the rain (112 WPM).): ANEYA speaks aloud on camera with natural synchronized lip movement: \"'Piseth... I have a boyfriend...' — Yet her feet stayed frozen, dazzled by the man she chased first.\" (Khmer line: \"«ពិសិដ្ឋ... ខ្ញុំមានសង្សារហើយ...» (តែភ្នែករបស់នាងបែរជារារែក មិនហ៊ានដើរចេញ)\"). SOUNDTRACK & FOLEY: Low pulsing sub-bass tension drone, muffled street traffic, luxury car door thud, hollow ringing silence as betrayal lands.",
+      "kling_seedance_params": {
+        "mode": "image_to_video",
+        "start_image": "series/EP05_the_rich_rival/shots/EP05_SC02_SH04.png",
+        "character_element_refs": [
+          "locations/LOC_04_university_library_campus.png",
+          "characters/aneya_2024_student.png"
+        ],
+        "aspect_ratio": "9:16",
+        "fps": 24,
+        "duration_sec": 5,
+        "cfg_scale": 0.5,
+        "motion_intensity_1_to_10": 3,
+        "camera_vector": {
+          "pan_x": 0.0,
+          "tilt_y": 0.0,
+          "zoom_z": 0.05
+        },
+        "lip_sync_required": true,
+        "lip_sync_target_character": "ANEYA",
+        "tts_voice_id": "VOICE_02A",
+        "negative_motion_prompt": "static frozen slideshow, Ken-Burns-only photo zoom with frozen body, face morphing, identity drift, exaggerated wide cartoon mouth, talking during voiceover, extra fingers, warping hands, duplicate umbrella, camera whip-pan, jitter, text garbling, looking directly into camera lens (except EP06_SC02_SH09), outfit color shift"
+      }
     },
     {
       "sequence_index": 41,
@@ -228,7 +353,7 @@
         "characters/aneya_2024_student.png",
         "characters/matharo_2024_gamer.png"
       ],
-      "video_motion_note": "Slow ominous push-in (4.5s). Maintain strict face, hair, and prop lock.",
+      "video_motion_note": "[VOICEOVER_LIPS_CLOSED | Voice: VOICE_01_VO | Motion 4/10] Slow ominous push-in (4.5s). 0.0s–1.2s: Start cleanly from keyframe posture and initiate live-action motion (lifelike upper-body breathing, subtle head tilt and weight shift, natural eye-blink every 3 seconds, expressive brow and gaze micro-acting, gentle hair strand motion); 1.2s–3.6s: In cool blue twilight foreground, Aneya stands smiling down at her illuminated screen while Matharo sits waiting alone at the café table behind her. Combine expressive silent eye/brow emotion and breathing with lips kept naturally closed; 3.6s–4.5s: Hold final emotional eye-line cleanly for seamless edit cut.",
       "qc_12_point_checklist": {
         "01_character_face_match": "PASS",
         "02_hair_era_match": "PASS",
@@ -243,7 +368,39 @@
         "11_zero_ai_hand_or_text_errors": "PASS",
         "12_image_to_video_motion_ready": "PASS"
       },
-      "qc_status": "12/12 PASS"
+      "qc_status": "12/12 PASS",
+      "lip_sync_mode": "VOICEOVER_LIPS_CLOSED",
+      "on_screen_speaker": "NONE",
+      "voice_id": "VOICE_01_VO",
+      "voice_delivery": "Warm intimate male K-drama narrator baritone, unhurried emotional pacing with gentle breath pauses (118 WPM).",
+      "on_camera_mouth_rule": "CRITICAL: Internal narration / thought ONLY — keep every character's lips CLOSED on screen while their body, eyes, hands, and hair move naturally in live action!",
+      "character_movement_arc": "0.0s–1.2s: Start cleanly from keyframe posture and initiate live-action motion (lifelike upper-body breathing, subtle head tilt and weight shift, natural eye-blink every 3 seconds, expressive brow and gaze micro-acting, gentle hair strand motion); 1.2s–3.6s: In cool blue twilight foreground, Aneya stands smiling down at her illuminated screen while Matharo sits waiting alone at the café table behind her. Combine expressive silent eye/brow emotion and breathing with lips kept naturally closed; 3.6s–4.5s: Hold final emotional eye-line cleanly for seamless edit cut.",
+      "sfx_and_bgm_cue": "Low pulsing sub-bass tension drone, muffled street traffic, luxury car door thud, hollow ringing silence as betrayal lands.",
+      "i2v_visual_prompt": "Real live-action 35mm vertical 9:16 K-drama movie clip (4.5s) converted from the start keyframe with REAL MOVING CHARACTERS (not a static photo zoom). MS (Deep-Focus Foreground/Background Split), 50mm prime lens, shallow background bokeh. Camera movement: Slow ominous push-in. CHARACTER MOVEMENT CHOREOGRAPHY: 0.0s–1.2s: Start cleanly from keyframe posture and initiate live-action motion (lifelike upper-body breathing, subtle head tilt and weight shift, natural eye-blink every 3 seconds, expressive brow and gaze micro-acting, gentle hair strand motion); 1.2s–3.6s: In cool blue twilight foreground, Aneya stands smiling down at her illuminated screen while Matharo sits waiting alone at the café table behind her. Combine expressive silent eye/brow emotion and breathing with lips kept naturally closed; 3.6s–4.5s: Hold final emotional eye-line cleanly for seamless edit cut. MOUTH & LIP-SYNC LOCK: CRITICAL: Internal narration / thought ONLY — keep every character's lips CLOSED on screen while their body, eyes, hands, and hair move naturally in live action! Preserve exact facial identity, hair, outfit, and prop continuity (Color shift begins cooling from warm amber into blue-hour dread.), natural 24fps motion blur and 35mm cinema grain.",
+      "veo3_native_talking_prompt": "Real live-action 35mm vertical 9:16 K-drama movie clip (4.5s) converted from the start keyframe with REAL MOVING CHARACTERS (not a static photo zoom). MS (Deep-Focus Foreground/Background Split), 50mm prime lens, shallow background bokeh. Camera movement: Slow ominous push-in. CHARACTER MOVEMENT CHOREOGRAPHY: 0.0s–1.2s: Start cleanly from keyframe posture and initiate live-action motion (lifelike upper-body breathing, subtle head tilt and weight shift, natural eye-blink every 3 seconds, expressive brow and gaze micro-acting, gentle hair strand motion); 1.2s–3.6s: In cool blue twilight foreground, Aneya stands smiling down at her illuminated screen while Matharo sits waiting alone at the café table behind her. Combine expressive silent eye/brow emotion and breathing with lips kept naturally closed; 3.6s–4.5s: Hold final emotional eye-line cleanly for seamless edit cut. MOUTH & LIP-SYNC LOCK: CRITICAL: Internal narration / thought ONLY — keep every character's lips CLOSED on screen while their body, eyes, hands, and hair move naturally in live action! Preserve exact facial identity, hair, outfit, and prop continuity (Color shift begins cooling from warm amber into blue-hour dread.), natural 24fps motion blur and 35mm cinema grain. AUDIO & SPEECH: OFF-CAMERA VOICEOVER (VOICE_01_VO — Warm intimate male K-drama narrator baritone, unhurried emotional pacing with gentle breath pauses (118 WPM).; characters on screen move naturally but keep lips CLOSED): \"That night she arrived forty minutes late—glowing with a secret smile at her phone, not at me.\" (Khmer VO: \"យប់នោះ នាងមកយឺតសែសិបនាទី។ នាងញញឹមដាក់អេក្រង់ទូរស័ព្ទយ៉ាងផ្អែមល្ហែម... តែមិនមែនញញឹមដាក់បងទេ។\"). SOUNDTRACK & FOLEY: Low pulsing sub-bass tension drone, muffled street traffic, luxury car door thud, hollow ringing silence as betrayal lands.",
+      "kling_seedance_params": {
+        "mode": "image_to_video",
+        "start_image": "series/EP05_the_rich_rival/shots/EP05_SC03_SH05.png",
+        "character_element_refs": [
+          "locations/LOC_05_phnom_penh_shophouse_street.png",
+          "characters/aneya_2024_student.png",
+          "characters/matharo_2024_gamer.png"
+        ],
+        "aspect_ratio": "9:16",
+        "fps": 24,
+        "duration_sec": 5,
+        "cfg_scale": 0.5,
+        "motion_intensity_1_to_10": 4,
+        "camera_vector": {
+          "pan_x": 0.0,
+          "tilt_y": 0.0,
+          "zoom_z": 0.12
+        },
+        "lip_sync_required": false,
+        "lip_sync_target_character": "NONE",
+        "tts_voice_id": "VOICE_01_VO",
+        "negative_motion_prompt": "static frozen slideshow, Ken-Burns-only photo zoom with frozen body, face morphing, identity drift, exaggerated wide cartoon mouth, talking during voiceover, extra fingers, warping hands, duplicate umbrella, camera whip-pan, jitter, text garbling, looking directly into camera lens (except EP06_SC02_SH09), outfit color shift"
+      }
     },
     {
       "sequence_index": 42,
@@ -274,7 +431,7 @@
         "locations/LOC_05_phnom_penh_shophouse_street.png",
         "characters/matharo_2024_gamer.png"
       ],
-      "video_motion_note": "Static gut-sink hold (4.0s). Maintain strict face, hair, and prop lock.",
+      "video_motion_note": "[VOICEOVER_LIPS_CLOSED | Voice: VOICE_01_VO | Motion 3/10] Static gut-sink hold (4.0s). 0.0s–1.2s: Start cleanly from keyframe posture and initiate live-action motion (lifelike upper-body breathing, subtle head tilt and weight shift, natural eye-blink every 3 seconds, expressive brow and gaze micro-acting, gentle hair strand motion); 1.2s–3.1s: Tight telephoto frame on Matharo sitting quietly at the wooden table, hands folded, watching her back with quiet dread. Combine expressive silent eye/brow emotion and breathing with lips kept naturally closed; 3.1s–4.0s: Hold final emotional eye-line cleanly for seamless edit cut.",
       "qc_12_point_checklist": {
         "01_character_face_match": "PASS",
         "02_hair_era_match": "PASS",
@@ -289,7 +446,38 @@
         "11_zero_ai_hand_or_text_errors": "PASS",
         "12_image_to_video_motion_ready": "PASS"
       },
-      "qc_status": "12/12 PASS"
+      "qc_status": "12/12 PASS",
+      "lip_sync_mode": "VOICEOVER_LIPS_CLOSED",
+      "on_screen_speaker": "NONE",
+      "voice_id": "VOICE_01_VO",
+      "voice_delivery": "Warm intimate male K-drama narrator baritone, unhurried emotional pacing with gentle breath pauses (118 WPM).",
+      "on_camera_mouth_rule": "CRITICAL: Internal narration / thought ONLY — keep every character's lips CLOSED on screen while their body, eyes, hands, and hair move naturally in live action!",
+      "character_movement_arc": "0.0s–1.2s: Start cleanly from keyframe posture and initiate live-action motion (lifelike upper-body breathing, subtle head tilt and weight shift, natural eye-blink every 3 seconds, expressive brow and gaze micro-acting, gentle hair strand motion); 1.2s–3.1s: Tight telephoto frame on Matharo sitting quietly at the wooden table, hands folded, watching her back with quiet dread. Combine expressive silent eye/brow emotion and breathing with lips kept naturally closed; 3.1s–4.0s: Hold final emotional eye-line cleanly for seamless edit cut.",
+      "sfx_and_bgm_cue": "Low pulsing sub-bass tension drone, muffled street traffic, luxury car door thud, hollow ringing silence as betrayal lands.",
+      "i2v_visual_prompt": "Real live-action 35mm vertical 9:16 K-drama movie clip (4.0s) converted from the start keyframe with REAL MOVING CHARACTERS (not a static photo zoom). CU (Telephoto Isolated Reaction), 85mm close-up prime, razor-sharp iris & lip micro-detail, f/1.8 shallow DOF. Camera movement: Static gut-sink hold. CHARACTER MOVEMENT CHOREOGRAPHY: 0.0s–1.2s: Start cleanly from keyframe posture and initiate live-action motion (lifelike upper-body breathing, subtle head tilt and weight shift, natural eye-blink every 3 seconds, expressive brow and gaze micro-acting, gentle hair strand motion); 1.2s–3.1s: Tight telephoto frame on Matharo sitting quietly at the wooden table, hands folded, watching her back with quiet dread. Combine expressive silent eye/brow emotion and breathing with lips kept naturally closed; 3.1s–4.0s: Hold final emotional eye-line cleanly for seamless edit cut. MOUTH & LIP-SYNC LOCK: CRITICAL: Internal narration / thought ONLY — keep every character's lips CLOSED on screen while their body, eyes, hands, and hair move naturally in live action! Preserve exact facial identity, hair, outfit, and prop continuity (Visualizes his silent intuition before the anniversary day.), natural 24fps motion blur and 35mm cinema grain.",
+      "veo3_native_talking_prompt": "Real live-action 35mm vertical 9:16 K-drama movie clip (4.0s) converted from the start keyframe with REAL MOVING CHARACTERS (not a static photo zoom). CU (Telephoto Isolated Reaction), 85mm close-up prime, razor-sharp iris & lip micro-detail, f/1.8 shallow DOF. Camera movement: Static gut-sink hold. CHARACTER MOVEMENT CHOREOGRAPHY: 0.0s–1.2s: Start cleanly from keyframe posture and initiate live-action motion (lifelike upper-body breathing, subtle head tilt and weight shift, natural eye-blink every 3 seconds, expressive brow and gaze micro-acting, gentle hair strand motion); 1.2s–3.1s: Tight telephoto frame on Matharo sitting quietly at the wooden table, hands folded, watching her back with quiet dread. Combine expressive silent eye/brow emotion and breathing with lips kept naturally closed; 3.1s–4.0s: Hold final emotional eye-line cleanly for seamless edit cut. MOUTH & LIP-SYNC LOCK: CRITICAL: Internal narration / thought ONLY — keep every character's lips CLOSED on screen while their body, eyes, hands, and hair move naturally in live action! Preserve exact facial identity, hair, outfit, and prop continuity (Visualizes his silent intuition before the anniversary day.), natural 24fps motion blur and 35mm cinema grain. AUDIO & SPEECH: OFF-CAMERA VOICEOVER (VOICE_01_VO — Warm intimate male K-drama narrator baritone, unhurried emotional pacing with gentle breath pauses (118 WPM).; characters on screen move naturally but keep lips CLOSED): \"'That exact smile... she used to save that smile only for me.'\" (Khmer VO: \"«ស្នាមញញឹមបែបនោះ... ពីមុននាងធ្លាប់ញញឹមដាក់តែបងម្នាក់គត់។»\"). SOUNDTRACK & FOLEY: Low pulsing sub-bass tension drone, muffled street traffic, luxury car door thud, hollow ringing silence as betrayal lands.",
+      "kling_seedance_params": {
+        "mode": "image_to_video",
+        "start_image": "series/EP05_the_rich_rival/shots/EP05_SC03_SH06.png",
+        "character_element_refs": [
+          "locations/LOC_05_phnom_penh_shophouse_street.png",
+          "characters/matharo_2024_gamer.png"
+        ],
+        "aspect_ratio": "9:16",
+        "fps": 24,
+        "duration_sec": 5,
+        "cfg_scale": 0.5,
+        "motion_intensity_1_to_10": 3,
+        "camera_vector": {
+          "pan_x": 0.0,
+          "tilt_y": 0.0,
+          "zoom_z": 0.05
+        },
+        "lip_sync_required": false,
+        "lip_sync_target_character": "NONE",
+        "tts_voice_id": "VOICE_01_VO",
+        "negative_motion_prompt": "static frozen slideshow, Ken-Burns-only photo zoom with frozen body, face morphing, identity drift, exaggerated wide cartoon mouth, talking during voiceover, extra fingers, warping hands, duplicate umbrella, camera whip-pan, jitter, text garbling, looking directly into camera lens (except EP06_SC02_SH09), outfit color shift"
+      }
     },
     {
       "sequence_index": 43,
@@ -320,7 +508,7 @@
         "locations/LOC_05_phnom_penh_shophouse_street.png",
         "characters/matharo_2024_gamer.png"
       ],
-      "video_motion_note": "Hopeful walk forward (4.5s). Maintain strict face, hair, and prop lock.",
+      "video_motion_note": "[VOICEOVER_LIPS_CLOSED | Voice: VOICE_01_VO | Motion 4/10] Hopeful walk forward (4.5s). 0.0s–1.2s: Start cleanly from keyframe posture and initiate live-action motion (natural full-body weight transfer, smooth footstep cadence, subtle shoulder and arm swing, realistic fabric folds and hair movement in air); 1.2s–3.6s: Matharo walks in warm late-afternoon light holding a neat brown kraft gift box tied with dark-brown satin ribbon (PROP_07), smiling shyly. Combine expressive silent eye/brow emotion and breathing with lips kept naturally closed; 3.6s–4.5s: Hold final emotional eye-line cleanly for seamless edit cut.",
       "qc_12_point_checklist": {
         "01_character_face_match": "PASS",
         "02_hair_era_match": "PASS",
@@ -335,7 +523,38 @@
         "11_zero_ai_hand_or_text_errors": "PASS",
         "12_image_to_video_motion_ready": "PASS"
       },
-      "qc_status": "12/12 PASS"
+      "qc_status": "12/12 PASS",
+      "lip_sync_mode": "VOICEOVER_LIPS_CLOSED",
+      "on_screen_speaker": "NONE",
+      "voice_id": "VOICE_01_VO",
+      "voice_delivery": "Warm intimate male K-drama narrator baritone, unhurried emotional pacing with gentle breath pauses (118 WPM).",
+      "on_camera_mouth_rule": "CRITICAL: Internal narration / thought ONLY — keep every character's lips CLOSED on screen while their body, eyes, hands, and hair move naturally in live action!",
+      "character_movement_arc": "0.0s–1.2s: Start cleanly from keyframe posture and initiate live-action motion (natural full-body weight transfer, smooth footstep cadence, subtle shoulder and arm swing, realistic fabric folds and hair movement in air); 1.2s–3.6s: Matharo walks in warm late-afternoon light holding a neat brown kraft gift box tied with dark-brown satin ribbon (PROP_07), smiling shyly. Combine expressive silent eye/brow emotion and breathing with lips kept naturally closed; 3.6s–4.5s: Hold final emotional eye-line cleanly for seamless edit cut.",
+      "sfx_and_bgm_cue": "Low pulsing sub-bass tension drone, muffled street traffic, luxury car door thud, hollow ringing silence as betrayal lands.",
+      "i2v_visual_prompt": "Real live-action 35mm vertical 9:16 K-drama movie clip (4.5s) converted from the start keyframe with REAL MOVING CHARACTERS (not a static photo zoom). MCU (Warm Golden-Afternoon Front Shot), 85mm portrait cinema prime, creamy bokeh, crisp eye catchlights. Camera movement: Hopeful walk forward. CHARACTER MOVEMENT CHOREOGRAPHY: 0.0s–1.2s: Start cleanly from keyframe posture and initiate live-action motion (natural full-body weight transfer, smooth footstep cadence, subtle shoulder and arm swing, realistic fabric folds and hair movement in air); 1.2s–3.6s: Matharo walks in warm late-afternoon light holding a neat brown kraft gift box tied with dark-brown satin ribbon (PROP_07), smiling shyly. Combine expressive silent eye/brow emotion and breathing with lips kept naturally closed; 3.6s–4.5s: Hold final emotional eye-line cleanly for seamless edit cut. MOUTH & LIP-SYNC LOCK: CRITICAL: Internal narration / thought ONLY — keep every character's lips CLOSED on screen while their body, eyes, hands, and hair move naturally in live action! Preserve exact facial identity, hair, outfit, and prop continuity (Last warm golden sunlight of Act 1 before the storm breaks.), natural 24fps motion blur and 35mm cinema grain.",
+      "veo3_native_talking_prompt": "Real live-action 35mm vertical 9:16 K-drama movie clip (4.5s) converted from the start keyframe with REAL MOVING CHARACTERS (not a static photo zoom). MCU (Warm Golden-Afternoon Front Shot), 85mm portrait cinema prime, creamy bokeh, crisp eye catchlights. Camera movement: Hopeful walk forward. CHARACTER MOVEMENT CHOREOGRAPHY: 0.0s–1.2s: Start cleanly from keyframe posture and initiate live-action motion (natural full-body weight transfer, smooth footstep cadence, subtle shoulder and arm swing, realistic fabric folds and hair movement in air); 1.2s–3.6s: Matharo walks in warm late-afternoon light holding a neat brown kraft gift box tied with dark-brown satin ribbon (PROP_07), smiling shyly. Combine expressive silent eye/brow emotion and breathing with lips kept naturally closed; 3.6s–4.5s: Hold final emotional eye-line cleanly for seamless edit cut. MOUTH & LIP-SYNC LOCK: CRITICAL: Internal narration / thought ONLY — keep every character's lips CLOSED on screen while their body, eyes, hands, and hair move naturally in live action! Preserve exact facial identity, hair, outfit, and prop continuity (Last warm golden sunlight of Act 1 before the storm breaks.), natural 24fps motion blur and 35mm cinema grain. AUDIO & SPEECH: OFF-CAMERA VOICEOVER (VOICE_01_VO — Warm intimate male K-drama narrator baritone, unhurried emotional pacing with gentle breath pauses (118 WPM).; characters on screen move naturally but keep lips CLOSED): \"On our three-month anniversary, I brought her wrapped gift early—praying my fears were all in my head.\" (Khmer VO: \"ថ្ងៃគម្រប់ខួបបីខែ បងកាន់ប្រអប់កាដូទៅរកនាងមុនម៉ោង ដោយសង្ឃឹមថាគ្រប់យ៉ាងគ្រាន់តែជាការគិតច្រើនរបស់បង។\"). SOUNDTRACK & FOLEY: Low pulsing sub-bass tension drone, muffled street traffic, luxury car door thud, hollow ringing silence as betrayal lands.",
+      "kling_seedance_params": {
+        "mode": "image_to_video",
+        "start_image": "series/EP05_the_rich_rival/shots/EP05_SC04_SH07.png",
+        "character_element_refs": [
+          "locations/LOC_05_phnom_penh_shophouse_street.png",
+          "characters/matharo_2024_gamer.png"
+        ],
+        "aspect_ratio": "9:16",
+        "fps": 24,
+        "duration_sec": 5,
+        "cfg_scale": 0.5,
+        "motion_intensity_1_to_10": 4,
+        "camera_vector": {
+          "pan_x": 0.0,
+          "tilt_y": 0.0,
+          "zoom_z": 0.12
+        },
+        "lip_sync_required": false,
+        "lip_sync_target_character": "NONE",
+        "tts_voice_id": "VOICE_01_VO",
+        "negative_motion_prompt": "static frozen slideshow, Ken-Burns-only photo zoom with frozen body, face morphing, identity drift, exaggerated wide cartoon mouth, talking during voiceover, extra fingers, warping hands, duplicate umbrella, camera whip-pan, jitter, text garbling, looking directly into camera lens (except EP06_SC02_SH09), outfit color shift"
+      }
     },
     {
       "sequence_index": 44,
@@ -368,7 +587,7 @@
         "characters/matharo_2024_gamer.png",
         "characters/aneya_2024_student.png"
       ],
-      "video_motion_note": "Abrupt camera stop as he freezes (4.5s). Maintain strict face, hair, and prop lock.",
+      "video_motion_note": "[VOICEOVER_LIPS_CLOSED | Voice: VOICE_01_VO | Motion 3/10] Abrupt camera stop as he freezes (4.5s). 0.0s–1.2s: Start cleanly from keyframe posture and initiate live-action motion (natural hand-and-forearm prop interaction, smooth wrist tilt, subtle upper-body posture shift, authentic head turn and eye focus between prop and partner); 1.2s–3.6s: Matharo freezes flat against the brick corner gripping the gift box while Aneya stands behind the wall talking on her phone. Combine expressive silent eye/brow emotion and breathing with lips kept naturally closed; 3.6s–4.5s: Hold final emotional eye-line cleanly for seamless edit cut.",
       "qc_12_point_checklist": {
         "01_character_face_match": "PASS",
         "02_hair_era_match": "PASS",
@@ -383,7 +602,39 @@
         "11_zero_ai_hand_or_text_errors": "PASS",
         "12_image_to_video_motion_ready": "PASS"
       },
-      "qc_status": "12/12 PASS"
+      "qc_status": "12/12 PASS",
+      "lip_sync_mode": "VOICEOVER_LIPS_CLOSED",
+      "on_screen_speaker": "NONE",
+      "voice_id": "VOICE_01_VO",
+      "voice_delivery": "Warm intimate male K-drama narrator baritone, unhurried emotional pacing with gentle breath pauses (118 WPM).",
+      "on_camera_mouth_rule": "CRITICAL: Internal narration / thought ONLY — keep every character's lips CLOSED on screen while their body, eyes, hands, and hair move naturally in live action!",
+      "character_movement_arc": "0.0s–1.2s: Start cleanly from keyframe posture and initiate live-action motion (natural hand-and-forearm prop interaction, smooth wrist tilt, subtle upper-body posture shift, authentic head turn and eye focus between prop and partner); 1.2s–3.6s: Matharo freezes flat against the brick corner gripping the gift box while Aneya stands behind the wall talking on her phone. Combine expressive silent eye/brow emotion and breathing with lips kept naturally closed; 3.6s–4.5s: Hold final emotional eye-line cleanly for seamless edit cut.",
+      "sfx_and_bgm_cue": "Low pulsing sub-bass tension drone, muffled street traffic, luxury car door thud, hollow ringing silence as betrayal lands.",
+      "i2v_visual_prompt": "Real live-action 35mm vertical 9:16 K-drama movie clip (4.5s) converted from the start keyframe with REAL MOVING CHARACTERS (not a static photo zoom). OTS (Brick-Corner Split Depth Shot), 85mm over-the-shoulder prime, foreground shoulder soft, speaker face tack-sharp. Camera movement: Abrupt camera stop as he freezes. CHARACTER MOVEMENT CHOREOGRAPHY: 0.0s–1.2s: Start cleanly from keyframe posture and initiate live-action motion (natural hand-and-forearm prop interaction, smooth wrist tilt, subtle upper-body posture shift, authentic head turn and eye focus between prop and partner); 1.2s–3.6s: Matharo freezes flat against the brick corner gripping the gift box while Aneya stands behind the wall talking on her phone. Combine expressive silent eye/brow emotion and breathing with lips kept naturally closed; 3.6s–4.5s: Hold final emotional eye-line cleanly for seamless edit cut. MOUTH & LIP-SYNC LOCK: CRITICAL: Internal narration / thought ONLY — keep every character's lips CLOSED on screen while their body, eyes, hands, and hair move naturally in live action! Preserve exact facial identity, hair, outfit, and prop continuity (Deep-focus tension around the brick corner.), natural 24fps motion blur and 35mm cinema grain.",
+      "veo3_native_talking_prompt": "Real live-action 35mm vertical 9:16 K-drama movie clip (4.5s) converted from the start keyframe with REAL MOVING CHARACTERS (not a static photo zoom). OTS (Brick-Corner Split Depth Shot), 85mm over-the-shoulder prime, foreground shoulder soft, speaker face tack-sharp. Camera movement: Abrupt camera stop as he freezes. CHARACTER MOVEMENT CHOREOGRAPHY: 0.0s–1.2s: Start cleanly from keyframe posture and initiate live-action motion (natural hand-and-forearm prop interaction, smooth wrist tilt, subtle upper-body posture shift, authentic head turn and eye focus between prop and partner); 1.2s–3.6s: Matharo freezes flat against the brick corner gripping the gift box while Aneya stands behind the wall talking on her phone. Combine expressive silent eye/brow emotion and breathing with lips kept naturally closed; 3.6s–4.5s: Hold final emotional eye-line cleanly for seamless edit cut. MOUTH & LIP-SYNC LOCK: CRITICAL: Internal narration / thought ONLY — keep every character's lips CLOSED on screen while their body, eyes, hands, and hair move naturally in live action! Preserve exact facial identity, hair, outfit, and prop continuity (Deep-focus tension around the brick corner.), natural 24fps motion blur and 35mm cinema grain. AUDIO & SPEECH: OFF-CAMERA VOICEOVER (VOICE_01_VO — Warm intimate male K-drama narrator baritone, unhurried emotional pacing with gentle breath pauses (118 WPM).; characters on screen move naturally but keep lips CLOSED): \"Rounding the brick corner with her gift in both hands, I froze—catching the sound of her sweet laughter on the phone...\" (Khmer VO: \"ប៉ុន្តែគ្រាន់តែដើរដល់កែងជញ្ជាំងឥដ្ឋ បងក៏ឈប់ងក់—ពេលឮសំឡេងសើចដ៏ផ្អែមល្ហែមរបស់នាងនៅក្នុងទូរស័ព្ទ...\"). SOUNDTRACK & FOLEY: Low pulsing sub-bass tension drone, muffled street traffic, luxury car door thud, hollow ringing silence as betrayal lands.",
+      "kling_seedance_params": {
+        "mode": "image_to_video",
+        "start_image": "series/EP05_the_rich_rival/shots/EP05_SC04_SH08.png",
+        "character_element_refs": [
+          "locations/LOC_05_phnom_penh_shophouse_street.png",
+          "characters/matharo_2024_gamer.png",
+          "characters/aneya_2024_student.png"
+        ],
+        "aspect_ratio": "9:16",
+        "fps": 24,
+        "duration_sec": 5,
+        "cfg_scale": 0.5,
+        "motion_intensity_1_to_10": 3,
+        "camera_vector": {
+          "pan_x": 0.0,
+          "tilt_y": 0.0,
+          "zoom_z": 0.05
+        },
+        "lip_sync_required": false,
+        "lip_sync_target_character": "NONE",
+        "tts_voice_id": "VOICE_01_VO",
+        "negative_motion_prompt": "static frozen slideshow, Ken-Burns-only photo zoom with frozen body, face morphing, identity drift, exaggerated wide cartoon mouth, talking during voiceover, extra fingers, warping hands, duplicate umbrella, camera whip-pan, jitter, text garbling, looking directly into camera lens (except EP06_SC02_SH09), outfit color shift"
+      }
     },
     {
       "sequence_index": 45,
@@ -414,7 +665,7 @@
         "locations/LOC_05_phnom_penh_shophouse_street.png",
         "characters/aneya_2024_student.png"
       ],
-      "video_motion_note": "Sharp zoom onto her smiling lips & phone (4.5s). Maintain strict face, hair, and prop lock.",
+      "video_motion_note": "[ON_CAMERA_SPEAKING | Voice: VOICE_02A | Motion 3/10] Sharp zoom onto her smiling lips & phone (4.5s). 0.0s–1.2s: Start cleanly from keyframe posture and initiate live-action motion (natural hand-and-forearm prop interaction, smooth wrist tilt, subtle upper-body posture shift, authentic head turn and eye focus between prop and partner); 1.2s–3.6s: Sharp telephoto close-up around the brick wall on Aneya smiling brightly into her phone—every word piercing Matharo's heart. Combine simultaneous natural lip-sync speech articulation and subtle speaking head gestures from ANEYA; 3.6s–4.5s: Hold final emotional eye-line cleanly for seamless edit cut.",
       "qc_12_point_checklist": {
         "01_character_face_match": "PASS",
         "02_hair_era_match": "PASS",
@@ -429,7 +680,40 @@
         "11_zero_ai_hand_or_text_errors": "PASS",
         "12_image_to_video_motion_ready": "PASS"
       },
-      "qc_status": "12/12 PASS"
+      "qc_status": "12/12 PASS",
+      "lip_sync_mode": "ON_CAMERA_SPEAKING",
+      "on_screen_speaker": "ANEYA",
+      "voice_id": "VOICE_02A",
+      "voice_delivery": "Trembling, guilty, tear-choked mezzo voice breaking softly in the rain (112 WPM).",
+      "on_camera_mouth_rule": "Animate subtle, photorealistic lip & jaw speech syllables ONLY on ANEYA (<35% natural jaw drop) with expressive head/eye micro-acting; any other visible character listens with closed lips.",
+      "character_movement_arc": "0.0s–1.2s: Start cleanly from keyframe posture and initiate live-action motion (natural hand-and-forearm prop interaction, smooth wrist tilt, subtle upper-body posture shift, authentic head turn and eye focus between prop and partner); 1.2s–3.6s: Sharp telephoto close-up around the brick wall on Aneya smiling brightly into her phone—every word piercing Matharo's heart. Combine simultaneous natural lip-sync speech articulation and subtle speaking head gestures from ANEYA; 3.6s–4.5s: Hold final emotional eye-line cleanly for seamless edit cut.",
+      "sfx_and_bgm_cue": "Low pulsing sub-bass tension drone, muffled street traffic, luxury car door thud, hollow ringing silence as betrayal lands.",
+      "i2v_visual_prompt": "Real live-action 35mm vertical 9:16 K-drama movie clip (4.5s) converted from the start keyframe with REAL MOVING CHARACTERS (not a static photo zoom). CU (Telephoto Corner Spy Close-Up — Secret Call), 85mm close-up prime, razor-sharp iris & lip micro-detail, f/1.8 shallow DOF. Camera movement: Sharp zoom onto her smiling lips & phone. CHARACTER MOVEMENT CHOREOGRAPHY: 0.0s–1.2s: Start cleanly from keyframe posture and initiate live-action motion (natural hand-and-forearm prop interaction, smooth wrist tilt, subtle upper-body posture shift, authentic head turn and eye focus between prop and partner); 1.2s–3.6s: Sharp telephoto close-up around the brick wall on Aneya smiling brightly into her phone—every word piercing Matharo's heart. Combine simultaneous natural lip-sync speech articulation and subtle speaking head gestures from ANEYA; 3.6s–4.5s: Hold final emotional eye-line cleanly for seamless edit cut. MOUTH & LIP-SYNC LOCK: Animate subtle, photorealistic lip & jaw speech syllables ONLY on ANEYA (<35% natural jaw drop) with expressive head/eye micro-acting; any other visible character listens with closed lips. Preserve exact facial identity, hair, outfit, and prop continuity (Direct crisp focal-plane cliffhanger leading into EP06 storm confrontation.), natural 24fps motion blur and 35mm cinema grain.",
+      "veo3_native_talking_prompt": "Real live-action 35mm vertical 9:16 K-drama movie clip (4.5s) converted from the start keyframe with REAL MOVING CHARACTERS (not a static photo zoom). CU (Telephoto Corner Spy Close-Up — Secret Call), 85mm close-up prime, razor-sharp iris & lip micro-detail, f/1.8 shallow DOF. Camera movement: Sharp zoom onto her smiling lips & phone. CHARACTER MOVEMENT CHOREOGRAPHY: 0.0s–1.2s: Start cleanly from keyframe posture and initiate live-action motion (natural hand-and-forearm prop interaction, smooth wrist tilt, subtle upper-body posture shift, authentic head turn and eye focus between prop and partner); 1.2s–3.6s: Sharp telephoto close-up around the brick wall on Aneya smiling brightly into her phone—every word piercing Matharo's heart. Combine simultaneous natural lip-sync speech articulation and subtle speaking head gestures from ANEYA; 3.6s–4.5s: Hold final emotional eye-line cleanly for seamless edit cut. MOUTH & LIP-SYNC LOCK: Animate subtle, photorealistic lip & jaw speech syllables ONLY on ANEYA (<35% natural jaw drop) with expressive head/eye micro-acting; any other visible character listens with closed lips. Preserve exact facial identity, hair, outfit, and prop continuity (Direct crisp focal-plane cliffhanger leading into EP06 storm confrontation.), natural 24fps motion blur and 35mm cinema grain. AUDIO & SPEECH: ON-CAMERA SPOKEN DIALOGUE (VOICE_02A — Trembling, guilty, tear-choked mezzo voice breaking softly in the rain (112 WPM).): ANEYA speaks aloud on camera with natural synchronized lip movement: \"'Piseth... just let me finish things with Matharo today, okay? I'll come see you tonight...'\" (Khmer line: \"«ពិសិដ្ឋ... ចាំខ្ញុំដោះស្រាយរឿងម៉ាថារ៉ូចប់សិនណា៎ យប់នេះខ្ញុំទៅជួបបងហើយ...»\"). SOUNDTRACK & FOLEY: Low pulsing sub-bass tension drone, muffled street traffic, luxury car door thud, hollow ringing silence as betrayal lands.",
+      "kling_seedance_params": {
+        "mode": "image_to_video",
+        "start_image": "series/EP05_the_rich_rival/shots/EP05_SC04_SH09.png",
+        "character_element_refs": [
+          "locations/LOC_05_phnom_penh_shophouse_street.png",
+          "characters/aneya_2024_student.png"
+        ],
+        "aspect_ratio": "9:16",
+        "fps": 24,
+        "duration_sec": 5,
+        "cfg_scale": 0.5,
+        "motion_intensity_1_to_10": 3,
+        "camera_vector": {
+          "pan_x": 0.0,
+          "tilt_y": 0.0,
+          "zoom_z": 0.12
+        },
+        "lip_sync_required": true,
+        "lip_sync_target_character": "ANEYA",
+        "tts_voice_id": "VOICE_02A",
+        "negative_motion_prompt": "static frozen slideshow, Ken-Burns-only photo zoom with frozen body, face morphing, identity drift, exaggerated wide cartoon mouth, talking during voiceover, extra fingers, warping hands, duplicate umbrella, camera whip-pan, jitter, text garbling, looking directly into camera lens (except EP06_SC02_SH09), outfit color shift"
+      }
     }
-  ]
+  ],
+  "video_prompts_file": "series/EP05_the_rich_rival/EP05_video_prompts.json",
+  "subtitles_srt": "series/EP05_the_rich_rival/EP05_subtitles.srt"
 }
