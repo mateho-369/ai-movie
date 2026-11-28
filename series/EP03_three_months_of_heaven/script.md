@@ -7,36 +7,36 @@
 ## SHOT LIST
 
 ### SHOT 01 — [0:00–0:15] HEAVEN OPENS
-- **IMAGE:** TO GENERATE (`shots/scene_01.png`)
+- **IMAGE:** `shots/scene_01.png`
 - **VISUAL:** Montage start — they walk together on campus, everyone looks at her, she looks only at him (for once).
 - **VO (KM):** «បីខែ។ គ្រាន់តែបីខែ។ ប៉ុន្តែវាហាក់ដូចជាពិភពលោកទាំងមូលរបស់ខ្ញុំ។»
 - **VO (EN):** "Three months. Only three months. But it felt like my whole world."
 
 ### SHOT 02 — [0:15–0:30] GAMING COUPLE
-- **IMAGE:** TO GENERATE (`shots/scene_02.png`)
+- **IMAGE:** `shots/scene_02.png`
 - **VISUAL:** His room. She fails hilariously at his game; Vuthy (headset) teases them both; laughter.
 - **DIALOGUE (KM):** VUTHY: «កូនប្រុស! មិត្តស្រីអ្នកលេងអត់ចេះដេកមែន!»
 - **SFX:** game sounds, laughter
 
 ### SHOT 03 — [0:30–0:44] MILK TEA LOVE
-- **IMAGE:** TO GENERATE (`shots/scene_03.png`)
+- **IMAGE:** `shots/scene_03.png`
 - **VISUAL:** Street stall. One milk tea, two straws. Cheap, silly, real.
 - **VO (KM):** «យើងមិនមានលុយច្រើនទេ។ តែតែទឹកដោះគោមួយកែវ របស់យើង រសជាតិល្អជាងសម្រាប់អ្នកមាន។»
 - **VO (EN):** "We didn't have much money. But our one shared milk tea tasted better than anything rich people drink."
 
 ### SHOT 04 — [0:44–0:56] RAIN RUN
-- **IMAGE:** TO GENERATE (`shots/scene_04.png`)
+- **IMAGE:** `shots/scene_04.png`
 - **VISUAL:** Sudden rain — they run laughing through the market street, soaked, happy.
 - **SFX:** rain, laughter, music lifts
 
 ### SHOT 05 — [0:56–1:10] THE SAVING
-- **IMAGE:** TO GENERATE (`shots/scene_05.png`)
+- **IMAGE:** `shots/scene_05.png`
 - **VISUAL:** He counts crumpled bills into an envelope marked «សម្រាប់នាង» ("for her"). Small anniversary gift.
 - **VO (KM):** «ខ្ញុំចាប់ផ្តើមរក្សាទុកលុយរាប់រៀល... ដើម្បីរកអ្វីមួយពិសេសសម្រាប់ថ្ងៃសម្គាល់ ៣ខែរបស់យើង។»
 - **VO (EN):** "I started saving every little bill... to get her something special for our 3-month anniversary."
 
 ### SHOT 06 — [1:10–1:30] CLIFFHANGER
-- **IMAGE:** TO GENERATE (`shots/scene_06.png`)
+- **IMAGE:** `shots/scene_06.png`
 - **VISUAL:** She arrives late to meet him — glowing, eyes on her phone, smiling at IT, not at him. His smile dies slightly.
 - **VO (KM):** «នាងមកយឺត។ នាងញញឹម... តែមិនមែនចំពោះខ្ញុំទេ។»
 - **VO (EN):** "She came late. She was smiling... but not at me."

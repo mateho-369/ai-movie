@@ -84,4 +84,4 @@
 | 11 | `EP11_full_circle` | Full Circle | 2026 | — |
 | 12 | `EP12_new_choice` | New Choice (FINALE) | 2026 | Season 2 tease |
 
-**Image status:** EP01, EP02 = scenes generated ✅ · EP03–EP12 = prompts ready in scripts, generate batch by batch.
+**Image status:** EP01–EP04 = 27/27 scenes generated & director re-audited (10 defects regenerated & verified) ✅ · EP05–EP12 = prompts ready in scripts, generating episode by episode.
