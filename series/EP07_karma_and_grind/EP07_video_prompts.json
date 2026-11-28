@@ -1,0 +1,394 @@
+{
+  "episode": "EP07",
+  "title_en": "Instant Karma & The Grind",
+  "title_km": "កម្មផល និងការតស៊ូ",
+  "era": "2024–2025",
+  "mood": "rebuild_grind_2025",
+  "protocol": "Read /AGENTS.md and /VOICE_AND_LIPSYNC_BIBLE.md before generating clips.",
+  "shots": [
+    {
+      "shot_id": "EP07_SC01_SH01",
+      "keyframe_file": "series/EP07_karma_and_grind/shots/EP07_SC01_SH01.png",
+      "references_used": [
+        "locations/LOC_02_matharo_gamer_room.png",
+        "characters/matharo_2024_gamer.png"
+      ],
+      "duration_sec": 4.0,
+      "lip_sync_mode": "VOICEOVER_LIPS_CLOSED",
+      "on_screen_speaker": "NONE",
+      "voice_id": "VOICE_01_VO",
+      "voice_delivery": "Warm intimate male K-drama narrator baritone, unhurried emotional pacing with gentle breath pauses (118 WPM).",
+      "dialogue_km": "ជំហានទីមួយនៃការកសាងខ្លួនឯង គឺលុបរាល់អ្វីដែលធ្វើឱ្យបងទន់ជ្រាយ។",
+      "dialogue_en": "Step one of rebuilding myself: delete every memory that kept me weak.",
+      "character_movement_arc": "0.0s–1.2s: Start cleanly from keyframe posture and initiate live-action motion (lifelike upper-body breathing, subtle head tilt and weight shift, natural eye-blink every 3 seconds, expressive brow and gaze micro-acting, gentle hair strand motion); 1.2s–3.1s: Over Matharo's shoulder in dark blue room light, his thumb firmly taps the red 'Delete' button beneath Aneya's photo. Combine expressive silent eye/brow emotion and breathing with lips kept naturally closed; 3.1s–4.0s: Hold final emotional eye-line cleanly for seamless edit cut.",
+      "on_camera_mouth_rule": "CRITICAL: Internal narration / thought ONLY — keep every character's lips CLOSED on screen while their body, eyes, hands, and hair move naturally in live action!",
+      "sfx_and_bgm_cue": "Driving motivational pulse with crisp percussion, morning river wind, rhythmic running footsteps, quiet library page turns.",
+      "i2v_visual_prompt": "Real live-action 35mm vertical 9:16 K-drama movie clip (4.0s) converted from the start keyframe with REAL MOVING CHARACTERS (not a static photo zoom). OTS (Over-Shoulder Phone Delete), 85mm over-the-shoulder prime, foreground shoulder soft, speaker face tack-sharp. Camera movement: Thumb presses red Delete firmly. CHARACTER MOVEMENT CHOREOGRAPHY: 0.0s–1.2s: Start cleanly from keyframe posture and initiate live-action motion (lifelike upper-body breathing, subtle head tilt and weight shift, natural eye-blink every 3 seconds, expressive brow and gaze micro-acting, gentle hair strand motion); 1.2s–3.1s: Over Matharo's shoulder in dark blue room light, his thumb firmly taps the red 'Delete' button beneath Aneya's photo. Combine expressive silent eye/brow emotion and breathing with lips kept naturally closed; 3.1s–4.0s: Hold final emotional eye-line cleanly for seamless edit cut. MOUTH & LIP-SYNC LOCK: CRITICAL: Internal narration / thought ONLY — keep every character's lips CLOSED on screen while their body, eyes, hands, and hair move naturally in live action! Preserve exact facial identity, hair, outfit, and prop continuity (Direct visual mirror of EP02_SH04 'Accept' button.), natural 24fps motion blur and 35mm cinema grain.",
+      "veo3_native_talking_prompt": "Real live-action 35mm vertical 9:16 K-drama movie clip (4.0s) converted from the start keyframe with REAL MOVING CHARACTERS (not a static photo zoom). OTS (Over-Shoulder Phone Delete), 85mm over-the-shoulder prime, foreground shoulder soft, speaker face tack-sharp. Camera movement: Thumb presses red Delete firmly. CHARACTER MOVEMENT CHOREOGRAPHY: 0.0s–1.2s: Start cleanly from keyframe posture and initiate live-action motion (lifelike upper-body breathing, subtle head tilt and weight shift, natural eye-blink every 3 seconds, expressive brow and gaze micro-acting, gentle hair strand motion); 1.2s–3.1s: Over Matharo's shoulder in dark blue room light, his thumb firmly taps the red 'Delete' button beneath Aneya's photo. Combine expressive silent eye/brow emotion and breathing with lips kept naturally closed; 3.1s–4.0s: Hold final emotional eye-line cleanly for seamless edit cut. MOUTH & LIP-SYNC LOCK: CRITICAL: Internal narration / thought ONLY — keep every character's lips CLOSED on screen while their body, eyes, hands, and hair move naturally in live action! Preserve exact facial identity, hair, outfit, and prop continuity (Direct visual mirror of EP02_SH04 'Accept' button.), natural 24fps motion blur and 35mm cinema grain. AUDIO & SPEECH: OFF-CAMERA VOICEOVER (VOICE_01_VO — Warm intimate male K-drama narrator baritone, unhurried emotional pacing with gentle breath pauses (118 WPM).; characters on screen move naturally but keep lips CLOSED): \"Step one of rebuilding myself: delete every memory that kept me weak.\" (Khmer VO: \"ជំហានទីមួយនៃការកសាងខ្លួនឯង គឺលុបរាល់អ្វីដែលធ្វើឱ្យបងទន់ជ្រាយ។\"). SOUNDTRACK & FOLEY: Driving motivational pulse with crisp percussion, morning river wind, rhythmic running footsteps, quiet library page turns.",
+      "kling_seedance_params": {
+        "mode": "image_to_video",
+        "start_image": "series/EP07_karma_and_grind/shots/EP07_SC01_SH01.png",
+        "character_element_refs": [
+          "locations/LOC_02_matharo_gamer_room.png",
+          "characters/matharo_2024_gamer.png"
+        ],
+        "aspect_ratio": "9:16",
+        "fps": 24,
+        "duration_sec": 5,
+        "cfg_scale": 0.5,
+        "motion_intensity_1_to_10": 4,
+        "camera_vector": {
+          "pan_x": 0.0,
+          "tilt_y": 0.0,
+          "zoom_z": 0.12
+        },
+        "lip_sync_required": false,
+        "lip_sync_target_character": "NONE",
+        "tts_voice_id": "VOICE_01_VO",
+        "negative_motion_prompt": "static frozen slideshow, Ken-Burns-only photo zoom with frozen body, face morphing, identity drift, exaggerated wide cartoon mouth, talking during voiceover, extra fingers, warping hands, duplicate umbrella, camera whip-pan, jitter, text garbling, looking directly into camera lens (except EP06_SC02_SH09), outfit color shift"
+      }
+    },
+    {
+      "shot_id": "EP07_SC02_SH02",
+      "keyframe_file": "series/EP07_karma_and_grind/shots/EP07_SC02_SH02.png",
+      "references_used": [
+        "locations/LOC_09_upscale_2026_cafe.png",
+        "characters/aneya_2024_student.png",
+        "characters/piseth_master.png"
+      ],
+      "duration_sec": 5.0,
+      "lip_sync_mode": "VOICEOVER_LIPS_CLOSED",
+      "on_screen_speaker": "NONE",
+      "voice_id": "VOICE_01_VO",
+      "voice_delivery": "Warm intimate male K-drama narrator baritone, unhurried emotional pacing with gentle breath pauses (118 WPM).",
+      "dialogue_km": "ចំណែកនាងវិញ... មិនដល់មួយខែផង «ជម្រើសទីមួយ» របស់នាង បានបង្ហាញមុខមាត់ពិតឱ្យនាងឃើញផ្ទាល់ភ្នែក។",
+      "dialogue_en": "As for her... it took less than a month for her 'first choice' to show her who he really was.",
+      "character_movement_arc": "0.0s–1.2s: Start cleanly from keyframe posture and initiate live-action motion (lifelike upper-body breathing, subtle head tilt and weight shift, natural eye-blink every 3 seconds, expressive brow and gaze micro-acting, gentle hair strand motion); 1.2s–4.1s: Outside LOC_09 glass window in cold night rain, Aneya stands frozen in her sky-blue dress watching Piseth inside laughing with his arm around a woman in red. Combine expressive silent eye/brow emotion and breathing with lips kept naturally closed; 4.1s–5.0s: Hold final emotional eye-line cleanly for seamless edit cut.",
+      "on_camera_mouth_rule": "CRITICAL: Internal narration / thought ONLY — keep every character's lips CLOSED on screen while their body, eyes, hands, and hair move naturally in live action!",
+      "sfx_and_bgm_cue": "Driving motivational pulse with crisp percussion, morning river wind, rhythmic running footsteps, quiet library page turns.",
+      "i2v_visual_prompt": "Real live-action 35mm vertical 9:16 K-drama movie clip (5.0s) converted from the start keyframe with REAL MOVING CHARACTERS (not a static photo zoom). MS (Split Rain-Glass Exterior/Interior), 50mm prime lens, shallow background bokeh. Camera movement: Slow push-in toward rain-streaked glass. CHARACTER MOVEMENT CHOREOGRAPHY: 0.0s–1.2s: Start cleanly from keyframe posture and initiate live-action motion (lifelike upper-body breathing, subtle head tilt and weight shift, natural eye-blink every 3 seconds, expressive brow and gaze micro-acting, gentle hair strand motion); 1.2s–4.1s: Outside LOC_09 glass window in cold night rain, Aneya stands frozen in her sky-blue dress watching Piseth inside laughing with his arm around a woman in red. Combine expressive silent eye/brow emotion and breathing with lips kept naturally closed; 4.1s–5.0s: Hold final emotional eye-line cleanly for seamless edit cut. MOUTH & LIP-SYNC LOCK: CRITICAL: Internal narration / thought ONLY — keep every character's lips CLOSED on screen while their body, eyes, hands, and hair move naturally in live action! Preserve exact facial identity, hair, outfit, and prop continuity (NEW MASTER PLATE: Cold blue rain outside vs warm amber luxury inside.), natural 24fps motion blur and 35mm cinema grain.",
+      "veo3_native_talking_prompt": "Real live-action 35mm vertical 9:16 K-drama movie clip (5.0s) converted from the start keyframe with REAL MOVING CHARACTERS (not a static photo zoom). MS (Split Rain-Glass Exterior/Interior), 50mm prime lens, shallow background bokeh. Camera movement: Slow push-in toward rain-streaked glass. CHARACTER MOVEMENT CHOREOGRAPHY: 0.0s–1.2s: Start cleanly from keyframe posture and initiate live-action motion (lifelike upper-body breathing, subtle head tilt and weight shift, natural eye-blink every 3 seconds, expressive brow and gaze micro-acting, gentle hair strand motion); 1.2s–4.1s: Outside LOC_09 glass window in cold night rain, Aneya stands frozen in her sky-blue dress watching Piseth inside laughing with his arm around a woman in red. Combine expressive silent eye/brow emotion and breathing with lips kept naturally closed; 4.1s–5.0s: Hold final emotional eye-line cleanly for seamless edit cut. MOUTH & LIP-SYNC LOCK: CRITICAL: Internal narration / thought ONLY — keep every character's lips CLOSED on screen while their body, eyes, hands, and hair move naturally in live action! Preserve exact facial identity, hair, outfit, and prop continuity (NEW MASTER PLATE: Cold blue rain outside vs warm amber luxury inside.), natural 24fps motion blur and 35mm cinema grain. AUDIO & SPEECH: OFF-CAMERA VOICEOVER (VOICE_01_VO — Warm intimate male K-drama narrator baritone, unhurried emotional pacing with gentle breath pauses (118 WPM).; characters on screen move naturally but keep lips CLOSED): \"As for her... it took less than a month for her 'first choice' to show her who he really was.\" (Khmer VO: \"ចំណែកនាងវិញ... មិនដល់មួយខែផង «ជម្រើសទីមួយ» របស់នាង បានបង្ហាញមុខមាត់ពិតឱ្យនាងឃើញផ្ទាល់ភ្នែក។\"). SOUNDTRACK & FOLEY: Driving motivational pulse with crisp percussion, morning river wind, rhythmic running footsteps, quiet library page turns.",
+      "kling_seedance_params": {
+        "mode": "image_to_video",
+        "start_image": "series/EP07_karma_and_grind/shots/EP07_SC02_SH02.png",
+        "character_element_refs": [
+          "locations/LOC_09_upscale_2026_cafe.png",
+          "characters/aneya_2024_student.png",
+          "characters/piseth_master.png"
+        ],
+        "aspect_ratio": "9:16",
+        "fps": 24,
+        "duration_sec": 5,
+        "cfg_scale": 0.5,
+        "motion_intensity_1_to_10": 4,
+        "camera_vector": {
+          "pan_x": 0.0,
+          "tilt_y": 0.0,
+          "zoom_z": 0.12
+        },
+        "lip_sync_required": false,
+        "lip_sync_target_character": "NONE",
+        "tts_voice_id": "VOICE_01_VO",
+        "negative_motion_prompt": "static frozen slideshow, Ken-Burns-only photo zoom with frozen body, face morphing, identity drift, exaggerated wide cartoon mouth, talking during voiceover, extra fingers, warping hands, duplicate umbrella, camera whip-pan, jitter, text garbling, looking directly into camera lens (except EP06_SC02_SH09), outfit color shift"
+      }
+    },
+    {
+      "shot_id": "EP07_SC02_SH03",
+      "keyframe_file": "series/EP07_karma_and_grind/shots/EP07_SC02_SH03.png",
+      "references_used": [
+        "locations/LOC_09_upscale_2026_cafe.png",
+        "characters/piseth_master.png"
+      ],
+      "duration_sec": 4.0,
+      "lip_sync_mode": "VOICEOVER_LIPS_CLOSED",
+      "on_screen_speaker": "NONE",
+      "voice_id": "VOICE_01_VO",
+      "voice_delivery": "Warm intimate male K-drama narrator baritone, unhurried emotional pacing with gentle breath pauses (118 WPM).",
+      "dialogue_km": "សម្រាប់ពិសិដ្ឋ មនុស្សស្រីគ្រាន់តែជារបស់លេងកំដរអារម្មណ៍ប៉ុណ្ណោះ។ នាងគ្រាន់តែជាម្នាក់ក្នុងចំណោមមនុស្សជាច្រើន។",
+      "dialogue_en": "To Piseth, chasing a girl was just a game—and the moment he won her away, he moved on to the next.",
+      "character_movement_arc": "0.0s–1.2s: Start cleanly from keyframe posture and initiate live-action motion (lifelike upper-body breathing, subtle head tilt and weight shift, natural eye-blink every 3 seconds, expressive brow and gaze micro-acting, gentle hair strand motion); 1.2s–3.1s: Through raindrop-beaded glass, Piseth grins carelessly at the marble table with his arm draped over another glamorous girl. Combine expressive silent eye/brow emotion and breathing with lips kept naturally closed; 3.1s–4.0s: Hold final emotional eye-line cleanly for seamless edit cut.",
+      "on_camera_mouth_rule": "CRITICAL: Internal narration / thought ONLY — keep every character's lips CLOSED on screen while their body, eyes, hands, and hair move naturally in live action!",
+      "sfx_and_bgm_cue": "Driving motivational pulse with crisp percussion, morning river wind, rhythmic running footsteps, quiet library page turns.",
+      "i2v_visual_prompt": "Real live-action 35mm vertical 9:16 K-drama movie clip (4.0s) converted from the start keyframe with REAL MOVING CHARACTERS (not a static photo zoom). CU (Through-Glass POV on Piseth), 85mm close-up prime, razor-sharp iris & lip micro-detail, f/1.8 shallow DOF. Camera movement: Focus through rain streaks. CHARACTER MOVEMENT CHOREOGRAPHY: 0.0s–1.2s: Start cleanly from keyframe posture and initiate live-action motion (lifelike upper-body breathing, subtle head tilt and weight shift, natural eye-blink every 3 seconds, expressive brow and gaze micro-acting, gentle hair strand motion); 1.2s–3.1s: Through raindrop-beaded glass, Piseth grins carelessly at the marble table with his arm draped over another glamorous girl. Combine expressive silent eye/brow emotion and breathing with lips kept naturally closed; 3.1s–4.0s: Hold final emotional eye-line cleanly for seamless edit cut. MOUTH & LIP-SYNC LOCK: CRITICAL: Internal narration / thought ONLY — keep every character's lips CLOSED on screen while their body, eyes, hands, and hair move naturally in live action! Preserve exact facial identity, hair, outfit, and prop continuity (Exact LOC_09 black marble table & gold watch continuity.), natural 24fps motion blur and 35mm cinema grain.",
+      "veo3_native_talking_prompt": "Real live-action 35mm vertical 9:16 K-drama movie clip (4.0s) converted from the start keyframe with REAL MOVING CHARACTERS (not a static photo zoom). CU (Through-Glass POV on Piseth), 85mm close-up prime, razor-sharp iris & lip micro-detail, f/1.8 shallow DOF. Camera movement: Focus through rain streaks. CHARACTER MOVEMENT CHOREOGRAPHY: 0.0s–1.2s: Start cleanly from keyframe posture and initiate live-action motion (lifelike upper-body breathing, subtle head tilt and weight shift, natural eye-blink every 3 seconds, expressive brow and gaze micro-acting, gentle hair strand motion); 1.2s–3.1s: Through raindrop-beaded glass, Piseth grins carelessly at the marble table with his arm draped over another glamorous girl. Combine expressive silent eye/brow emotion and breathing with lips kept naturally closed; 3.1s–4.0s: Hold final emotional eye-line cleanly for seamless edit cut. MOUTH & LIP-SYNC LOCK: CRITICAL: Internal narration / thought ONLY — keep every character's lips CLOSED on screen while their body, eyes, hands, and hair move naturally in live action! Preserve exact facial identity, hair, outfit, and prop continuity (Exact LOC_09 black marble table & gold watch continuity.), natural 24fps motion blur and 35mm cinema grain. AUDIO & SPEECH: OFF-CAMERA VOICEOVER (VOICE_01_VO — Warm intimate male K-drama narrator baritone, unhurried emotional pacing with gentle breath pauses (118 WPM).; characters on screen move naturally but keep lips CLOSED): \"To Piseth, chasing a girl was just a game—and the moment he won her away, he moved on to the next.\" (Khmer VO: \"សម្រាប់ពិសិដ្ឋ មនុស្សស្រីគ្រាន់តែជារបស់លេងកំដរអារម្មណ៍ប៉ុណ្ណោះ។ នាងគ្រាន់តែជាម្នាក់ក្នុងចំណោមមនុស្សជាច្រើន។\"). SOUNDTRACK & FOLEY: Driving motivational pulse with crisp percussion, morning river wind, rhythmic running footsteps, quiet library page turns.",
+      "kling_seedance_params": {
+        "mode": "image_to_video",
+        "start_image": "series/EP07_karma_and_grind/shots/EP07_SC02_SH03.png",
+        "character_element_refs": [
+          "locations/LOC_09_upscale_2026_cafe.png",
+          "characters/piseth_master.png"
+        ],
+        "aspect_ratio": "9:16",
+        "fps": 24,
+        "duration_sec": 5,
+        "cfg_scale": 0.5,
+        "motion_intensity_1_to_10": 3,
+        "camera_vector": {
+          "pan_x": 0.0,
+          "tilt_y": 0.0,
+          "zoom_z": 0.12
+        },
+        "lip_sync_required": false,
+        "lip_sync_target_character": "NONE",
+        "tts_voice_id": "VOICE_01_VO",
+        "negative_motion_prompt": "static frozen slideshow, Ken-Burns-only photo zoom with frozen body, face morphing, identity drift, exaggerated wide cartoon mouth, talking during voiceover, extra fingers, warping hands, duplicate umbrella, camera whip-pan, jitter, text garbling, looking directly into camera lens (except EP06_SC02_SH09), outfit color shift"
+      }
+    },
+    {
+      "shot_id": "EP07_SC02_SH04",
+      "keyframe_file": "series/EP07_karma_and_grind/shots/EP07_SC02_SH04.png",
+      "references_used": [
+        "locations/LOC_09_upscale_2026_cafe.png",
+        "characters/aneya_2024_student.png"
+      ],
+      "duration_sec": 4.5,
+      "lip_sync_mode": "VOICEOVER_LIPS_CLOSED",
+      "on_screen_speaker": "NONE",
+      "voice_id": "VOICE_02A",
+      "voice_delivery": "Soft internal female monologue, intimate breathy closeness, emotional and reflective (118 WPM).",
+      "dialogue_km": "«ម៉ាថារ៉ូ... អូនបានបោះបង់មនុស្សតែម្នាក់គត់ដែលស្រលាញ់អូនស្មោះ ទៅប្តូរយកការកុហកបែបនេះឬ?»",
+      "dialogue_en": "'Matharo... did I really throw away the one person who protected me from the rain for a lie like this?'",
+      "character_movement_arc": "0.0s–1.2s: Start cleanly from keyframe posture and initiate live-action motion (natural hand-and-forearm prop interaction, smooth wrist tilt, subtle upper-body posture shift, authentic head turn and eye focus between prop and partner); 1.2s–3.6s: Close-up on Aneya standing in cold blue rain without an umbrella, silent tears streaming down her pale cheek. Combine expressive silent eye/brow emotion and breathing with lips kept naturally closed; 3.6s–4.5s: Hold final emotional eye-line cleanly for seamless edit cut.",
+      "on_camera_mouth_rule": "CRITICAL: Internal narration / thought ONLY — keep every character's lips CLOSED on screen while their body, eyes, hands, and hair move naturally in live action!",
+      "sfx_and_bgm_cue": "Driving motivational pulse with crisp percussion, morning river wind, rhythmic running footsteps, quiet library page turns.",
+      "i2v_visual_prompt": "Real live-action 35mm vertical 9:16 K-drama movie clip (4.5s) converted from the start keyframe with REAL MOVING CHARACTERS (not a static photo zoom). CU (Tight Tearful Regret Close-Up), 85mm close-up prime, razor-sharp iris & lip micro-detail, f/1.8 shallow DOF. Camera movement: Single tear rolls down cheek. CHARACTER MOVEMENT CHOREOGRAPHY: 0.0s–1.2s: Start cleanly from keyframe posture and initiate live-action motion (natural hand-and-forearm prop interaction, smooth wrist tilt, subtle upper-body posture shift, authentic head turn and eye focus between prop and partner); 1.2s–3.6s: Close-up on Aneya standing in cold blue rain without an umbrella, silent tears streaming down her pale cheek. Combine expressive silent eye/brow emotion and breathing with lips kept naturally closed; 3.6s–4.5s: Hold final emotional eye-line cleanly for seamless edit cut. MOUTH & LIP-SYNC LOCK: CRITICAL: Internal narration / thought ONLY — keep every character's lips CLOSED on screen while their body, eyes, hands, and hair move naturally in live action! Preserve exact facial identity, hair, outfit, and prop continuity (Poetic irony: standing alone in the rain with nobody holding an umbrella over her.), natural 24fps motion blur and 35mm cinema grain.",
+      "veo3_native_talking_prompt": "Real live-action 35mm vertical 9:16 K-drama movie clip (4.5s) converted from the start keyframe with REAL MOVING CHARACTERS (not a static photo zoom). CU (Tight Tearful Regret Close-Up), 85mm close-up prime, razor-sharp iris & lip micro-detail, f/1.8 shallow DOF. Camera movement: Single tear rolls down cheek. CHARACTER MOVEMENT CHOREOGRAPHY: 0.0s–1.2s: Start cleanly from keyframe posture and initiate live-action motion (natural hand-and-forearm prop interaction, smooth wrist tilt, subtle upper-body posture shift, authentic head turn and eye focus between prop and partner); 1.2s–3.6s: Close-up on Aneya standing in cold blue rain without an umbrella, silent tears streaming down her pale cheek. Combine expressive silent eye/brow emotion and breathing with lips kept naturally closed; 3.6s–4.5s: Hold final emotional eye-line cleanly for seamless edit cut. MOUTH & LIP-SYNC LOCK: CRITICAL: Internal narration / thought ONLY — keep every character's lips CLOSED on screen while their body, eyes, hands, and hair move naturally in live action! Preserve exact facial identity, hair, outfit, and prop continuity (Poetic irony: standing alone in the rain with nobody holding an umbrella over her.), natural 24fps motion blur and 35mm cinema grain. AUDIO & SPEECH: OFF-CAMERA VOICEOVER (VOICE_02A — Soft internal female monologue, intimate breathy closeness, emotional and reflective (118 WPM).; characters on screen move naturally but keep lips CLOSED): \"'Matharo... did I really throw away the one person who protected me from the rain for a lie like this?'\" (Khmer VO: \"«ម៉ាថារ៉ូ... អូនបានបោះបង់មនុស្សតែម្នាក់គត់ដែលស្រលាញ់អូនស្មោះ ទៅប្តូរយកការកុហកបែបនេះឬ?»\"). SOUNDTRACK & FOLEY: Driving motivational pulse with crisp percussion, morning river wind, rhythmic running footsteps, quiet library page turns.",
+      "kling_seedance_params": {
+        "mode": "image_to_video",
+        "start_image": "series/EP07_karma_and_grind/shots/EP07_SC02_SH04.png",
+        "character_element_refs": [
+          "locations/LOC_09_upscale_2026_cafe.png",
+          "characters/aneya_2024_student.png"
+        ],
+        "aspect_ratio": "9:16",
+        "fps": 24,
+        "duration_sec": 5,
+        "cfg_scale": 0.5,
+        "motion_intensity_1_to_10": 3,
+        "camera_vector": {
+          "pan_x": 0.0,
+          "tilt_y": -0.12,
+          "zoom_z": 0.12
+        },
+        "lip_sync_required": false,
+        "lip_sync_target_character": "NONE",
+        "tts_voice_id": "VOICE_02A",
+        "negative_motion_prompt": "static frozen slideshow, Ken-Burns-only photo zoom with frozen body, face morphing, identity drift, exaggerated wide cartoon mouth, talking during voiceover, extra fingers, warping hands, duplicate umbrella, camera whip-pan, jitter, text garbling, looking directly into camera lens (except EP06_SC02_SH09), outfit color shift"
+      }
+    },
+    {
+      "shot_id": "EP07_SC03_SH05",
+      "keyframe_file": "series/EP07_karma_and_grind/shots/EP07_SC03_SH05.png",
+      "references_used": [
+        "locations/LOC_06_riverside_park_bench.png",
+        "characters/matharo_2024_gamer.png",
+        "characters/vuthy_master.png"
+      ],
+      "duration_sec": 4.5,
+      "lip_sync_mode": "ON_CAMERA_SPEAKING",
+      "on_screen_speaker": "VUTHY",
+      "voice_id": "VOICE_05",
+      "voice_delivery": "Energetic, loyal best-friend tenor full of infectious hype and warmth (145 WPM).",
+      "dialogue_km": "«តោះម៉ាថារ៉ូ! មួយជុំទៀត! កុំមើលក្រោយ ថ្ងៃមុខឯងត្រូវតែខ្ពស់ជាងមុនដប់ដង!»",
+      "dialogue_en": "'One more lap, Matharo! Eyes forward—we turn every ounce of pain into power!'",
+      "character_movement_arc": "0.0s–1.2s: Start cleanly from keyframe posture and initiate live-action motion (natural full-body weight transfer, smooth footstep cadence, subtle shoulder and arm swing, realistic fabric folds and hair movement in air); 1.2s–3.6s: At golden Mekong sunrise beneath palm trees, Matharo runs hard with sweat on his brow as Vuthy claps his shoulder encouragingly. Combine simultaneous natural lip-sync speech articulation and subtle speaking head gestures from VUTHY; 3.6s–4.5s: Hold final emotional eye-line cleanly for seamless edit cut.",
+      "on_camera_mouth_rule": "Animate subtle, photorealistic lip & jaw speech syllables ONLY on VUTHY (<35% natural jaw drop) with expressive head/eye micro-acting; any other visible character listens with closed lips.",
+      "sfx_and_bgm_cue": "Driving motivational pulse with crisp percussion, morning river wind, rhythmic running footsteps, quiet library page turns.",
+      "i2v_visual_prompt": "Real live-action 35mm vertical 9:16 K-drama movie clip (4.5s) converted from the start keyframe with REAL MOVING CHARACTERS (not a static photo zoom). MS (Dynamic Tracking Dawn Run), 50mm prime lens, shallow background bokeh. Camera movement: Side-by-side tracking at sunrise. CHARACTER MOVEMENT CHOREOGRAPHY: 0.0s–1.2s: Start cleanly from keyframe posture and initiate live-action motion (natural full-body weight transfer, smooth footstep cadence, subtle shoulder and arm swing, realistic fabric folds and hair movement in air); 1.2s–3.6s: At golden Mekong sunrise beneath palm trees, Matharo runs hard with sweat on his brow as Vuthy claps his shoulder encouragingly. Combine simultaneous natural lip-sync speech articulation and subtle speaking head gestures from VUTHY; 3.6s–4.5s: Hold final emotional eye-line cleanly for seamless edit cut. MOUTH & LIP-SYNC LOCK: Animate subtle, photorealistic lip & jaw speech syllables ONLY on VUTHY (<35% natural jaw drop) with expressive head/eye micro-acting; any other visible character listens with closed lips. Preserve exact facial identity, hair, outfit, and prop continuity (Brotherhood loyalty powering Matharo's physical transformation.), natural 24fps motion blur and 35mm cinema grain.",
+      "veo3_native_talking_prompt": "Real live-action 35mm vertical 9:16 K-drama movie clip (4.5s) converted from the start keyframe with REAL MOVING CHARACTERS (not a static photo zoom). MS (Dynamic Tracking Dawn Run), 50mm prime lens, shallow background bokeh. Camera movement: Side-by-side tracking at sunrise. CHARACTER MOVEMENT CHOREOGRAPHY: 0.0s–1.2s: Start cleanly from keyframe posture and initiate live-action motion (natural full-body weight transfer, smooth footstep cadence, subtle shoulder and arm swing, realistic fabric folds and hair movement in air); 1.2s–3.6s: At golden Mekong sunrise beneath palm trees, Matharo runs hard with sweat on his brow as Vuthy claps his shoulder encouragingly. Combine simultaneous natural lip-sync speech articulation and subtle speaking head gestures from VUTHY; 3.6s–4.5s: Hold final emotional eye-line cleanly for seamless edit cut. MOUTH & LIP-SYNC LOCK: Animate subtle, photorealistic lip & jaw speech syllables ONLY on VUTHY (<35% natural jaw drop) with expressive head/eye micro-acting; any other visible character listens with closed lips. Preserve exact facial identity, hair, outfit, and prop continuity (Brotherhood loyalty powering Matharo's physical transformation.), natural 24fps motion blur and 35mm cinema grain. AUDIO & SPEECH: ON-CAMERA SPOKEN DIALOGUE (VOICE_05 — Energetic, loyal best-friend tenor full of infectious hype and warmth (145 WPM).): VUTHY speaks aloud on camera with natural synchronized lip movement: \"'One more lap, Matharo! Eyes forward—we turn every ounce of pain into power!'\" (Khmer line: \"«តោះម៉ាថារ៉ូ! មួយជុំទៀត! កុំមើលក្រោយ ថ្ងៃមុខឯងត្រូវតែខ្ពស់ជាងមុនដប់ដង!»\"). SOUNDTRACK & FOLEY: Driving motivational pulse with crisp percussion, morning river wind, rhythmic running footsteps, quiet library page turns.",
+      "kling_seedance_params": {
+        "mode": "image_to_video",
+        "start_image": "series/EP07_karma_and_grind/shots/EP07_SC03_SH05.png",
+        "character_element_refs": [
+          "locations/LOC_06_riverside_park_bench.png",
+          "characters/matharo_2024_gamer.png",
+          "characters/vuthy_master.png"
+        ],
+        "aspect_ratio": "9:16",
+        "fps": 24,
+        "duration_sec": 5,
+        "cfg_scale": 0.5,
+        "motion_intensity_1_to_10": 4,
+        "camera_vector": {
+          "pan_x": 0.0,
+          "tilt_y": 0.0,
+          "zoom_z": 0.12
+        },
+        "lip_sync_required": true,
+        "lip_sync_target_character": "VUTHY",
+        "tts_voice_id": "VOICE_05",
+        "negative_motion_prompt": "static frozen slideshow, Ken-Burns-only photo zoom with frozen body, face morphing, identity drift, exaggerated wide cartoon mouth, talking during voiceover, extra fingers, warping hands, duplicate umbrella, camera whip-pan, jitter, text garbling, looking directly into camera lens (except EP06_SC02_SH09), outfit color shift"
+      }
+    },
+    {
+      "shot_id": "EP07_SC03_SH06",
+      "keyframe_file": "series/EP07_karma_and_grind/shots/EP07_SC03_SH06.png",
+      "references_used": [
+        "locations/LOC_06_riverside_park_bench.png",
+        "characters/matharo_2024_gamer.png"
+      ],
+      "duration_sec": 4.0,
+      "lip_sync_mode": "VOICEOVER_LIPS_CLOSED",
+      "on_screen_speaker": "NONE",
+      "voice_id": "VOICE_01_VO",
+      "voice_delivery": "Warm intimate male K-drama narrator baritone, unhurried emotional pacing with gentle breath pauses (118 WPM).",
+      "dialogue_km": "ម៉ោង៥ព្រឹករត់ហាត់ប្រាណ។ ថ្ងៃរៀន។ យប់ហ្វឹកហាត់ហ្គេមអាជីព។ បងគ្មានពេលសម្រាប់ទឹកភ្នែកទៀតទេ។",
+      "dialogue_en": "5:00 AM runs. Classes all day. Pro esports scrims till midnight. I left zero room for tears.",
+      "character_movement_arc": "0.0s–1.2s: Start cleanly from keyframe posture and initiate live-action motion (lifelike upper-body breathing, subtle head tilt and weight shift, natural eye-blink every 3 seconds, expressive brow and gaze micro-acting, gentle hair strand motion); 1.2s–3.1s: Close-up on Matharo's sharper jawline and fierce, focused eyes squinting into morning sunlight. Combine expressive silent eye/brow emotion and breathing with lips kept naturally closed; 3.1s–4.0s: Hold final emotional eye-line cleanly for seamless edit cut.",
+      "on_camera_mouth_rule": "CRITICAL: Internal narration / thought ONLY — keep every character's lips CLOSED on screen while their body, eyes, hands, and hair move naturally in live action!",
+      "sfx_and_bgm_cue": "Driving motivational pulse with crisp percussion, morning river wind, rhythmic running footsteps, quiet library page turns.",
+      "i2v_visual_prompt": "Real live-action 35mm vertical 9:16 K-drama movie clip (4.0s) converted from the start keyframe with REAL MOVING CHARACTERS (not a static photo zoom). CU (Profile Discipline Close-Up), 85mm close-up prime, razor-sharp iris & lip micro-detail, f/1.8 shallow DOF. Camera movement: Locked-on steady tracking. CHARACTER MOVEMENT CHOREOGRAPHY: 0.0s–1.2s: Start cleanly from keyframe posture and initiate live-action motion (lifelike upper-body breathing, subtle head tilt and weight shift, natural eye-blink every 3 seconds, expressive brow and gaze micro-acting, gentle hair strand motion); 1.2s–3.1s: Close-up on Matharo's sharper jawline and fierce, focused eyes squinting into morning sunlight. Combine expressive silent eye/brow emotion and breathing with lips kept naturally closed; 3.1s–4.0s: Hold final emotional eye-line cleanly for seamless edit cut. MOUTH & LIP-SYNC LOCK: CRITICAL: Internal narration / thought ONLY — keep every character's lips CLOSED on screen while their body, eyes, hands, and hair move naturally in live action! Preserve exact facial identity, hair, outfit, and prop continuity (Visible transition from soft 2024 boy toward 2026 lean athleticism.), natural 24fps motion blur and 35mm cinema grain.",
+      "veo3_native_talking_prompt": "Real live-action 35mm vertical 9:16 K-drama movie clip (4.0s) converted from the start keyframe with REAL MOVING CHARACTERS (not a static photo zoom). CU (Profile Discipline Close-Up), 85mm close-up prime, razor-sharp iris & lip micro-detail, f/1.8 shallow DOF. Camera movement: Locked-on steady tracking. CHARACTER MOVEMENT CHOREOGRAPHY: 0.0s–1.2s: Start cleanly from keyframe posture and initiate live-action motion (lifelike upper-body breathing, subtle head tilt and weight shift, natural eye-blink every 3 seconds, expressive brow and gaze micro-acting, gentle hair strand motion); 1.2s–3.1s: Close-up on Matharo's sharper jawline and fierce, focused eyes squinting into morning sunlight. Combine expressive silent eye/brow emotion and breathing with lips kept naturally closed; 3.1s–4.0s: Hold final emotional eye-line cleanly for seamless edit cut. MOUTH & LIP-SYNC LOCK: CRITICAL: Internal narration / thought ONLY — keep every character's lips CLOSED on screen while their body, eyes, hands, and hair move naturally in live action! Preserve exact facial identity, hair, outfit, and prop continuity (Visible transition from soft 2024 boy toward 2026 lean athleticism.), natural 24fps motion blur and 35mm cinema grain. AUDIO & SPEECH: OFF-CAMERA VOICEOVER (VOICE_01_VO — Warm intimate male K-drama narrator baritone, unhurried emotional pacing with gentle breath pauses (118 WPM).; characters on screen move naturally but keep lips CLOSED): \"5:00 AM runs. Classes all day. Pro esports scrims till midnight. I left zero room for tears.\" (Khmer VO: \"ម៉ោង៥ព្រឹករត់ហាត់ប្រាណ។ ថ្ងៃរៀន។ យប់ហ្វឹកហាត់ហ្គេមអាជីព។ បងគ្មានពេលសម្រាប់ទឹកភ្នែកទៀតទេ។\"). SOUNDTRACK & FOLEY: Driving motivational pulse with crisp percussion, morning river wind, rhythmic running footsteps, quiet library page turns.",
+      "kling_seedance_params": {
+        "mode": "image_to_video",
+        "start_image": "series/EP07_karma_and_grind/shots/EP07_SC03_SH06.png",
+        "character_element_refs": [
+          "locations/LOC_06_riverside_park_bench.png",
+          "characters/matharo_2024_gamer.png"
+        ],
+        "aspect_ratio": "9:16",
+        "fps": 24,
+        "duration_sec": 5,
+        "cfg_scale": 0.5,
+        "motion_intensity_1_to_10": 3,
+        "camera_vector": {
+          "pan_x": 0.0,
+          "tilt_y": 0.0,
+          "zoom_z": 0.12
+        },
+        "lip_sync_required": false,
+        "lip_sync_target_character": "NONE",
+        "tts_voice_id": "VOICE_01_VO",
+        "negative_motion_prompt": "static frozen slideshow, Ken-Burns-only photo zoom with frozen body, face morphing, identity drift, exaggerated wide cartoon mouth, talking during voiceover, extra fingers, warping hands, duplicate umbrella, camera whip-pan, jitter, text garbling, looking directly into camera lens (except EP06_SC02_SH09), outfit color shift"
+      }
+    },
+    {
+      "shot_id": "EP07_SC04_SH07",
+      "keyframe_file": "series/EP07_karma_and_grind/shots/EP07_SC04_SH07.png",
+      "references_used": [
+        "locations/LOC_04_university_library_campus.png",
+        "characters/chariya_master.png",
+        "characters/matharo_2024_gamer.png"
+      ],
+      "duration_sec": 4.5,
+      "lip_sync_mode": "ON_CAMERA_SPEAKING",
+      "on_screen_speaker": "CHARIYA",
+      "voice_id": "VOICE_04",
+      "voice_delivery": "Gentle, pure-hearted lyric soprano; brave emotional sincerity with warm softness (122 WPM).",
+      "dialogue_km": "«ម៉ាថារ៉ូ នេះសៀវភៅកត់ត្រាមេរៀនម្សិលមិញ ពេលបងទៅប្រកួត។ កុំភ្លេចញ៉ាំបាយផងណា៎!»",
+      "dialogue_en": "'Matharo, here are the lecture notes from yesterday while you were competing. Don't forget to eat properly!'",
+      "character_movement_arc": "0.0s–1.2s: Start cleanly from keyframe posture and initiate live-action motion (lifelike upper-body breathing, subtle head tilt and weight shift, natural eye-blink every 3 seconds, expressive brow and gaze micro-acting, gentle hair strand motion); 1.2s–3.6s: In sunlit LOC_04 wooden library, sweet classmate Chariya hands two neat notebooks across the study table to Matharo. Combine simultaneous natural lip-sync speech articulation and subtle speaking head gestures from CHARIYA; 3.6s–4.5s: Hold final emotional eye-line cleanly for seamless edit cut.",
+      "on_camera_mouth_rule": "Animate subtle, photorealistic lip & jaw speech syllables ONLY on CHARIYA (<35% natural jaw drop) with expressive head/eye micro-acting; any other visible character listens with closed lips.",
+      "sfx_and_bgm_cue": "Driving motivational pulse with crisp percussion, morning river wind, rhythmic running footsteps, quiet library page turns.",
+      "i2v_visual_prompt": "Real live-action 35mm vertical 9:16 K-drama movie clip (4.5s) converted from the start keyframe with REAL MOVING CHARACTERS (not a static photo zoom). MS (Warm Library Two-Shot), 50mm prime lens, shallow background bokeh. Camera movement: Gentle lateral slide. CHARACTER MOVEMENT CHOREOGRAPHY: 0.0s–1.2s: Start cleanly from keyframe posture and initiate live-action motion (lifelike upper-body breathing, subtle head tilt and weight shift, natural eye-blink every 3 seconds, expressive brow and gaze micro-acting, gentle hair strand motion); 1.2s–3.6s: In sunlit LOC_04 wooden library, sweet classmate Chariya hands two neat notebooks across the study table to Matharo. Combine simultaneous natural lip-sync speech articulation and subtle speaking head gestures from CHARIYA; 3.6s–4.5s: Hold final emotional eye-line cleanly for seamless edit cut. MOUTH & LIP-SYNC LOCK: Animate subtle, photorealistic lip & jaw speech syllables ONLY on CHARIYA (<35% natural jaw drop) with expressive head/eye micro-acting; any other visible character listens with closed lips. Preserve exact facial identity, hair, outfit, and prop continuity (CHAR_04 lock introduced: high ponytail, cream waffle cardigan, beige canvas tote.), natural 24fps motion blur and 35mm cinema grain.",
+      "veo3_native_talking_prompt": "Real live-action 35mm vertical 9:16 K-drama movie clip (4.5s) converted from the start keyframe with REAL MOVING CHARACTERS (not a static photo zoom). MS (Warm Library Two-Shot), 50mm prime lens, shallow background bokeh. Camera movement: Gentle lateral slide. CHARACTER MOVEMENT CHOREOGRAPHY: 0.0s–1.2s: Start cleanly from keyframe posture and initiate live-action motion (lifelike upper-body breathing, subtle head tilt and weight shift, natural eye-blink every 3 seconds, expressive brow and gaze micro-acting, gentle hair strand motion); 1.2s–3.6s: In sunlit LOC_04 wooden library, sweet classmate Chariya hands two neat notebooks across the study table to Matharo. Combine simultaneous natural lip-sync speech articulation and subtle speaking head gestures from CHARIYA; 3.6s–4.5s: Hold final emotional eye-line cleanly for seamless edit cut. MOUTH & LIP-SYNC LOCK: Animate subtle, photorealistic lip & jaw speech syllables ONLY on CHARIYA (<35% natural jaw drop) with expressive head/eye micro-acting; any other visible character listens with closed lips. Preserve exact facial identity, hair, outfit, and prop continuity (CHAR_04 lock introduced: high ponytail, cream waffle cardigan, beige canvas tote.), natural 24fps motion blur and 35mm cinema grain. AUDIO & SPEECH: ON-CAMERA SPOKEN DIALOGUE (VOICE_04 — Gentle, pure-hearted lyric soprano; brave emotional sincerity with warm softness (122 WPM).): CHARIYA speaks aloud on camera with natural synchronized lip movement: \"'Matharo, here are the lecture notes from yesterday while you were competing. Don't forget to eat properly!'\" (Khmer line: \"«ម៉ាថារ៉ូ នេះសៀវភៅកត់ត្រាមេរៀនម្សិលមិញ ពេលបងទៅប្រកួត។ កុំភ្លេចញ៉ាំបាយផងណា៎!»\"). SOUNDTRACK & FOLEY: Driving motivational pulse with crisp percussion, morning river wind, rhythmic running footsteps, quiet library page turns.",
+      "kling_seedance_params": {
+        "mode": "image_to_video",
+        "start_image": "series/EP07_karma_and_grind/shots/EP07_SC04_SH07.png",
+        "character_element_refs": [
+          "locations/LOC_04_university_library_campus.png",
+          "characters/chariya_master.png",
+          "characters/matharo_2024_gamer.png"
+        ],
+        "aspect_ratio": "9:16",
+        "fps": 24,
+        "duration_sec": 5,
+        "cfg_scale": 0.5,
+        "motion_intensity_1_to_10": 4,
+        "camera_vector": {
+          "pan_x": 0.15,
+          "tilt_y": 0.0,
+          "zoom_z": 0.12
+        },
+        "lip_sync_required": true,
+        "lip_sync_target_character": "CHARIYA",
+        "tts_voice_id": "VOICE_04",
+        "negative_motion_prompt": "static frozen slideshow, Ken-Burns-only photo zoom with frozen body, face morphing, identity drift, exaggerated wide cartoon mouth, talking during voiceover, extra fingers, warping hands, duplicate umbrella, camera whip-pan, jitter, text garbling, looking directly into camera lens (except EP06_SC02_SH09), outfit color shift"
+      }
+    },
+    {
+      "shot_id": "EP07_SC04_SH08",
+      "keyframe_file": "series/EP07_karma_and_grind/shots/EP07_SC04_SH08.png",
+      "references_used": [
+        "locations/LOC_04_university_library_campus.png",
+        "characters/chariya_master.png"
+      ],
+      "duration_sec": 4.0,
+      "lip_sync_mode": "VOICEOVER_LIPS_CLOSED",
+      "on_screen_speaker": "NONE",
+      "voice_id": "VOICE_01_VO",
+      "voice_delivery": "Warm intimate male K-drama narrator baritone, unhurried emotional pacing with gentle breath pauses (118 WPM).",
+      "dialogue_km": "ចរិយា គឺជាមនុស្សស្រីដែលតែងតែល្អនឹងបងដោយស្ងៀមស្ងាត់ តាំងពីពេលដែលបងមិនទាន់មានអ្វីសោះ។",
+      "dialogue_en": "Chariya was kind to me quietly—long before the trophies, the fame, or the glow-up.",
+      "character_movement_arc": "0.0s–1.2s: Start cleanly from keyframe posture and initiate live-action motion (lifelike upper-body breathing, subtle head tilt and weight shift, natural eye-blink every 3 seconds, expressive brow and gaze micro-acting, gentle hair strand motion); 1.2s–3.1s: Close-up on Chariya's pure, unguarded smile in warm afternoon library sunlight. Combine expressive silent eye/brow emotion and breathing with lips kept naturally closed; 3.1s–4.0s: Hold final emotional eye-line cleanly for seamless edit cut.",
+      "on_camera_mouth_rule": "CRITICAL: Internal narration / thought ONLY — keep every character's lips CLOSED on screen while their body, eyes, hands, and hair move naturally in live action!",
+      "sfx_and_bgm_cue": "Driving motivational pulse with crisp percussion, morning river wind, rhythmic running footsteps, quiet library page turns.",
+      "i2v_visual_prompt": "Real live-action 35mm vertical 9:16 K-drama movie clip (4.0s) converted from the start keyframe with REAL MOVING CHARACTERS (not a static photo zoom). CU (Warm Portrait Close-Up — Chariya), 85mm close-up prime, razor-sharp iris & lip micro-detail, f/1.8 shallow DOF. Camera movement: Soft golden window bloom. CHARACTER MOVEMENT CHOREOGRAPHY: 0.0s–1.2s: Start cleanly from keyframe posture and initiate live-action motion (lifelike upper-body breathing, subtle head tilt and weight shift, natural eye-blink every 3 seconds, expressive brow and gaze micro-acting, gentle hair strand motion); 1.2s–3.1s: Close-up on Chariya's pure, unguarded smile in warm afternoon library sunlight. Combine expressive silent eye/brow emotion and breathing with lips kept naturally closed; 3.1s–4.0s: Hold final emotional eye-line cleanly for seamless edit cut. MOUTH & LIP-SYNC LOCK: CRITICAL: Internal narration / thought ONLY — keep every character's lips CLOSED on screen while their body, eyes, hands, and hair move naturally in live action! Preserve exact facial identity, hair, outfit, and prop continuity (Plants the emotional weight for her rooftop confession in EP11–EP12.), natural 24fps motion blur and 35mm cinema grain.",
+      "veo3_native_talking_prompt": "Real live-action 35mm vertical 9:16 K-drama movie clip (4.0s) converted from the start keyframe with REAL MOVING CHARACTERS (not a static photo zoom). CU (Warm Portrait Close-Up — Chariya), 85mm close-up prime, razor-sharp iris & lip micro-detail, f/1.8 shallow DOF. Camera movement: Soft golden window bloom. CHARACTER MOVEMENT CHOREOGRAPHY: 0.0s–1.2s: Start cleanly from keyframe posture and initiate live-action motion (lifelike upper-body breathing, subtle head tilt and weight shift, natural eye-blink every 3 seconds, expressive brow and gaze micro-acting, gentle hair strand motion); 1.2s–3.1s: Close-up on Chariya's pure, unguarded smile in warm afternoon library sunlight. Combine expressive silent eye/brow emotion and breathing with lips kept naturally closed; 3.1s–4.0s: Hold final emotional eye-line cleanly for seamless edit cut. MOUTH & LIP-SYNC LOCK: CRITICAL: Internal narration / thought ONLY — keep every character's lips CLOSED on screen while their body, eyes, hands, and hair move naturally in live action! Preserve exact facial identity, hair, outfit, and prop continuity (Plants the emotional weight for her rooftop confession in EP11–EP12.), natural 24fps motion blur and 35mm cinema grain. AUDIO & SPEECH: OFF-CAMERA VOICEOVER (VOICE_01_VO — Warm intimate male K-drama narrator baritone, unhurried emotional pacing with gentle breath pauses (118 WPM).; characters on screen move naturally but keep lips CLOSED): \"Chariya was kind to me quietly—long before the trophies, the fame, or the glow-up.\" (Khmer VO: \"ចរិយា គឺជាមនុស្សស្រីដែលតែងតែល្អនឹងបងដោយស្ងៀមស្ងាត់ តាំងពីពេលដែលបងមិនទាន់មានអ្វីសោះ។\"). SOUNDTRACK & FOLEY: Driving motivational pulse with crisp percussion, morning river wind, rhythmic running footsteps, quiet library page turns.",
+      "kling_seedance_params": {
+        "mode": "image_to_video",
+        "start_image": "series/EP07_karma_and_grind/shots/EP07_SC04_SH08.png",
+        "character_element_refs": [
+          "locations/LOC_04_university_library_campus.png",
+          "characters/chariya_master.png"
+        ],
+        "aspect_ratio": "9:16",
+        "fps": 24,
+        "duration_sec": 5,
+        "cfg_scale": 0.5,
+        "motion_intensity_1_to_10": 3,
+        "camera_vector": {
+          "pan_x": 0.0,
+          "tilt_y": 0.0,
+          "zoom_z": 0.12
+        },
+        "lip_sync_required": false,
+        "lip_sync_target_character": "NONE",
+        "tts_voice_id": "VOICE_01_VO",
+        "negative_motion_prompt": "static frozen slideshow, Ken-Burns-only photo zoom with frozen body, face morphing, identity drift, exaggerated wide cartoon mouth, talking during voiceover, extra fingers, warping hands, duplicate umbrella, camera whip-pan, jitter, text garbling, looking directly into camera lens (except EP06_SC02_SH09), outfit color shift"
+      }
+    },
+    {
+      "shot_id": "EP07_SC04_SH09",
+      "keyframe_file": "series/EP07_karma_and_grind/shots/EP07_SC04_SH09.png",
+      "references_used": [
+        "locations/LOC_04_university_library_campus.png",
+        "characters/matharo_2024_gamer.png"
+      ],
+      "duration_sec": 4.0,
+      "lip_sync_mode": "ON_CAMERA_SPEAKING",
+      "on_screen_speaker": "MATHARO",
+      "voice_id": "VOICE_01B",
+      "voice_delivery": "Sincere, warm, slightly shy 20-year-old boyfriend baritone (124 WPM).",
+      "dialogue_km": "«អរគុណច្រើន ចរិយា។ បើគ្មានឯងជួយ បងប្រហែលរៀនមិនទាន់គេទេ។»",
+      "dialogue_en": "'Thank you, Chariya. Honestly, I wouldn't have kept up with finals without you.'",
+      "character_movement_arc": "0.0s–1.2s: Start cleanly from keyframe posture and initiate live-action motion (lifelike upper-body breathing, subtle head tilt and weight shift, natural eye-blink every 3 seconds, expressive brow and gaze micro-acting, gentle hair strand motion); 1.2s–3.1s: Close-up on Matharo looking up from the wooden desk, accepting the notebooks with calm, genuine warmth. Combine simultaneous natural lip-sync speech articulation and subtle speaking head gestures from MATHARO; 3.1s–4.0s: Hold final emotional eye-line cleanly for seamless edit cut.",
+      "on_camera_mouth_rule": "Animate subtle, photorealistic lip & jaw speech syllables ONLY on MATHARO (<35% natural jaw drop) with expressive head/eye micro-acting; any other visible character listens with closed lips.",
+      "sfx_and_bgm_cue": "Driving motivational pulse with crisp percussion, morning river wind, rhythmic running footsteps, quiet library page turns.",
+      "i2v_visual_prompt": "Real live-action 35mm vertical 9:16 K-drama movie clip (4.0s) converted from the start keyframe with REAL MOVING CHARACTERS (not a static photo zoom). CU (Reaction Close-Up — Quiet Gratitude), 85mm close-up prime, razor-sharp iris & lip micro-detail, f/1.8 shallow DOF. Camera movement: Hold on calm half-smile. CHARACTER MOVEMENT CHOREOGRAPHY: 0.0s–1.2s: Start cleanly from keyframe posture and initiate live-action motion (lifelike upper-body breathing, subtle head tilt and weight shift, natural eye-blink every 3 seconds, expressive brow and gaze micro-acting, gentle hair strand motion); 1.2s–3.1s: Close-up on Matharo looking up from the wooden desk, accepting the notebooks with calm, genuine warmth. Combine simultaneous natural lip-sync speech articulation and subtle speaking head gestures from MATHARO; 3.1s–4.0s: Hold final emotional eye-line cleanly for seamless edit cut. MOUTH & LIP-SYNC LOCK: Animate subtle, photorealistic lip & jaw speech syllables ONLY on MATHARO (<35% natural jaw drop) with expressive head/eye micro-acting; any other visible character listens with closed lips. Preserve exact facial identity, hair, outfit, and prop continuity (Shows his heart healing without jumping into a rebound.), natural 24fps motion blur and 35mm cinema grain.",
+      "veo3_native_talking_prompt": "Real live-action 35mm vertical 9:16 K-drama movie clip (4.0s) converted from the start keyframe with REAL MOVING CHARACTERS (not a static photo zoom). CU (Reaction Close-Up — Quiet Gratitude), 85mm close-up prime, razor-sharp iris & lip micro-detail, f/1.8 shallow DOF. Camera movement: Hold on calm half-smile. CHARACTER MOVEMENT CHOREOGRAPHY: 0.0s–1.2s: Start cleanly from keyframe posture and initiate live-action motion (lifelike upper-body breathing, subtle head tilt and weight shift, natural eye-blink every 3 seconds, expressive brow and gaze micro-acting, gentle hair strand motion); 1.2s–3.1s: Close-up on Matharo looking up from the wooden desk, accepting the notebooks with calm, genuine warmth. Combine simultaneous natural lip-sync speech articulation and subtle speaking head gestures from MATHARO; 3.1s–4.0s: Hold final emotional eye-line cleanly for seamless edit cut. MOUTH & LIP-SYNC LOCK: Animate subtle, photorealistic lip & jaw speech syllables ONLY on MATHARO (<35% natural jaw drop) with expressive head/eye micro-acting; any other visible character listens with closed lips. Preserve exact facial identity, hair, outfit, and prop continuity (Shows his heart healing without jumping into a rebound.), natural 24fps motion blur and 35mm cinema grain. AUDIO & SPEECH: ON-CAMERA SPOKEN DIALOGUE (VOICE_01B — Sincere, warm, slightly shy 20-year-old boyfriend baritone (124 WPM).): MATHARO speaks aloud on camera with natural synchronized lip movement: \"'Thank you, Chariya. Honestly, I wouldn't have kept up with finals without you.'\" (Khmer line: \"«អរគុណច្រើន ចរិយា។ បើគ្មានឯងជួយ បងប្រហែលរៀនមិនទាន់គេទេ។»\"). SOUNDTRACK & FOLEY: Driving motivational pulse with crisp percussion, morning river wind, rhythmic running footsteps, quiet library page turns.",
+      "kling_seedance_params": {
+        "mode": "image_to_video",
+        "start_image": "series/EP07_karma_and_grind/shots/EP07_SC04_SH09.png",
+        "character_element_refs": [
+          "locations/LOC_04_university_library_campus.png",
+          "characters/matharo_2024_gamer.png"
+        ],
+        "aspect_ratio": "9:16",
+        "fps": 24,
+        "duration_sec": 5,
+        "cfg_scale": 0.5,
+        "motion_intensity_1_to_10": 3,
+        "camera_vector": {
+          "pan_x": 0.0,
+          "tilt_y": 0.0,
+          "zoom_z": 0.05
+        },
+        "lip_sync_required": true,
+        "lip_sync_target_character": "MATHARO",
+        "tts_voice_id": "VOICE_01B",
+        "negative_motion_prompt": "static frozen slideshow, Ken-Burns-only photo zoom with frozen body, face morphing, identity drift, exaggerated wide cartoon mouth, talking during voiceover, extra fingers, warping hands, duplicate umbrella, camera whip-pan, jitter, text garbling, looking directly into camera lens (except EP06_SC02_SH09), outfit color shift"
+      }
+    }
+  ]
+}
