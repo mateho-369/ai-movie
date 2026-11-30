@@ -1,6 +1,6 @@
 {
   "project": "SECOND CHOICE (ជម្រើសទីពីរ)",
-  "architecture": "Pure-Reference Ingredients-to-Video v2.0 (Zero Static Scene Keyframes)",
+  "architecture": "Pure-Reference Gemini Omni 1.2 Flash Real-Human Engine v3.0 (24 Viral Episodes)",
   "summary_counts": {
     "characters_and_outfits_total": 14,
     "locations_total": 16,
@@ -10,6 +10,38 @@
     "total_world_assets": 41,
     "ready_on_disk_now": 41,
     "queued_next_turns": 0
+  },
+  "voice_profiles": {
+    "Matharo": {
+      "voice_tag": "@Voice_Matharo",
+      "flow_preset_hint": "Warm Grounded Young Adult Male (Natural Tenor-Baritone, 1.0x Conversational Pace)",
+      "character_lock": "Create Flow Character 'Matharo' -> Select Voice: Warm natural young male voice -> Preview & Add to character"
+    },
+    "Aneya": {
+      "voice_tag": "@Voice_Aneya",
+      "flow_preset_hint": "Clear Expressive Young Adult Female (Natural Mid-Alto, 1.0x Conversational Pace)",
+      "character_lock": "Create Flow Character 'Aneya' -> Select Voice: Clear warm young female voice -> Preview & Add to character"
+    },
+    "Piseth": {
+      "voice_tag": "@Voice_Piseth",
+      "flow_preset_hint": "Smooth Confident Low Baritone (Upper-Class Crisp Delivery)",
+      "character_lock": "Create Flow Character 'Piseth' -> Select Voice: Smooth confident male baritone -> Add to character"
+    },
+    "Vuthy": {
+      "voice_tag": "@Voice_Vuthy",
+      "flow_preset_hint": "Energetic Friendly Young Male Tenor (Upbeat Best-Friend Cadence)",
+      "character_lock": "Create Flow Character 'Vuthy' -> Select Voice: Lively friendly male tenor -> Add to character"
+    },
+    "Chariya": {
+      "voice_tag": "@Voice_Chariya",
+      "flow_preset_hint": "Crisp Candid Young Female Alto (Direct Best-Friend Delivery)",
+      "character_lock": "Create Flow Character 'Chariya' -> Select Voice: Crisp direct female voice -> Add to character"
+    },
+    "Sreymom": {
+      "voice_tag": "@Voice_Sreymom",
+      "flow_preset_hint": "Poised Confident Female Mezzo (Sharp Pro Manager Tone)",
+      "character_lock": "Create Flow Character 'Sreymom' -> Select Voice: Poised confident female mezzo -> Add to character"
+    }
   },
   "characters": [
     {

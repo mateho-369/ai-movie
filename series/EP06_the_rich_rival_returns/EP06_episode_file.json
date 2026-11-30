@@ -1,0 +1,346 @@
+{
+  "episode": "EP06",
+  "slug": "EP06_the_rich_rival_returns",
+  "title": "The Rich Rival Returns",
+  "khmer_title": "គូប្រជែងអ្នកមានវិលត្រឡប់មកវិញ",
+  "era": "2024 (Luxury Sedan Arrival & Class Humiliation)",
+  "hook_summary": "Right outside Phnom Penh University, Aneya's wealthy ex Piseth pulls up in his jet-black luxury sedan with red roses, mocks Matharo's faded hoodie and student scooter, and pressures Aneya into one private dinner.",
+  "shot_count": 6,
+  "duration_sec": 38,
+  "credits_omni_360p_draft": 38,
+  "credits_smart_hybrid": 114,
+  "credits_omni_720p": 114,
+  "credits_all_lite": 38,
+  "credits_hybrid_recommended": 114,
+  "credits_all_fast": 114,
+  "lite_shots": 0,
+  "omni_shots": 6,
+  "workflow_mode": "Google Flow -> Omni 1.2 Flash -> Ingredients to Video (up to 10 refs + Voice Lock) -> Portrait 9:16 -> x1 Output",
+  "human_realism_engine": "v3.0 (Unretouched Skin Pores + Natural Blinks + Subtle Handheld Drift + Unquoted Colon Dialogue + 1s Precision)",
+  "shots": [
+    {
+      "shot_id": "EP06_SH01",
+      "episode": "EP06",
+      "episode_title": "The Rich Rival Returns",
+      "shot_number": 1,
+      "duration_sec": 6,
+      "time_window": "00s - 06s",
+      "primary_model": "Omni 1.2 Flash",
+      "recommended_veo_model": "Omni 1.2 Flash (720p -> 1080p Free)",
+      "credits_omni_360p_draft": 6,
+      "credits_omni_720p": 18,
+      "credits_smart_hybrid": 18,
+      "credits_lite": 6,
+      "credits_fast": 18,
+      "credits_recommended_hybrid": 18,
+      "beat_type": "COLD-OPEN LUXURY CAR HORN AT CAMPUS GATE",
+      "era": "2024 (Luxury Sedan Arrival & Class Humiliation)",
+      "ingredients_count": 3,
+      "ingredients": [
+        {
+          "flow_tag": "@Matharo2024",
+          "id": "CHAR_01B",
+          "name": "Matharo (2024 · Age 20 Gamer Hoodie)",
+          "path": "references/characters/CHAR_01B_matharo_2024_hoodie.png"
+        },
+        {
+          "flow_tag": "@Aneya2024",
+          "id": "CHAR_02B",
+          "name": "Aneya (2024 · Age 19 Sky-Blue Campus Dress)",
+          "path": "references/characters/CHAR_02B_aneya_2024_blue_dress.png"
+        },
+        {
+          "flow_tag": "@LOC14_CampusWalk",
+          "id": "LOC_14",
+          "name": "Sunlit Outdoor Phnom Penh University Courtyard & Gate",
+          "path": "references/locations/LOC_14_outdoor_university_courtyard.png"
+        }
+      ],
+      "locked_voice_tag": "@Voice_Matharo",
+      "voice_style": "surprised, casual young man's voice",
+      "camera": "Handheld medium two-shot tracking backward at eye level, bright late-afternoon sunlight",
+      "subject_count_lock": "Only @Matharo2024 and @Aneya2024 walk hand-in-hand near the curb of @LOC14_CampusWalk",
+      "human_realism_cues": "relaxed laughing faces snapping instantly into startled blinks as horn sounds, natural skin texture",
+      "action_1x": "Walking briskly hand-in-hand along @LOC14_CampusWalk, @Matharo2024 and @Aneya2024 stop short when a sharp double car horn blares from the curb, making @Aneya2024 stiffen.",
+      "speaker": "Matharo",
+      "dialogue": "Huh? Who's parked right across the campus gate honking like that?",
+      "sfx": "sharp luxury sedan double horn tap, footsteps halting on stone",
+      "google_flow_prompt": "Vertical 9:16 real-camera footage. Only @Matharo2024 and @Aneya2024 walk hand-in-hand near the curb of @LOC14_CampusWalk. Handheld medium two-shot tracking backward at eye level, bright late-afternoon sunlight, subtle sensor grain, relaxed laughing faces snapping instantly into startled blinks as horn sounds, natural skin texture. Walking briskly hand-in-hand along @LOC14_CampusWalk, @Matharo2024 and @Aneya2024 stop short when a sharp double car horn blares from the curb, making @Aneya2024 stiffen. In a surprised, casual young man's voice, @Matharo2024 says: Huh? Who's parked right across the campus gate honking like that? Sound design: sharp luxury sedan double horn tap, footsteps halting on stone. No music. Single continuous shot.",
+      "omni_talk_to_edit_fix": "Keep the characters, voices, dialogue, and blocking identical. Make skin texture raw and unretouched with visible pores, natural blinks, and authentic handheld camera lighting.",
+      "prompt_word_count": 103
+    },
+    {
+      "shot_id": "EP06_SH02",
+      "episode": "EP06",
+      "episode_title": "The Rich Rival Returns",
+      "shot_number": 2,
+      "duration_sec": 6,
+      "time_window": "06s - 12s",
+      "primary_model": "Omni 1.2 Flash",
+      "recommended_veo_model": "Omni 1.2 Flash (720p -> 1080p Free)",
+      "credits_omni_360p_draft": 6,
+      "credits_omni_720p": 18,
+      "credits_smart_hybrid": 18,
+      "credits_lite": 6,
+      "credits_fast": 18,
+      "credits_recommended_hybrid": 18,
+      "beat_type": "PISETH STEPS OUT WITH RED ROSES",
+      "era": "2024 (Luxury Sedan Arrival & Class Humiliation)",
+      "ingredients_count": 4,
+      "ingredients": [
+        {
+          "flow_tag": "@Piseth",
+          "id": "CHAR_03",
+          "name": "Piseth (Age 24 · Wealthy Rival)",
+          "path": "references/characters/CHAR_03_piseth_suit.png"
+        },
+        {
+          "flow_tag": "@VEH01_PisethSedan",
+          "id": "VEH_01",
+          "name": "Piseth's Jet-Black Executive Luxury Sedan",
+          "path": "references/vehicles/VEH_01_piseth_black_luxury_sedan.png"
+        },
+        {
+          "flow_tag": "@PROP08_RoseBouquet",
+          "id": "PROP_08",
+          "name": "Piseth's Black-Wrapped Red Rose Bouquet",
+          "path": "references/props/PROP_08_red_rose_bouquet.png"
+        },
+        {
+          "flow_tag": "@LOC14_CampusWalk",
+          "id": "LOC_14",
+          "name": "Sunlit Outdoor Phnom Penh University Courtyard & Gate",
+          "path": "references/locations/LOC_14_outdoor_university_courtyard.png"
+        }
+      ],
+      "locked_voice_tag": "@Voice_Piseth",
+      "voice_style": "smooth, entitled upper-class young baritone",
+      "camera": "Slightly low-angle handheld medium shot, metallic car reflections in warm afternoon sun, shallow depth of field",
+      "subject_count_lock": "Only @Piseth stands beside gleaming @VEH01_PisethSedan at the edge of @LOC14_CampusWalk",
+      "human_realism_cues": "unretouched Southeast Asian skin texture, cocky asymmetric smirk, smooth sunglasses removal",
+      "action_1x": "Stepping out beside @VEH01_PisethSedan at @LOC14_CampusWalk, @Piseth slips off dark sunglasses with one hand and lifts @PROP08_RoseBouquet with effortless arrogance.",
+      "speaker": "Piseth",
+      "dialogue": "Surprise, Aneya. My trip ended early—hop in, I booked our rooftop table.",
+      "sfx": "solid luxury car door thud, crisp suit sleeve movement",
+      "google_flow_prompt": "Vertical 9:16 real-camera footage. Only @Piseth stands beside gleaming @VEH01_PisethSedan at the edge of @LOC14_CampusWalk. Slightly low-angle handheld medium shot, metallic car reflections in warm afternoon sun, shallow depth of field, subtle sensor grain, unretouched Southeast Asian skin texture, cocky asymmetric smirk, smooth sunglasses removal. Stepping out beside @VEH01_PisethSedan at @LOC14_CampusWalk, @Piseth slips off dark sunglasses with one hand and lifts @PROP08_RoseBouquet with effortless arrogance. In a smooth, entitled upper-class young baritone, @Piseth says: Surprise, Aneya. My trip ended early—hop in, I booked our rooftop table. Sound design: solid luxury car door thud, crisp suit sleeve movement. No music. Single continuous shot.",
+      "omni_talk_to_edit_fix": "Keep the characters, voices, dialogue, and blocking identical. Make skin texture raw and unretouched with visible pores, natural blinks, and authentic handheld camera lighting.",
+      "prompt_word_count": 102
+    },
+    {
+      "shot_id": "EP06_SH03",
+      "episode": "EP06",
+      "episode_title": "The Rich Rival Returns",
+      "shot_number": 3,
+      "duration_sec": 7,
+      "time_window": "12s - 19s",
+      "primary_model": "Omni 1.2 Flash",
+      "recommended_veo_model": "Omni 1.2 Flash (720p -> 1080p Free)",
+      "credits_omni_360p_draft": 7,
+      "credits_omni_720p": 21,
+      "credits_smart_hybrid": 21,
+      "credits_lite": 7,
+      "credits_fast": 21,
+      "credits_recommended_hybrid": 21,
+      "beat_type": "NOSE-TO-NOSE CLASS HUMILIATION",
+      "era": "2024 (Luxury Sedan Arrival & Class Humiliation)",
+      "ingredients_count": 4,
+      "ingredients": [
+        {
+          "flow_tag": "@Matharo2024",
+          "id": "CHAR_01B",
+          "name": "Matharo (2024 · Age 20 Gamer Hoodie)",
+          "path": "references/characters/CHAR_01B_matharo_2024_hoodie.png"
+        },
+        {
+          "flow_tag": "@Piseth",
+          "id": "CHAR_03",
+          "name": "Piseth (Age 24 · Wealthy Rival)",
+          "path": "references/characters/CHAR_03_piseth_suit.png"
+        },
+        {
+          "flow_tag": "@VEH02_StudentMoto",
+          "id": "VEH_02",
+          "name": "Matharo's 2024 Matte-Navy Student Motorbike + 2 Helmets",
+          "path": "references/vehicles/VEH_02_matharo_2024_student_motorbike.png"
+        },
+        {
+          "flow_tag": "@LOC14_CampusWalk",
+          "id": "LOC_14",
+          "name": "Sunlit Outdoor Phnom Penh University Courtyard & Gate",
+          "path": "references/locations/LOC_14_outdoor_university_courtyard.png"
+        }
+      ],
+      "locked_voice_tag": "@Voice_Piseth",
+      "voice_style": "mocking, condescending young baritone",
+      "camera": "Tense eye-level handheld two-shot, subtle operator drift between both faces, crisp afternoon sidelight",
+      "subject_count_lock": "Only @Matharo2024 on the left near @VEH02_StudentMoto and @Piseth on the right stand on @LOC14_CampusWalk",
+      "human_realism_cues": "clenched jaw muscle on Matharo, mocking eye sweep on Piseth, visible skin pores and real fabric texture",
+      "action_1x": "@Matharo2024 steps squarely in front of @Piseth without flinching while @Piseth glances mockingly at @VEH02_StudentMoto and @Matharo2024's grey hoodie.",
+      "speaker": "Piseth",
+      "dialogue": "Wait—this kid in a faded hoodie with a secondhand scooter kept you busy while I was abroad?",
+      "sfx": "condescending chuckle, tense outdoor courtyard quiet",
+      "google_flow_prompt": "Vertical 9:16 real-camera footage. Only @Matharo2024 on the left near @VEH02_StudentMoto and @Piseth on the right stand on @LOC14_CampusWalk. Tense eye-level handheld two-shot, subtle operator drift between both faces, crisp afternoon sidelight, subtle sensor grain, clenched jaw muscle on Matharo, mocking eye sweep on Piseth, visible skin pores and real fabric texture. @Matharo2024 steps squarely in front of @Piseth without flinching while @Piseth glances mockingly at @VEH02_StudentMoto and @Matharo2024's grey hoodie. In a mocking, condescending young baritone, @Piseth says: Wait—this kid in a faded hoodie with a secondhand scooter kept you busy while I was abroad? Sound design: condescending chuckle, tense outdoor courtyard quiet. No music. Single continuous shot.",
+      "omni_talk_to_edit_fix": "Keep the characters, voices, dialogue, and blocking identical. Make skin texture raw and unretouched with visible pores, natural blinks, and authentic handheld camera lighting.",
+      "prompt_word_count": 109
+    },
+    {
+      "shot_id": "EP06_SH04",
+      "episode": "EP06",
+      "episode_title": "The Rich Rival Returns",
+      "shot_number": 4,
+      "duration_sec": 6,
+      "time_window": "19s - 25s",
+      "primary_model": "Omni 1.2 Flash",
+      "recommended_veo_model": "Omni 1.2 Flash (720p -> 1080p Free)",
+      "credits_omni_360p_draft": 6,
+      "credits_omni_720p": 18,
+      "credits_smart_hybrid": 18,
+      "credits_lite": 6,
+      "credits_fast": 18,
+      "credits_recommended_hybrid": 18,
+      "beat_type": "MATHARO DEFENDS HIS DIGNITY",
+      "era": "2024 (Luxury Sedan Arrival & Class Humiliation)",
+      "ingredients_count": 3,
+      "ingredients": [
+        {
+          "flow_tag": "@Matharo2024",
+          "id": "CHAR_01B",
+          "name": "Matharo (2024 · Age 20 Gamer Hoodie)",
+          "path": "references/characters/CHAR_01B_matharo_2024_hoodie.png"
+        },
+        {
+          "flow_tag": "@Piseth",
+          "id": "CHAR_03",
+          "name": "Piseth (Age 24 · Wealthy Rival)",
+          "path": "references/characters/CHAR_03_piseth_suit.png"
+        },
+        {
+          "flow_tag": "@LOC14_CampusWalk",
+          "id": "LOC_14",
+          "name": "Sunlit Outdoor Phnom Penh University Courtyard & Gate",
+          "path": "references/locations/LOC_14_outdoor_university_courtyard.png"
+        }
+      ],
+      "locked_voice_tag": "@Voice_Matharo",
+      "voice_style": "calm, firm young man's natural voice",
+      "camera": "Tight handheld medium close-up favoring @Matharo2024, shallow depth of field",
+      "subject_count_lock": "Only @Matharo2024 sharp center-left and @Piseth on the right face off on @LOC14_CampusWalk",
+      "human_realism_cues": "steady unblinking composure followed by one sharp blink, visible skin pores, grounded posture",
+      "action_1x": "Standing tall on @LOC14_CampusWalk, @Matharo2024 locks eyes calmly with @Piseth without raising his voice, shoulders squared.",
+      "speaker": "Matharo",
+      "dialogue": "At least when I promise to show up for her, I don't vanish for a month. Come on, Aneya.",
+      "sfx": "steady breath, light wind across courtyard trees",
+      "google_flow_prompt": "Vertical 9:16 real-camera footage. Only @Matharo2024 sharp center-left and @Piseth on the right face off on @LOC14_CampusWalk. Tight handheld medium close-up favoring @Matharo2024, shallow depth of field, subtle sensor grain, steady unblinking composure followed by one sharp blink, visible skin pores, grounded posture. Standing tall on @LOC14_CampusWalk, @Matharo2024 locks eyes calmly with @Piseth without raising his voice, shoulders squared. In a calm, firm young man's natural voice, @Matharo2024 says: At least when I promise to show up for her, I don't vanish for a month. Come on, Aneya. Sound design: steady breath, light wind across courtyard trees. No music. Single continuous shot.",
+      "omni_talk_to_edit_fix": "Keep the characters, voices, dialogue, and blocking identical. Make skin texture raw and unretouched with visible pores, natural blinks, and authentic handheld camera lighting.",
+      "prompt_word_count": 102
+    },
+    {
+      "shot_id": "EP06_SH05",
+      "episode": "EP06",
+      "episode_title": "The Rich Rival Returns",
+      "shot_number": 5,
+      "duration_sec": 6,
+      "time_window": "25s - 31s",
+      "primary_model": "Omni 1.2 Flash",
+      "recommended_veo_model": "Omni 1.2 Flash (720p -> 1080p Free)",
+      "credits_omni_360p_draft": 6,
+      "credits_omni_720p": 18,
+      "credits_smart_hybrid": 18,
+      "credits_lite": 6,
+      "credits_fast": 18,
+      "credits_recommended_hybrid": 18,
+      "beat_type": "ANEYA PULLS HER HAND BACK",
+      "era": "2024 (Luxury Sedan Arrival & Class Humiliation)",
+      "ingredients_count": 3,
+      "ingredients": [
+        {
+          "flow_tag": "@Matharo2024",
+          "id": "CHAR_01B",
+          "name": "Matharo (2024 · Age 20 Gamer Hoodie)",
+          "path": "references/characters/CHAR_01B_matharo_2024_hoodie.png"
+        },
+        {
+          "flow_tag": "@Aneya2024",
+          "id": "CHAR_02B",
+          "name": "Aneya (2024 · Age 19 Sky-Blue Campus Dress)",
+          "path": "references/characters/CHAR_02B_aneya_2024_blue_dress.png"
+        },
+        {
+          "flow_tag": "@LOC14_CampusWalk",
+          "id": "LOC_14",
+          "name": "Sunlit Outdoor Phnom Penh University Courtyard & Gate",
+          "path": "references/locations/LOC_14_outdoor_university_courtyard.png"
+        }
+      ],
+      "locked_voice_tag": "@Voice_Aneya",
+      "voice_style": "flustered, pleading young woman's voice",
+      "camera": "Intimate handheld two-shot capturing their hands and faces, natural afternoon shade",
+      "subject_count_lock": "Only @Matharo2024 and @Aneya2024 stand together on @LOC14_CampusWalk",
+      "human_realism_cues": "anxious rapid blinks on Aneya, hurt micro-freeze on Matharo's face, authentic skin detail",
+      "action_1x": "@Matharo2024 reaches gently for @Aneya2024's hand to leave together, and she hesitates half a beat, pulling her fingers back anxiously.",
+      "speaker": "Aneya",
+      "dialogue": "Stop, both of you! Matharo, head home first—let me tell Piseth to leave so nobody makes a scene!",
+      "sfx": "small anxious breath catch, shuffling sneakers on stone",
+      "google_flow_prompt": "Vertical 9:16 real-camera footage. Only @Matharo2024 and @Aneya2024 stand together on @LOC14_CampusWalk. Intimate handheld two-shot capturing their hands and faces, natural afternoon shade, subtle sensor grain, anxious rapid blinks on Aneya, hurt micro-freeze on Matharo's face, authentic skin detail. @Matharo2024 reaches gently for @Aneya2024's hand to leave together, and she hesitates half a beat, pulling her fingers back anxiously. In a flustered, pleading young woman's voice, @Aneya2024 says: Stop, both of you! Matharo, head home first—let me tell Piseth to leave so nobody makes a scene! Sound design: small anxious breath catch, shuffling sneakers on stone. No music. Single continuous shot.",
+      "omni_talk_to_edit_fix": "Keep the characters, voices, dialogue, and blocking identical. Make skin texture raw and unretouched with visible pores, natural blinks, and authentic handheld camera lighting.",
+      "prompt_word_count": 101
+    },
+    {
+      "shot_id": "EP06_SH06",
+      "episode": "EP06",
+      "episode_title": "The Rich Rival Returns",
+      "shot_number": 6,
+      "duration_sec": 7,
+      "time_window": "31s - 38s",
+      "primary_model": "Omni 1.2 Flash",
+      "recommended_veo_model": "Omni 1.2 Flash (720p -> 1080p Free)",
+      "credits_omni_360p_draft": 7,
+      "credits_omni_720p": 21,
+      "credits_smart_hybrid": 21,
+      "credits_lite": 7,
+      "credits_fast": 21,
+      "credits_recommended_hybrid": 21,
+      "beat_type": "EP06 CLIFFHANGER — PISETH PRESSES THE ROSES IN",
+      "era": "2024 (Luxury Sedan Arrival & Class Humiliation)",
+      "ingredients_count": 4,
+      "ingredients": [
+        {
+          "flow_tag": "@Piseth",
+          "id": "CHAR_03",
+          "name": "Piseth (Age 24 · Wealthy Rival)",
+          "path": "references/characters/CHAR_03_piseth_suit.png"
+        },
+        {
+          "flow_tag": "@Aneya2024",
+          "id": "CHAR_02B",
+          "name": "Aneya (2024 · Age 19 Sky-Blue Campus Dress)",
+          "path": "references/characters/CHAR_02B_aneya_2024_blue_dress.png"
+        },
+        {
+          "flow_tag": "@PROP08_RoseBouquet",
+          "id": "PROP_08",
+          "name": "Piseth's Black-Wrapped Red Rose Bouquet",
+          "path": "references/props/PROP_08_red_rose_bouquet.png"
+        },
+        {
+          "flow_tag": "@LOC14_CampusWalk",
+          "id": "LOC_14",
+          "name": "Sunlit Outdoor Phnom Penh University Courtyard & Gate",
+          "path": "references/locations/LOC_14_outdoor_university_courtyard.png"
+        }
+      ],
+      "locked_voice_tag": "@Voice_Piseth",
+      "voice_style": "smooth, manipulative low baritone",
+      "camera": "Close over-the-shoulder shot past @Piseth's grey suit onto @Aneya2024's wavering expression, warm sunset light",
+      "subject_count_lock": "Only @Piseth and @Aneya2024 stand near the curb of @LOC14_CampusWalk",
+      "human_realism_cues": "conflicted eyes darting down to the roses, visible skin pores, parted lips and nervous throat swallow",
+      "action_1x": "Once Matharo leaves @LOC14_CampusWalk, @Piseth softens his tone with practiced charm and places @PROP08_RoseBouquet firmly into @Aneya2024's arms.",
+      "speaker": "Piseth",
+      "dialogue": "I messed up leaving you lonely, Aneya. One dinner tonight—you know you never got over me.",
+      "sfx": "crisp black florist paper rustle, low traffic hum",
+      "google_flow_prompt": "Vertical 9:16 real-camera footage. Only @Piseth and @Aneya2024 stand near the curb of @LOC14_CampusWalk. Close over-the-shoulder shot past @Piseth's grey suit onto @Aneya2024's wavering expression, warm sunset light, subtle sensor grain, conflicted eyes darting down to the roses, visible skin pores, parted lips and nervous throat swallow. Once Matharo leaves @LOC14_CampusWalk, @Piseth softens his tone with practiced charm and places @PROP08_RoseBouquet firmly into @Aneya2024's arms. In a smooth, manipulative low baritone, @Piseth says: I messed up leaving you lonely, Aneya. One dinner tonight—you know you never got over me. Sound design: crisp black florist paper rustle, low traffic hum. No music. Single continuous shot.",
+      "omni_talk_to_edit_fix": "Keep the characters, voices, dialogue, and blocking identical. Make skin texture raw and unretouched with visible pores, natural blinks, and authentic handheld camera lighting.",
+      "prompt_word_count": 104
+    }
+  ]
+}

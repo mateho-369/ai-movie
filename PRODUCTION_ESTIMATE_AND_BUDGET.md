@@ -1,69 +1,32 @@
-# 📊 PRODUCTION INVESTIGATION, FORENSIC FIXES & FULL 16-EPISODE ESTIMATE
-## **SECOND CHOICE (ជម្រើសទីពីរ)** — Pure-Reference Architecture v2.0 (`Google Flow` · `Veo 3.1`)
+# 📊 PRODUCTION BUDGET, TIMELINE & 24-EPISODE `OMNI 1.2 FLASH` ESTIMATE (v3.0)
+## **SECOND CHOICE (ជម្រើសទីពីរ)** — `24` Viral Episodes · `144` Real-Human Cuts (`894s` / `14.9m`)
 
 ---
 
-## 🔍 Part 1 — Forensic Diagnosis: Why Your First `EP01` Test Had Glitches & Low Dopamine (And How v2.0 Fixes All 4 Permanently)
+## 🏆 1. Why `24` Viral Micro-Episodes (`6` Cuts / `~37s` Each) Beats `16` Longer Episodes
 
-After reviewing your `EP01` test results on **`Veo 3.1 - Fast`**, we audited every character plate, location plate, and prompt word in the repository and found the **4 exact technical root causes**:
-
-| Symptom You Saw in `EP01` | Exact Root Cause Found in v1.0 | Permanent Fix Engineered in v2.0 |
+| Metric | Old `v2.1` (`Veo 3.1 - Fast`) | **New `v3.0` (`Gemini Omni 1.2 Flash`)** |
 | :--- | :--- | :--- |
-| **1. Ghost `"Person 2"` / Extra Pedestrian Spawning** | Old `aneya_2024_student.png` and `aneya_2026_master.png` were outdoor street/campus half-body portraits that literally had **a blurred pedestrian standing behind Aneya** + `"SORA DINING"` sign text! `Veo 3.1 Ingredients` faithfully copied that background pedestrian into your video as `"person 2"`. | Replaced with **head-to-toe full-body single-person studio reference cards** (`references/characters/CHAR_01A`..`CHAR_06`) on **plain solid studio backdrops (0 background people, 0 street signs)** + added explicit `SUBJECT COUNT LOCK: Strictly ONE/TWO people total in frame — zero background pedestrians or duplicates` to all 128 prompts. |
-| **2. Wrong-Direction Walking / Weird Leg Trajectories** | Old lead portraits cropped off at the waist/thighs (**no legs or shoes visible**) and prompts said vague `"left/right"` without anchoring camera position. | Every character card now shows **100% head-to-shoes anatomy**, and every prompt anchors `(that's where the camera is)` + camera-relative vectors (`walks briskly DOWN the steps STRAIGHT TOWARD the camera`). |
-| **3. Slow-Motion Action & Zero Dopamine** | Old prompts used words like `"slow"`, `"slowly"`, `"dreamy"`, `"unhurried"`, and opened `EP01` with 30 seconds of empty-hallway nostalgia instead of conflict. | **Banned 100% of slow words** across all 128 prompts (`verified = 0 occurrences`). Every shot enforces **`1.0x` real-time brisk human physics** and opens Episode 1 at `0:00s` with the **rainstorm betrayal hook** (`"You were only my second choice"`), followed by book-catch action, best-friend banter, and cliffhangers! |
-| **4. Slow / Sleepy Speech** | Old prompts relied heavily on poetic narrator voiceover and lacked explicit WPM tempo, causing Veo's TTS to default to `~0.75x` dramatic reading. | Switched **85%+ of shots to live on-camera spoken dialogue** using Veo 3.1's native colon syntax (`Speaker says: ...`) locked at **`normal brisk 1.0x real-life conversational speed (145 WPM, lively natural cadence, never speaking at reduced tempo)`** + `"fictional original character, no celebrities, no prominent people"`. |
+| **Model Availability** | `Veo 3.1 - Fast` **retires Dec 5, 2026** | **`Omni 1.2 Flash` (Permanent Flagship)** |
+| **Total Episodes** | `16` Episodes (`8` cuts each) | **`24` Viral Episodes (`6` cuts each = `144` cuts)** — **+50% more episodes & cliffhangers!** |
+| **Episode Length** | `50s–54s` | **`35s–41s` (TikTok / ReelShort #1 `80%+` completion sweet spot!)** |
+| **Ingredients per Shot** | Max `3` (props/cars dropped) | **Up to `10` images + `5` Character Voices (`3–5` clean refs attached per shot!)** |
+| **Human Skin & Motion** | Long `195`-word Veo boilerplate | **Official `81–130` word Real-Human Camera prompts (pores, blinks, handheld drift, colon speech)** |
+| **Cost for `EP01` Tomorrow** | `160 credits` (`Veo Fast`) | **`38 credits` (`360p` Draft) · `106 cr` (`Hybrid`) · `114 cr` (`100% Omni 720p -> Free 1080p`)** |
 
 ---
 
-## 🗂️ Part 2 — Complete 360° Pure-Reference World Inventory (`43` Total Assets · Zero Static Scene Pictures)
+## 💰 2. Complete `24`-Episode Credit Breakdown (`MASTER_SHOT_LIST.json` Verified)
 
-All old static scene pictures (`144` `shots/*.png` and `17` storyboard grids) have been **100% removed**. Every visual in the series is driven purely by reusable **Character/Outfit**, **Location/House/Market**, **Vehicle (Car/Motorbike)**, and **Item/Prop** reference plates:
+- **`Omni 1.2 Flash (360p Draft → Save 720p Free)` (`1 cr/sec`):** **`894 Credits` total** (`~37 cr / episode`)
+- **`Smart Hybrid` (`Omni 1.2 Flash 720p` + `Veo 3.1 Lite 10cr` on solo motion cuts):** **`2,562 Credits` total** (`~107 cr / episode`)
+- **`100% Omni 1.2 Flash (720p → Free 1080p Upscale)` (`3 cr/sec`):** **`2,682 Credits` total** (`~112 cr / episode`)
 
-| Category | Total Planned | Ready on Disk Now | Queued / Missing | Files & Coverage |
-| :--- | :---: | :---: | :---: | :--- |
-| **👤 Full-Body Studio Characters & Era Outfits** | **14** | **14 ✅** | **0** | `Matharo` (`2018` uniform, `2024` gamer hoodie, `2025` athletic, `2026` black knit, `2026` pro jersey), `Aneya` (`2018` uniform, `2024` blue dress, `2024` cardigan, `2026` velvet dress, `2026` silk day blouse), `Piseth`, `Chariya`, `Vuthy`, `Sreymom` |
-| **🏛️ Empty `9:16` Rooms, Houses, Night Market & Venues** | **16** | **16 ✅** | **0** | `LOC_01` Stairs, `LOC_02` Gamer Room, `LOC_03` Aneya Bedroom, `LOC_04` Indoor Library, **`LOC_05` Regenerated Rainy Street (`0` pedestrians)**, `LOC_06` Night Park, `LOC_07` Pro Team Room, `LOC_08` Penthouse, `LOC_09` Glass Café, `LOC_10` Sunset Rooftop, `LOC_11` Matharo Family House, `LOC_12` Aneya Villa, `LOC_13` Night Market, `LOC_14` Outdoor Campus Walk, `LOC_15` Championship Stage Arena, `LOC_16` Golden Mekong Riverside |
-| **🚗 Vehicles (Cars & Motorbikes)** | **4** | **4 ✅** | **0** | `VEH_01` Piseth's Black Luxury Sedan, `VEH_02` Matharo's 2024 Student Motorbike + 2 Helmets, `VEH_03` Matharo's 2026 Matte-Black Coupe, `VEH_04` Rainy Luxury Car Interior |
-| **🎒 Story Items & Props** | **6** | **6 ✅** | **0** | `PROP_01` Blue Study Book & Kraft Notebook, `PROP_02` Matte-Black Umbrella, `PROP_03` Two Iced Boba Cups, `PROP_04` Black Smartphone, `PROP_06` Gold Trophy, `PROP_08` Red Rose Bouquet |
-| **🎬 Official Theatrical Series Poster** | **1** | **1 ✅** | **0** | **`POSTER_SECOND_CHOICE_OFFICIAL.png` ✅ READY!** |
-| **TOTAL WORLD ASSETS** | **41** | **41 ✅ (`100%`)** | **0 ✅** | **Triple-audited (`41/41` Ready, `0` Missing, `0` Queued, `100%` `9:16` Portrait)!** |
+### 📅 How Many Days & Dollars to Finish All `24` Episodes (`144` Shots)?
 
----
-
-## 💰 Part 3 — Full 16-Episode Credit, Runtime & Budget Estimation (`Google AI Plus` in Cambodia = `$1.29/mo`)
-
-### Google Flow Credit Rules (Verified 2026)
-- **Plan:** `Google AI Plus` (`$1.29/month` introductory regional pricing in Cambodia) = **`200` monthly base credits + `50` daily refresh credits** (`~1,700 credits/month`).
-- **Per-Clip Flat Pricing (`x1` output, `9:16` Portrait, free `1080p` upscale):**
-  - `Veo 3.1 - Lite` = **`10` credits / clip** (`6s` or `8s`)
-  - `Veo 3.1 - Fast` = **`20` credits / clip** (`6s` or `8s`)
-  - `Veo 3.1 - Quality` = **`100` credits / clip** *(not needed — `Fast` + clean studio references already gives cinema-grade faces & audio!)*
-
-### Episode-by-Episode Breakdown (`8` Crisp High-Dopamine Cuts per Episode = `128` Total Cuts)
-
-| Episode | Title | Era | Cuts | Runtime | All `Lite` (`10cr`) | **Hybrid (`Lite`+`Fast`)** | All `Fast` (`20cr`) |
-| :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
-| **`EP01`** | **Five PM Stairs** *(Flash-Forward Betrayal Hook)* | `2024→2018→2024` | 8 | `52s` | `80 cr` | **`140 cr`** | `160 cr` |
-| **`EP02`** | **Six Years Later** *(Midnight Call & Boba Meet)* | `2024` | 8 | `52s` | `80 cr` | **`140 cr`** | `160 cr` |
-| **`EP03`** | **Under One Umbrella** *(Monsoon Splash Shield)* | `2024` | 8 | `52s` | `80 cr` | **`140 cr`** | `160 cr` |
-| **`EP04`** | **Three Months of Heaven** *(Confession & Rival Horn)* | `2024` | 8 | `50s` | `80 cr` | **`140 cr`** | `160 cr` |
-| **`EP05`** | **The Rich Rival** *(Class Clash & Caught in Rain)* | `2024` | 8 | `52s` | `80 cr` | **`150 cr`** | `160 cr` |
-| **`EP06`** | **Second Choice** *(Rain Breakup & Pro Awakening)* | `2024` | 8 | `52s` | `80 cr` | **`150 cr`** | `160 cr` |
-| **`EP07`** | **Karma and Grind** *(Piseth Dumps Her / MVP Rise)* | `2025` | 8 | `52s` | `80 cr` | **`140 cr`** | `160 cr` |
-| **`EP08`** | **The Glow-Up** *(Trophy, Penthouse & Café Shock)* | `2026` | 8 | `50s` | `80 cr` | **`150 cr`** | `160 cr` |
-| **`EP09`** | **One Chance, My Rules** *(Power Reversal Deal)* | `2026` | 8 | `52s` | `80 cr` | **`150 cr`** | `160 cr` |
-| **`EP10`** | **The Test's Truth** *(Street Boba Test & Piseth Crushed)* | `2026` | 8 | `52s` | `80 cr` | **`150 cr`** | `160 cr` |
-| **`EP11`** | **His World** *(Backstage Arena & Jealousy Spark)* | `2026` | 8 | `50s` | `80 cr` | **`160 cr`** | `160 cr` |
-| **`EP12`** | **Two Hearts at Sunset** *(Wrist Care &Sabotage Hook)* | `2026` | 8 | `50s` | `80 cr` | **`150 cr`** | `160 cr` |
-| **`EP13`** | **Five PM Ritual** *(Reversed Umbrella & Audio Trap)* | `2026` | 8 | `50s` | `80 cr` | **`150 cr`** | `160 cr` |
-| **`EP14`** | **The Last Test** *(Sting Tape & Back-to-Back Title)* | `2026` | 8 | `52s` | `80 cr` | **`150 cr`** | `160 cr` |
-| **`EP15`** | **Full Circle** *(Return to the 5:00 PM Stairs)* | `2026` | 8 | `54s` | `80 cr` | **`150 cr`** | `160 cr` |
-| **`EP16`** | **Only Choice (Finale)** *(Cast Toast & Sunset Ring)* | `2026` | 8 | `52s` | `80 cr` | **`140 cr`** | `160 cr` |
-| **TOTAL** | **Complete 16-Episode Vertical Series** | **`2018–2026`** | **`128`** | **`824s` (`13.7m`)** | **`1,280 cr`** | **`2,350 cr`** | **`2,560 cr`** |
-
-### Total Real-World Schedule & USD Cost Summary
-1. **Ultra-Budget Mode (`100% Veo 3.1 - Lite` = `1,280` credits + `~250` retry buffer = `~1,530` credits):**
-   - Fits inside **1 single month** of `Google AI Plus` (`200` monthly + `27 days × 50 daily` = `1,550 credits`) -> **Total Series Cost = `$1.29 USD`!**
-2. **Cinema-Sweet-Spot Mode (`Veo 3.1 - Fast` or `Hybrid` = `2,350–2,560` credits + `~15%` retries = `~2,800` credits):**
-   - **1 Episode every `3` days** using free daily `50`-credit refreshes across **Month 1 + Month 2** -> **Total Series Cost = `$2.58 USD` total for all 16 episodes in `1080p`!**
+| Workflow Plan | Monthly Cost | Credits Available | Days to Finish All `24` Episodes |
+| :--- | :---: | :---: | :--- |
+| **1 Free Gmail (`360p` Draft → `720p`)** | **`$0`** | `50 cr / day` | **`~18–21 Days`** (`>1` Episode finished every day for free!) |
+| **1 `Google AI Plus` Account (`1080p` Master)** | **`$1.29/mo`** *(KH promo)* | `200/mo + 50/day` (`~1,700/mo`) | **`~45–48 Days`** (`$2.58` total across 2 months; finishes **`EP01` + `EP02` on Day 1**!) |
+| **2 `Google AI Plus` Accounts (`1080p` Fast Track)** | **`$2.58` total** | `400 + 100/day` (`~3,400/mo`) | **`~23–26 Days`** (**`1 Full 1080p Episode Every Single Day`!**) |
+| *(Comparison)* **`Dreamina Basic` (`Seedance 2.0` 7-Day Unlimited)** | **`$5.61`** *(1st mo)* | `Unlimited 720p` (7 days) + `1,575 cr` | **`2–4 Days`** *(fastest non-Google alternative)* |

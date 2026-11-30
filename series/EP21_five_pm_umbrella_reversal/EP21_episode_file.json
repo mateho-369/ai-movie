@@ -1,0 +1,364 @@
+{
+  "episode": "EP21",
+  "slug": "EP21_five_pm_umbrella_reversal",
+  "title": "Five PM Umbrella Reversal",
+  "khmer_title": "ឆ័ត្រម៉ោងប្រាំល្ងាចដែលប្តូរវេន",
+  "era": "2026 (Role-Reversed Rainy Umbrella & Piseth's Smear Plot)",
+  "hook_summary": "In pouring 5:00 PM monsoon rain, Aneya waits outside to hold a black umbrella over Matharo—soaking her own velvet shoulder to keep his championship arm dry—right as bitter Piseth launches an online smear attack.",
+  "shot_count": 6,
+  "duration_sec": 37,
+  "credits_omni_360p_draft": 37,
+  "credits_smart_hybrid": 103,
+  "credits_omni_720p": 111,
+  "credits_all_lite": 37,
+  "credits_hybrid_recommended": 103,
+  "credits_all_fast": 111,
+  "lite_shots": 1,
+  "omni_shots": 5,
+  "workflow_mode": "Google Flow -> Omni 1.2 Flash -> Ingredients to Video (up to 10 refs + Voice Lock) -> Portrait 9:16 -> x1 Output",
+  "human_realism_engine": "v3.0 (Unretouched Skin Pores + Natural Blinks + Subtle Handheld Drift + Unquoted Colon Dialogue + 1s Precision)",
+  "shots": [
+    {
+      "shot_id": "EP21_SH01",
+      "episode": "EP21",
+      "episode_title": "Five PM Umbrella Reversal",
+      "shot_number": 1,
+      "duration_sec": 6,
+      "time_window": "00s - 06s",
+      "primary_model": "Omni 1.2 Flash",
+      "recommended_veo_model": "Omni 1.2 Flash (720p -> 1080p Free)",
+      "credits_omni_360p_draft": 6,
+      "credits_omni_720p": 18,
+      "credits_smart_hybrid": 18,
+      "credits_lite": 6,
+      "credits_fast": 18,
+      "credits_recommended_hybrid": 18,
+      "beat_type": "COLD-OPEN 5:00 PM RAIN UMBRELLA CALLBACK",
+      "era": "2026 (Role-Reversed Rainy Umbrella & Piseth's Smear Plot)",
+      "ingredients_count": 4,
+      "ingredients": [
+        {
+          "flow_tag": "@Aneya2026",
+          "id": "CHAR_02D",
+          "name": "Aneya (2026 · Age 23 Black Velvet Midi Dress)",
+          "path": "references/characters/CHAR_02D_aneya_2026_velvet_dress.png"
+        },
+        {
+          "flow_tag": "@Matharo2026",
+          "id": "CHAR_01D",
+          "name": "Matharo (2026 · Age 24 Master Black Knit)",
+          "path": "references/characters/CHAR_01D_matharo_2026_black_knit.png"
+        },
+        {
+          "flow_tag": "@PROP02_Umbrella",
+          "id": "PROP_02",
+          "name": "Classic Open Matte-Black Rain Umbrella",
+          "path": "references/props/PROP_02_matte_black_umbrella.png"
+        },
+        {
+          "flow_tag": "@LOC05_RainyStreet",
+          "id": "LOC_05",
+          "name": "Rain-Slicked Phnom Penh Shophouse Street at Night",
+          "path": "references/locations/LOC_05_phnom_penh_shophouse_street.png"
+        }
+      ],
+      "locked_voice_tag": "@Voice_Aneya",
+      "voice_style": "lively, devoted young woman's voice",
+      "camera": "Dynamic eye-level handheld two-shot, heavy rain streaking warm shopfront light, subtle operator drift",
+      "subject_count_lock": "Only @Aneya2026 holding @PROP02_Umbrella and @Matharo2026 stand in pouring 5:00 PM rain on @LOC05_RainyStreet",
+      "human_realism_cues": "rain splashing her exposed left velvet shoulder, bright devoted smile, natural blinks",
+      "action_1x": "In pouring 5:00 PM rain on @LOC05_RainyStreet, @Aneya2026 steps briskly up holding @PROP02_Umbrella tilted high over @Matharo2026 so her own left shoulder catches the rain.",
+      "speaker": "Aneya",
+      "dialogue": "Five PM sharp! Get under here—the champion's right arm stays completely dry before finals!",
+      "sfx": "pouring rain drumming taut black umbrella, brisk footsteps",
+      "google_flow_prompt": "Vertical 9:16 real-camera footage. Only @Aneya2026 holding @PROP02_Umbrella and @Matharo2026 stand in pouring 5:00 PM rain on @LOC05_RainyStreet. Dynamic eye-level handheld two-shot, heavy rain streaking warm shopfront light, subtle operator drift, subtle sensor grain, rain splashing her exposed left velvet shoulder, bright devoted smile, natural blinks. In pouring 5:00 PM rain on @LOC05_RainyStreet, @Aneya2026 steps briskly up holding @PROP02_Umbrella tilted high over @Matharo2026 so her own left shoulder catches the rain. In a lively, devoted young woman's voice, @Aneya2026 says: Five PM sharp! Get under here—the champion's right arm stays completely dry before finals! Sound design: pouring rain drumming taut black umbrella, brisk footsteps. No music. Single continuous shot.",
+      "omni_talk_to_edit_fix": "Keep the characters, voices, dialogue, and blocking identical. Make skin texture raw and unretouched with visible pores, natural blinks, and authentic handheld camera lighting.",
+      "prompt_word_count": 109
+    },
+    {
+      "shot_id": "EP21_SH02",
+      "episode": "EP21",
+      "episode_title": "Five PM Umbrella Reversal",
+      "shot_number": 2,
+      "duration_sec": 7,
+      "time_window": "06s - 13s",
+      "primary_model": "Omni 1.2 Flash",
+      "recommended_veo_model": "Omni 1.2 Flash (720p -> 1080p Free)",
+      "credits_omni_360p_draft": 7,
+      "credits_omni_720p": 21,
+      "credits_smart_hybrid": 21,
+      "credits_lite": 7,
+      "credits_fast": 21,
+      "credits_recommended_hybrid": 21,
+      "beat_type": "HE SEES HER SOAKED SHOULDER — MIRROR OF 2024",
+      "era": "2026 (Role-Reversed Rainy Umbrella & Piseth's Smear Plot)",
+      "ingredients_count": 4,
+      "ingredients": [
+        {
+          "flow_tag": "@Matharo2026",
+          "id": "CHAR_01D",
+          "name": "Matharo (2026 · Age 24 Master Black Knit)",
+          "path": "references/characters/CHAR_01D_matharo_2026_black_knit.png"
+        },
+        {
+          "flow_tag": "@Aneya2026",
+          "id": "CHAR_02D",
+          "name": "Aneya (2026 · Age 23 Black Velvet Midi Dress)",
+          "path": "references/characters/CHAR_02D_aneya_2026_velvet_dress.png"
+        },
+        {
+          "flow_tag": "@PROP02_Umbrella",
+          "id": "PROP_02",
+          "name": "Classic Open Matte-Black Rain Umbrella",
+          "path": "references/props/PROP_02_matte_black_umbrella.png"
+        },
+        {
+          "flow_tag": "@LOC05_RainyStreet",
+          "id": "LOC_05",
+          "name": "Rain-Slicked Phnom Penh Shophouse Street at Night",
+          "path": "references/locations/LOC_05_phnom_penh_shophouse_street.png"
+        }
+      ],
+      "locked_voice_tag": "@Voice_Matharo",
+      "voice_style": "deeply moved, warm low baritone",
+      "camera": "Intimate chest-up handheld two-shot beneath the black canopy, warm neon reflections in wet eyes",
+      "subject_count_lock": "Only @Matharo2026 and @Aneya2026 stand close under @PROP02_Umbrella on @LOC05_RainyStreet",
+      "human_realism_cues": "deeply moved micro-expression on Matharo, warm protective pull, real wet skin texture",
+      "action_1x": "Seeing raindrops soaking @Aneya2026's shoulder on @LOC05_RainyStreet—just like his hoodie in 2024—@Matharo2026 covers her hand on @PROP02_Umbrella and pulls her warm against his chest.",
+      "speaker": "Matharo",
+      "dialogue": "You remembered... Come closer, this umbrella covers both of us when you stop standing ten inches away.",
+      "sfx": "warm knit-and-velvet embrace rustle, steady monsoon rain",
+      "google_flow_prompt": "Vertical 9:16 real-camera footage. Only @Matharo2026 and @Aneya2026 stand close under @PROP02_Umbrella on @LOC05_RainyStreet. Intimate chest-up handheld two-shot beneath the black canopy, warm neon reflections in wet eyes, subtle sensor grain, deeply moved micro-expression on Matharo, warm protective pull, real wet skin texture. Seeing raindrops soaking @Aneya2026's shoulder on @LOC05_RainyStreet—just like his hoodie in 2024—@Matharo2026 covers her hand on @PROP02_Umbrella and pulls her warm against his chest. In a deeply moved, warm low baritone, @Matharo2026 says: You remembered... Come closer, this umbrella covers both of us when you stop standing ten inches away. Sound design: warm knit-and-velvet embrace rustle, steady monsoon rain. No music. Single continuous shot.",
+      "omni_talk_to_edit_fix": "Keep the characters, voices, dialogue, and blocking identical. Make skin texture raw and unretouched with visible pores, natural blinks, and authentic handheld camera lighting.",
+      "prompt_word_count": 107
+    },
+    {
+      "shot_id": "EP21_SH03",
+      "episode": "EP21",
+      "episode_title": "Five PM Umbrella Reversal",
+      "shot_number": 3,
+      "duration_sec": 6,
+      "time_window": "13s - 19s",
+      "primary_model": "Omni 1.2 Flash",
+      "recommended_veo_model": "Omni 1.2 Flash (or Veo 3.1 - Lite 10cr)",
+      "credits_omni_360p_draft": 6,
+      "credits_omni_720p": 18,
+      "credits_smart_hybrid": 10,
+      "credits_lite": 6,
+      "credits_fast": 18,
+      "credits_recommended_hybrid": 10,
+      "beat_type": "WALKING IN SYNC UNDER ONE UMBRELLA",
+      "era": "2026 (Role-Reversed Rainy Umbrella & Piseth's Smear Plot)",
+      "ingredients_count": 5,
+      "ingredients": [
+        {
+          "flow_tag": "@Matharo2026",
+          "id": "CHAR_01D",
+          "name": "Matharo (2026 · Age 24 Master Black Knit)",
+          "path": "references/characters/CHAR_01D_matharo_2026_black_knit.png"
+        },
+        {
+          "flow_tag": "@Aneya2026",
+          "id": "CHAR_02D",
+          "name": "Aneya (2026 · Age 23 Black Velvet Midi Dress)",
+          "path": "references/characters/CHAR_02D_aneya_2026_velvet_dress.png"
+        },
+        {
+          "flow_tag": "@PROP02_Umbrella",
+          "id": "PROP_02",
+          "name": "Classic Open Matte-Black Rain Umbrella",
+          "path": "references/props/PROP_02_matte_black_umbrella.png"
+        },
+        {
+          "flow_tag": "@VEH03_MatharoCoupe",
+          "id": "VEH_03",
+          "name": "Matharo's 2026 Satin Matte-Black Champion Coupe",
+          "path": "references/vehicles/VEH_03_matharo_2026_matte_black_coupe.png"
+        },
+        {
+          "flow_tag": "@LOC05_RainyStreet",
+          "id": "LOC_05",
+          "name": "Rain-Slicked Phnom Penh Shophouse Street at Night",
+          "path": "references/locations/LOC_05_phnom_penh_shophouse_street.png"
+        }
+      ],
+      "locked_voice_tag": "@Voice_Aneya",
+      "voice_style": "warm, joyful young woman's voice",
+      "camera": "Front handheld tracking medium shot moving backward, shimmering wet street reflections",
+      "subject_count_lock": "Only @Matharo2026 and @Aneya2026 walk under @PROP02_Umbrella toward @VEH03_MatharoCoupe on @LOC05_RainyStreet",
+      "human_realism_cues": "natural synchronized stride, relaxed unposed laughter, arm draped warmly around her shoulder",
+      "action_1x": "With his arm around her beneath @PROP02_Umbrella on @LOC05_RainyStreet, @Matharo2026 and @Aneya2026 walk straight toward @VEH03_MatharoCoupe laughing together.",
+      "speaker": "Aneya",
+      "dialogue": "Took us eight years to finally hold one umbrella straight down the middle!",
+      "sfx": "synchronized footsteps on wet pavement, warm laughter",
+      "google_flow_prompt": "Vertical 9:16 real-camera footage. Only @Matharo2026 and @Aneya2026 walk under @PROP02_Umbrella toward @VEH03_MatharoCoupe on @LOC05_RainyStreet. Front handheld tracking medium shot moving backward, shimmering wet street reflections, subtle sensor grain, natural synchronized stride, relaxed unposed laughter, arm draped warmly around her shoulder. With his arm around her beneath @PROP02_Umbrella on @LOC05_RainyStreet, @Matharo2026 and @Aneya2026 walk straight toward @VEH03_MatharoCoupe laughing together. In a warm, joyful young woman's voice, @Aneya2026 says: Took us eight years to finally hold one umbrella straight down the middle! Sound design: synchronized footsteps on wet pavement, warm laughter. No music. Single continuous shot.",
+      "omni_talk_to_edit_fix": "Keep the characters, voices, dialogue, and blocking identical. Make skin texture raw and unretouched with visible pores, natural blinks, and authentic handheld camera lighting.",
+      "prompt_word_count": 95
+    },
+    {
+      "shot_id": "EP21_SH04",
+      "episode": "EP21",
+      "episode_title": "Five PM Umbrella Reversal",
+      "shot_number": 4,
+      "duration_sec": 6,
+      "time_window": "19s - 25s",
+      "primary_model": "Omni 1.2 Flash",
+      "recommended_veo_model": "Omni 1.2 Flash (720p -> 1080p Free)",
+      "credits_omni_360p_draft": 6,
+      "credits_omni_720p": 18,
+      "credits_smart_hybrid": 18,
+      "credits_lite": 6,
+      "credits_fast": 18,
+      "credits_recommended_hybrid": 18,
+      "beat_type": "PISETH LAUNCHES THE FAKE SCANDAL ONLINE",
+      "era": "2026 (Role-Reversed Rainy Umbrella & Piseth's Smear Plot)",
+      "ingredients_count": 3,
+      "ingredients": [
+        {
+          "flow_tag": "@Piseth",
+          "id": "CHAR_03",
+          "name": "Piseth (Age 24 · Wealthy Rival)",
+          "path": "references/characters/CHAR_03_piseth_suit.png"
+        },
+        {
+          "flow_tag": "@PROP04_Smartphone",
+          "id": "PROP_04",
+          "name": "Sleek Matte-Black Smartphone (Glowing Chat UI)",
+          "path": "references/props/PROP_04_black_smartphone.png"
+        },
+        {
+          "flow_tag": "@LOC09_GlassCafe",
+          "id": "LOC_09",
+          "name": "Upscale Phnom Penh Glass-Wall Rainy Café",
+          "path": "references/locations/LOC_09_upscale_2026_cafe.png"
+        }
+      ],
+      "locked_voice_tag": "@Voice_Piseth",
+      "voice_style": "venomous, bitter low baritone",
+      "camera": "Low-key handheld close-up on @Piseth glaring at @PROP04_Smartphone, cold blue screen glow",
+      "subject_count_lock": "Only @Piseth sits alone at a dim corner table in @LOC09_GlassCafe",
+      "human_realism_cues": "bitter jaw clench, cold narrowed eyes, visible skin pores in moody sidelight",
+      "action_1x": "Alone in a dim corner of @LOC09_GlassCafe, @Piseth glares at a fan photo of Matharo and Aneya on @PROP04_Smartphone and transfers payment to gossip pages.",
+      "speaker": "Piseth",
+      "dialogue": "Embarrass my family and play happy couple? Let's drop cropped gold-digger photos the night before his finals.",
+      "sfx": "sharp touchscreen tap, cold glass set on table",
+      "google_flow_prompt": "Vertical 9:16 real-camera footage. Only @Piseth sits alone at a dim corner table in @LOC09_GlassCafe. Low-key handheld close-up on @Piseth glaring at @PROP04_Smartphone, cold blue screen glow, subtle sensor grain, bitter jaw clench, cold narrowed eyes, visible skin pores in moody sidelight. Alone in a dim corner of @LOC09_GlassCafe, @Piseth glares at a fan photo of Matharo and Aneya on @PROP04_Smartphone and transfers payment to gossip pages. In a venomous, bitter low baritone, @Piseth says: Embarrass my family and play happy couple? Let's drop cropped gold-digger photos the night before his finals. Sound design: sharp touchscreen tap, cold glass set on table. No music. Single continuous shot.",
+      "omni_talk_to_edit_fix": "Keep the characters, voices, dialogue, and blocking identical. Make skin texture raw and unretouched with visible pores, natural blinks, and authentic handheld camera lighting.",
+      "prompt_word_count": 107
+    },
+    {
+      "shot_id": "EP21_SH05",
+      "episode": "EP21",
+      "episode_title": "Five PM Umbrella Reversal",
+      "shot_number": 5,
+      "duration_sec": 6,
+      "time_window": "25s - 31s",
+      "primary_model": "Omni 1.2 Flash",
+      "recommended_veo_model": "Omni 1.2 Flash (720p -> 1080p Free)",
+      "credits_omni_360p_draft": 6,
+      "credits_omni_720p": 18,
+      "credits_smart_hybrid": 18,
+      "credits_lite": 6,
+      "credits_fast": 18,
+      "credits_recommended_hybrid": 18,
+      "beat_type": "CHARIYA RUSHES IN WITH VIRAL SMEAR POSTS",
+      "era": "2026 (Role-Reversed Rainy Umbrella & Piseth's Smear Plot)",
+      "ingredients_count": 4,
+      "ingredients": [
+        {
+          "flow_tag": "@Aneya2026",
+          "id": "CHAR_02D",
+          "name": "Aneya (2026 · Age 23 Black Velvet Midi Dress)",
+          "path": "references/characters/CHAR_02D_aneya_2026_velvet_dress.png"
+        },
+        {
+          "flow_tag": "@Chariya",
+          "id": "CHAR_04",
+          "name": "Chariya (Age 21–23 · Aneya's Best Friend)",
+          "path": "references/characters/CHAR_04_chariya_cardigan.png"
+        },
+        {
+          "flow_tag": "@PROP04_Smartphone",
+          "id": "PROP_04",
+          "name": "Sleek Matte-Black Smartphone (Glowing Chat UI)",
+          "path": "references/props/PROP_04_black_smartphone.png"
+        },
+        {
+          "flow_tag": "@LOC03_AneyaRoom",
+          "id": "LOC_03",
+          "name": "Aneya's Warm Bedroom & Study Desk",
+          "path": "references/locations/LOC_03_aneya_bedroom.png"
+        }
+      ],
+      "locked_voice_tag": "@Voice_Chariya",
+      "voice_style": "panicked, urgent best-friend voice",
+      "camera": "Urgent handheld two-shot, quick camera pan from phone screen to Aneya's face",
+      "subject_count_lock": "Only @Aneya2026 and @Chariya appear inside night-lit @LOC03_AneyaRoom",
+      "human_realism_cues": "alarmed wide eyes on Chariya, shocked inhale and pale resolve on Aneya",
+      "action_1x": "Inside @LOC03_AneyaRoom that night, @Chariya rushes over showing @PROP04_Smartphone exploding with cropped old photos of Piseth's black sedan.",
+      "speaker": "Chariya",
+      "dialogue": "Aneya, Piseth paid gossip pages to post cropped 2024 photos—they're accusing you of sabotaging Matharo before finals!",
+      "sfx": "rapid notification chimes, sharp gasp",
+      "google_flow_prompt": "Vertical 9:16 real-camera footage. Only @Aneya2026 and @Chariya appear inside night-lit @LOC03_AneyaRoom. Urgent handheld two-shot, quick camera pan from phone screen to Aneya's face, subtle sensor grain, alarmed wide eyes on Chariya, shocked inhale and pale resolve on Aneya. Inside @LOC03_AneyaRoom that night, @Chariya rushes over showing @PROP04_Smartphone exploding with cropped old photos of Piseth's black sedan. In a panicked, urgent best-friend voice, @Chariya says: Aneya, Piseth paid gossip pages to post cropped 2024 photos—they're accusing you of sabotaging Matharo before finals! Sound design: rapid notification chimes, sharp gasp. No music. Single continuous shot.",
+      "omni_talk_to_edit_fix": "Keep the characters, voices, dialogue, and blocking identical. Make skin texture raw and unretouched with visible pores, natural blinks, and authentic handheld camera lighting.",
+      "prompt_word_count": 94
+    },
+    {
+      "shot_id": "EP21_SH06",
+      "episode": "EP21",
+      "episode_title": "Five PM Umbrella Reversal",
+      "shot_number": 6,
+      "duration_sec": 6,
+      "time_window": "31s - 37s",
+      "primary_model": "Omni 1.2 Flash",
+      "recommended_veo_model": "Omni 1.2 Flash (720p -> 1080p Free)",
+      "credits_omni_360p_draft": 6,
+      "credits_omni_720p": 18,
+      "credits_smart_hybrid": 18,
+      "credits_lite": 6,
+      "credits_fast": 18,
+      "credits_recommended_hybrid": 18,
+      "beat_type": "EP21 CLIFFHANGER — SPONSORS DEMAND MATHARO CUT HER OFF",
+      "era": "2026 (Role-Reversed Rainy Umbrella & Piseth's Smear Plot)",
+      "ingredients_count": 4,
+      "ingredients": [
+        {
+          "flow_tag": "@Matharo2026",
+          "id": "CHAR_01D",
+          "name": "Matharo (2026 · Age 24 Master Black Knit)",
+          "path": "references/characters/CHAR_01D_matharo_2026_black_knit.png"
+        },
+        {
+          "flow_tag": "@Sreymom",
+          "id": "CHAR_06",
+          "name": "Sreymom (Age 23 · Pro Esports Team Manager)",
+          "path": "references/characters/CHAR_06_sreymom_denim.png"
+        },
+        {
+          "flow_tag": "@PROP04_Smartphone",
+          "id": "PROP_04",
+          "name": "Sleek Matte-Black Smartphone (Glowing Chat UI)",
+          "path": "references/props/PROP_04_black_smartphone.png"
+        },
+        {
+          "flow_tag": "@LOC08_Penthouse",
+          "id": "LOC_08",
+          "name": "Matharo's 2026 Modern Skyline Penthouse",
+          "path": "references/locations/LOC_08_matharo_2026_penthouse.png"
+        }
+      ],
+      "locked_voice_tag": "@Voice_Sreymom",
+      "voice_style": "serious, high-stakes manager voice",
+      "camera": "Tense eye-level handheld two-shot, cool city night glow, shallow depth of field",
+      "subject_count_lock": "Only @Matharo2026 and @Sreymom stand by the night skyline glass of @LOC08_Penthouse",
+      "human_realism_cues": "urgent concern on Sreymom, rock-solid unblinking calm on Matharo's face",
+      "action_1x": "In @LOC08_Penthouse, @Sreymom holds up @PROP04_Smartphone buzzing with sponsor calls while @Matharo2026 reads the smear headline with icy calm.",
+      "speaker": "Sreymom",
+      "dialogue": "Sponsors want a press statement tonight, Matharo. Deny knowing her and all the heat on you disappears.",
+      "sfx": "vibrating phone buzz, tense penthouse silence",
+      "google_flow_prompt": "Vertical 9:16 real-camera footage. Only @Matharo2026 and @Sreymom stand by the night skyline glass of @LOC08_Penthouse. Tense eye-level handheld two-shot, cool city night glow, shallow depth of field, subtle sensor grain, urgent concern on Sreymom, rock-solid unblinking calm on Matharo's face. In @LOC08_Penthouse, @Sreymom holds up @PROP04_Smartphone buzzing with sponsor calls while @Matharo2026 reads the smear headline with icy calm. In a serious, high-stakes manager voice, @Sreymom says: Sponsors want a press statement tonight, Matharo. Deny knowing her and all the heat on you disappears. Sound design: vibrating phone buzz, tense penthouse silence. No music. Single continuous shot.",
+      "omni_talk_to_edit_fix": "Keep the characters, voices, dialogue, and blocking identical. Make skin texture raw and unretouched with visible pores, natural blinks, and authentic handheld camera lighting.",
+      "prompt_word_count": 98
+    }
+  ]
+}

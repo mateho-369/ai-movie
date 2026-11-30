@@ -1,31 +1,23 @@
 1
-00:00:00,200 --> 00:00:05,800
+00:00:00,150 --> 00:00:06,850
 Aneya: I'm sorry Matharo, you were good to me, but you were only my second choice.
 
 2
-00:00:06,200 --> 00:00:11,800
+00:00:07,150 --> 00:00:12,850
 Matharo (VO): Six years before she broke me in the rain, my whole day revolved around five PM.
 
 3
-00:00:12,200 --> 00:00:19,800
+00:00:13,150 --> 00:00:20,850
 Aneya: Oh! You caught it—thank you! You're always on these stairs right at five, aren't you?
 
 4
-00:00:20,200 --> 00:00:25,800
+00:00:21,150 --> 00:00:26,850
 Matharo: Uh—yeah! My class just ends right here. See you tomorrow!
 
 5
-00:00:26,200 --> 00:00:31,800
-Vuthy: Six whole months and you still didn't ask for her number?! Bro, ask her tomorrow at five!
+00:00:27,150 --> 00:00:32,850
+Vuthy: Six whole months and you still didn't ask for her number?! Ask her tomorrow at five, bro!
 
 6
-00:00:32,200 --> 00:00:37,800
-Matharo: Five-oh-five... wait, why are all the doors locked? Where did her class go?!
-
-7
-00:00:38,200 --> 00:00:43,800
-Matharo (VO): She transferred schools that exact week. Six years of silence—until midnight tonight.
-
-8
-00:00:44,200 --> 00:00:51,800
-Matharo: No way... Aneya?! She actually just sent me a friend request—and she's typing right now!
+00:00:33,150 --> 00:00:37,850
+Matharo: Tomorrow at five PM sharp—no more chickening out.

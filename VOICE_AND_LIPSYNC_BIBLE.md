@@ -1,23 +1,17 @@
-# 🎙️ VOICE & LIP-SYNC BIBLE (v2.0 — Normal `145 WPM` Real-Life Tempo)
-## **SECOND CHOICE (ជម្រើសទីពីរ)** — `Veo 3.1` Native Audio & Dialogue Rules
+# 🎙️ VOICE, DIALOGUE & LIP-SYNC BIBLE (`Gemini Omni 1.2 Flash` v3.0)
+## **SECOND CHOICE (ជម្រើសទីពីរ)** — Official Colon Syntax & Locked Cast Voices
 
-## 1. Why v1.0 Sounded Too Slow — And How v2.0 Fixes It
-In `Veo 3.1`, vague emotional cues (`"softly"`, `"quietly"`, `"wistful"`, `"whisper"`) cause speech synthesis to drop to `~90 WPM` (`0.65x` sleepy speed) or fail audio generation outright.
+## 1. Google's #1 Official `Omni 1.2 Flash` Speech Rule
+From Google's official `Gemini Omni 1.2 Flash` prompting documentation:
+> **"Quotes render text; colons speak."**
+> *"To prevent the model from rendering text in the video, use a colon (`:`) after the speaker's action to denote speech and avoid using quotation marks."*
 
-**v2.0 Mandatory Vocal Rule (Baked Into All 128 Shots):**
-- **Target Speaking Tempo:** **`140–150 WPM` (`1.0x` crisp, natural real-life conversational tempo)** — the exact speed of modern Netflix K-dramas and viral TikTok microdramas.
-- **Syntax Format:** Always use Veo 3.1's clean colon syntax **without quotation marks** (prevents Veo from burning ugly garbled subtitles onto the video!):
-  ```text
-  Live on-camera dialogue with accurate lip-sync — Matharo speaks English at normal brisk 1.0x real-life conversational speed (145 WPM, natural human emotion and lively pacing, never speaking at reduced tempo) and says: Look me in the eye and tell me the truth—why did you text me out of nowhere after six years?!
-  ```
-- **Minimum Utterance Length:** Always `4–18` natural spoken words (never 1-word whispers like `"Hello"` which trigger Flow's experimental audio error).
+**Verified Across All `144` Prompts (`0` Quotation Marks Inside Prompts!):**
+```text
+In a trembling, guilty young woman's natural voice, @Aneya2024Cardigan says: I'm sorry Matharo, you were good to me, but you were only my second choice. Sound design: heavy tropical rain pattering wet asphalt and car roof, quiet shaky breath. No music. Single continuous shot.
+```
 
-## 2. Character Vocal Profiles (`1.0x` Natural Speed)
-- **Matharo (`2018` Age 18):** Youthful, earnest, quick slightly nervous cadence when flustered around Aneya.
-- **Matharo (`2024` Age 20):** Warm, upbeat, affectionate natural baritone-tenor; raw and direct during the EP06 rain confrontation.
-- **Matharo (`2026` Age 24):** Grounded, resonant, crisp, effortlessly confident baritone — calm authority, never sluggish.
-- **Aneya (`2018`–`2024`):** Bright, clear, lively young-adult soprano-alto; conflicted and emotional in EP06.
-- **Aneya (`2026` Age 23):** Warm, mature, sincere, decisive — speaks directly from the heart without hesitation.
-- **Vuthy:** High-energy, fast comedic best-friend rhythm, warm supportive hype-man energy.
-- **Piseth:** Smooth, entitled, fast-talking upper-class arrogance that cracks under pressure in EP10 & EP14.
-- **Chariya & Sreymom:** Crisp, articulate, protective, sharp-witted delivery.
+## 2. Why `Omni 1.2 Flash` Sounds & Looks More Human Than `Veo 3.1`
+1. **Zero Unwanted Background Music:** Adding `No music.` in the `Sound design:` line suppresses unwanted stock music cleanly (`Omni 1.2` obeys `No music.` far better than `Veo 3.1`).
+2. **Locked Character Voices Across All `24` Episodes:** Create saved Characters in Google Flow (`Left Menu -> Character -> Select Voice`) so `Matharo`, `Aneya`, `Piseth`, `Vuthy`, `Chariya`, and `Sreymom` retain identical vocal timbres in every episode.
+3. **`1`-Second Precision Clip Sizing (`5s` / `6s` / `7s` / `8s`):** Every spoken line is matched to its exact natural `140–150 WPM` syllable length so actors finish speaking naturally without awkward frozen staring at the end of a clip!

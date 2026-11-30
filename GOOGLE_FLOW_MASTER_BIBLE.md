@@ -1,21 +1,36 @@
-# 🎬 GOOGLE FLOW MASTER OPERATING BIBLE (Pure-Reference v2.1 — 41/41 Complete)
-## **SECOND CHOICE (ជម្រើសទីពីរ)** — Zero Scene Pictures · Zero Missing Assets · Zero Glitches
+# 🎬 GOOGLE FLOW MASTER OPERATING BIBLE (`Gemini Omni 1.2 Flash` v3.0 — `41/41` Complete)
+## **SECOND CHOICE (ជម្រើសទីពីរ)** — `24` Viral Episodes · `144` Real-Human Cuts · Zero Glitches
 
 ---
 
-## ⚡ 1. Exact Google Flow Settings (Set Once Per Project!)
+## ⚡ 1. Exact Google Flow Settings for `Omni 1.2 Flash` (Set Once!)
 
-Open **`labs.google/fx/tools/flow`** → Create Project **`SECOND CHOICE`**:
+Open **`labs.google/fx/tools/flow`** → Create Project **`SECOND CHOICE - OMNI v3`**:
 1. **Media Type:** `Video` (`វីដេអូ`)
-2. **Mode:** **`Ingredients to Video`** *(attach up to `3` clean reference plates per shot — NEVER `Frames to Video`!)*
-3. **Orientation:** **`Portrait (9:16)`** (`បញ្ឈរ 9:16`)
-4. **Outputs per Generation:** **`x1`** *(saves 50%–75% of credits!)*
-5. **Model:** `Veo 3.1 - Fast` (`20` cr) for lip-sync dialogue · `Veo 3.1 - Lite` (`10` cr) for brisk movement/B-roll.
-6. **Resolution:** Generate `720p`, then click **Free `1080p` Upscale (`0` credits)**!
+2. **Model:** **`Omni 1.2 Flash`** *(permanent flagship model — `Veo 3.1 Fast/Quality` & `Omni 1.1` retire Dec 5, 2026!)*
+3. **Mode:** **`Ingredients`** (`Ingredients to Video` — attach **`2` to `5` clean reference plates** per shot + locked Character Voices!)
+4. **Orientation:** **`Portrait (9:16)`** (`បញ្ឈរ 9:16`)
+5. **Outputs per Generation:** **`x1`** *(saves 50%–75% of credits!)*
+6. **Duration:** Set the **exact `1`-second-precision duration** listed on each shot (`5s`, `6s`, `7s`, or `8s`) — `Omni 1.2 Flash` bills by the second (`3 cr/s` at `720p`, `1 cr/s` at `360p`), so exact timing prevents awkward end-stares AND saves credits!
+7. **Resolution:**
+   - **Draft Test (`360p` → Download `720p`):** `1 credit / second` (`~37 cr` per full 6-shot episode!)
+   - **Master Render (`720p` → Save `1080p Upscaled` for `0` extra credits on AI Plus/Pro):** `3 credits / second` (`~112 cr` per full 6-shot episode!)
 
 ---
 
-## 🏷️ 2. Complete `41/41` Ready Reference Asset Registry (`100%` Generated & Verified!)
+## 🎙️ 2. Cast Voice Locking (`Left Menu -> Character -> Select Voice`)
+
+Create these `6` saved Characters once in Google Flow so every character keeps the **exact same voice** across all `24` episodes (`144` shots):
+- **`Matharo` (`@Voice_Matharo`):** Warm, grounded young adult male voice (natural tenor-baritone, 1.0x conversational pace).
+- **`Aneya` (`@Voice_Aneya`):** Clear, expressive young adult female voice (warm mid-alto, natural emotional breath).
+- **`Piseth` (`@Voice_Piseth`):** Smooth, confident upper-class male baritone.
+- **`Vuthy` (`@Voice_Vuthy`):** Energetic, friendly young male tenor.
+- **`Chariya` (`@Voice_Chariya`):** Crisp, candid best-friend female alto.
+- **`Sreymom` (`@Voice_Sreymom`):** Poised, confident pro-manager female mezzo.
+
+---
+
+## 🏷️ 3. Complete `41/41` Ready Reference Asset Registry (`100%` Generated & Verified!)
 
 ### 👤 A. Head-to-Toe Solid-Studio Character & Outfit Cards (`14/14` READY in `references/characters/`)
 | Flow `@Tag` | File Path | Exact Wardrobe | Status |
@@ -55,21 +70,7 @@ Open **`labs.google/fx/tools/flow`** → Create Project **`SECOND CHOICE`**:
 | `@LOC15_ChampArena` | `references/locations/LOC_15_championship_stage_arena.png` | Grand 2026 pro esports championship main stage arena | ✅ READY |
 | `@LOC16_GoldenRiver` | `references/locations/LOC_16_golden_mekong_riverside.png` | Golden-hour sunset Mekong riverside promenade & iron railing | ✅ READY |
 
-### 🚗 C. Clean Studio Vehicles (`4/4` READY in `references/vehicles/`)
-| Flow `@Tag` | File Path | Vehicle Description | Status |
-| :--- | :--- | :--- | :---: |
-| `@VEH01_PisethSedan` | `references/vehicles/VEH_01_piseth_black_luxury_sedan.png` | Piseth's jet-black executive four-door luxury sedan | ✅ READY |
-| `@VEH02_StudentMoto` | `references/vehicles/VEH_02_matharo_2024_student_motorbike.png` | Matharo's 2024 matte-navy 125cc student motorbike + 2 helmets | ✅ READY |
-| `@VEH03_MatharoCoupe` | `references/vehicles/VEH_03_matharo_2026_matte_black_coupe.png` | Matharo's 2026 satin matte-black luxury sport coupe | ✅ READY |
-| `@VEH04_LuxuryCarInterior` | `references/vehicles/VEH_04_luxury_car_rainy_interior.png` | Rainy night black leather luxury car front cabin interior | ✅ READY |
-
-### 🎒 D. Clean Isolated Story Props (`6/6` READY in `references/props/`) + Official Poster (`1/1` READY)
-| Flow `@Tag` | File Path | Item Description | Status |
-| :--- | :--- | :--- | :---: |
-| `@PROP01_Notebook` | `references/props/PROP_01_textbook_and_kraft_notebook.png` | Sky-blue study book + brown kraft confession notebook + pen | ✅ READY |
-| `@PROP02_Umbrella` | `references/props/PROP_02_matte_black_umbrella.png` | Classic open matte-black rain umbrella | ✅ READY |
-| `@PROP03_BobaCups` | `references/props/PROP_03_iced_boba_milk_tea_pair.png` | Two iced brown-sugar boba milk tea cups | ✅ READY |
-| `@PROP04_Smartphone` | `references/props/PROP_04_black_smartphone.png` | Sleek matte-black smartphone with glowing abstract chat bubbles | ✅ READY |
-| `@PROP06_GoldTrophy` | `references/props/PROP_06_gold_esports_trophy.png` | 2026 brushed-gold & crystal championship cup trophy | ✅ READY |
-| `@PROP08_RoseBouquet` | `references/props/PROP_08_red_rose_bouquet.png` | Luxury black-wrapped bouquet of 24 deep red roses | ✅ READY |
-| `@OfficialPoster` | `POSTER_SECOND_CHOICE_OFFICIAL.png` | Official vertical theatrical series poster (`9:16`) | ✅ READY |
+### 🚗 C. Clean Studio Vehicles (`4/4` READY) + Story Props (`6/6` READY) + Poster (`1/1` READY)
+- **Vehicles:** `@VEH01_PisethSedan`, `@VEH02_StudentMoto`, `@VEH03_MatharoCoupe`, `@VEH04_LuxuryCarInterior` (`100%` used in v3.0!)
+- **Props:** `@PROP01_Notebook`, `@PROP02_Umbrella`, `@PROP03_BobaCups`, `@PROP04_Smartphone`, `@PROP06_GoldTrophy`, `@PROP08_RoseBouquet`
+- **Official Poster:** `POSTER_SECOND_CHOICE_OFFICIAL.png`

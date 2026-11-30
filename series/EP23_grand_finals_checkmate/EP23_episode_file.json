@@ -1,0 +1,328 @@
+{
+  "episode": "EP23",
+  "slug": "EP23_grand_finals_checkmate",
+  "title": "Grand Finals Checkmate",
+  "khmer_title": "ជ័យជម្នះថ្ងៃផ្តាច់ព្រ័ត្រ",
+  "era": "2026 (Piseth Ruined & Back-to-Back Championship Clutch)",
+  "hook_summary": "Chariya blocks Piseth with live video while Aneya races to the Grand Finals arena; cleared of every smear, Matharo locks eyes with Aneya in the front row, wins back-to-back titles, and calls her out on the live stage mic!",
+  "shot_count": 6,
+  "duration_sec": 36,
+  "credits_omni_360p_draft": 36,
+  "credits_smart_hybrid": 103,
+  "credits_omni_720p": 108,
+  "credits_all_lite": 36,
+  "credits_hybrid_recommended": 103,
+  "credits_all_fast": 108,
+  "lite_shots": 1,
+  "omni_shots": 5,
+  "workflow_mode": "Google Flow -> Omni 1.2 Flash -> Ingredients to Video (up to 10 refs + Voice Lock) -> Portrait 9:16 -> x1 Output",
+  "human_realism_engine": "v3.0 (Unretouched Skin Pores + Natural Blinks + Subtle Handheld Drift + Unquoted Colon Dialogue + 1s Precision)",
+  "shots": [
+    {
+      "shot_id": "EP23_SH01",
+      "episode": "EP23",
+      "episode_title": "Grand Finals Checkmate",
+      "shot_number": 1,
+      "duration_sec": 6,
+      "time_window": "00s - 06s",
+      "primary_model": "Omni 1.2 Flash",
+      "recommended_veo_model": "Omni 1.2 Flash (720p -> 1080p Free)",
+      "credits_omni_360p_draft": 6,
+      "credits_omni_720p": 18,
+      "credits_smart_hybrid": 18,
+      "credits_lite": 6,
+      "credits_fast": 18,
+      "credits_recommended_hybrid": 18,
+      "beat_type": "COLD-OPEN CHARIYA BLOCKS PISETH ON VIDEO",
+      "era": "2026 (Piseth Ruined & Back-to-Back Championship Clutch)",
+      "ingredients_count": 4,
+      "ingredients": [
+        {
+          "flow_tag": "@Chariya",
+          "id": "CHAR_04",
+          "name": "Chariya (Age 21–23 · Aneya's Best Friend)",
+          "path": "references/characters/CHAR_04_chariya_cardigan.png"
+        },
+        {
+          "flow_tag": "@Piseth",
+          "id": "CHAR_03",
+          "name": "Piseth (Age 24 · Wealthy Rival)",
+          "path": "references/characters/CHAR_03_piseth_suit.png"
+        },
+        {
+          "flow_tag": "@PROP04_Smartphone",
+          "id": "PROP_04",
+          "name": "Sleek Matte-Black Smartphone (Glowing Chat UI)",
+          "path": "references/props/PROP_04_black_smartphone.png"
+        },
+        {
+          "flow_tag": "@LOC09_GlassCafe",
+          "id": "LOC_09",
+          "name": "Upscale Phnom Penh Glass-Wall Rainy Café",
+          "path": "references/locations/LOC_09_upscale_2026_cafe.png"
+        }
+      ],
+      "locked_voice_tag": "@Voice_Chariya",
+      "voice_style": "bold, fiery best-friend voice",
+      "camera": "Dynamic handheld medium two-shot by the glass café door, bright daylight",
+      "subject_count_lock": "Only @Chariya holding up @PROP04_Smartphone left and frozen @Piseth right stand near @LOC09_GlassCafe exit",
+      "human_realism_cues": "fearless smirk on Chariya, panicked flinch and raised hand hiding face on Piseth",
+      "action_1x": "As @Piseth lunges to follow Aneya in @LOC09_GlassCafe, @Chariya steps squarely into his path filming him live on @PROP04_Smartphone.",
+      "speaker": "Chariya",
+      "dialogue": "Take one more step and your dad's board watches Part Two live! Have fun with the defamation suit!",
+      "sfx": "video recording beep, glass café door swinging shut behind Aneya",
+      "google_flow_prompt": "Vertical 9:16 real-camera footage. Only @Chariya holding up @PROP04_Smartphone left and frozen @Piseth right stand near @LOC09_GlassCafe exit. Dynamic handheld medium two-shot by the glass café door, bright daylight, subtle sensor grain, fearless smirk on Chariya, panicked flinch and raised hand hiding face on Piseth. As @Piseth lunges to follow Aneya in @LOC09_GlassCafe, @Chariya steps squarely into his path filming him live on @PROP04_Smartphone. In a bold, fiery best-friend voice, @Chariya says: Take one more step and your dad's board watches Part Two live! Have fun with the defamation suit! Sound design: video recording beep, glass café door swinging shut behind Aneya. No music. Single continuous shot.",
+      "omni_talk_to_edit_fix": "Keep the characters, voices, dialogue, and blocking identical. Make skin texture raw and unretouched with visible pores, natural blinks, and authentic handheld camera lighting.",
+      "prompt_word_count": 107
+    },
+    {
+      "shot_id": "EP23_SH02",
+      "episode": "EP23",
+      "episode_title": "Grand Finals Checkmate",
+      "shot_number": 2,
+      "duration_sec": 6,
+      "time_window": "06s - 12s",
+      "primary_model": "Omni 1.2 Flash",
+      "recommended_veo_model": "Omni 1.2 Flash (720p -> 1080p Free)",
+      "credits_omni_360p_draft": 6,
+      "credits_omni_720p": 18,
+      "credits_smart_hybrid": 18,
+      "credits_lite": 6,
+      "credits_fast": 18,
+      "credits_recommended_hybrid": 18,
+      "beat_type": "BACKSTAGE CLEARANCE — SREYMOM SALUTES ANEYA",
+      "era": "2026 (Piseth Ruined & Back-to-Back Championship Clutch)",
+      "ingredients_count": 4,
+      "ingredients": [
+        {
+          "flow_tag": "@Matharo2026Jersey",
+          "id": "CHAR_01E",
+          "name": "Matharo (2026 · Pro Esports Champion Jacket)",
+          "path": "references/characters/CHAR_01E_matharo_2026_esports_jersey.png"
+        },
+        {
+          "flow_tag": "@Sreymom",
+          "id": "CHAR_06",
+          "name": "Sreymom (Age 23 · Pro Esports Team Manager)",
+          "path": "references/characters/CHAR_06_sreymom_denim.png"
+        },
+        {
+          "flow_tag": "@PROP04_Smartphone",
+          "id": "PROP_04",
+          "name": "Sleek Matte-Black Smartphone (Glowing Chat UI)",
+          "path": "references/props/PROP_04_black_smartphone.png"
+        },
+        {
+          "flow_tag": "@LOC15_ChampArena",
+          "id": "LOC_15",
+          "name": "Grand 2026 Pro Esports Championship Main Stage Arena",
+          "path": "references/locations/LOC_15_championship_stage_arena.png"
+        }
+      ],
+      "locked_voice_tag": "@Voice_Sreymom",
+      "voice_style": "excited, impressed manager voice",
+      "camera": "Energetic handheld two-shot backstage, booming stage lights pulsing behind curtain",
+      "subject_count_lock": "Only @Matharo2026Jersey and @Sreymom stand behind the lit stage of @LOC15_ChampArena",
+      "human_realism_cues": "impressed grin on Sreymom, proud warm relief lighting up Matharo's eyes",
+      "action_1x": "Backstage at @LOC15_ChampArena right before walkouts, @Sreymom holds up @PROP04_Smartphone showing Piseth's exposed audio trending #1.",
+      "speaker": "Sreymom",
+      "dialogue": "I take everything back—your girl trapped Piseth on tape and cleared our sponsors in ten minutes flat!",
+      "sfx": "arena announcer countdown muffled backstage, proud laugh",
+      "google_flow_prompt": "Vertical 9:16 real-camera footage. Only @Matharo2026Jersey and @Sreymom stand behind the lit stage of @LOC15_ChampArena. Energetic handheld two-shot backstage, booming stage lights pulsing behind curtain, subtle sensor grain, impressed grin on Sreymom, proud warm relief lighting up Matharo's eyes. Backstage at @LOC15_ChampArena right before walkouts, @Sreymom holds up @PROP04_Smartphone showing Piseth's exposed audio trending #1. In a excited, impressed manager voice, @Sreymom says: I take everything back—your girl trapped Piseth on tape and cleared our sponsors in ten minutes flat! Sound design: arena announcer countdown muffled backstage, proud laugh. No music. Single continuous shot.",
+      "omni_talk_to_edit_fix": "Keep the characters, voices, dialogue, and blocking identical. Make skin texture raw and unretouched with visible pores, natural blinks, and authentic handheld camera lighting.",
+      "prompt_word_count": 94
+    },
+    {
+      "shot_id": "EP23_SH03",
+      "episode": "EP23",
+      "episode_title": "Grand Finals Checkmate",
+      "shot_number": 3,
+      "duration_sec": 5,
+      "time_window": "12s - 17s",
+      "primary_model": "Omni 1.2 Flash",
+      "recommended_veo_model": "Omni 1.2 Flash (or Veo 3.1 - Lite 10cr)",
+      "credits_omni_360p_draft": 5,
+      "credits_omni_720p": 15,
+      "credits_smart_hybrid": 10,
+      "credits_lite": 5,
+      "credits_fast": 15,
+      "credits_recommended_hybrid": 10,
+      "beat_type": "ANEYA HURRIES INTO THE FRONT ROW",
+      "era": "2026 (Piseth Ruined & Back-to-Back Championship Clutch)",
+      "ingredients_count": 2,
+      "ingredients": [
+        {
+          "flow_tag": "@Aneya2026",
+          "id": "CHAR_02D",
+          "name": "Aneya (2026 · Age 23 Black Velvet Midi Dress)",
+          "path": "references/characters/CHAR_02D_aneya_2026_velvet_dress.png"
+        },
+        {
+          "flow_tag": "@LOC15_ChampArena",
+          "id": "LOC_15",
+          "name": "Grand 2026 Pro Esports Championship Main Stage Arena",
+          "path": "references/locations/LOC_15_championship_stage_arena.png"
+        }
+      ],
+      "locked_voice_tag": "@Voice_Aneya",
+      "voice_style": "breathless, excited young woman's voice",
+      "camera": "Handheld front tracking medium shot moving ahead of her, golden stage beams behind",
+      "subject_count_lock": "Only @Aneya2026 hurries down the glowing aisle of @LOC15_ChampArena",
+      "human_realism_cues": "breathless happy flush on cheeks, loose tendrils bouncing, eyes shining up toward stage",
+      "action_1x": "Clutching her gold VIP lanyard pass inside @LOC15_ChampArena, @Aneya2026 reaches her front-row spot looking eagerly up at the player booth.",
+      "speaker": "Aneya",
+      "dialogue": "Made it right before match point—let's go, Matharo!",
+      "sfx": "quick heels stopping in aisle, electric stadium rumble",
+      "google_flow_prompt": "Vertical 9:16 real-camera footage. Only @Aneya2026 hurries down the glowing aisle of @LOC15_ChampArena. Handheld front tracking medium shot moving ahead of her, golden stage beams behind, subtle sensor grain, breathless happy flush on cheeks, loose tendrils bouncing, eyes shining up toward stage. Clutching her gold VIP lanyard pass inside @LOC15_ChampArena, @Aneya2026 reaches her front-row spot looking eagerly up at the player booth. In a breathless, excited young woman's voice, @Aneya2026 says: Made it right before match point—let's go, Matharo! Sound design: quick heels stopping in aisle, electric stadium rumble. No music. Single continuous shot.",
+      "omni_talk_to_edit_fix": "Keep the characters, voices, dialogue, and blocking identical. Make skin texture raw and unretouched with visible pores, natural blinks, and authentic handheld camera lighting.",
+      "prompt_word_count": 94
+    },
+    {
+      "shot_id": "EP23_SH04",
+      "episode": "EP23",
+      "episode_title": "Grand Finals Checkmate",
+      "shot_number": 4,
+      "duration_sec": 6,
+      "time_window": "17s - 23s",
+      "primary_model": "Omni 1.2 Flash",
+      "recommended_veo_model": "Omni 1.2 Flash (720p -> 1080p Free)",
+      "credits_omni_360p_draft": 6,
+      "credits_omni_720p": 18,
+      "credits_smart_hybrid": 18,
+      "credits_lite": 6,
+      "credits_fast": 18,
+      "credits_recommended_hybrid": 18,
+      "beat_type": "STAGE EYE-LOCK & TWO-FINGER SALUTE",
+      "era": "2026 (Piseth Ruined & Back-to-Back Championship Clutch)",
+      "ingredients_count": 3,
+      "ingredients": [
+        {
+          "flow_tag": "@Matharo2026Jersey",
+          "id": "CHAR_01E",
+          "name": "Matharo (2026 · Pro Esports Champion Jacket)",
+          "path": "references/characters/CHAR_01E_matharo_2026_esports_jersey.png"
+        },
+        {
+          "flow_tag": "@Vuthy",
+          "id": "CHAR_05",
+          "name": "Vuthy (Age 18–24 · Matharo's Best Friend & Teammate)",
+          "path": "references/characters/CHAR_05_vuthy_flannel.png"
+        },
+        {
+          "flow_tag": "@LOC15_ChampArena",
+          "id": "LOC_15",
+          "name": "Grand 2026 Pro Esports Championship Main Stage Arena",
+          "path": "references/locations/LOC_15_championship_stage_arena.png"
+        }
+      ],
+      "locked_voice_tag": "@Voice_Matharo",
+      "voice_style": "locked-in, energized captain baritone",
+      "camera": "Tight handheld medium two-shot on the player stage, crisp stage spotlights",
+      "subject_count_lock": "Only @Matharo2026Jersey and @Vuthy stand at the illuminated stage rigs of @LOC15_ChampArena",
+      "human_realism_cues": "confident eye lock toward front row, sharp two-finger salute, natural skin pores",
+      "action_1x": "On @LOC15_ChampArena stage, @Matharo2026Jersey spots Aneya in the front row, taps two fingers crisply to his temple in salute, and snaps his headset on beside @Vuthy.",
+      "speaker": "Matharo",
+      "dialogue": "Front row's here, Vuthy. Let's close this finals out right now!",
+      "sfx": "headset snap, rapid mechanical keyboard burst",
+      "google_flow_prompt": "Vertical 9:16 real-camera footage. Only @Matharo2026Jersey and @Vuthy stand at the illuminated stage rigs of @LOC15_ChampArena. Tight handheld medium two-shot on the player stage, crisp stage spotlights, subtle sensor grain, confident eye lock toward front row, sharp two-finger salute, natural skin pores. On @LOC15_ChampArena stage, @Matharo2026Jersey spots Aneya in the front row, taps two fingers crisply to his temple in salute, and snaps his headset on beside @Vuthy. In a locked-in, energized captain baritone, @Matharo2026Jersey says: Front row's here, Vuthy. Let's close this finals out right now! Sound design: headset snap, rapid mechanical keyboard burst. No music. Single continuous shot.",
+      "omni_talk_to_edit_fix": "Keep the characters, voices, dialogue, and blocking identical. Make skin texture raw and unretouched with visible pores, natural blinks, and authentic handheld camera lighting.",
+      "prompt_word_count": 100
+    },
+    {
+      "shot_id": "EP23_SH05",
+      "episode": "EP23",
+      "episode_title": "Grand Finals Checkmate",
+      "shot_number": 5,
+      "duration_sec": 6,
+      "time_window": "23s - 29s",
+      "primary_model": "Omni 1.2 Flash",
+      "recommended_veo_model": "Omni 1.2 Flash (720p -> 1080p Free)",
+      "credits_omni_360p_draft": 6,
+      "credits_omni_720p": 18,
+      "credits_smart_hybrid": 18,
+      "credits_lite": 6,
+      "credits_fast": 18,
+      "credits_recommended_hybrid": 18,
+      "beat_type": "CHAMPIONSHIP-WINNING CLUTCH COMBO!",
+      "era": "2026 (Piseth Ruined & Back-to-Back Championship Clutch)",
+      "ingredients_count": 2,
+      "ingredients": [
+        {
+          "flow_tag": "@Matharo2026Jersey",
+          "id": "CHAR_01E",
+          "name": "Matharo (2026 · Pro Esports Champion Jacket)",
+          "path": "references/characters/CHAR_01E_matharo_2026_esports_jersey.png"
+        },
+        {
+          "flow_tag": "@LOC15_ChampArena",
+          "id": "LOC_15",
+          "name": "Grand 2026 Pro Esports Championship Main Stage Arena",
+          "path": "references/locations/LOC_15_championship_stage_arena.png"
+        }
+      ],
+      "locked_voice_tag": "@Voice_Matharo",
+      "voice_style": "electrified, victorious baritone",
+      "camera": "High-adrenaline handheld close-up tilting from blazing keyboard hands up to his triumphant face",
+      "subject_count_lock": "Only @Matharo2026Jersey appears at his glowing finals monitor in @LOC15_ChampArena",
+      "human_realism_cues": "intense focused brow breaking into pure victorious roar, authentic sweat sheen on skin",
+      "action_1x": "Executing a lightning combo in @LOC15_ChampArena, @Matharo2026Jersey slams the winning keystroke as golden victory beams flood his face and leaps up!",
+      "speaker": "Matharo",
+      "dialogue": "Base down—that's back-to-back national champions!",
+      "sfx": "blistering keystrokes, booming victory horn and stadium roar",
+      "google_flow_prompt": "Vertical 9:16 real-camera footage. Only @Matharo2026Jersey appears at his glowing finals monitor in @LOC15_ChampArena. High-adrenaline handheld close-up tilting from blazing keyboard hands up to his triumphant face, subtle sensor grain, intense focused brow breaking into pure victorious roar, authentic sweat sheen on skin. Executing a lightning combo in @LOC15_ChampArena, @Matharo2026Jersey slams the winning keystroke as golden victory beams flood his face and leaps up! In a electrified, victorious baritone, @Matharo2026Jersey says: Base down—that's back-to-back national champions! Sound design: blistering keystrokes, booming victory horn and stadium roar. No music. Single continuous shot.",
+      "omni_talk_to_edit_fix": "Keep the characters, voices, dialogue, and blocking identical. Make skin texture raw and unretouched with visible pores, natural blinks, and authentic handheld camera lighting.",
+      "prompt_word_count": 91
+    },
+    {
+      "shot_id": "EP23_SH06",
+      "episode": "EP23",
+      "episode_title": "Grand Finals Checkmate",
+      "shot_number": 6,
+      "duration_sec": 7,
+      "time_window": "29s - 36s",
+      "primary_model": "Omni 1.2 Flash",
+      "recommended_veo_model": "Omni 1.2 Flash (720p -> 1080p Free)",
+      "credits_omni_360p_draft": 7,
+      "credits_omni_720p": 21,
+      "credits_smart_hybrid": 21,
+      "credits_lite": 7,
+      "credits_fast": 21,
+      "credits_recommended_hybrid": 21,
+      "beat_type": "EP23 CLIFFHANGER — LIVE STAGE MIC CALLOUT",
+      "era": "2026 (Piseth Ruined & Back-to-Back Championship Clutch)",
+      "ingredients_count": 3,
+      "ingredients": [
+        {
+          "flow_tag": "@Matharo2026Jersey",
+          "id": "CHAR_01E",
+          "name": "Matharo (2026 · Pro Esports Champion Jacket)",
+          "path": "references/characters/CHAR_01E_matharo_2026_esports_jersey.png"
+        },
+        {
+          "flow_tag": "@PROP06_GoldTrophy",
+          "id": "PROP_06",
+          "name": "2026 Brushed-Gold & Crystal Championship Trophy",
+          "path": "references/props/PROP_06_gold_esports_trophy.png"
+        },
+        {
+          "flow_tag": "@LOC15_ChampArena",
+          "id": "LOC_15",
+          "name": "Grand 2026 Pro Esports Championship Main Stage Arena",
+          "path": "references/locations/LOC_15_championship_stage_arena.png"
+        }
+      ],
+      "locked_voice_tag": "@Voice_Matharo",
+      "voice_style": "warm, resonant stadium-mic baritone",
+      "camera": "Heroic low-angle handheld close-up under falling gold confetti, warm stage backlight",
+      "subject_count_lock": "Only @Matharo2026Jersey holds @PROP06_GoldTrophy and a stage mic on @LOC15_ChampArena stage",
+      "human_realism_cues": "warm unguarded grin, visible skin texture, steady gaze straight down at the front row",
+      "action_1x": "Cradling @PROP06_GoldTrophy under golden confetti in @LOC15_ChampArena, @Matharo2026Jersey raises the live microphone looking directly at Aneya.",
+      "speaker": "Matharo",
+      "dialogue": "Before I celebrate—there's one woman in the front row who owes me ten minutes on our five PM stairs.",
+      "sfx": "subtle arena mic reverb, gasped cheers across the venue",
+      "google_flow_prompt": "Vertical 9:16 real-camera footage. Only @Matharo2026Jersey holds @PROP06_GoldTrophy and a stage mic on @LOC15_ChampArena stage. Heroic low-angle handheld close-up under falling gold confetti, warm stage backlight, subtle sensor grain, warm unguarded grin, visible skin texture, steady gaze straight down at the front row. Cradling @PROP06_GoldTrophy under golden confetti in @LOC15_ChampArena, @Matharo2026Jersey raises the live microphone looking directly at Aneya. In a warm, resonant stadium-mic baritone, @Matharo2026Jersey says: Before I celebrate—there's one woman in the front row who owes me ten minutes on our five PM stairs. Sound design: subtle arena mic reverb, gasped cheers across the venue. No music. Single continuous shot.",
+      "omni_talk_to_edit_fix": "Keep the characters, voices, dialogue, and blocking identical. Make skin texture raw and unretouched with visible pores, natural blinks, and authentic handheld camera lighting.",
+      "prompt_word_count": 102
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Query any shot or episode's Pure-Reference Veo 3.1 payload for Google Flow.
+Query any shot or episode's Pure-Reference Gemini Omni 1.2 Flash payload for Google Flow.
 Usage:
   python3 video_pipeline/query_shot_payload.py EP01_SH01
   python3 video_pipeline/query_shot_payload.py EP01
@@ -24,17 +24,18 @@ def main():
         sys.exit(1)
 
     for s in matches:
-        print("=" * 78)
-        print(f"{s['shot_id']} | {s['beat_type']} | {s['duration_sec']}s | {s['recommended_veo_model']}")
-        print("Attach Ingredients (<=3):")
+        print("=" * 82)
+        print(
+            f"{s['shot_id']} | {s['beat_type']} | {s['duration_sec']}s | "
+            f"Omni 720p={s['credits_omni_720p']}cr | 360p Draft={s['credits_omni_360p_draft']}cr"
+        )
+        print(f"Voice Lock: {s['locked_voice_tag']} ({s['voice_style']})")
+        print(f"Attach Ingredients ({s['ingredients_count']}/10):")
         for ing in s["ingredients"]:
             print(f"  - {ing['flow_tag']} -> {ing['path']}")
-        if s.get("optional_prop_or_vehicle_upgrade"):
-            opt = s["optional_prop_or_vehicle_upgrade"]
-            print(f"  - [Optional Vehicle/Prop Slot]: {opt['flow_tag']} -> {opt['path']} ({opt['status']})")
-        print("-" * 78)
+        print("-" * 82)
         print(s["google_flow_prompt"])
-        print()
+        print(f"\n[Talk-to-Edit Polish]: {s['omni_talk_to_edit_fix']}\n")
 
 
 if __name__ == "__main__":

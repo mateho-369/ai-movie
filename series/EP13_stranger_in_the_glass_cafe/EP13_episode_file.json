@@ -1,0 +1,334 @@
+{
+  "episode": "EP13",
+  "slug": "EP13_stranger_in_the_glass_cafe",
+  "title": "Stranger in the Glass Café",
+  "khmer_title": "មនុស្សប្លែកមុខក្នុងហាងកាហ្វេ",
+  "era": "2026 (Shocking Reunion & Ice-Cold Composure)",
+  "hook_summary": "Face-to-face for the first time in two years, Aneya stands stunned while 2026 Matharo treats her with polite stranger-level distance and walks out—forcing her to sprint into the rain and catch his sleeve.",
+  "shot_count": 6,
+  "duration_sec": 35,
+  "credits_omni_360p_draft": 35,
+  "credits_smart_hybrid": 100,
+  "credits_omni_720p": 105,
+  "credits_all_lite": 35,
+  "credits_hybrid_recommended": 100,
+  "credits_all_fast": 105,
+  "lite_shots": 1,
+  "omni_shots": 5,
+  "workflow_mode": "Google Flow -> Omni 1.2 Flash -> Ingredients to Video (up to 10 refs + Voice Lock) -> Portrait 9:16 -> x1 Output",
+  "human_realism_engine": "v3.0 (Unretouched Skin Pores + Natural Blinks + Subtle Handheld Drift + Unquoted Colon Dialogue + 1s Precision)",
+  "shots": [
+    {
+      "shot_id": "EP13_SH01",
+      "episode": "EP13",
+      "episode_title": "Stranger in the Glass Café",
+      "shot_number": 1,
+      "duration_sec": 6,
+      "time_window": "00s - 06s",
+      "primary_model": "Omni 1.2 Flash",
+      "recommended_veo_model": "Omni 1.2 Flash (720p -> 1080p Free)",
+      "credits_omni_360p_draft": 6,
+      "credits_omni_720p": 18,
+      "credits_smart_hybrid": 18,
+      "credits_lite": 6,
+      "credits_fast": 18,
+      "credits_recommended_hybrid": 18,
+      "beat_type": "COLD-OPEN ANEYA RISES IN SHOCK",
+      "era": "2026 (Shocking Reunion & Ice-Cold Composure)",
+      "ingredients_count": 3,
+      "ingredients": [
+        {
+          "flow_tag": "@Aneya2026",
+          "id": "CHAR_02D",
+          "name": "Aneya (2026 · Age 23 Black Velvet Midi Dress)",
+          "path": "references/characters/CHAR_02D_aneya_2026_velvet_dress.png"
+        },
+        {
+          "flow_tag": "@Matharo2026",
+          "id": "CHAR_01D",
+          "name": "Matharo (2026 · Age 24 Master Black Knit)",
+          "path": "references/characters/CHAR_01D_matharo_2026_black_knit.png"
+        },
+        {
+          "flow_tag": "@LOC09_GlassCafe",
+          "id": "LOC_09",
+          "name": "Upscale Phnom Penh Glass-Wall Rainy Café",
+          "path": "references/locations/LOC_09_upscale_2026_cafe.png"
+        }
+      ],
+      "locked_voice_tag": "@Voice_Aneya",
+      "voice_style": "breathless, stunned young woman's voice",
+      "camera": "Eye-level handheld medium two-shot across the café aisle, subtle focus shift, soft rainy window light",
+      "subject_count_lock": "Only @Aneya2026 rising on the left and @Matharo2026 standing calm on the right appear in @LOC09_GlassCafe",
+      "human_realism_cues": "parted lips and rapid stunned blinks on Aneya, unreadable calm composure on Matharo, authentic skin detail",
+      "action_1x": "Inside @LOC09_GlassCafe, @Aneya2026 rises from her chair gripping the marble table edge while @Matharo2026 regards her with calm, effortless poise.",
+      "speaker": "Aneya",
+      "dialogue": "Matharo...? It really is you.",
+      "sfx": "wooden café chair legs sliding back, quiet rain on glass",
+      "google_flow_prompt": "Vertical 9:16 real-camera footage. Only @Aneya2026 rising on the left and @Matharo2026 standing calm on the right appear in @LOC09_GlassCafe. Eye-level handheld medium two-shot across the café aisle, subtle focus shift, soft rainy window light, subtle sensor grain, parted lips and rapid stunned blinks on Aneya, unreadable calm composure on Matharo, authentic skin detail. Inside @LOC09_GlassCafe, @Aneya2026 rises from her chair gripping the marble table edge while @Matharo2026 regards her with calm, effortless poise. In a breathless, stunned young woman's voice, @Aneya2026 says: Matharo...? It really is you. Sound design: wooden café chair legs sliding back, quiet rain on glass. No music. Single continuous shot.",
+      "omni_talk_to_edit_fix": "Keep the characters, voices, dialogue, and blocking identical. Make skin texture raw and unretouched with visible pores, natural blinks, and authentic handheld camera lighting.",
+      "prompt_word_count": 105
+    },
+    {
+      "shot_id": "EP13_SH02",
+      "episode": "EP13",
+      "episode_title": "Stranger in the Glass Café",
+      "shot_number": 2,
+      "duration_sec": 5,
+      "time_window": "06s - 11s",
+      "primary_model": "Omni 1.2 Flash",
+      "recommended_veo_model": "Omni 1.2 Flash (720p -> 1080p Free)",
+      "credits_omni_360p_draft": 5,
+      "credits_omni_720p": 15,
+      "credits_smart_hybrid": 15,
+      "credits_lite": 5,
+      "credits_fast": 15,
+      "credits_recommended_hybrid": 15,
+      "beat_type": "CHARIYA WATCHES THE TENSION",
+      "era": "2026 (Shocking Reunion & Ice-Cold Composure)",
+      "ingredients_count": 3,
+      "ingredients": [
+        {
+          "flow_tag": "@Chariya",
+          "id": "CHAR_04",
+          "name": "Chariya (Age 21–23 · Aneya's Best Friend)",
+          "path": "references/characters/CHAR_04_chariya_cardigan.png"
+        },
+        {
+          "flow_tag": "@Aneya2026",
+          "id": "CHAR_02D",
+          "name": "Aneya (2026 · Age 23 Black Velvet Midi Dress)",
+          "path": "references/characters/CHAR_02D_aneya_2026_velvet_dress.png"
+        },
+        {
+          "flow_tag": "@LOC09_GlassCafe",
+          "id": "LOC_09",
+          "name": "Upscale Phnom Penh Glass-Wall Rainy Café",
+          "path": "references/locations/LOC_09_upscale_2026_cafe.png"
+        }
+      ],
+      "locked_voice_tag": "@Voice_Chariya",
+      "voice_style": "low, urgent best-friend hushed-yet-clear conversational tone",
+      "camera": "Tight candid handheld shot at table height, warm interior practical light",
+      "subject_count_lock": "Only @Chariya seated and @Aneya2026 standing beside the table appear in @LOC09_GlassCafe",
+      "human_realism_cues": "wide-eyed blink from Chariya, Aneya's knuckles whitening slightly on her handbag strap",
+      "action_1x": "@Chariya glances swiftly between Matharo and @Aneya2026 inside @LOC09_GlassCafe, whispering an urgent nudge.",
+      "speaker": "Chariya",
+      "dialogue": "Aneya, go say something before he walks right back out that door!",
+      "sfx": "soft leather bag strap creak, tense café hush",
+      "google_flow_prompt": "Vertical 9:16 real-camera footage. Only @Chariya seated and @Aneya2026 standing beside the table appear in @LOC09_GlassCafe. Tight candid handheld shot at table height, warm interior practical light, subtle sensor grain, wide-eyed blink from Chariya, Aneya's knuckles whitening slightly on her handbag strap. @Chariya glances swiftly between Matharo and @Aneya2026 inside @LOC09_GlassCafe, whispering an urgent nudge. In a low, urgent best-friend hushed-yet-clear conversational tone, @Chariya says: Aneya, go say something before he walks right back out that door! Sound design: soft leather bag strap creak, tense café hush. No music. Single continuous shot.",
+      "omni_talk_to_edit_fix": "Keep the characters, voices, dialogue, and blocking identical. Make skin texture raw and unretouched with visible pores, natural blinks, and authentic handheld camera lighting.",
+      "prompt_word_count": 92
+    },
+    {
+      "shot_id": "EP13_SH03",
+      "episode": "EP13",
+      "episode_title": "Stranger in the Glass Café",
+      "shot_number": 3,
+      "duration_sec": 6,
+      "time_window": "11s - 17s",
+      "primary_model": "Omni 1.2 Flash",
+      "recommended_veo_model": "Omni 1.2 Flash (720p -> 1080p Free)",
+      "credits_omni_360p_draft": 6,
+      "credits_omni_720p": 18,
+      "credits_smart_hybrid": 18,
+      "credits_lite": 6,
+      "credits_fast": 18,
+      "credits_recommended_hybrid": 18,
+      "beat_type": "POLITE STRANGER DISTANCE",
+      "era": "2026 (Shocking Reunion & Ice-Cold Composure)",
+      "ingredients_count": 3,
+      "ingredients": [
+        {
+          "flow_tag": "@Matharo2026",
+          "id": "CHAR_01D",
+          "name": "Matharo (2026 · Age 24 Master Black Knit)",
+          "path": "references/characters/CHAR_01D_matharo_2026_black_knit.png"
+        },
+        {
+          "flow_tag": "@Aneya2026",
+          "id": "CHAR_02D",
+          "name": "Aneya (2026 · Age 23 Black Velvet Midi Dress)",
+          "path": "references/characters/CHAR_02D_aneya_2026_velvet_dress.png"
+        },
+        {
+          "flow_tag": "@LOC09_GlassCafe",
+          "id": "LOC_09",
+          "name": "Upscale Phnom Penh Glass-Wall Rainy Café",
+          "path": "references/locations/LOC_09_upscale_2026_cafe.png"
+        }
+      ],
+      "locked_voice_tag": "@Voice_Matharo",
+      "voice_style": "cool, polite, emotionally distant baritone",
+      "camera": "Over-the-shoulder handheld close-up onto @Matharo2026's composed face, shallow depth of field",
+      "subject_count_lock": "Only @Aneya2026 in left foreground and @Matharo2026 sharp right stand near the counter of @LOC09_GlassCafe",
+      "human_realism_cues": "zero anger, cool polite half-nod, visible skin pores and clean jawline",
+      "action_1x": "Picking up his hot takeaway cup in @LOC09_GlassCafe, @Matharo2026 gives @Aneya2026 the briefest polite nod like an old classmate and turns toward the exit.",
+      "speaker": "Matharo",
+      "dialogue": "Long time no see, Aneya. Take care of yourself.",
+      "sfx": "paper coffee sleeve slide, measured footsteps turning away",
+      "google_flow_prompt": "Vertical 9:16 real-camera footage. Only @Aneya2026 in left foreground and @Matharo2026 sharp right stand near the counter of @LOC09_GlassCafe. Over-the-shoulder handheld close-up onto @Matharo2026's composed face, shallow depth of field, subtle sensor grain, zero anger, cool polite half-nod, visible skin pores and clean jawline. Picking up his hot takeaway cup in @LOC09_GlassCafe, @Matharo2026 gives @Aneya2026 the briefest polite nod like an old classmate and turns toward the exit. In a cool, polite, emotionally distant baritone, @Matharo2026 says: Long time no see, Aneya. Take care of yourself. Sound design: paper coffee sleeve slide, measured footsteps turning away. No music. Single continuous shot.",
+      "omni_talk_to_edit_fix": "Keep the characters, voices, dialogue, and blocking identical. Make skin texture raw and unretouched with visible pores, natural blinks, and authentic handheld camera lighting.",
+      "prompt_word_count": 101
+    },
+    {
+      "shot_id": "EP13_SH04",
+      "episode": "EP13",
+      "episode_title": "Stranger in the Glass Café",
+      "shot_number": 4,
+      "duration_sec": 5,
+      "time_window": "17s - 22s",
+      "primary_model": "Omni 1.2 Flash",
+      "recommended_veo_model": "Omni 1.2 Flash (or Veo 3.1 - Lite 10cr)",
+      "credits_omni_360p_draft": 5,
+      "credits_omni_720p": 15,
+      "credits_smart_hybrid": 10,
+      "credits_lite": 5,
+      "credits_fast": 15,
+      "credits_recommended_hybrid": 10,
+      "beat_type": "ANEYA BOLTS AFTER HIM",
+      "era": "2026 (Shocking Reunion & Ice-Cold Composure)",
+      "ingredients_count": 2,
+      "ingredients": [
+        {
+          "flow_tag": "@Aneya2026",
+          "id": "CHAR_02D",
+          "name": "Aneya (2026 · Age 23 Black Velvet Midi Dress)",
+          "path": "references/characters/CHAR_02D_aneya_2026_velvet_dress.png"
+        },
+        {
+          "flow_tag": "@LOC09_GlassCafe",
+          "id": "LOC_09",
+          "name": "Upscale Phnom Penh Glass-Wall Rainy Café",
+          "path": "references/locations/LOC_09_upscale_2026_cafe.png"
+        }
+      ],
+      "locked_voice_tag": "@Voice_Aneya",
+      "voice_style": "urgent, determined young woman's voice",
+      "camera": "Handheld tracking medium shot following her briskly toward the rain-mist exit",
+      "subject_count_lock": "Only @Aneya2026 hurries toward the glass door of @LOC09_GlassCafe",
+      "human_realism_cues": "loose hair tendrils shifting naturally, urgent breath, heels clicking stone floor",
+      "action_1x": "Refusing to lose him a second time, @Aneya2026 grabs her bag and hurries briskly out the glass door of @LOC09_GlassCafe into the light rain.",
+      "speaker": "Aneya",
+      "dialogue": "Matharo, wait—please!",
+      "sfx": "brass door chime clatter, quick heels on wet stone",
+      "google_flow_prompt": "Vertical 9:16 real-camera footage. Only @Aneya2026 hurries toward the glass door of @LOC09_GlassCafe. Handheld tracking medium shot following her briskly toward the rain-mist exit, subtle sensor grain, loose hair tendrils shifting naturally, urgent breath, heels clicking stone floor. Refusing to lose him a second time, @Aneya2026 grabs her bag and hurries briskly out the glass door of @LOC09_GlassCafe into the light rain. In a urgent, determined young woman's voice, @Aneya2026 says: Matharo, wait—please! Sound design: brass door chime clatter, quick heels on wet stone. No music. Single continuous shot.",
+      "omni_talk_to_edit_fix": "Keep the characters, voices, dialogue, and blocking identical. Make skin texture raw and unretouched with visible pores, natural blinks, and authentic handheld camera lighting.",
+      "prompt_word_count": 89
+    },
+    {
+      "shot_id": "EP13_SH05",
+      "episode": "EP13",
+      "episode_title": "Stranger in the Glass Café",
+      "shot_number": 5,
+      "duration_sec": 7,
+      "time_window": "22s - 29s",
+      "primary_model": "Omni 1.2 Flash",
+      "recommended_veo_model": "Omni 1.2 Flash (720p -> 1080p Free)",
+      "credits_omni_360p_draft": 7,
+      "credits_omni_720p": 21,
+      "credits_smart_hybrid": 21,
+      "credits_lite": 7,
+      "credits_fast": 21,
+      "credits_recommended_hybrid": 21,
+      "beat_type": "CATCHING HIS BLACK KNIT SLEEVE BY THE COUPE",
+      "era": "2026 (Shocking Reunion & Ice-Cold Composure)",
+      "ingredients_count": 4,
+      "ingredients": [
+        {
+          "flow_tag": "@Aneya2026",
+          "id": "CHAR_02D",
+          "name": "Aneya (2026 · Age 23 Black Velvet Midi Dress)",
+          "path": "references/characters/CHAR_02D_aneya_2026_velvet_dress.png"
+        },
+        {
+          "flow_tag": "@Matharo2026",
+          "id": "CHAR_01D",
+          "name": "Matharo (2026 · Age 24 Master Black Knit)",
+          "path": "references/characters/CHAR_01D_matharo_2026_black_knit.png"
+        },
+        {
+          "flow_tag": "@VEH03_MatharoCoupe",
+          "id": "VEH_03",
+          "name": "Matharo's 2026 Satin Matte-Black Champion Coupe",
+          "path": "references/vehicles/VEH_03_matharo_2026_matte_black_coupe.png"
+        },
+        {
+          "flow_tag": "@LOC09_GlassCafe",
+          "id": "LOC_09",
+          "name": "Upscale Phnom Penh Glass-Wall Rainy Café",
+          "path": "references/locations/LOC_09_upscale_2026_cafe.png"
+        }
+      ],
+      "locked_voice_tag": "@Voice_Aneya",
+      "voice_style": "breathless, sincere young woman's voice",
+      "camera": "Urgent eye-level handheld two-shot in light drizzle, wet street reflections, subtle operator drift",
+      "subject_count_lock": "Only @Aneya2026 on the left and @Matharo2026 on the right stand beside @VEH03_MatharoCoupe outside @LOC09_GlassCafe",
+      "human_realism_cues": "fine mist on hair and unretouched skin, glistening eyes, realistic gentle finger pinch on knit cuff",
+      "action_1x": "Beside @VEH03_MatharoCoupe outside @LOC09_GlassCafe, @Aneya2026 catches the cuff of @Matharo2026's black knit sweater right before he opens his door.",
+      "speaker": "Aneya",
+      "dialogue": "Don't drive off yet! Just give me five minutes to apologize for that night—please!",
+      "sfx": "quick heels stopping on wet stone, soft catch of ribbed knit fabric, light drizzle",
+      "google_flow_prompt": "Vertical 9:16 real-camera footage. Only @Aneya2026 on the left and @Matharo2026 on the right stand beside @VEH03_MatharoCoupe outside @LOC09_GlassCafe. Urgent eye-level handheld two-shot in light drizzle, wet street reflections, subtle operator drift, subtle sensor grain, fine mist on hair and unretouched skin, glistening eyes, realistic gentle finger pinch on knit cuff. Beside @VEH03_MatharoCoupe outside @LOC09_GlassCafe, @Aneya2026 catches the cuff of @Matharo2026's black knit sweater right before he opens his door. In a breathless, sincere young woman's voice, @Aneya2026 says: Don't drive off yet! Just give me five minutes to apologize for that night—please! Sound design: quick heels stopping on wet stone, soft catch of ribbed knit fabric, light drizzle. No music. Single continuous shot.",
+      "omni_talk_to_edit_fix": "Keep the characters, voices, dialogue, and blocking identical. Make skin texture raw and unretouched with visible pores, natural blinks, and authentic handheld camera lighting.",
+      "prompt_word_count": 114
+    },
+    {
+      "shot_id": "EP13_SH06",
+      "episode": "EP13",
+      "episode_title": "Stranger in the Glass Café",
+      "shot_number": 6,
+      "duration_sec": 6,
+      "time_window": "29s - 35s",
+      "primary_model": "Omni 1.2 Flash",
+      "recommended_veo_model": "Omni 1.2 Flash (720p -> 1080p Free)",
+      "credits_omni_360p_draft": 6,
+      "credits_omni_720p": 18,
+      "credits_smart_hybrid": 18,
+      "credits_lite": 6,
+      "credits_fast": 18,
+      "credits_recommended_hybrid": 18,
+      "beat_type": "EP13 CLIFFHANGER — FIVE MINUTES ON THE CLOCK",
+      "era": "2026 (Shocking Reunion & Ice-Cold Composure)",
+      "ingredients_count": 4,
+      "ingredients": [
+        {
+          "flow_tag": "@Matharo2026",
+          "id": "CHAR_01D",
+          "name": "Matharo (2026 · Age 24 Master Black Knit)",
+          "path": "references/characters/CHAR_01D_matharo_2026_black_knit.png"
+        },
+        {
+          "flow_tag": "@Aneya2026",
+          "id": "CHAR_02D",
+          "name": "Aneya (2026 · Age 23 Black Velvet Midi Dress)",
+          "path": "references/characters/CHAR_02D_aneya_2026_velvet_dress.png"
+        },
+        {
+          "flow_tag": "@VEH03_MatharoCoupe",
+          "id": "VEH_03",
+          "name": "Matharo's 2026 Satin Matte-Black Champion Coupe",
+          "path": "references/vehicles/VEH_03_matharo_2026_matte_black_coupe.png"
+        },
+        {
+          "flow_tag": "@LOC09_GlassCafe",
+          "id": "LOC_09",
+          "name": "Upscale Phnom Penh Glass-Wall Rainy Café",
+          "path": "references/locations/LOC_09_upscale_2026_cafe.png"
+        }
+      ],
+      "locked_voice_tag": "@Voice_Matharo",
+      "voice_style": "calm, commanding 24-year-old baritone",
+      "camera": "Tight handheld close two-shot, shallow depth of field, cool rainy afternoon light",
+      "subject_count_lock": "Only @Aneya2026 left and @Matharo2026 right stand beside @VEH03_MatharoCoupe outside @LOC09_GlassCafe",
+      "human_realism_cues": "calm downward glance at her fingers, Aneya blushing as she releases his cuff, visible skin pores",
+      "action_1x": "@Matharo2026 glances calmly down at her fingers on his sleeve until @Aneya2026 lets go a half-step back; he checks his watch once.",
+      "speaker": "Matharo",
+      "dialogue": "You asked for five minutes, Aneya. Clock's running—say what you came to say.",
+      "sfx": "light rain patter, distant Phnom Penh street hum",
+      "google_flow_prompt": "Vertical 9:16 real-camera footage. Only @Aneya2026 left and @Matharo2026 right stand beside @VEH03_MatharoCoupe outside @LOC09_GlassCafe. Tight handheld close two-shot, shallow depth of field, cool rainy afternoon light, subtle sensor grain, calm downward glance at her fingers, Aneya blushing as she releases his cuff, visible skin pores. @Matharo2026 glances calmly down at her fingers on his sleeve until @Aneya2026 lets go a half-step back; he checks his watch once. In a calm, commanding 24-year-old baritone, @Matharo2026 says: You asked for five minutes, Aneya. Clock's running—say what you came to say. Sound design: light rain patter, distant Phnom Penh street hum. No music. Single continuous shot.",
+      "omni_talk_to_edit_fix": "Keep the characters, voices, dialogue, and blocking identical. Make skin texture raw and unretouched with visible pores, natural blinks, and authentic handheld camera lighting.",
+      "prompt_word_count": 104
+    }
+  ]
+}

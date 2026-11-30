@@ -1,0 +1,328 @@
+{
+  "episode": "EP08",
+  "slug": "EP08_only_my_second_choice",
+  "title": "Only My Second Choice",
+  "khmer_title": "ត្រឹមជាជម្រើសទីពីរ",
+  "era": "2024 (Act I Climax — The Rain Breakup)",
+  "hook_summary": "Face-to-face in the pouring Phnom Penh storm, Matharo asks for the truth and hears the words that shatter his 20-year-old heart: 'You were only my second choice'—before Piseth drives Aneya away into the night.",
+  "shot_count": 6,
+  "duration_sec": 39,
+  "credits_omni_360p_draft": 39,
+  "credits_smart_hybrid": 109,
+  "credits_omni_720p": 117,
+  "credits_all_lite": 39,
+  "credits_hybrid_recommended": 109,
+  "credits_all_fast": 117,
+  "lite_shots": 1,
+  "omni_shots": 5,
+  "workflow_mode": "Google Flow -> Omni 1.2 Flash -> Ingredients to Video (up to 10 refs + Voice Lock) -> Portrait 9:16 -> x1 Output",
+  "human_realism_engine": "v3.0 (Unretouched Skin Pores + Natural Blinks + Subtle Handheld Drift + Unquoted Colon Dialogue + 1s Precision)",
+  "shots": [
+    {
+      "shot_id": "EP08_SH01",
+      "episode": "EP08",
+      "episode_title": "Only My Second Choice",
+      "shot_number": 1,
+      "duration_sec": 7,
+      "time_window": "00s - 07s",
+      "primary_model": "Omni 1.2 Flash",
+      "recommended_veo_model": "Omni 1.2 Flash (720p -> 1080p Free)",
+      "credits_omni_360p_draft": 7,
+      "credits_omni_720p": 21,
+      "credits_smart_hybrid": 21,
+      "credits_lite": 7,
+      "credits_fast": 21,
+      "credits_recommended_hybrid": 21,
+      "beat_type": "COLD-OPEN DEMAND FOR THE TRUTH",
+      "era": "2024 (Act I Climax — The Rain Breakup)",
+      "ingredients_count": 3,
+      "ingredients": [
+        {
+          "flow_tag": "@Matharo2024",
+          "id": "CHAR_01B",
+          "name": "Matharo (2024 · Age 20 Gamer Hoodie)",
+          "path": "references/characters/CHAR_01B_matharo_2024_hoodie.png"
+        },
+        {
+          "flow_tag": "@Aneya2024Cardigan",
+          "id": "CHAR_02C",
+          "name": "Aneya (2024 · Evening / Rainy Date Cardigan)",
+          "path": "references/characters/CHAR_02C_aneya_2024_date_cardigan.png"
+        },
+        {
+          "flow_tag": "@LOC05_RainyStreet",
+          "id": "LOC_05",
+          "name": "Rain-Slicked Phnom Penh Shophouse Street at Night",
+          "path": "references/locations/LOC_05_phnom_penh_shophouse_street.png"
+        }
+      ],
+      "locked_voice_tag": "@Voice_Matharo",
+      "voice_style": "raw, cracking yet firm young man's voice",
+      "camera": "Raw eye-level handheld two-shot, operator breathing motion, rain glistening in warm shophouse light",
+      "subject_count_lock": "Only @Matharo2024 on the left and @Aneya2024Cardigan on the right stand in heavy rain on @LOC05_RainyStreet",
+      "human_realism_cues": "drenched hair clinging to forehead, visible skin pores, raw trembling chin and unblinking hurt gaze",
+      "action_1x": "Stepping close through pouring rain on @LOC05_RainyStreet, @Matharo2024 looks straight into @Aneya2024Cardigan's eyes demanding honesty without raising his hand.",
+      "speaker": "Matharo",
+      "dialogue": "Look me in the eye and tell me the truth—why did you text me after six years?!",
+      "sfx": "roaring tropical rain hitting asphalt, urgent ragged breath",
+      "google_flow_prompt": "Vertical 9:16 real-camera footage. Only @Matharo2024 on the left and @Aneya2024Cardigan on the right stand in heavy rain on @LOC05_RainyStreet. Raw eye-level handheld two-shot, operator breathing motion, rain glistening in warm shophouse light, subtle sensor grain, drenched hair clinging to forehead, visible skin pores, raw trembling chin and unblinking hurt gaze. Stepping close through pouring rain on @LOC05_RainyStreet, @Matharo2024 looks straight into @Aneya2024Cardigan's eyes demanding honesty without raising his hand. In a raw, cracking yet firm young man's voice, @Matharo2024 says: Look me in the eye and tell me the truth—why did you text me after six years?! Sound design: roaring tropical rain hitting asphalt, urgent ragged breath. No music. Single continuous shot.",
+      "omni_talk_to_edit_fix": "Keep the characters, voices, dialogue, and blocking identical. Make skin texture raw and unretouched with visible pores, natural blinks, and authentic handheld camera lighting.",
+      "prompt_word_count": 113
+    },
+    {
+      "shot_id": "EP08_SH02",
+      "episode": "EP08",
+      "episode_title": "Only My Second Choice",
+      "shot_number": 2,
+      "duration_sec": 8,
+      "time_window": "07s - 15s",
+      "primary_model": "Omni 1.2 Flash",
+      "recommended_veo_model": "Omni 1.2 Flash (720p -> 1080p Free)",
+      "credits_omni_360p_draft": 8,
+      "credits_omni_720p": 24,
+      "credits_smart_hybrid": 24,
+      "credits_lite": 8,
+      "credits_fast": 24,
+      "credits_recommended_hybrid": 24,
+      "beat_type": "THE DAGGER LINE — 'ONLY MY SECOND CHOICE'",
+      "era": "2024 (Act I Climax — The Rain Breakup)",
+      "ingredients_count": 3,
+      "ingredients": [
+        {
+          "flow_tag": "@Aneya2024Cardigan",
+          "id": "CHAR_02C",
+          "name": "Aneya (2024 · Evening / Rainy Date Cardigan)",
+          "path": "references/characters/CHAR_02C_aneya_2024_date_cardigan.png"
+        },
+        {
+          "flow_tag": "@Matharo2024",
+          "id": "CHAR_01B",
+          "name": "Matharo (2024 · Age 20 Gamer Hoodie)",
+          "path": "references/characters/CHAR_01B_matharo_2024_hoodie.png"
+        },
+        {
+          "flow_tag": "@LOC05_RainyStreet",
+          "id": "LOC_05",
+          "name": "Rain-Slicked Phnom Penh Shophouse Street at Night",
+          "path": "references/locations/LOC_05_phnom_penh_shophouse_street.png"
+        }
+      ],
+      "locked_voice_tag": "@Voice_Aneya",
+      "voice_style": "tearful, breaking young woman's natural voice",
+      "camera": "Tight over-the-shoulder close-up onto @Aneya2024Cardigan's tear-streaked face, shallow depth of field",
+      "subject_count_lock": "Only @Matharo2024's wet shoulder on the left and @Aneya2024Cardigan sharp on the right appear on @LOC05_RainyStreet",
+      "human_realism_cues": "real wet skin texture, reddened nose and eyes, guilty rapid blinks, trembling lower lip",
+      "action_1x": "On rain-drenched @LOC05_RainyStreet, @Aneya2024Cardigan wipes rain from her cheek with shaking fingers and forces out the selfish truth.",
+      "speaker": "Aneya",
+      "dialogue": "Because Piseth left me and I was lonely! You were good to me, Matharo, but he came back—you were only my second choice.",
+      "sfx": "heavy rain pelting street, sharp emotional voice crack",
+      "google_flow_prompt": "Vertical 9:16 real-camera footage. Only @Matharo2024's wet shoulder on the left and @Aneya2024Cardigan sharp on the right appear on @LOC05_RainyStreet. Tight over-the-shoulder close-up onto @Aneya2024Cardigan's tear-streaked face, shallow depth of field, subtle sensor grain, real wet skin texture, reddened nose and eyes, guilty rapid blinks, trembling lower lip. On rain-drenched @LOC05_RainyStreet, @Aneya2024Cardigan wipes rain from her cheek with shaking fingers and forces out the selfish truth. In a tearful, breaking young woman's natural voice, @Aneya2024Cardigan says: Because Piseth left me and I was lonely! You were good to me, Matharo, but he came back—you were only my second choice. Sound design: heavy rain pelting street, sharp emotional voice crack. No music. Single continuous shot.",
+      "omni_talk_to_edit_fix": "Keep the characters, voices, dialogue, and blocking identical. Make skin texture raw and unretouched with visible pores, natural blinks, and authentic handheld camera lighting.",
+      "prompt_word_count": 114
+    },
+    {
+      "shot_id": "EP08_SH03",
+      "episode": "EP08",
+      "episode_title": "Only My Second Choice",
+      "shot_number": 3,
+      "duration_sec": 6,
+      "time_window": "15s - 21s",
+      "primary_model": "Omni 1.2 Flash",
+      "recommended_veo_model": "Omni 1.2 Flash (720p -> 1080p Free)",
+      "credits_omni_360p_draft": 6,
+      "credits_omni_720p": 18,
+      "credits_smart_hybrid": 18,
+      "credits_lite": 6,
+      "credits_fast": 18,
+      "credits_recommended_hybrid": 18,
+      "beat_type": "SILENT HEARTBREAK REACTION",
+      "era": "2024 (Act I Climax — The Rain Breakup)",
+      "ingredients_count": 3,
+      "ingredients": [
+        {
+          "flow_tag": "@Matharo2024",
+          "id": "CHAR_01B",
+          "name": "Matharo (2024 · Age 20 Gamer Hoodie)",
+          "path": "references/characters/CHAR_01B_matharo_2024_hoodie.png"
+        },
+        {
+          "flow_tag": "@Aneya2024Cardigan",
+          "id": "CHAR_02C",
+          "name": "Aneya (2024 · Evening / Rainy Date Cardigan)",
+          "path": "references/characters/CHAR_02C_aneya_2024_date_cardigan.png"
+        },
+        {
+          "flow_tag": "@LOC05_RainyStreet",
+          "id": "LOC_05",
+          "name": "Rain-Slicked Phnom Penh Shophouse Street at Night",
+          "path": "references/locations/LOC_05_phnom_penh_shophouse_street.png"
+        }
+      ],
+      "locked_voice_tag": "@Voice_Matharo",
+      "voice_style": "low, hollow, eerily calm young man's voice",
+      "camera": "Reverse tight close-up on @Matharo2024's soaked face, subtle handheld drift, cool street reflections",
+      "subject_count_lock": "Only @Aneya2024Cardigan soft right and @Matharo2024 sharp left stand on @LOC05_RainyStreet",
+      "human_realism_cues": "rain mixing with one tear across real skin pores, hollow bitter half-laugh, heavy steady blink",
+      "action_1x": "@Matharo2024 lets his half-raised hand fall cleanly to his side, letting out one quiet, breathless bitter laugh as every illusion dies.",
+      "speaker": "Matharo",
+      "dialogue": "Three months of my whole heart... just to keep you warm until he called.",
+      "sfx": "steady downpour on wet hoodie fabric, quiet exhale",
+      "google_flow_prompt": "Vertical 9:16 real-camera footage. Only @Aneya2024Cardigan soft right and @Matharo2024 sharp left stand on @LOC05_RainyStreet. Reverse tight close-up on @Matharo2024's soaked face, subtle handheld drift, cool street reflections, subtle sensor grain, rain mixing with one tear across real skin pores, hollow bitter half-laugh, heavy steady blink. @Matharo2024 lets his half-raised hand fall cleanly to his side, letting out one quiet, breathless bitter laugh as every illusion dies. In a low, hollow, eerily calm young man's voice, @Matharo2024 says: Three months of my whole heart... just to keep you warm until he called. Sound design: steady downpour on wet hoodie fabric, quiet exhale. No music. Single continuous shot.",
+      "omni_talk_to_edit_fix": "Keep the characters, voices, dialogue, and blocking identical. Make skin texture raw and unretouched with visible pores, natural blinks, and authentic handheld camera lighting.",
+      "prompt_word_count": 107
+    },
+    {
+      "shot_id": "EP08_SH04",
+      "episode": "EP08",
+      "episode_title": "Only My Second Choice",
+      "shot_number": 4,
+      "duration_sec": 6,
+      "time_window": "21s - 27s",
+      "primary_model": "Omni 1.2 Flash",
+      "recommended_veo_model": "Omni 1.2 Flash (720p -> 1080p Free)",
+      "credits_omni_360p_draft": 6,
+      "credits_omni_720p": 18,
+      "credits_smart_hybrid": 18,
+      "credits_lite": 6,
+      "credits_fast": 18,
+      "credits_recommended_hybrid": 18,
+      "beat_type": "PISETH USHERS HER INTO THE LUXURY SEDAN",
+      "era": "2024 (Act I Climax — The Rain Breakup)",
+      "ingredients_count": 5,
+      "ingredients": [
+        {
+          "flow_tag": "@Piseth",
+          "id": "CHAR_03",
+          "name": "Piseth (Age 24 · Wealthy Rival)",
+          "path": "references/characters/CHAR_03_piseth_suit.png"
+        },
+        {
+          "flow_tag": "@Aneya2024Cardigan",
+          "id": "CHAR_02C",
+          "name": "Aneya (2024 · Evening / Rainy Date Cardigan)",
+          "path": "references/characters/CHAR_02C_aneya_2024_date_cardigan.png"
+        },
+        {
+          "flow_tag": "@VEH01_PisethSedan",
+          "id": "VEH_01",
+          "name": "Piseth's Jet-Black Executive Luxury Sedan",
+          "path": "references/vehicles/VEH_01_piseth_black_luxury_sedan.png"
+        },
+        {
+          "flow_tag": "@PROP02_Umbrella",
+          "id": "PROP_02",
+          "name": "Classic Open Matte-Black Rain Umbrella",
+          "path": "references/props/PROP_02_matte_black_umbrella.png"
+        },
+        {
+          "flow_tag": "@LOC05_RainyStreet",
+          "id": "LOC_05",
+          "name": "Rain-Slicked Phnom Penh Shophouse Street at Night",
+          "path": "references/locations/LOC_05_phnom_penh_shophouse_street.png"
+        }
+      ],
+      "locked_voice_tag": "@Voice_Piseth",
+      "voice_style": "cold, arrogant young baritone",
+      "camera": "Medium handheld shot beside the open passenger door, wet black car paint reflecting neon",
+      "subject_count_lock": "Only @Piseth holding @PROP02_Umbrella and @Aneya2024Cardigan stand beside @VEH01_PisethSedan on @LOC05_RainyStreet",
+      "human_realism_cues": "smug cold stare from Piseth, Aneya's hesitant backward glance before ducking inside",
+      "action_1x": "Beside @VEH01_PisethSedan on @LOC05_RainyStreet, @Piseth holds @PROP02_Umbrella over himself, shoots Matharo a dismissive smirk, and guides @Aneya2024Cardigan into the passenger seat.",
+      "speaker": "Piseth",
+      "dialogue": "Get inside before you ruin your clothes, Aneya. Stop wasting your breath out here.",
+      "sfx": "heavy luxury car door closing shut, rain drumming metal roof",
+      "google_flow_prompt": "Vertical 9:16 real-camera footage. Only @Piseth holding @PROP02_Umbrella and @Aneya2024Cardigan stand beside @VEH01_PisethSedan on @LOC05_RainyStreet. Medium handheld shot beside the open passenger door, wet black car paint reflecting neon, subtle sensor grain, smug cold stare from Piseth, Aneya's hesitant backward glance before ducking inside. Beside @VEH01_PisethSedan on @LOC05_RainyStreet, @Piseth holds @PROP02_Umbrella over himself, shoots Matharo a dismissive smirk, and guides @Aneya2024Cardigan into the passenger seat. In a cold, arrogant young baritone, @Piseth says: Get inside before you ruin your clothes, Aneya. Stop wasting your breath out here. Sound design: heavy luxury car door closing shut, rain drumming metal roof. No music. Single continuous shot.",
+      "omni_talk_to_edit_fix": "Keep the characters, voices, dialogue, and blocking identical. Make skin texture raw and unretouched with visible pores, natural blinks, and authentic handheld camera lighting.",
+      "prompt_word_count": 104
+    },
+    {
+      "shot_id": "EP08_SH05",
+      "episode": "EP08",
+      "episode_title": "Only My Second Choice",
+      "shot_number": 5,
+      "duration_sec": 6,
+      "time_window": "27s - 33s",
+      "primary_model": "Omni 1.2 Flash",
+      "recommended_veo_model": "Omni 1.2 Flash (720p -> 1080p Free)",
+      "credits_omni_360p_draft": 6,
+      "credits_omni_720p": 18,
+      "credits_smart_hybrid": 18,
+      "credits_lite": 6,
+      "credits_fast": 18,
+      "credits_recommended_hybrid": 18,
+      "beat_type": "RED TAILLIGHTS — ZERO CHASING, ZERO BEGGING",
+      "era": "2024 (Act I Climax — The Rain Breakup)",
+      "ingredients_count": 2,
+      "ingredients": [
+        {
+          "flow_tag": "@Matharo2024",
+          "id": "CHAR_01B",
+          "name": "Matharo (2024 · Age 20 Gamer Hoodie)",
+          "path": "references/characters/CHAR_01B_matharo_2024_hoodie.png"
+        },
+        {
+          "flow_tag": "@LOC05_RainyStreet",
+          "id": "LOC_05",
+          "name": "Rain-Slicked Phnom Penh Shophouse Street at Night",
+          "path": "references/locations/LOC_05_phnom_penh_shophouse_street.png"
+        }
+      ],
+      "locked_voice_tag": "@Voice_Matharo",
+      "voice_style": "cold, resolute young man's baritone-tenor",
+      "camera": "Tight chest-up front shot as red taillight glare sweeps across his wet face and fades down the street",
+      "subject_count_lock": "Only @Matharo2024 stands alone on rain-swept @LOC05_RainyStreet",
+      "human_realism_cues": "unretouched soaked skin pores, hand wiping water cleanly off face, eyes hardening with resolve",
+      "action_1x": "As red taillight reflections pull away across @LOC05_RainyStreet, @Matharo2024 stands completely still, wipes the rain off his face with one firm palm, and turns away.",
+      "speaker": "Matharo",
+      "dialogue": "Second choice... got it. Remember what you threw away tonight.",
+      "sfx": "car tires splashing away into distance, steady rain",
+      "google_flow_prompt": "Vertical 9:16 real-camera footage. Only @Matharo2024 stands alone on rain-swept @LOC05_RainyStreet. Tight chest-up front shot as red taillight glare sweeps across his wet face and fades down the street, subtle sensor grain, unretouched soaked skin pores, hand wiping water cleanly off face, eyes hardening with resolve. As red taillight reflections pull away across @LOC05_RainyStreet, @Matharo2024 stands completely still, wipes the rain off his face with one firm palm, and turns away. In a cold, resolute young man's baritone-tenor, @Matharo2024 says: Second choice... got it. Remember what you threw away tonight. Sound design: car tires splashing away into distance, steady rain. No music. Single continuous shot.",
+      "omni_talk_to_edit_fix": "Keep the characters, voices, dialogue, and blocking identical. Make skin texture raw and unretouched with visible pores, natural blinks, and authentic handheld camera lighting.",
+      "prompt_word_count": 105
+    },
+    {
+      "shot_id": "EP08_SH06",
+      "episode": "EP08",
+      "episode_title": "Only My Second Choice",
+      "shot_number": 6,
+      "duration_sec": 6,
+      "time_window": "33s - 39s",
+      "primary_model": "Omni 1.2 Flash",
+      "recommended_veo_model": "Omni 1.2 Flash (or Veo 3.1 - Lite 10cr)",
+      "credits_omni_360p_draft": 6,
+      "credits_omni_720p": 18,
+      "credits_smart_hybrid": 10,
+      "credits_lite": 6,
+      "credits_fast": 18,
+      "credits_recommended_hybrid": 10,
+      "beat_type": "EP08 CLIFFHANGER — SOLO WALK THROUGH THE STORM",
+      "era": "2024 (Act I Climax — The Rain Breakup)",
+      "ingredients_count": 2,
+      "ingredients": [
+        {
+          "flow_tag": "@Matharo2024",
+          "id": "CHAR_01B",
+          "name": "Matharo (2024 · Age 20 Gamer Hoodie)",
+          "path": "references/characters/CHAR_01B_matharo_2024_hoodie.png"
+        },
+        {
+          "flow_tag": "@LOC05_RainyStreet",
+          "id": "LOC_05",
+          "name": "Rain-Slicked Phnom Penh Shophouse Street at Night",
+          "path": "references/locations/LOC_05_phnom_penh_shophouse_street.png"
+        }
+      ],
+      "locked_voice_tag": "@Voice_Matharo",
+      "voice_style": "steely, determined young man's voiceover",
+      "camera": "Low-angle handheld front tracking shot moving backward ahead of him, puddles splashing around sneakers",
+      "subject_count_lock": "Only @Matharo2024 walks forward down empty rain-slick @LOC05_RainyStreet",
+      "human_realism_cues": "heavy wet hoodie drape, squared shoulders, firm jaw and natural blinking against rain",
+      "action_1x": "Drenched to the bone on @LOC05_RainyStreet, @Matharo2024 strides straight toward the camera through shallow neon puddles with iron composure.",
+      "speaker": "Matharo (VO)",
+      "dialogue": "Six years of waiting burned clean out of me in one night. I swore I'd never beg anyone.",
+      "sfx": "firm sneaker splashes in puddles, rolling thunder",
+      "google_flow_prompt": "Vertical 9:16 real-camera footage. Only @Matharo2024 walks forward down empty rain-slick @LOC05_RainyStreet. Low-angle handheld front tracking shot moving backward ahead of him, puddles splashing around sneakers, subtle sensor grain, heavy wet hoodie drape, squared shoulders, firm jaw and natural blinking against rain. Drenched to the bone on @LOC05_RainyStreet, @Matharo2024 strides straight toward the camera through shallow neon puddles with iron composure. In a steely, determined young man's voiceover, narrator Matharo says: Six years of waiting burned clean out of me in one night. I swore I'd never beg anyone. Sound design: firm sneaker splashes in puddles, rolling thunder. No music. Single continuous shot.",
+      "omni_talk_to_edit_fix": "Keep the characters, voices, dialogue, and blocking identical. Make skin texture raw and unretouched with visible pores, natural blinks, and authentic handheld camera lighting.",
+      "prompt_word_count": 103
+    }
+  ]
+}

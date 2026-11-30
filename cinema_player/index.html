@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>SECOND CHOICE (ជម្រើសទីពីរ) — Pure-Reference Veo 3.1 Studio</title>
+  <title>SECOND CHOICE (ជម្រើសទីពីរ) — Pure-Reference Studio & Internet AI Model Check</title>
   <style>
     :root {
       --bg: #0a0b0f;
@@ -13,6 +13,7 @@
       --gold: #f4c96b;
       --accent: #56b4ff;
       --green: #38d399;
+      --red: #ff6b7a;
       --text: #f3f5fa;
       --muted: #9aa3b8;
     }
@@ -34,21 +35,21 @@
       gap: 16px;
     }
     .brand h1 {
-      font-size: 1.35rem;
-      letter-spacing: 0.04em;
+      font-size: 1.3rem;
+      letter-spacing: 0.03em;
       color: var(--gold);
     }
-    .brand p { color: var(--muted); font-size: 0.88rem; margin-top: 2px; }
+    .brand p { color: var(--muted); font-size: 0.86rem; margin-top: 2px; }
     .nav-tabs { display: flex; gap: 8px; flex-wrap: wrap; }
     .tab-btn {
       background: var(--panel-2);
       color: var(--text);
       border: 1px solid var(--border);
-      padding: 9px 16px;
+      padding: 9px 15px;
       border-radius: 8px;
       cursor: pointer;
       font-weight: 600;
-      font-size: 0.88rem;
+      font-size: 0.86rem;
       transition: all 0.15s;
     }
     .tab-btn.active, .tab-btn:hover {
@@ -72,6 +73,115 @@
     .stat-card .label { color: var(--muted); font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.06em; }
     .stat-card .val { font-size: 1.3rem; font-weight: 700; color: var(--gold); margin-top: 4px; }
     .stat-card .sub { color: var(--muted); font-size: 0.78rem; margin-top: 2px; }
+
+    /* 1-by-1 Internet AI Inspector Styles */
+    .inspector-shell {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 22px;
+      margin-bottom: 24px;
+    }
+    .step-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      padding-bottom: 16px;
+      margin-bottom: 18px;
+      border-bottom: 1px solid var(--border);
+    }
+    .pill-row { display: flex; gap: 6px; flex-wrap: wrap; }
+    .num-pill {
+      background: var(--panel-2);
+      color: var(--text);
+      border: 1px solid var(--border);
+      padding: 7px 12px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-weight: 700;
+      font-size: 0.84rem;
+    }
+    .num-pill.active {
+      background: var(--accent);
+      color: #081018;
+      border-color: var(--accent);
+    }
+    .nav-arrows { display: flex; gap: 10px; }
+    .arrow-btn {
+      background: var(--gold);
+      color: #0a0b0f;
+      border: none;
+      padding: 9px 18px;
+      border-radius: 8px;
+      font-weight: 700;
+      font-size: 0.9rem;
+      cursor: pointer;
+    }
+    .arrow-btn:disabled { opacity: 0.35; cursor: not-allowed; }
+
+    .inspector-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 22px;
+      align-items: start;
+    }
+    @media (max-width: 1024px) { .inspector-grid { grid-template-columns: 1fr; } }
+
+    .img-stage {
+      background: #07080c;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      overflow: hidden;
+      padding: 12px;
+    }
+    .img-stage img.main-sample {
+      width: 100%;
+      max-height: 540px;
+      object-fit: contain;
+      display: block;
+      border-radius: 8px;
+      background: #000;
+    }
+    .our-compare-strip {
+      margin-top: 12px;
+      background: var(--panel-2);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 10px 12px;
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+    .our-compare-strip img {
+      width: 58px;
+      height: 102px;
+      object-fit: cover;
+      border-radius: 6px;
+      border: 1px solid var(--gold);
+      flex-shrink: 0;
+    }
+    .info-stack { display: flex; flex-direction: column; gap: 12px; }
+    .qa-box {
+      background: var(--panel-2);
+      border: 1px solid var(--border);
+      border-radius: 11px;
+      padding: 13px 15px;
+    }
+    .qa-box .q-title {
+      font-size: 0.76rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--gold);
+      font-weight: 700;
+      margin-bottom: 5px;
+    }
+    .qa-box .q-body { font-size: 0.92rem; color: var(--text); }
+    .qa-box a { color: var(--accent); text-decoration: underline; word-break: break-all; }
+    .verdict-good { border-left: 4px solid var(--green); }
+    .verdict-warn { border-left: 4px solid var(--gold); }
+    .verdict-bad { border-left: 4px solid var(--red); }
 
     .layout-2col {
       display: grid;
@@ -253,19 +363,65 @@
     <div class="brand" style="display:flex;align-items:center;gap:16px;">
       <img src="/POSTER_SECOND_CHOICE_OFFICIAL.png" alt="Official Poster" style="width:54px;height:96px;object-fit:cover;border-radius:8px;border:1px solid var(--gold);" />
       <div>
-        <h1>🎬 SECOND CHOICE (ជម្រើសទីពីរ) — Pure-Reference Veo 3.1 Studio v2.1</h1>
-        <p>Zero Static Scene Pictures · 41/41 Clean Studio, Location, Vehicle & Prop Plates 100% Ready · 1.0x Speed & 145 WPM Dialogue</p>
+        <h1>🎬 SECOND CHOICE (ជម្រើសទីពីរ) — Omni 1.2 Flash Real-Human Studio v3.0</h1>
+        <p>24 Viral Micro-Episodes (144 Real-Human Cuts) · 41/41 Clean Refs Ready · Character Voice Lock · Indistinguishable From Live Camera</p>
       </div>
     </div>
     <div class="nav-tabs">
-      <button class="tab-btn active" onclick="switchTab('prompts', this)">1. One-by-One Flow Prompts (EP01–EP16)</button>
-      <button class="tab-btn" onclick="switchTab('refs', this)">2. 360° Reference Library (41/41 Ready ✅)</button>
-      <button class="tab-btn" onclick="switchTab('budget', this)">3. Credit & Cost Estimator</button>
+      <button class="tab-btn active" onclick="switchTab('prompts', this)">🎬 1. Omni 1.2 Prompts (EP01–EP24)</button>
+      <button class="tab-btn" onclick="switchTab('refs', this)">🖼️ 2. 360° Reference Library (41/41 ✅)</button>
+      <button class="tab-btn" onclick="switchTab('budget', this)">💰 3. 24-EP Credit & Cost Estimator</button>
+      <button class="tab-btn" onclick="switchTab('compare', this)">🔍 4. Check 9 Internet AI Pictures</button>
     </div>
   </header>
 
   <main>
     <div class="stats-bar" id="statsBar"></div>
+
+    <section id="tab-compare" class="hidden">
+      <div class="ep-header-card">
+        <h2 style="color:var(--gold);margin-bottom:6px;">🌍 Check One-by-One: Real Internet AI Video Pictures, Exact Prices & Which Fits SECOND CHOICE</h2>
+        <p style="color:var(--muted);font-size:0.92rem;">
+          Click <strong>Next Picture ▶</strong> (or numbers <strong>1–9</strong>) to inspect real internet output frames from <strong>Google Veo 3/3.1 (Fast vs Quality)</strong>, <strong>ByteDance Seedance 2.0 (Dreamina)</strong>, <strong>Kling AI</strong>, <strong>Hailuo MiniMax</strong>, <strong>Runway Gen-4</strong>, and <strong>OpenAI Sora</strong> — including exact monthly price, per-clip cost, and where each fits our 16-episode Cambodian drama.
+        </p>
+      </div>
+
+      <div class="inspector-shell" id="inspectorShell"></div>
+
+      <div class="ep-header-card">
+        <h2 style="color:var(--gold);margin-bottom:10px;">🏆 Final Story-Fit Verdict for SECOND CHOICE (Under $5/Month Budget)</h2>
+        <table class="est-table">
+          <thead>
+            <tr>
+              <th>Part of Our SECOND CHOICE Story</th>
+              <th>Best AI Model to Use</th>
+              <th>What You Pay</th>
+              <th>Why It Fits Best</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>85% of Shots (~110 cuts)</strong><br/>Campus walk, Moto-dup ride, Coffee shop, Apartment chores, Esports room, Medium 2-person dialogue</td>
+              <td><strong>Google Flow — Veo 3.1 Fast / Lite</strong><br/><em>(ALWAYS attach our @Dara / @Aneya 35mm PNG cards — never text-only!)</em></td>
+              <td><strong>$1.29/mo promo</strong><br/>($4.99/mo normal)<br/>~$0.03–$0.06 / clip</td>
+              <td>Only platform on earth giving ~85–170 multi-reference lip-sync clips/month under $5. Our 35mm Kodak Portra studio cards remove 80% of text-only Veo's plastic skin.</td>
+            </tr>
+            <tr>
+              <td><strong>10% Emotional Climax Close-Ups (~12 cuts)</strong><br/>EP01_SH03 Aneya crying in rain, EP08 breakup, EP16 golden riverside tearful ending</td>
+              <td><strong>Kling AI (Free Daily 66 cr)</strong> <em>or</em> <strong>Google Flow Veo 3.1 Quality (100 cr)</strong></td>
+              <td><strong>$0.00 (Free daily login)</strong><br/>or inside same $1.29 Flow plan</td>
+              <td>Kling AI has #1 wet-rain crying Asian skin pores (see Picture #5 & #6). Logging in free for 10 days gives ~10 free hero shots — or switch Flow dropdown to <strong>Quality</strong> on just those close-ups!</td>
+            </tr>
+            <tr>
+              <td><strong>5% Bright Daylight Talking Close-Ups (~6 cuts)</strong><br/>Aneya 2026 villa & café daytime confessions</td>
+              <td><strong>ByteDance Seedance 2.0 / Dreamina</strong><br/><em>(Free daily login credits)</em></td>
+              <td><strong>$0.00 (Save 2–3 days free credits/clip)</strong><br/>($15/mo paid = too pricey)</td>
+              <td>#1 natural Asian daylight skin with zero plastic shine (see Picture #3), but paid plan costs ~$2.00 per clip (321 credits, Picture #4). Use free credits only for 4–6 hero shots!</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
 
     <section id="tab-prompts">
       <div class="layout-2col">
@@ -279,16 +435,16 @@
       <div class="ref-grid" id="charGrid"></div>
       <h2 style="margin-bottom:12px;color:var(--gold);">🏛️ Empty 9:16 Rooms, Houses, Night Market & Venues</h2>
       <div class="ref-grid" id="locGrid"></div>
-      <h2 style="margin-bottom:12px;color:var(--gold);">🚗 Vehicles (Cars & Motorbike) + 🎒 Story Items & Official Poster Queue</h2>
+      <h2 style="margin-bottom:12px;color:var(--gold);">🚗 Vehicles (Cars & Motorbike) + 🎒 Story Items & Official Poster</h2>
       <div class="ref-grid" id="vehPropGrid"></div>
     </section>
 
     <section id="tab-budget" class="hidden">
       <div class="ep-header-card">
-        <h2 style="color:var(--gold);margin-bottom:6px;">💰 Full 16-Episode Google Flow Credit & Cambodia AI Plus ($1.29/mo) Estimate</h2>
+        <h2 style="color:var(--gold);margin-bottom:6px;">💰 Full 24-Episode Gemini Omni 1.2 Flash Credit & Cambodia AI Plus ($1.29/mo) Estimate</h2>
         <p style="color:var(--muted);font-size:0.9rem;">
-          Flow Settings: <strong>Ingredients to Video · Portrait 9:16 · x1 Output · Free 1080p Upscale</strong>.
-          Every shot is engineered with <strong>Subject Count Lock</strong>, <strong>Camera-Relative 1.0x Physics</strong>, and <strong>145 WPM Normal Speech</strong>.
+          Flow Settings: <strong>Omni 1.2 Flash · Ingredients to Video (up to 10 refs + 5 Voices) · Portrait 9:16 · x1 Output · Free 1080p Upscale</strong>.
+          Engineered with <strong>Real-Camera Imperfection</strong>, <strong>Unretouched Skin Pores & Natural Blinks</strong>, and <strong>Official Unquoted Colon Dialogue</strong>.
         </p>
       </div>
       <table class="est-table" id="budgetTable"></table>
@@ -296,12 +452,214 @@
   </main>
 
   <script>
+    const INTERNET_SAMPLES = [
+      {
+        num: 1,
+        title: "Google Veo 3 / 3.1 — Fast (Text-Only, NO Reference Photo)",
+        img: "/cinema_player/internet_model_samples/01_Google_Veo3_Fast_TextOnly_GlossySkin.jpg",
+        fromModel: "Google Veo 3 / 3.1 - Fast (Pure Text-to-Video mode without character reference cards)",
+        fromSource: "Mashable Review — 'Influenders' AI Video Made with Google Veo 3",
+        sourceUrl: "https://mashable.com/article/google-veo-3-ai-video",
+        skinLook: "Notice the smooth, shiny, airbrushed 'plastic/wax doll' forehead and cheeks. This happens whenever Veo Fast invents a face from text alone — the exact issue you saw on your test Gmail!",
+        pricePaid: "• Free: 100 one-time credits (5 Fast clips total)\n• Paid: $1.29/mo (Cambodia 3-mo promo) or $4.99/mo Google AI Plus (~1,700 credits = 85 Fast clips/mo = ~$0.06 per clip)\n• Full 128-Shot Movie Cost: $2.58 – $4.99 total",
+        storyFit: "⚠️ DO NOT USE TEXT-ONLY FOR CLOSE-UPS (6/10 skin). ALWAYS attach our 35mm Kodak Portra studio cards (@Dara / @Aneya) in 'Ingredients to Video' — that forces Veo Fast to copy our real film skin texture and makes it 8.5/10 for 85% of SECOND CHOICE!",
+        verdictClass: "verdict-warn",
+        ourRefImg: "/references/characters/CHAR_02A_aneya_2022_student.png",
+        ourRefLabel: "Our Fix: @Aneya2022 (35mm skin pores locked in Ingredients to Video)"
+      },
+      {
+        num: 2,
+        title: "Google Veo 3 / 3.1 — Quality Mode (High-Detail Cinema Mode)",
+        img: "/cinema_player/internet_model_samples/02_Google_Veo3_Quality_Cinema_Pores.jpg",
+        fromModel: "Google Veo 3 / 3.1 - Quality (100-Credit High-Detail Model inside Google Flow)",
+        fromSource: "Axios — Official Google I/O 'Generated with Veo 3' Cinema Showcase",
+        sourceUrl: "https://www.axios.com/2025/05/23/google-ai-videos-veo-3",
+        skinLook: "Deep natural skin pores, micro-wrinkles, rough beard hair, and real 35mm movie lighting — zero plastic shine! Same Google Flow website, just switching dropdown from Fast (20 cr) to Quality (100 cr).",
+        pricePaid: "• Same $1.29–$4.99/mo Google AI Plus (or $19.99/mo Pro), BUT costs 100 credits per clip (~$0.29/clip, 17 clips/mo on AI Plus)\n• Full 128-Shot Movie if 100% Quality: 12,800 credits (~$38 – $75)",
+        storyFit: "✅ GREAT FOR HERO CLOSE-UPS INSIDE GOOGLE FLOW (9.0/10). Keep 85% of shots on Fast/Lite (10–20 cr), and switch to Quality (100 cr) ONLY on 6–8 biggest crying/emotional close-ups!",
+        verdictClass: "verdict-good",
+        ourRefImg: "/references/characters/CHAR_01A_dara_2022_moto_jacket.png",
+        ourRefLabel: "Matches @Dara2022Moto dramatic close-ups right inside Google Flow"
+      },
+      {
+        num: 3,
+        title: "ByteDance Seedance 2.0 / Dreamina — Reference Portrait to Video",
+        img: "/cinema_player/internet_model_samples/03_ByteDance_Seedance2_Natural_Asian_Skin.jpg",
+        fromModel: "ByteDance Seedance 2.0 / Dreamina (CapCut's AI Video Model — Multi-Reference Mode)",
+        fromSource: "Seedance Portrait Video Guide — Character Reference Output Frame",
+        sourceUrl: "https://seeddance.io/blog/seedance-portrait-video-guide",
+        skinLook: "🏆 #1 Most Natural Asian Daylight Skin in 2026! Soft window light, real skin undertone, tiny chin mole preserved from reference photo, natural teeth & lip-sync, natural talking hands — looks like a real Sony FX3 camera!",
+        pricePaid: "• Free: Small daily login credits (~60–120 cr/day, slow queue / watermark)\n• Paid: $15.00–$18.00/mo Standard ($0.29 1st-mo promo in US only) for 1,575 credits\n• Per Clip: ~220–321 credits per 7s audio clip = ONLY 5 to 7 clips/month (~$2.10/clip!)\n• Full 128-Shot Movie Cost: ~$250 – $300+",
+        storyFit: "🏆 SKIN QUALITY 9.8/10, BUDGET FIT 2/10. Way too expensive for all 128 shots, but PERFECT if you save 2–3 days of FREE Dreamina credits to generate 4–5 bright-daylight Aneya talking close-ups!",
+        verdictClass: "verdict-good",
+        ourRefImg: "/references/characters/CHAR_02E_aneya_2026_day_blouse.png",
+        ourRefLabel: "Ideal match for @Aneya2026Day bright daylight villa/café close-ups"
+      },
+      {
+        num: 4,
+        title: "ByteDance Seedance 2.0 — Real Credit Price Proof (321.3 Credits / 7s!)",
+        img: "/cinema_player/internet_model_samples/04_ByteDance_Seedance2_Real_Credit_Cost_Proof.jpg",
+        fromModel: "ByteDance Seedance 2.0 Official Reference-to-Video Node (9:16, 7s, Audio ON)",
+        fromSource: "Official ComfyUI Partner Node Documentation — ByteDance Seedance 2.0",
+        sourceUrl: "https://docs.comfy.org/tutorials/partner-nodes/bytedance/seedance-2-0",
+        skinLook: "Look at the middle panel bottom line: 'ratio: 9:16 | duration: 7 | generate_audio: ON | Price: 321.3 credits'. Accepts image_1, image_2, video_1, audio_1.",
+        pricePaid: "• Exact Verified Burn: 321.3 credits for ONE 7-second 9:16 clip with audio!\n• That proves why TikTok/YouTube creators making full Seedance 2.0 dramas pay ~$1.80–$2.50 per single shot ($240+ per series).",
+        storyFit: "📊 PRICE REALITY CHECK: Shows why Google Flow ($0.03–$0.06/clip) MUST be your 85% backbone for a 128-shot series when your budget is under $5/month!",
+        verdictClass: "verdict-warn",
+        ourRefImg: "/POSTER_SECOND_CHOICE_OFFICIAL.png",
+        ourRefLabel: "128 shots × 321 cr = ~41,000 Dreamina credits (~$260) vs $2.58 in Google Flow!"
+      },
+      {
+        num: 5,
+        title: "Kling AI (Kuaishou) — Rainy Night Emotional Crying Close-Up",
+        img: "/cinema_player/internet_model_samples/05_Kling_AI_Rainy_Night_Crying_CloseUp.jpg",
+        fromModel: "Kling AI (Kling 2.6 / 3.0 Cinema Mode + Elements Multi-Image Character Reference)",
+        fromSource: "Official Kling AI Cinematic Style Showcase",
+        sourceUrl: "https://kling.ai/explore/cinematic_style",
+        skinLook: "🏆 #1 Wet Rain, Tears & Moody Night Skin! Wet hair strands stuck to skin, glistening tear ducts, real skin pores, zero plastic CGI glow — looks like a $10M Korean/Asian Netflix drama!",
+        pricePaid: "• Free: 66 free credits EVERY DAY on login ($0, watermarked, slow queue)\n• Paid: $6.99 1st month → $8.80/mo Standard (660 credits/mo)\n• Per Clip: 60–96 credits per 1080p Elements+Audio clip = ONLY 7–11 clips/mo (~$0.85–$1.25/clip)\n• Full 128-Shot Movie Cost: ~$110 – $150",
+        storyFit: "🏆 PERFECT MATCH FOR EP01 BREAKUP IN THE RAIN (9.7/10 look)! Too pricey for all 128 shots, so use Kling's FREE 66 daily credits (or 1 single $6.99 pack) ONLY on our 8–10 heaviest crying close-ups!",
+        verdictClass: "verdict-good",
+        ourRefImg: "/references/locations/LOC_05_phnom_penh_shophouse_street.png",
+        ourRefLabel: "Exact mood of @LOC05_RainStreet (EP01 Dara & Aneya monsoon breakup)"
+      },
+      {
+        num: 6,
+        title: "Kling AI — Two Actors Inside Rainy Car Backseat",
+        img: "/cinema_player/internet_model_samples/06_Kling_AI_Rainy_Car_Backseat_TwoPeople.jpg",
+        fromModel: "Kling AI Official Image-to-Video / Frame Mode Showcase",
+        fromSource: "Kling AI Official Homepage Showcase (Rainy Backseat)",
+        sourceUrl: "https://kling.ai/image-to-video/frame-mode/new",
+        skinLook: "Look at the raindrops on the car window glass, two actors in moody blue overcast rain light, natural stubble and forehead creases, true 35mm film grain.",
+        pricePaid: "• Same Kling pricing: $6.99–$8.80/mo for ~7–11 Pro audio clips (~$0.85–$1.25/clip), or 1 free standard clip per day using daily 66 free login credits.",
+        storyFit: "🎬 LITERALLY LOOKS LIKE OUR EP01_SH04 (@VEH04_RainyCar — Aneya & Piseth inside the luxury car in Phnom Penh rain)! Great visual benchmark for rainy car scenes.",
+        verdictClass: "verdict-good",
+        ourRefImg: "/references/vehicles/VEH_04_luxury_car_rainy_interior.png",
+        ourRefLabel: "Our exact matching asset: @VEH04_RainyCar (EP01_SH04)"
+      },
+      {
+        num: 7,
+        title: "Hailuo AI (MiniMax 2.3) — Moody Asian Neon Romance Lighting",
+        img: "/cinema_player/internet_model_samples/07_Hailuo_MiniMax_Moody_Asian_Cinema.png",
+        fromModel: "Hailuo AI by MiniMax (Hailuo 02 / 2.3 Subject Reference Mode)",
+        fromSource: "Curious Refuge Review — Hailuo MiniMax AI Video Generator",
+        sourceUrl: "https://curiousrefuge.com/blog/hailuo-minimax2-ai-video-generator-review",
+        skinLook: "Gorgeous Wong Kar-wai style warm-gold & teal atmospheric haze, soft filmic Asian profile, very subtle micro-expressions (blinking, breathing, lip trembling).",
+        pricePaid: "• Free: Tiny signup trial only (watermarked)\n• Paid: $10.50–$14.99/mo Standard (1,000 credits = ~15–25 silent clips/mo, ~$0.60–$1.00/clip)\n• Full 128-Shot Movie Cost: ~$85 – $135 (plus extra tool needed for spoken dialogue lip-sync!)",
+        storyFit: "❌ WEAK WORKFLOW FIT FOR SECOND CHOICE (5.5/10). Subject Reference locks only 1 face (cannot lock @Dara + @Aneya + @Location together) and weak native 2-person spoken dialogue.",
+        verdictClass: "verdict-bad",
+        ourRefImg: "/references/locations/LOC_03_night_market_noodle_stall.png",
+        ourRefLabel: "Pretty mood like @LOC03_NoodleStall, but lacks 3-ingredient + dialogue lock"
+      },
+      {
+        num: 8,
+        title: "Runway Gen-4 — Hollywood Character Consistency (Day vs Night)",
+        img: "/cinema_player/internet_model_samples/08_Runway_Gen4_Character_Consistency_Split.jpg",
+        fromModel: "Runway Gen-4 (Character Reference — Outdoor Daylight vs Warm Indoor Light)",
+        fromSource: "PetaPixel Review — Runway Gen-4 Character Consistency",
+        sourceUrl: "https://petapixel.com/2025/04/01/runways-new-ai-video-model-gen-4-promises-character-consistency/",
+        skinLook: "Natural Western indie-movie skin texture; keeps the exact same actress from sunny outdoor woods (left) to dark warm indoor firelight (right).",
+        pricePaid: "• Free: 125 one-time signup credits (~2 clips ever)\n• Paid: $15.00/mo Standard (625 credits; 10 clips/mo at 60 cr per 5s clip = $1.50/clip SILENT — lip-sync voice costs extra!)\n• Full 128-Shot Movie Cost: ~$190 – $240+",
+        storyFit: "❌ POOR BUDGET & DIALOGUE FIT (5/10). Costs $15/mo for just 10 silent 5-second clips, leans Western/indie rather than Southeast Asian drama, and requires separate lip-sync.",
+        verdictClass: "verdict-bad",
+        ourRefImg: "/references/characters/CHAR_03A_piseth_2022_rich_suit.png",
+        ourRefLabel: "Good consistency, but 25x more expensive than Flow and silent by default"
+      },
+      {
+        num: 9,
+        title: "OpenAI Sora / Sora 2 — Wet Neon Asian Street Physics",
+        img: "/cinema_player/internet_model_samples/09_OpenAI_Sora_Rainy_Neon_Asian_Street.jpg",
+        fromModel: "OpenAI Sora / Sora 2 (ChatGPT Plus / Pro Video Generator)",
+        fromSource: "SlashGear — Official OpenAI Sora Tokyo Street Showcase",
+        sourceUrl: "https://www.slashgear.com/1520369/coolest-and-creepiest-videos-open-ai-sora/",
+        skinLook: "World-class wet street reflections, puddles, background depth, and walking camera physics — looks like a real stabilized gimbal street shot.",
+        pricePaid: "• Free: $0 tier not available for full video generation\n• Paid: $20.00/mo (ChatGPT Plus, ~50 priority clips) or $200.00/mo (ChatGPT Pro)\n• Full 128-Shot Movie Cost: $40 – $200",
+        storyFit: "❌ BAD FIT FOR CHARACTER-REFERENCE SERIES (4.5/10). $20/mo minimum, strict face-upload blocks on realistic human portraits, and cannot bind @Dara + @Aneya + @Location across 128 cuts.",
+        verdictClass: "verdict-bad",
+        ourRefImg: "/references/locations/LOC_06_riverside_park_bench_night.png",
+        ourRefLabel: "Great street physics, but blocks/drifts on uploaded human character cards"
+      }
+    ];
+
+    let curSampleIdx = 0;
     let MASTER = null;
     let CATALOG = null;
     let currentEp = "EP01";
     const doneSet = new Set(JSON.parse(localStorage.getItem("sc_done_v2") || "[]"));
 
+    function renderInspector() {
+      const item = INTERNET_SAMPLES[curSampleIdx];
+      const pills = INTERNET_SAMPLES.map((s, idx) => `
+        <button class="num-pill ${idx === curSampleIdx ? 'active' : ''}" onclick="goSample(${idx})">
+          #${s.num}
+        </button>
+      `).join("");
+
+      document.getElementById("inspectorShell").innerHTML = `
+        <div class="step-bar">
+          <div>
+            <span class="badge fast">PICTURE ${item.num} OF ${INTERNET_SAMPLES.length}</span>
+            <strong style="font-size:1.15rem;">${item.title}</strong>
+          </div>
+          <div class="pill-row">${pills}</div>
+          <div class="nav-arrows">
+            <button class="arrow-btn" onclick="goSample(${curSampleIdx - 1})" ${curSampleIdx === 0 ? 'disabled' : ''}>◀ Prev Picture</button>
+            <button class="arrow-btn" onclick="goSample(${curSampleIdx + 1})" ${curSampleIdx === INTERNET_SAMPLES.length - 1 ? 'disabled' : ''}>Next Picture ▶</button>
+          </div>
+        </div>
+
+        <div class="inspector-grid">
+          <div class="img-stage">
+            <img class="main-sample" src="${item.img}" alt="${item.title}" />
+            <div class="our-compare-strip">
+              <img src="${item.ourRefImg}" alt="Our SECOND CHOICE Reference" />
+              <div>
+                <div style="font-size:0.76rem;color:var(--gold);font-weight:700;text-transform:uppercase;">Side-by-Side vs Our SECOND CHOICE Asset</div>
+                <div style="font-size:0.88rem;font-weight:600;margin-top:2px;">${item.ourRefLabel}</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="info-stack">
+            <div class="qa-box">
+              <div class="q-title">1. This Picture Is From What AI Model?</div>
+              <div class="q-body"><strong>${item.fromModel}</strong></div>
+            </div>
+            <div class="qa-box">
+              <div class="q-title">2. Collected From What Internet Source & Skin Quality?</div>
+              <div class="q-body">
+                <div style="margin-bottom:6px;">${item.skinLook}</div>
+                <div style="font-size:0.8rem;color:var(--muted);">Source: <a href="${item.sourceUrl}" target="_blank" rel="noopener">${item.fromSource}</a></div>
+              </div>
+            </div>
+            <div class="qa-box">
+              <div class="q-title">3. How Much Price Do They Pay?</div>
+              <div class="q-body" style="white-space:pre-line;">${item.pricePaid}</div>
+            </div>
+            <div class="qa-box ${item.verdictClass}">
+              <div class="q-title">4. How Should Our SECOND CHOICE Story Fit With This One?</div>
+              <div class="q-body"><strong>${item.storyFit}</strong></div>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    function goSample(idx) {
+      if (idx < 0 || idx >= INTERNET_SAMPLES.length) return;
+      curSampleIdx = idx;
+      renderInspector();
+    }
+
+    document.addEventListener("keydown", (e) => {
+      const cmpVisible = !document.getElementById("tab-compare").classList.contains("hidden");
+      if (!cmpVisible) return;
+      if (e.key === "ArrowRight") goSample(curSampleIdx + 1);
+      if (e.key === "ArrowLeft") goSample(curSampleIdx - 1);
+    });
+
     async function init() {
+      renderInspector();
       const [mRes, cRes] = await Promise.all([
         fetch("/MASTER_SHOT_LIST.json"),
         fetch("/references/REFERENCE_CATALOG.json")
@@ -326,11 +684,11 @@
       const c = CATALOG.summary_counts;
       const cr = MASTER.credit_estimates;
       document.getElementById("statsBar").innerHTML = `
-        <div class="stat-card"><div class="label">Architecture</div><div class="val">Pure-Reference</div><div class="sub">0 Static Scene Pictures</div></div>
-        <div class="stat-card"><div class="label">Series Scope</div><div class="val">16 EPs · ${MASTER.total_shots} Cuts</div><div class="sub">${MASTER.total_runtime_sec}s (${MASTER.total_runtime_min} min @ 1.0x)</div></div>
-        <div class="stat-card"><div class="label">Clean Studio Refs</div><div class="val">${c.ready_on_disk_now} Ready / ${c.total_world_assets}</div><div class="sub">13 Studio Outfits + 10 Empty Rooms</div></div>
-        <div class="stat-card"><div class="label">All Lite Budget</div><div class="val">${cr.all_veo_3_1_lite_credits} cr</div><div class="sub">~$1.29 USD (1 Month AI Plus)</div></div>
-        <div class="stat-card"><div class="label">Hybrid / Fast Budget</div><div class="val">${cr.hybrid_recommended_credits}–${cr.all_veo_3_1_fast_credits} cr</div><div class="sub">~$2.58 USD (2 Months AI Plus)</div></div>
+        <div class="stat-card"><div class="label">Primary Engine</div><div class="val">Omni 1.2 Flash</div><div class="sub">Real-Human Skin + 10 Refs + Voice Lock</div></div>
+        <div class="stat-card"><div class="label">Viral Series Scope</div><div class="val">${MASTER.total_episodes} EPs · ${MASTER.total_shots} Cuts</div><div class="sub">${MASTER.total_runtime_sec}s (${MASTER.total_runtime_min} min · 6 Cuts/EP)</div></div>
+        <div class="stat-card"><div class="label">Clean Studio Refs</div><div class="val">${c.ready_on_disk_now} / ${c.total_world_assets} Ready</div><div class="sub">14 Chars · 16 Locations · 10 Cars/Props</div></div>
+        <div class="stat-card"><div class="label">EP01 Tomorrow Cost</div><div class="val">38 cr / 114 cr</div><div class="sub">38 cr (360p Draft) | 114 cr (1080p Master)</div></div>
+        <div class="stat-card"><div class="label">Full 24-EP Total</div><div class="val">${cr.omni_360p_draft_all_credits}–${cr.omni_720p_to_1080p_all_credits} cr</div><div class="sub">$0 Free (18d) or $1.29–$2.58 AI Plus</div></div>
       `;
     }
 
@@ -339,7 +697,7 @@
       el.innerHTML = MASTER.episodes.map(ep => `
         <div class="ep-item ${ep.episode === currentEp ? 'active' : ''}" onclick="selectEp('${ep.episode}')">
           <div class="ep-top"><span>${ep.episode} · ${ep.title}</span><span>${ep.duration_sec}s</span></div>
-          <div class="ep-sub">${ep.khmer_title} · ${ep.credits_all_lite}–${ep.credits_all_fast} cr</div>
+          <div class="ep-sub">${ep.khmer_title} · 360p: ${ep.credits_omni_360p_draft}cr | 720p→1080p: ${ep.credits_omni_720p}cr</div>
         </div>
       `).join("");
     }
@@ -358,9 +716,9 @@
       container.innerHTML = `
         <div class="ep-header-card">
           <div style="margin-bottom:8px;">
-            <span class="badge fast">${ep.episode}</span>
+            <span class="badge fast">${ep.episode} · 6 Viral Cuts (${ep.duration_sec}s)</span>
             <span class="badge">${ep.era}</span>
-            <span class="badge lite">Lite: ${ep.credits_all_lite} cr | Hybrid: ${ep.credits_hybrid_recommended} cr | Fast: ${ep.credits_all_fast} cr</span>
+            <span class="badge lite">360p Draft: ${ep.credits_omni_360p_draft} cr | Smart Hybrid: ${ep.credits_smart_hybrid} cr | Omni 720p→1080p: ${ep.credits_omni_720p} cr</span>
           </div>
           <h2 style="font-size:1.35rem;margin-bottom:6px;">${ep.title} <span style="color:var(--gold);">(${ep.khmer_title})</span></h2>
           <p style="color:var(--muted);font-size:0.92rem;">${ep.hook_summary}</p>
@@ -372,11 +730,12 @@
             <div class="shot-card ${isDone ? 'done' : ''}" id="card-${s.shot_id}">
               <div class="shot-top">
                 <div>
-                  <span class="badge ${tierClass}">${s.shot_id} · ${s.duration_sec}s (${s.time_window})</span>
-                  <span class="badge ${tierClass}">${s.recommended_veo_model} (${s.credits_recommended_hybrid} cr)</span>
+                  <span class="badge ${tierClass}">${s.shot_id} · Set Duration: ${s.duration_sec}s (${s.time_window})</span>
+                  <span class="badge ${tierClass}">Omni 720p: ${s.credits_omni_720p} cr | 360p Draft: ${s.credits_omni_360p_draft} cr</span>
+                  <span class="badge">🎙️ ${s.locked_voice_tag}</span>
                   <strong style="margin-left:4px;">${s.beat_type}</strong>
                 </div>
-                <span style="color:var(--muted);font-size:0.8rem;">Attach ${s.ingredients_count}/3 Ingredients</span>
+                <span style="color:var(--muted);font-size:0.8rem;">Attach ${s.ingredients_count}/10 Ingredients · ${s.prompt_word_count}w</span>
               </div>
               <div class="ing-strip">
                 ${s.ingredients.map(ing => `
@@ -390,11 +749,12 @@
                 `).join("")}
               </div>
               <div class="dialogue-box">
-                <strong>🗣️ ${s.speaker} (145 WPM Normal Speed):</strong> "${s.dialogue}"
+                <strong>🗣️ ${s.speaker} (${s.voice_style}):</strong> ${s.dialogue}
               </div>
               <pre class="prompt-pre" id="pr-${s.shot_id}">${s.google_flow_prompt}</pre>
               <div class="btn-row">
-                <button class="copy-btn" onclick="copyPrompt('${s.shot_id}', this)">📋 Copy Veo 3.1 Prompt (${s.shot_id})</button>
+                <button class="copy-btn" onclick="copyPrompt('${s.shot_id}', this)">📋 Copy Omni 1.2 Flash Prompt (${s.shot_id})</button>
+                <button class="done-btn" onclick="copyEditFix('${s.shot_id}', this)">🪄 Copy Talk-to-Edit Polish</button>
                 <button class="done-btn" onclick="toggleDone('${s.shot_id}')">${isDone ? '✅ Generated in Flow' : '⬜ Mark Shot Complete'}</button>
               </div>
             </div>
@@ -407,7 +767,16 @@
       const txt = document.getElementById("pr-" + shotId).innerText;
       navigator.clipboard.writeText(txt);
       const old = btn.innerText;
-      btn.innerText = "✅ Copied to Clipboard!";
+      btn.innerText = "✅ Copied Omni 1.2 Prompt!";
+      setTimeout(() => (btn.innerText = old), 1600);
+    }
+
+    function copyEditFix(shotId, btn) {
+      const shot = MASTER.shots.find(x => x.shot_id === shotId);
+      if (!shot) return;
+      navigator.clipboard.writeText(shot.omni_talk_to_edit_fix);
+      const old = btn.innerText;
+      btn.innerText = "✅ Copied Talk-to-Edit Fix!";
       setTimeout(() => (btn.innerText = old), 1600);
     }
 
@@ -451,25 +820,25 @@
           <td><strong>${e.episode}</strong></td>
           <td>${e.title} <span style="color:var(--muted);">(${e.khmer_title})</span></td>
           <td>${e.shot_count} cuts (${e.duration_sec}s)</td>
-          <td>${e.credits_all_lite} cr</td>
-          <td><strong>${e.credits_hybrid_recommended} cr</strong></td>
-          <td>${e.credits_all_fast} cr</td>
+          <td>${e.credits_omni_360p_draft} cr</td>
+          <td><strong>${e.credits_smart_hybrid} cr</strong></td>
+          <td>${e.credits_omni_720p} cr</td>
         </tr>
       `).join("");
       document.getElementById("budgetTable").innerHTML = `
         <thead>
           <tr>
-            <th>EP</th><th>Title</th><th>Runtime</th><th>All Lite (10cr)</th><th>Recommended Hybrid</th><th>All Fast (20cr)</th>
+            <th>EP</th><th>Title</th><th>Runtime</th><th>Omni 360p Draft (1cr/s)</th><th>Smart Hybrid (Omni + Lite)</th><th>100% Omni 720p→1080p (3cr/s)</th>
           </tr>
         </thead>
         <tbody>
           ${rows}
           <tr style="background:var(--panel-2);font-weight:700;">
-            <td colspan="2">TOTAL (16 EPISODES)</td>
-            <td>128 cuts (${MASTER.total_runtime_sec}s)</td>
-            <td>${MASTER.credit_estimates.all_veo_3_1_lite_credits} cr (~$1.29)</td>
-            <td style="color:var(--gold);">${MASTER.credit_estimates.hybrid_recommended_credits} cr (~$1.29–$2.58)</td>
-            <td>${MASTER.credit_estimates.all_veo_3_1_fast_credits} cr (~$2.58)</td>
+            <td colspan="2">TOTAL (24 VIRAL EPISODES)</td>
+            <td>144 cuts (${MASTER.total_runtime_sec}s / ${MASTER.total_runtime_min}m)</td>
+            <td>${MASTER.credit_estimates.omni_360p_draft_all_credits} cr ($0 Free · ~18 days)</td>
+            <td style="color:var(--gold);">${MASTER.credit_estimates.smart_hybrid_omni_plus_lite_credits} cr (~$1.29–$2.58)</td>
+            <td>${MASTER.credit_estimates.omni_720p_to_1080p_all_credits} cr (~$2.58)</td>
           </tr>
         </tbody>
       `;

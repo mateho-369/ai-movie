@@ -1,0 +1,328 @@
+{
+  "episode": "EP12",
+  "slug": "EP12_national_champion",
+  "title": "National Champion",
+  "khmer_title": "ម្ចាស់ជើងឯកថ្នាក់ជាតិ",
+  "era": "2026 (Trophy Lift, Skyline Penthouse & Aneya's Quiet Life)",
+  "hook_summary": "Now 24, Matharo lifts the national championship trophy, signs a half-million sponsorship, and wakes up in his Phnom Penh skyline penthouse—while a matured, single 23-year-old Aneya watches his victory from afar.",
+  "shot_count": 6,
+  "duration_sec": 36,
+  "credits_omni_360p_draft": 36,
+  "credits_smart_hybrid": 95,
+  "credits_omni_720p": 108,
+  "credits_all_lite": 36,
+  "credits_hybrid_recommended": 95,
+  "credits_all_fast": 108,
+  "lite_shots": 2,
+  "omni_shots": 4,
+  "workflow_mode": "Google Flow -> Omni 1.2 Flash -> Ingredients to Video (up to 10 refs + Voice Lock) -> Portrait 9:16 -> x1 Output",
+  "human_realism_engine": "v3.0 (Unretouched Skin Pores + Natural Blinks + Subtle Handheld Drift + Unquoted Colon Dialogue + 1s Precision)",
+  "shots": [
+    {
+      "shot_id": "EP12_SH01",
+      "episode": "EP12",
+      "episode_title": "National Champion",
+      "shot_number": 1,
+      "duration_sec": 6,
+      "time_window": "00s - 06s",
+      "primary_model": "Omni 1.2 Flash",
+      "recommended_veo_model": "Omni 1.2 Flash (720p -> 1080p Free)",
+      "credits_omni_360p_draft": 6,
+      "credits_omni_720p": 18,
+      "credits_smart_hybrid": 18,
+      "credits_lite": 6,
+      "credits_fast": 18,
+      "credits_recommended_hybrid": 18,
+      "beat_type": "COLD-OPEN GOLD TROPHY LIFT",
+      "era": "2026 (Trophy Lift, Skyline Penthouse & Aneya's Quiet Life)",
+      "ingredients_count": 4,
+      "ingredients": [
+        {
+          "flow_tag": "@Matharo2026Jersey",
+          "id": "CHAR_01E",
+          "name": "Matharo (2026 · Pro Esports Champion Jacket)",
+          "path": "references/characters/CHAR_01E_matharo_2026_esports_jersey.png"
+        },
+        {
+          "flow_tag": "@Sreymom",
+          "id": "CHAR_06",
+          "name": "Sreymom (Age 23 · Pro Esports Team Manager)",
+          "path": "references/characters/CHAR_06_sreymom_denim.png"
+        },
+        {
+          "flow_tag": "@PROP06_GoldTrophy",
+          "id": "PROP_06",
+          "name": "2026 Brushed-Gold & Crystal Championship Trophy",
+          "path": "references/props/PROP_06_gold_esports_trophy.png"
+        },
+        {
+          "flow_tag": "@LOC15_ChampArena",
+          "id": "LOC_15",
+          "name": "Grand 2026 Pro Esports Championship Main Stage Arena",
+          "path": "references/locations/LOC_15_championship_stage_arena.png"
+        }
+      ],
+      "locked_voice_tag": "@Voice_Sreymom",
+      "voice_style": "proud, energized manager voice",
+      "camera": "Low-angle handheld medium two-shot, golden confetti drifting through stage beams, shallow depth of field",
+      "subject_count_lock": "Only @Matharo2026Jersey lifting @PROP06_GoldTrophy and @Sreymom applauding appear on @LOC15_ChampArena stage",
+      "human_realism_cues": "authentic skin sheen under warm spotlights, proud natural laugh, realistic two-hand grip on heavy trophy",
+      "action_1x": "On @LOC15_ChampArena stage, @Matharo2026Jersey hoists @PROP06_GoldTrophy cleanly overhead while @Sreymom claps proudly beside him.",
+      "speaker": "Sreymom",
+      "dialogue": "National MVP and a half-million sponsorship locked in—take your bow, Matharo!",
+      "sfx": "confetti pop, stadium horn and cheering roar",
+      "google_flow_prompt": "Vertical 9:16 real-camera footage. Only @Matharo2026Jersey lifting @PROP06_GoldTrophy and @Sreymom applauding appear on @LOC15_ChampArena stage. Low-angle handheld medium two-shot, golden confetti drifting through stage beams, shallow depth of field, subtle sensor grain, authentic skin sheen under warm spotlights, proud natural laugh, realistic two-hand grip on heavy trophy. On @LOC15_ChampArena stage, @Matharo2026Jersey hoists @PROP06_GoldTrophy cleanly overhead while @Sreymom claps proudly beside him. In a proud, energized manager voice, @Sreymom says: National MVP and a half-million sponsorship locked in—take your bow, Matharo! Sound design: confetti pop, stadium horn and cheering roar. No music. Single continuous shot.",
+      "omni_talk_to_edit_fix": "Keep the characters, voices, dialogue, and blocking identical. Make skin texture raw and unretouched with visible pores, natural blinks, and authentic handheld camera lighting.",
+      "prompt_word_count": 94
+    },
+    {
+      "shot_id": "EP12_SH02",
+      "episode": "EP12",
+      "episode_title": "National Champion",
+      "shot_number": 2,
+      "duration_sec": 6,
+      "time_window": "06s - 12s",
+      "primary_model": "Omni 1.2 Flash",
+      "recommended_veo_model": "Omni 1.2 Flash (or Veo 3.1 - Lite 10cr)",
+      "credits_omni_360p_draft": 6,
+      "credits_omni_720p": 18,
+      "credits_smart_hybrid": 10,
+      "credits_lite": 6,
+      "credits_fast": 18,
+      "credits_recommended_hybrid": 10,
+      "beat_type": "2026 SKYLINE PENTHOUSE MORNING",
+      "era": "2026 (Trophy Lift, Skyline Penthouse & Aneya's Quiet Life)",
+      "ingredients_count": 2,
+      "ingredients": [
+        {
+          "flow_tag": "@Matharo2026",
+          "id": "CHAR_01D",
+          "name": "Matharo (2026 · Age 24 Master Black Knit)",
+          "path": "references/characters/CHAR_01D_matharo_2026_black_knit.png"
+        },
+        {
+          "flow_tag": "@LOC08_Penthouse",
+          "id": "LOC_08",
+          "name": "Matharo's 2026 Modern Skyline Penthouse",
+          "path": "references/locations/LOC_08_matharo_2026_penthouse.png"
+        }
+      ],
+      "locked_voice_tag": "@Voice_Matharo",
+      "voice_style": "calm, grounded 24-year-old baritone voiceover",
+      "camera": "Smooth handheld front tracking medium shot, floor-to-ceiling Phnom Penh skyline daylight, shallow focus",
+      "subject_count_lock": "Only @Matharo2026 walks across sunlit @LOC08_Penthouse",
+      "human_realism_cues": "crisp black ribbed knit texture, sculpted jawline, natural skin pores, relaxed confident blink",
+      "action_1x": "Inside @LOC08_Penthouse, 24-year-old @Matharo2026 fastens his silver wrist bracelet, picks up his matte-black car key fob from the marble island, and strides toward camera.",
+      "speaker": "Matharo (VO)",
+      "dialogue": "New skyline, new life, and one unbreakable rule: never chase someone who walked out.",
+      "sfx": "metallic key fob pickup on marble, quiet luxury apartment tone",
+      "google_flow_prompt": "Vertical 9:16 real-camera footage. Only @Matharo2026 walks across sunlit @LOC08_Penthouse. Smooth handheld front tracking medium shot, floor-to-ceiling Phnom Penh skyline daylight, shallow focus, subtle sensor grain, crisp black ribbed knit texture, sculpted jawline, natural skin pores, relaxed confident blink. Inside @LOC08_Penthouse, 24-year-old @Matharo2026 fastens his silver wrist bracelet, picks up his matte-black car key fob from the marble island, and strides toward camera. In a calm, grounded 24-year-old baritone voiceover, narrator Matharo says: New skyline, new life, and one unbreakable rule: never chase someone who walked out. Sound design: metallic key fob pickup on marble, quiet luxury apartment tone. No music. Single continuous shot.",
+      "omni_talk_to_edit_fix": "Keep the characters, voices, dialogue, and blocking identical. Make skin texture raw and unretouched with visible pores, natural blinks, and authentic handheld camera lighting.",
+      "prompt_word_count": 104
+    },
+    {
+      "shot_id": "EP12_SH03",
+      "episode": "EP12",
+      "episode_title": "National Champion",
+      "shot_number": 3,
+      "duration_sec": 5,
+      "time_window": "12s - 17s",
+      "primary_model": "Omni 1.2 Flash",
+      "recommended_veo_model": "Omni 1.2 Flash (or Veo 3.1 - Lite 10cr)",
+      "credits_omni_360p_draft": 5,
+      "credits_omni_720p": 15,
+      "credits_smart_hybrid": 10,
+      "credits_lite": 5,
+      "credits_fast": 15,
+      "credits_recommended_hybrid": 10,
+      "beat_type": "STEPPING BESIDE HIS MATTE-BLACK COUPE",
+      "era": "2026 (Trophy Lift, Skyline Penthouse & Aneya's Quiet Life)",
+      "ingredients_count": 3,
+      "ingredients": [
+        {
+          "flow_tag": "@Matharo2026",
+          "id": "CHAR_01D",
+          "name": "Matharo (2026 · Age 24 Master Black Knit)",
+          "path": "references/characters/CHAR_01D_matharo_2026_black_knit.png"
+        },
+        {
+          "flow_tag": "@VEH03_MatharoCoupe",
+          "id": "VEH_03",
+          "name": "Matharo's 2026 Satin Matte-Black Champion Coupe",
+          "path": "references/vehicles/VEH_03_matharo_2026_matte_black_coupe.png"
+        },
+        {
+          "flow_tag": "@LOC09_GlassCafe",
+          "id": "LOC_09",
+          "name": "Upscale Phnom Penh Glass-Wall Rainy Café",
+          "path": "references/locations/LOC_09_upscale_2026_cafe.png"
+        }
+      ],
+      "locked_voice_tag": "@Voice_Matharo",
+      "voice_style": "calm, casual low baritone",
+      "camera": "Candid street-level handheld medium shot, overcast afternoon drizzle on satin-black bodywork",
+      "subject_count_lock": "Only @Matharo2026 stands beside parked @VEH03_MatharoCoupe outside rain-misted @LOC09_GlassCafe",
+      "human_realism_cues": "natural daylight skin texture, crisp posture, clean wrist flick opening umbrella",
+      "action_1x": "Stepping out of @VEH03_MatharoCoupe outside @LOC09_GlassCafe in light afternoon rain, @Matharo2026 locks the car with a single fob chirp and walks toward the glass entrance.",
+      "speaker": "Matharo",
+      "dialogue": "Quick black coffee before five PM scrims.",
+      "sfx": "luxury coupe lock chirp, light afternoon drizzle on pavement",
+      "google_flow_prompt": "Vertical 9:16 real-camera footage. Only @Matharo2026 stands beside parked @VEH03_MatharoCoupe outside rain-misted @LOC09_GlassCafe. Candid street-level handheld medium shot, overcast afternoon drizzle on satin-black bodywork, subtle sensor grain, natural daylight skin texture, crisp posture, clean wrist flick opening umbrella. Stepping out of @VEH03_MatharoCoupe outside @LOC09_GlassCafe in light afternoon rain, @Matharo2026 locks the car with a single fob chirp and walks toward the glass entrance. In a calm, casual low baritone, @Matharo2026 says: Quick black coffee before five PM scrims. Sound design: luxury coupe lock chirp, light afternoon drizzle on pavement. No music. Single continuous shot.",
+      "omni_talk_to_edit_fix": "Keep the characters, voices, dialogue, and blocking identical. Make skin texture raw and unretouched with visible pores, natural blinks, and authentic handheld camera lighting.",
+      "prompt_word_count": 94
+    },
+    {
+      "shot_id": "EP12_SH04",
+      "episode": "EP12",
+      "episode_title": "National Champion",
+      "shot_number": 4,
+      "duration_sec": 7,
+      "time_window": "17s - 24s",
+      "primary_model": "Omni 1.2 Flash",
+      "recommended_veo_model": "Omni 1.2 Flash (720p -> 1080p Free)",
+      "credits_omni_360p_draft": 7,
+      "credits_omni_720p": 21,
+      "credits_smart_hybrid": 21,
+      "credits_lite": 7,
+      "credits_fast": 21,
+      "credits_recommended_hybrid": 21,
+      "beat_type": "ANEYA IN 2026 — TWO YEARS SINGLE",
+      "era": "2026 (Trophy Lift, Skyline Penthouse & Aneya's Quiet Life)",
+      "ingredients_count": 4,
+      "ingredients": [
+        {
+          "flow_tag": "@Aneya2026",
+          "id": "CHAR_02D",
+          "name": "Aneya (2026 · Age 23 Black Velvet Midi Dress)",
+          "path": "references/characters/CHAR_02D_aneya_2026_velvet_dress.png"
+        },
+        {
+          "flow_tag": "@Chariya",
+          "id": "CHAR_04",
+          "name": "Chariya (Age 21–23 · Aneya's Best Friend)",
+          "path": "references/characters/CHAR_04_chariya_cardigan.png"
+        },
+        {
+          "flow_tag": "@PROP04_Smartphone",
+          "id": "PROP_04",
+          "name": "Sleek Matte-Black Smartphone (Glowing Chat UI)",
+          "path": "references/props/PROP_04_black_smartphone.png"
+        },
+        {
+          "flow_tag": "@LOC09_GlassCafe",
+          "id": "LOC_09",
+          "name": "Upscale Phnom Penh Glass-Wall Rainy Café",
+          "path": "references/locations/LOC_09_upscale_2026_cafe.png"
+        }
+      ],
+      "locked_voice_tag": "@Voice_Chariya",
+      "voice_style": "gentle, observant best-friend voice",
+      "camera": "Refined eye-level handheld two-shot, soft rainy window sidelight, shallow depth of field",
+      "subject_count_lock": "Only 23-year-old @Aneya2026 and @Chariya sit by the rain-streaked glass window of @LOC09_GlassCafe",
+      "human_realism_cues": "mature unretouched skin texture, loose face-framing hair tendrils, wistful half-smile and natural blink",
+      "action_1x": "Inside @LOC09_GlassCafe, @Chariya turns @PROP04_Smartphone across the table showing Matharo's trending championship interview to quiet, poised @Aneya2026.",
+      "speaker": "Chariya",
+      "dialogue": "Look, Aneya—Matharo's on every billboard in Phnom Penh today. And you still haven't dated anyone in two years.",
+      "sfx": "porcelain espresso spoon clink, soft rain tapping café glass",
+      "google_flow_prompt": "Vertical 9:16 real-camera footage. Only 23-year-old @Aneya2026 and @Chariya sit by the rain-streaked glass window of @LOC09_GlassCafe. Refined eye-level handheld two-shot, soft rainy window sidelight, shallow depth of field, subtle sensor grain, mature unretouched skin texture, loose face-framing hair tendrils, wistful half-smile and natural blink. Inside @LOC09_GlassCafe, @Chariya turns @PROP04_Smartphone across the table showing Matharo's trending championship interview to quiet, poised @Aneya2026. In a gentle, observant best-friend voice, @Chariya says: Look, Aneya—Matharo's on every billboard in Phnom Penh today. And you still haven't dated anyone in two years. Sound design: porcelain espresso spoon clink, soft rain tapping café glass. No music. Single continuous shot.",
+      "omni_talk_to_edit_fix": "Keep the characters, voices, dialogue, and blocking identical. Make skin texture raw and unretouched with visible pores, natural blinks, and authentic handheld camera lighting.",
+      "prompt_word_count": 104
+    },
+    {
+      "shot_id": "EP12_SH05",
+      "episode": "EP12",
+      "episode_title": "National Champion",
+      "shot_number": 5,
+      "duration_sec": 6,
+      "time_window": "24s - 30s",
+      "primary_model": "Omni 1.2 Flash",
+      "recommended_veo_model": "Omni 1.2 Flash (720p -> 1080p Free)",
+      "credits_omni_360p_draft": 6,
+      "credits_omni_720p": 18,
+      "credits_smart_hybrid": 18,
+      "credits_lite": 6,
+      "credits_fast": 18,
+      "credits_recommended_hybrid": 18,
+      "beat_type": "WISHING HIM HAPPINESS FROM AFAR",
+      "era": "2026 (Trophy Lift, Skyline Penthouse & Aneya's Quiet Life)",
+      "ingredients_count": 2,
+      "ingredients": [
+        {
+          "flow_tag": "@Aneya2026",
+          "id": "CHAR_02D",
+          "name": "Aneya (2026 · Age 23 Black Velvet Midi Dress)",
+          "path": "references/characters/CHAR_02D_aneya_2026_velvet_dress.png"
+        },
+        {
+          "flow_tag": "@LOC09_GlassCafe",
+          "id": "LOC_09",
+          "name": "Upscale Phnom Penh Glass-Wall Rainy Café",
+          "path": "references/locations/LOC_09_upscale_2026_cafe.png"
+        }
+      ],
+      "locked_voice_tag": "@Voice_Aneya",
+      "voice_style": "warm, mature, wistful young woman's voice",
+      "camera": "Tight candid close-up, soft diffused window light on her cheek and pearl earring, subtle operator breathing",
+      "subject_count_lock": "Only @Aneya2026 appears in close-up beside the rainy window of @LOC09_GlassCafe",
+      "human_realism_cues": "visible fine skin pores, sincere bittersweet eyes, gentle inhale before brass door bell chimes",
+      "action_1x": "@Aneya2026 touches her cup rim lightly with a sincere, humble smile—until the brass entrance bell of @LOC09_GlassCafe chimes sharply and she glances up.",
+      "speaker": "Aneya",
+      "dialogue": "He earned every bit of it. Even if I never see him again, I'm happy he won—wait...",
+      "sfx": "crisp brass café door chime, sudden breathless pause",
+      "google_flow_prompt": "Vertical 9:16 real-camera footage. Only @Aneya2026 appears in close-up beside the rainy window of @LOC09_GlassCafe. Tight candid close-up, soft diffused window light on her cheek and pearl earring, subtle operator breathing, subtle sensor grain, visible fine skin pores, sincere bittersweet eyes, gentle inhale before brass door bell chimes. @Aneya2026 touches her cup rim lightly with a sincere, humble smile—until the brass entrance bell of @LOC09_GlassCafe chimes sharply and she glances up. In a warm, mature, wistful young woman's voice, @Aneya2026 says: He earned every bit of it. Even if I never see him again, I'm happy he won—wait... Sound design: crisp brass café door chime, sudden breathless pause. No music. Single continuous shot.",
+      "omni_talk_to_edit_fix": "Keep the characters, voices, dialogue, and blocking identical. Make skin texture raw and unretouched with visible pores, natural blinks, and authentic handheld camera lighting.",
+      "prompt_word_count": 113
+    },
+    {
+      "shot_id": "EP12_SH06",
+      "episode": "EP12",
+      "episode_title": "National Champion",
+      "shot_number": 6,
+      "duration_sec": 6,
+      "time_window": "30s - 36s",
+      "primary_model": "Omni 1.2 Flash",
+      "recommended_veo_model": "Omni 1.2 Flash (720p -> 1080p Free)",
+      "credits_omni_360p_draft": 6,
+      "credits_omni_720p": 18,
+      "credits_smart_hybrid": 18,
+      "credits_lite": 6,
+      "credits_fast": 18,
+      "credits_recommended_hybrid": 18,
+      "beat_type": "EP12 CLIFFHANGER — MATHARO WALKS RIGHT IN",
+      "era": "2026 (Trophy Lift, Skyline Penthouse & Aneya's Quiet Life)",
+      "ingredients_count": 3,
+      "ingredients": [
+        {
+          "flow_tag": "@Matharo2026",
+          "id": "CHAR_01D",
+          "name": "Matharo (2026 · Age 24 Master Black Knit)",
+          "path": "references/characters/CHAR_01D_matharo_2026_black_knit.png"
+        },
+        {
+          "flow_tag": "@PROP02_Umbrella",
+          "id": "PROP_02",
+          "name": "Classic Open Matte-Black Rain Umbrella",
+          "path": "references/props/PROP_02_matte_black_umbrella.png"
+        },
+        {
+          "flow_tag": "@LOC09_GlassCafe",
+          "id": "LOC_09",
+          "name": "Upscale Phnom Penh Glass-Wall Rainy Café",
+          "path": "references/locations/LOC_09_upscale_2026_cafe.png"
+        }
+      ],
+      "locked_voice_tag": "@Voice_Matharo",
+      "voice_style": "deep, calm, resonant baritone",
+      "camera": "Slightly low-angle handheld medium shot from Aneya's table perspective, soft café tungsten + rainy daylight",
+      "subject_count_lock": "Only @Matharo2026 stands inside the glass doorway of @LOC09_GlassCafe",
+      "human_realism_cues": "sharp 24-year-old jawline, droplets on black knit shoulder, calm composed eyes locking straight ahead",
+      "action_1x": "Inside @LOC09_GlassCafe, @Matharo2026 straps @PROP02_Umbrella shut with one crisp wrist flick, looks toward the counter, and freezes half a beat locking eyes straight across the room.",
+      "speaker": "Matharo",
+      "dialogue": "One hot Americano to go, please.",
+      "sfx": "umbrella strap snap, quiet café room tone",
+      "google_flow_prompt": "Vertical 9:16 real-camera footage. Only @Matharo2026 stands inside the glass doorway of @LOC09_GlassCafe. Slightly low-angle handheld medium shot from Aneya's table perspective, soft café tungsten + rainy daylight, subtle sensor grain, sharp 24-year-old jawline, droplets on black knit shoulder, calm composed eyes locking straight ahead. Inside @LOC09_GlassCafe, @Matharo2026 straps @PROP02_Umbrella shut with one crisp wrist flick, looks toward the counter, and freezes half a beat locking eyes straight across the room. In a deep, calm, resonant baritone, @Matharo2026 says: One hot Americano to go, please. Sound design: umbrella strap snap, quiet café room tone. No music. Single continuous shot.",
+      "omni_talk_to_edit_fix": "Keep the characters, voices, dialogue, and blocking identical. Make skin texture raw and unretouched with visible pores, natural blinks, and authentic handheld camera lighting.",
+      "prompt_word_count": 99
+    }
+  ]
+}
