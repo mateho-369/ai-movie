@@ -49,7 +49,7 @@
 - **Aneya:** "Wait—you threw away our old sunset photo, didn't you? Don't you dare delete this one!"
 
 ### EP12_SH08 (44s - 50s · 6s) — EPISODE 12 CLIFFHANGER — PISETH PLANS SABOTAGE
-- **Refs:** @Piseth, @LOC09_GlassCafe
+- **Refs:** @Piseth, @PROP04_Smartphone, @LOC09_GlassCafe
 - **Camera:** Tight low-key medium close-up on @Piseth glaring at his phone screen (that's where the camera is)
 - **Action (1.0x):** Smash-cut to @Piseth alone at a dim corner table in @LOC09_GlassCafe staring bitterly at a viral fan photo of Matharo and Aneya together, tapping a contact to leak a fake scandal before finals.
 - **Piseth:** "Think you can embarrass me and ride off happy? Let's see how Aneya handles a front-page scandal before his finals."

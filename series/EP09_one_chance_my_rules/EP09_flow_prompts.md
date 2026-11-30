@@ -19,7 +19,8 @@
 | `@Vuthy` | `references/characters/CHAR_05_vuthy_flannel.png` | Clean head-to-toe studio / empty 9:16 plate (0 extra people) |
 | `@LOC08_Penthouse` | `references/locations/LOC_08_matharo_2026_penthouse.png` | Clean head-to-toe studio / empty 9:16 plate (0 extra people) |
 | `@Sreymom` | `references/characters/CHAR_06_sreymom_denim.png` | Clean head-to-toe studio / empty 9:16 plate (0 extra people) |
-| `@LOC06_Riverside` | `references/locations/LOC_06_riverside_park_bench.png` | Clean head-to-toe studio / empty 9:16 plate (0 extra people) |
+| `@PROP04_Smartphone` | `references/props/PROP_04_black_smartphone.png` | Clean head-to-toe studio / empty 9:16 plate (0 extra people) |
+| `@LOC16_GoldenRiver` | `references/locations/LOC_16_golden_mekong_riverside.png` | Clean head-to-toe studio / empty 9:16 plate (0 extra people) |
 
 ---
 
@@ -80,8 +81,7 @@ Vertical 9:16 photorealistic 35mm live-action K-drama cinema set in Phnom Penh (
 ```
 
 ### 🎯 EP09_SH07 — MATHARO SENDS ONE MESSAGE AT 5:00 PM (`6s` · `40s - 46s`)
-- **Attach Ingredients (`2/3`):** `@Matharo2026` (`CHAR_01D_matharo_2026_black_knit.png`) + `@LOC08_Penthouse` (`LOC_08_matharo_2026_penthouse.png`)
-- **Optional Vehicle/Prop Slot:** `@PROP04_Smartphone` (`references/props/PROP_04_black_smartphone.png`) — *QUEUED_BATCH_2*
+- **Attach Ingredients (`3/3`):** `@Matharo2026` (`CHAR_01D_matharo_2026_black_knit.png`) + `@PROP04_Smartphone` (`PROP_04_black_smartphone.png`) + `@LOC08_Penthouse` (`LOC_08_matharo_2026_penthouse.png`)
 - **Recommended Model:** `Veo 3.1 - Lite` (`10` credits) · Set clip duration to **`6s`**
 - **Spoken Line (`1.0x` Normal Speed):** **Matharo:** *"Riverside bench, five PM sharp. Let's set the rules straight."*
 
@@ -90,10 +90,10 @@ Vertical 9:16 photorealistic 35mm live-action K-drama cinema set in Phnom Penh (
 ```
 
 ### 🎯 EP09_SH08 — EPISODE 9 CLIFFHANGER — THE BOUNDARY CONTRACT (`8s` · `46s - 54s`)
-- **Attach Ingredients (`3/3`):** `@Matharo2026` (`CHAR_01D_matharo_2026_black_knit.png`) + `@Aneya2026` (`CHAR_02D_aneya_2026_velvet_dress.png`) + `@LOC06_Riverside` (`LOC_06_riverside_park_bench.png`)
+- **Attach Ingredients (`3/3`):** `@Matharo2026` (`CHAR_01D_matharo_2026_black_knit.png`) + `@Aneya2026` (`CHAR_02D_aneya_2026_velvet_dress.png`) + `@LOC16_GoldenRiver` (`LOC_16_golden_mekong_riverside.png`)
 - **Recommended Model:** `Veo 3.1 - Fast` (`20` credits) · Set clip duration to **`8s`**
 - **Spoken Line (`1.0x` Normal Speed):** **Matharo:** *"One chance, my rules: zero secrets, zero backup games. Break my trust once and you never see me again."*
 
 ```text
-Vertical 9:16 photorealistic 35mm live-action K-drama cinema set in Phnom Penh (fictional original character, no celebrities, no prominent people). SUBJECT COUNT LOCK: Strictly TWO people total in frame (@Matharo2026 left, @Aneya2026 right — zero background pedestrians). CAMERA & 1.0x REAL-TIME BLOCKING: Dramatic golden-hour medium two-shot facing both along @LOC06_Riverside railing (that's where the camera is). At 1.0x real-time speed in golden sunset on @LOC06_Riverside, @Matharo2026 stands tall with hands in his pockets facing @Aneya2026, laying down his non-negotiable rule while she nods firmly. All body movement, footsteps, hand gestures, and head turns happen at crisp 1.0x real-life human speed with natural physics and solid ground contact. AUDIO & SPEECH: Live on-camera dialogue with accurate lip-sync — Matharo speaks English at normal brisk 1.0x real-life conversational speed (145 WPM, natural human emotion and lively pacing, never speaking at reduced tempo) and says: One chance, my rules: zero secrets, zero backup games. Break my trust once and you never see me again.. Ambient sound: Evening river breeze, firm resonant baritone. Strictly zero burned-in subtitles, zero on-screen text, zero watermarks, zero extra background people.
+Vertical 9:16 photorealistic 35mm live-action K-drama cinema set in Phnom Penh (fictional original character, no celebrities, no prominent people). SUBJECT COUNT LOCK: Strictly TWO people total in frame (@Matharo2026 left, @Aneya2026 right — zero background pedestrians). CAMERA & 1.0x REAL-TIME BLOCKING: Dramatic golden-hour medium two-shot facing both along @LOC16_GoldenRiver railing (that's where the camera is). At 1.0x real-time speed in golden sunset on @LOC16_GoldenRiver, @Matharo2026 stands tall with hands in his pockets facing @Aneya2026, laying down his non-negotiable rule while she nods firmly. All body movement, footsteps, hand gestures, and head turns happen at crisp 1.0x real-life human speed with natural physics and solid ground contact. AUDIO & SPEECH: Live on-camera dialogue with accurate lip-sync — Matharo speaks English at normal brisk 1.0x real-life conversational speed (145 WPM, natural human emotion and lively pacing, never speaking at reduced tempo) and says: One chance, my rules: zero secrets, zero backup games. Break my trust once and you never see me again.. Ambient sound: Evening river breeze, firm resonant baritone. Strictly zero burned-in subtitles, zero on-screen text, zero watermarks, zero extra background people.
 ```

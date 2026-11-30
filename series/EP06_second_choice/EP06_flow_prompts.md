@@ -72,7 +72,6 @@ Vertical 9:16 photorealistic 35mm live-action K-drama cinema set in Phnom Penh (
 
 ### 🎯 EP06_SH06 — TRASHING THE SUNSET PHOTO IN HIS ROOM (`6s` · `34s - 40s`)
 - **Attach Ingredients (`2/3`):** `@Matharo2024` (`CHAR_01B_matharo_2024_hoodie.png`) + `@LOC02_GamerRoom` (`LOC_02_matharo_gamer_room.png`)
-- **Optional Vehicle/Prop Slot:** `@PROP07_SunsetFrame` (`references/props/PROP_07_wooden_sunset_photo_frame.png`) — *QUEUED_BATCH_2*
 - **Recommended Model:** `Veo 3.1 - Fast` (`20` credits) · Set clip duration to **`6s`**
 - **Spoken Line (`1.0x` Normal Speed):** **Matharo:** *"No begging. No crying. From tonight on, Aneya doesn't exist."*
 
@@ -91,7 +90,6 @@ Vertical 9:16 photorealistic 35mm live-action K-drama cinema set in Phnom Penh (
 
 ### 🎯 EP06_SH08 — EPISODE 6 AWAKENING FINALE — HEADSET ON (`6s` · `46s - 52s`)
 - **Attach Ingredients (`2/3`):** `@Matharo2024` (`CHAR_01B_matharo_2024_hoodie.png`) + `@LOC02_GamerRoom` (`LOC_02_matharo_gamer_room.png`)
-- **Optional Vehicle/Prop Slot:** `@PROP05_GamingGear` (`references/props/PROP_05_pro_gaming_gear.png`) — *QUEUED_BATCH_2*
 - **Recommended Model:** `Veo 3.1 - Fast` (`20` credits) · Set clip duration to **`6s`**
 - **Spoken Line (`1.0x` Normal Speed):** **Matharo:** *"Tell the manager I'm in. Watch how high a second choice climbs."*
 

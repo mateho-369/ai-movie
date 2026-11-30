@@ -9,19 +9,19 @@
 ### EP07_SH01 (00s - 08s · 8s) — COLD-OPEN KARMA HOOK — PISETH SNAPS AT ANEYA
 - **Refs:** @Piseth, @Aneya2024Cardigan, @LOC09_GlassCafe
 - **Camera:** Tense medium two-shot across a sleek café table (that's where the camera is)
-- **Action (1.0x):** At 1.0x real-time speed inside @LOC09_GlassCafe, @Aneya2024Cardigan reaches across the table anxiously as @Piseth yanks his wrist back, checks a text smirkily, and stands up buttoning his navy blazer.
+- **Action (1.0x):** At 1.0x real-time speed inside @LOC09_GlassCafe, @Aneya2024Cardigan reaches across the table anxiously as @Piseth yanks his wrist back, checks a text smirkily, and stands up buttoning his tailored grey suit jacket.
 - **Piseth:** "Stop acting so clingy, Aneya! I'm meeting new people tonight—go find a cab home yourself."
 
 ### EP07_SH02 (08s - 14s · 6s) — SMASH-CUT: MATHARO'S 5:30 AM RIVERSIDE SPRINT
-- **Refs:** @Matharo2025, @LOC06_Riverside
+- **Refs:** @Matharo2025, @LOC16_GoldenRiver
 - **Camera:** Dynamic front tracking medium shot moving fast ahead of him (that's where the camera is)
-- **Action (1.0x):** Hard smash-cut at 1.0x athletic speed to crisp dawn on @LOC06_Riverside: leaner, broader-shouldered @Matharo2025 in his black zip training jacket runs briskly STRAIGHT TOWARD the camera, breathing strong and steady.
+- **Action (1.0x):** Hard smash-cut at 1.0x athletic speed to crisp dawn on @LOC16_GoldenRiver: leaner, broader-shouldered @Matharo2025 in his black zip training jacket runs briskly STRAIGHT TOWARD the camera, breathing strong and steady.
 - **Matharo (VO):** "Six AM five-K run, ten hours of scrims, zero distractions—every single day for a year."
 
 ### EP07_SH03 (14s - 20s · 6s) — SREYMOM SIGNS MATHARO AS STARTING CAPTAIN
-- **Refs:** @Matharo2025, @Sreymom, @LOC07_EsportsArena
+- **Refs:** @Matharo2025, @Sreymom, @LOC07_TeamRoom
 - **Camera:** Crisp eye-level medium two-shot inside the pro arena corridor/stage (that's where the camera is)
-- **Action (1.0x):** At 1.0x brisk professional pace in @LOC07_EsportsArena, team manager @Sreymom in her cropped denim jacket hands @Matharo2025 a contract clipboard and shakes his hand firmly with sharp respect.
+- **Action (1.0x):** At 1.0x brisk professional pace in @LOC07_TeamRoom, team manager @Sreymom in her cropped white denim jacket hands @Matharo2025 a contract clipboard and shakes his hand firmly with sharp respect.
 - **Sreymom:** "Top MVP stats three months straight, Matharo. Starting today, you're team captain—and brand face."
 
 ### EP07_SH04 (20s - 28s · 8s) — KARMA STRIKES — ANEYA CATCHES PISETH'S TRUE COLORS
@@ -43,13 +43,13 @@
 - **Chariya:** "His number's disconnected, Aneya. He left campus, signed pro, and vanished from your life completely."
 
 ### EP07_SH07 (40s - 46s · 6s) — PRO TRAINING CLUTCH WIN WITH VUTHY
-- **Refs:** @Matharo2026Jersey, @Vuthy, @LOC07_EsportsArena
+- **Refs:** @Matharo2026Jersey, @Vuthy, @LOC15_ChampArena
 - **Camera:** Energetic medium two-shot on the lit tournament stage booth (that's where the camera is)
-- **Action (1.0x):** Smash-cut to bright stage lights in @LOC07_EsportsArena: @Matharo2026Jersey hits a final crisp keystroke, pulls off his headset cleanly, and stands up to slap a high-five chest-bump with ecstatic @Vuthy.
+- **Action (1.0x):** Smash-cut to bright stage lights in @LOC15_ChampArena: @Matharo2026Jersey hits a final crisp keystroke, pulls off his headset cleanly, and stands up to slap a high-five chest-bump with ecstatic @Vuthy.
 - **Vuthy:** "Three-zero sweep! We're going straight to the National Grand Finals, Captain!"
 
 ### EP07_SH08 (46s - 52s · 6s) — EPISODE 7 CLIFFHANGER — THE 2026 CHAMPION GAZE
-- **Refs:** @Matharo2026Jersey, @LOC07_EsportsArena
+- **Refs:** @Matharo2026Jersey, @PROP06_GoldTrophy, @LOC15_ChampArena
 - **Camera:** Heroic low-angle medium close-up pushing toward @Matharo2026Jersey under golden stage beams (that's where the camera is)
-- **Action (1.0x):** At 1.0x real-time speed under golden championship spotlights in @LOC07_EsportsArena, @Matharo2026Jersey looks straight into the camera—sharper jaw, wolf-cut hair, calm untouchable confidence.
+- **Action (1.0x):** At 1.0x real-time speed under golden championship spotlights in @LOC15_ChampArena, @Matharo2026Jersey looks straight into the camera—sharper jaw, wolf-cut hair, calm untouchable confidence.
 - **Matharo (VO):** "Two years later, all of Phnom Penh knew my name—and she was about to walk right back into my world."

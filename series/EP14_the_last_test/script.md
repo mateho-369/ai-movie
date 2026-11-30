@@ -25,31 +25,31 @@
 - **Chariya:** "Take one more step and your dad's board sees Part Two live! Enjoy the defamation lawsuit!"
 
 ### EP14_SH04 (22s - 28s · 6s) — SREYMOM SHOWS MATHARO BACKSTAGE — SMEAR DESTROYED!
-- **Refs:** @Matharo2026Jersey, @Sreymom, @LOC07_EsportsArena
-- **Camera:** Energetic medium two-shot right behind the lit stage of @LOC07_EsportsArena (that's where the camera is)
-- **Action (1.0x):** At 1.0x fast pace in @LOC07_EsportsArena, @Sreymom shows @Matharo2026Jersey her phone with an impressed grin right before player walkouts.
+- **Refs:** @Matharo2026Jersey, @Sreymom, @LOC15_ChampArena
+- **Camera:** Energetic medium two-shot right behind the lit stage of @LOC15_ChampArena (that's where the camera is)
+- **Action (1.0x):** At 1.0x fast pace in @LOC15_ChampArena, @Sreymom shows @Matharo2026Jersey her phone with an impressed grin right before player walkouts.
 - **Sreymom:** "Okay, I take everything back—your girl just trapped Piseth on tape and cleared your name single-handedly!"
 
 ### EP14_SH05 (28s - 34s · 6s) — ANEYA SPRINTS INTO THE ARENA AISLE
-- **Refs:** @Aneya2026, @LOC07_EsportsArena
+- **Refs:** @Aneya2026, @LOC15_ChampArena
 - **Camera:** Dynamic front tracking shot facing @Aneya2026 hurrying briskly toward the stage row (that's where the camera is)
-- **Action (1.0x):** At 1.0x brisk real-life speed inside glowing @LOC07_EsportsArena, @Aneya2026 hurries forward TOWARD camera clutching her gold VIP lanyard pass, eyes locked up toward the player booth.
+- **Action (1.0x):** At 1.0x brisk real-life speed inside glowing @LOC15_ChampArena, @Aneya2026 hurries forward TOWARD camera clutching her gold VIP lanyard pass, eyes locked up toward the player booth.
 - **Aneya:** "Made it right for Game Five—come on, Matharo!"
 
 ### EP14_SH06 (34s - 40s · 6s) — EYE LOCK FROM STAGE TO FRONT ROW — GAME 5 LOCK-IN
-- **Refs:** @Matharo2026Jersey, @Vuthy, @LOC07_EsportsArena
-- **Camera:** Tight medium two-shot inside the lit stage booth of @LOC07_EsportsArena (that's where the camera is)
-- **Action (1.0x):** At 1.0x real-time speed on @LOC07_EsportsArena stage, @Matharo2026Jersey spots Aneya in the front row, flashes a sharp confident salute with two fingers, and snaps his headset down alongside @Vuthy.
+- **Refs:** @Matharo2026Jersey, @Vuthy, @LOC15_ChampArena
+- **Camera:** Tight medium two-shot inside the lit stage booth of @LOC15_ChampArena (that's where the camera is)
+- **Action (1.0x):** At 1.0x real-time speed on @LOC15_ChampArena stage, @Matharo2026Jersey spots Aneya in the front row, flashes a sharp confident salute with two fingers, and snaps his headset down alongside @Vuthy.
 - **Matharo:** "Front row's filled, Vuthy. Let's end this in fifteen minutes!"
 
 ### EP14_SH07 (40s - 46s · 6s) — CHAMPIONSHIP WINNING CLUTCH PLAY!
-- **Refs:** @Matharo2026Jersey, @LOC07_EsportsArena
+- **Refs:** @Matharo2026Jersey, @LOC15_ChampArena
 - **Camera:** High-adrenaline close-up on @Matharo2026Jersey's hands and fierce focused eyes under RGB stage beams (that's where the camera is)
-- **Action (1.0x):** At 1.0x blistering pro speed in @LOC07_EsportsArena, @Matharo2026Jersey executes a lightning keystroke combo, slams the final click as golden victory light floods his face, and leaps up out of his chair!
+- **Action (1.0x):** At 1.0x blistering pro speed in @LOC15_ChampArena, @Matharo2026Jersey executes a lightning keystroke combo, slams the final click as golden victory light floods his face, and leaps up out of his chair!
 - **Matharo:** "Nexus down—that's back-to-back champions!"
 
 ### EP14_SH08 (46s - 52s · 6s) — EPISODE 14 CLIFFHANGER — LIVE MIC DEDICATION
-- **Refs:** @Matharo2026Jersey, @LOC07_EsportsArena
+- **Refs:** @Matharo2026Jersey, @PROP06_GoldTrophy, @LOC15_ChampArena
 - **Camera:** Heroic low-angle medium close-up on @Matharo2026Jersey holding the trophy and stage mic (that's where the camera is)
-- **Action (1.0x):** At 1.0x real-time speed under golden confetti in @LOC07_EsportsArena, @Matharo2026Jersey raises the stage microphone to his lips looking straight down at the front row.
+- **Action (1.0x):** At 1.0x real-time speed under golden confetti in @LOC15_ChampArena, @Matharo2026Jersey raises the stage microphone to his lips looking straight down at the front row.
 - **Matharo:** "Before I step off this stage—there's one person in the front row who needs to meet me at five PM."

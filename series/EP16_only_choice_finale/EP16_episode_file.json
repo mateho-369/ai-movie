@@ -33,19 +33,19 @@
         {
           "flow_tag": "@Vuthy",
           "id": "CHAR_05",
-          "name": "Vuthy (Age 21–24 · Matharo's Best Friend & Teammate)",
+          "name": "Vuthy (Age 18–24 · Matharo's Best Friend & Teammate)",
           "path": "references/characters/CHAR_05_vuthy_flannel.png"
         },
         {
           "flow_tag": "@Chariya",
           "id": "CHAR_04",
-          "name": "Chariya (Age 21 · Aneya's Best Friend)",
+          "name": "Chariya (Age 21–23 · Aneya's Best Friend)",
           "path": "references/characters/CHAR_04_chariya_cardigan.png"
         },
         {
           "flow_tag": "@LOC10_SunsetRoof",
           "id": "LOC_10",
-          "name": "Golden-Hour Campus Sunset Rooftop",
+          "name": "Golden-Hour Sunset Rooftop",
           "path": "references/locations/LOC_10_campus_sunset_rooftop.png"
         }
       ],
@@ -95,7 +95,7 @@
         {
           "flow_tag": "@LOC10_SunsetRoof",
           "id": "LOC_10",
-          "name": "Golden-Hour Campus Sunset Rooftop",
+          "name": "Golden-Hour Sunset Rooftop",
           "path": "references/locations/LOC_10_campus_sunset_rooftop.png"
         }
       ],
@@ -132,13 +132,13 @@
         {
           "flow_tag": "@Chariya",
           "id": "CHAR_04",
-          "name": "Chariya (Age 21 · Aneya's Best Friend)",
+          "name": "Chariya (Age 21–23 · Aneya's Best Friend)",
           "path": "references/characters/CHAR_04_chariya_cardigan.png"
         },
         {
           "flow_tag": "@LOC10_SunsetRoof",
           "id": "LOC_10",
-          "name": "Golden-Hour Campus Sunset Rooftop",
+          "name": "Golden-Hour Sunset Rooftop",
           "path": "references/locations/LOC_10_campus_sunset_rooftop.png"
         }
       ],
@@ -179,20 +179,20 @@
           "path": "references/characters/CHAR_02D_aneya_2026_velvet_dress.png"
         },
         {
-          "flow_tag": "@LOC06_Riverside",
-          "id": "LOC_06",
-          "name": "Mekong / Tonle Sap Sunset Riverside Promenade",
-          "path": "references/locations/LOC_06_riverside_park_bench.png"
+          "flow_tag": "@LOC16_GoldenRiver",
+          "id": "LOC_16",
+          "name": "Golden-Hour Sunset Mekong Riverside Promenade",
+          "path": "references/locations/LOC_16_golden_mekong_riverside.png"
         }
       ],
       "optional_prop_or_vehicle_upgrade": null,
       "camera": "Cinematic front tracking medium two-shot moving smoothly backward ahead of them (that's where the camera is)",
       "subject_count_lock": "Strictly TWO people total in frame (@Matharo2026 left, @Aneya2026 right — zero background pedestrians)",
-      "action_1x": "At 1.0x relaxed natural walking speed along golden @LOC06_Riverside, @Matharo2026 and @Aneya2026 walk hand-in-hand STRAIGHT TOWARD the camera as amber sunlight shimmers across the Mekong water.",
+      "action_1x": "At 1.0x relaxed natural walking speed along golden @LOC16_GoldenRiver, @Matharo2026 and @Aneya2026 walk hand-in-hand STRAIGHT TOWARD the camera as amber sunlight shimmers across the Mekong water.",
       "speaker": "Matharo",
       "dialogue": "Same river, two years wiser. No ghosts standing between us anymore.",
       "sfx": "Gentle river waves, crisp footsteps in unison",
-      "google_flow_prompt": "Vertical 9:16 photorealistic 35mm live-action K-drama cinema set in Phnom Penh (fictional original character, no celebrities, no prominent people). SUBJECT COUNT LOCK: Strictly TWO people total in frame (@Matharo2026 left, @Aneya2026 right — zero background pedestrians). CAMERA & 1.0x REAL-TIME BLOCKING: Cinematic front tracking medium two-shot moving smoothly backward ahead of them (that's where the camera is). At 1.0x relaxed natural walking speed along golden @LOC06_Riverside, @Matharo2026 and @Aneya2026 walk hand-in-hand STRAIGHT TOWARD the camera as amber sunlight shimmers across the Mekong water. All body movement, footsteps, hand gestures, and head turns happen at crisp 1.0x real-life human speed with natural physics and solid ground contact. AUDIO & SPEECH: Live on-camera dialogue with accurate lip-sync — Matharo speaks English at normal brisk 1.0x real-life conversational speed (145 WPM, natural human emotion and lively pacing, never speaking at reduced tempo) and says: Same river, two years wiser. No ghosts standing between us anymore.. Ambient sound: Gentle river waves, crisp footsteps in unison. Strictly zero burned-in subtitles, zero on-screen text, zero watermarks, zero extra background people."
+      "google_flow_prompt": "Vertical 9:16 photorealistic 35mm live-action K-drama cinema set in Phnom Penh (fictional original character, no celebrities, no prominent people). SUBJECT COUNT LOCK: Strictly TWO people total in frame (@Matharo2026 left, @Aneya2026 right — zero background pedestrians). CAMERA & 1.0x REAL-TIME BLOCKING: Cinematic front tracking medium two-shot moving smoothly backward ahead of them (that's where the camera is). At 1.0x relaxed natural walking speed along golden @LOC16_GoldenRiver, @Matharo2026 and @Aneya2026 walk hand-in-hand STRAIGHT TOWARD the camera as amber sunlight shimmers across the Mekong water. All body movement, footsteps, hand gestures, and head turns happen at crisp 1.0x real-life human speed with natural physics and solid ground contact. AUDIO & SPEECH: Live on-camera dialogue with accurate lip-sync — Matharo speaks English at normal brisk 1.0x real-life conversational speed (145 WPM, natural human emotion and lively pacing, never speaking at reduced tempo) and says: Same river, two years wiser. No ghosts standing between us anymore.. Ambient sound: Gentle river waves, crisp footsteps in unison. Strictly zero burned-in subtitles, zero on-screen text, zero watermarks, zero extra background people."
     },
     {
       "shot_id": "EP16_SH05",
@@ -222,20 +222,20 @@
           "path": "references/characters/CHAR_02D_aneya_2026_velvet_dress.png"
         },
         {
-          "flow_tag": "@LOC06_Riverside",
-          "id": "LOC_06",
-          "name": "Mekong / Tonle Sap Sunset Riverside Promenade",
-          "path": "references/locations/LOC_06_riverside_park_bench.png"
+          "flow_tag": "@LOC16_GoldenRiver",
+          "id": "LOC_16",
+          "name": "Golden-Hour Sunset Mekong Riverside Promenade",
+          "path": "references/locations/LOC_16_golden_mekong_riverside.png"
         }
       ],
       "optional_prop_or_vehicle_upgrade": null,
-      "camera": "Tight emotional medium two-shot at the golden river railing on @LOC06_Riverside (that's where the camera is)",
+      "camera": "Tight emotional medium two-shot at the golden river railing on @LOC16_GoldenRiver (that's where the camera is)",
       "subject_count_lock": "Strictly TWO people total in frame (@Matharo2026 left opening velvet ring box, @Aneya2026 gasping right — zero extras)",
-      "action_1x": "At 1.0x real-time speed on @LOC06_Riverside, @Matharo2026 stops, pulls a sleek matte-black ring box from his pocket, snaps it open with one thumb revealing a clean silver diamond band, and takes her left hand.",
+      "action_1x": "At 1.0x real-time speed on @LOC16_GoldenRiver, @Matharo2026 stops, pulls a sleek matte-black ring box from his pocket, snaps it open with one thumb revealing a clean silver diamond band, and takes her left hand.",
       "speaker": "Matharo",
       "dialogue": "Self-respect taught me how to walk away. Loving you right taught me when to stay—be my first and last choice, Aneya.",
       "sfx": "Crisp velvet box click, Aneya's joyful gasp, river wind",
-      "google_flow_prompt": "Vertical 9:16 photorealistic 35mm live-action K-drama cinema set in Phnom Penh (fictional original character, no celebrities, no prominent people). SUBJECT COUNT LOCK: Strictly TWO people total in frame (@Matharo2026 left opening velvet ring box, @Aneya2026 gasping right — zero extras). CAMERA & 1.0x REAL-TIME BLOCKING: Tight emotional medium two-shot at the golden river railing on @LOC06_Riverside (that's where the camera is). At 1.0x real-time speed on @LOC06_Riverside, @Matharo2026 stops, pulls a sleek matte-black ring box from his pocket, snaps it open with one thumb revealing a clean silver diamond band, and takes her left hand. All body movement, footsteps, hand gestures, and head turns happen at crisp 1.0x real-life human speed with natural physics and solid ground contact. AUDIO & SPEECH: Live on-camera dialogue with accurate lip-sync — Matharo speaks English at normal brisk 1.0x real-life conversational speed (145 WPM, natural human emotion and lively pacing, never speaking at reduced tempo) and says: Self-respect taught me how to walk away. Loving you right taught me when to stay—be my first and last choice, Aneya.. Ambient sound: Crisp velvet box click, Aneya's joyful gasp, river wind. Strictly zero burned-in subtitles, zero on-screen text, zero watermarks, zero extra background people."
+      "google_flow_prompt": "Vertical 9:16 photorealistic 35mm live-action K-drama cinema set in Phnom Penh (fictional original character, no celebrities, no prominent people). SUBJECT COUNT LOCK: Strictly TWO people total in frame (@Matharo2026 left opening velvet ring box, @Aneya2026 gasping right — zero extras). CAMERA & 1.0x REAL-TIME BLOCKING: Tight emotional medium two-shot at the golden river railing on @LOC16_GoldenRiver (that's where the camera is). At 1.0x real-time speed on @LOC16_GoldenRiver, @Matharo2026 stops, pulls a sleek matte-black ring box from his pocket, snaps it open with one thumb revealing a clean silver diamond band, and takes her left hand. All body movement, footsteps, hand gestures, and head turns happen at crisp 1.0x real-life human speed with natural physics and solid ground contact. AUDIO & SPEECH: Live on-camera dialogue with accurate lip-sync — Matharo speaks English at normal brisk 1.0x real-life conversational speed (145 WPM, natural human emotion and lively pacing, never speaking at reduced tempo) and says: Self-respect taught me how to walk away. Loving you right taught me when to stay—be my first and last choice, Aneya.. Ambient sound: Crisp velvet box click, Aneya's joyful gasp, river wind. Strictly zero burned-in subtitles, zero on-screen text, zero watermarks, zero extra background people."
     },
     {
       "shot_id": "EP16_SH06",
@@ -265,10 +265,10 @@
           "path": "references/characters/CHAR_01D_matharo_2026_black_knit.png"
         },
         {
-          "flow_tag": "@LOC06_Riverside",
-          "id": "LOC_06",
-          "name": "Mekong / Tonle Sap Sunset Riverside Promenade",
-          "path": "references/locations/LOC_06_riverside_park_bench.png"
+          "flow_tag": "@LOC16_GoldenRiver",
+          "id": "LOC_16",
+          "name": "Golden-Hour Sunset Mekong Riverside Promenade",
+          "path": "references/locations/LOC_16_golden_mekong_riverside.png"
         }
       ],
       "optional_prop_or_vehicle_upgrade": null,
@@ -308,20 +308,20 @@
           "path": "references/characters/CHAR_02D_aneya_2026_velvet_dress.png"
         },
         {
-          "flow_tag": "@LOC06_Riverside",
-          "id": "LOC_06",
-          "name": "Mekong / Tonle Sap Sunset Riverside Promenade",
-          "path": "references/locations/LOC_06_riverside_park_bench.png"
+          "flow_tag": "@LOC16_GoldenRiver",
+          "id": "LOC_16",
+          "name": "Golden-Hour Sunset Mekong Riverside Promenade",
+          "path": "references/locations/LOC_16_golden_mekong_riverside.png"
         }
       ],
       "optional_prop_or_vehicle_upgrade": null,
       "camera": "Romantic 35mm close two-shot backlit by blazing amber Mekong sunset flare (that's where the camera is)",
       "subject_count_lock": "Strictly TWO people total in frame (@Matharo2026 and @Aneya2026 ONLY — zero extras)",
-      "action_1x": "At 1.0x natural romantic speed on @LOC06_Riverside, @Matharo2026 tilts @Aneya2026's chin up gently and kisses her in warm golden sunset light, before resting his forehead happily against hers.",
+      "action_1x": "At 1.0x natural romantic speed on @LOC16_GoldenRiver, @Matharo2026 tilts @Aneya2026's chin up gently and kisses her in warm golden sunset light, before resting his forehead happily against hers.",
       "speaker": "Matharo (VO)",
       "dialogue": "Never beg to be someone's second choice—build yourself until true love meets you eye to eye.",
       "sfx": "Warm acoustic guitar swell, golden river breeze",
-      "google_flow_prompt": "Vertical 9:16 photorealistic 35mm live-action K-drama cinema set in Phnom Penh (fictional original character, no celebrities, no prominent people). SUBJECT COUNT LOCK: Strictly TWO people total in frame (@Matharo2026 and @Aneya2026 ONLY — zero extras). CAMERA & 1.0x REAL-TIME BLOCKING: Romantic 35mm close two-shot backlit by blazing amber Mekong sunset flare (that's where the camera is). At 1.0x natural romantic speed on @LOC06_Riverside, @Matharo2026 tilts @Aneya2026's chin up gently and kisses her in warm golden sunset light, before resting his forehead happily against hers. All body movement, footsteps, hand gestures, and head turns happen at crisp 1.0x real-life human speed with natural physics and solid ground contact. AUDIO & SPEECH: Off-screen voiceover by Matharo speaking English at normal lively 1.0x real-life conversational speed (145 WPM, crisp natural cadence, never sluggish) says: Never beg to be someone's second choice—build yourself until true love meets you eye to eye.. Ambient sound: Warm acoustic guitar swell, golden river breeze. Strictly zero burned-in subtitles, zero on-screen text, zero watermarks, zero extra background people."
+      "google_flow_prompt": "Vertical 9:16 photorealistic 35mm live-action K-drama cinema set in Phnom Penh (fictional original character, no celebrities, no prominent people). SUBJECT COUNT LOCK: Strictly TWO people total in frame (@Matharo2026 and @Aneya2026 ONLY — zero extras). CAMERA & 1.0x REAL-TIME BLOCKING: Romantic 35mm close two-shot backlit by blazing amber Mekong sunset flare (that's where the camera is). At 1.0x natural romantic speed on @LOC16_GoldenRiver, @Matharo2026 tilts @Aneya2026's chin up gently and kisses her in warm golden sunset light, before resting his forehead happily against hers. All body movement, footsteps, hand gestures, and head turns happen at crisp 1.0x real-life human speed with natural physics and solid ground contact. AUDIO & SPEECH: Off-screen voiceover by Matharo speaking English at normal lively 1.0x real-life conversational speed (145 WPM, crisp natural cadence, never sluggish) says: Never beg to be someone's second choice—build yourself until true love meets you eye to eye.. Ambient sound: Warm acoustic guitar swell, golden river breeze. Strictly zero burned-in subtitles, zero on-screen text, zero watermarks, zero extra background people."
     },
     {
       "shot_id": "EP16_SH08",
@@ -357,14 +357,7 @@
           "path": "references/locations/LOC_08_matharo_2026_penthouse.png"
         }
       ],
-      "optional_prop_or_vehicle_upgrade": {
-        "flow_tag": "@PROP07_SunsetFrame",
-        "id": "PROP_07",
-        "name": "Walnut Desk Frame with Sunset Silhouette Photo",
-        "path": "references/props/PROP_07_wooden_sunset_photo_frame.png",
-        "status": "QUEUED_BATCH_2",
-        "swap_rule": "Optional alternate Slot-3 reference (QUEUED_BATCH_2): @PROP07_SunsetFrame -> references/props/PROP_07_wooden_sunset_photo_frame.png (always keep total attached ingredients <= 3)."
-      },
+      "optional_prop_or_vehicle_upgrade": null,
       "camera": "Warm medium two-shot beside the skyline window desk in @LOC08_Penthouse at twilight (that's where the camera is)",
       "subject_count_lock": "Strictly TWO people total in frame (@Matharo2026 arm around @Aneya2026 — zero extras)",
       "action_1x": "At 1.0x natural speed in @LOC08_Penthouse, @Aneya2026 sets a new walnut frame of their 2026 sunset photo right beside his gold championship trophy, and both turn smiling toward the glowing Phnom Penh skyline.",

@@ -21,8 +21,9 @@
 | `@Aneya2018` | `references/characters/CHAR_02A_aneya_2018_uniform.png` | Clean head-to-toe studio / empty 9:16 plate (0 extra people) |
 | `@LOC01_Stairs` | `references/locations/LOC_01_school_stairwell.png` | Clean head-to-toe studio / empty 9:16 plate (0 extra people) |
 | `@Vuthy` | `references/characters/CHAR_05_vuthy_flannel.png` | Clean head-to-toe studio / empty 9:16 plate (0 extra people) |
-| `@LOC04_Campus` | `references/locations/LOC_04_university_library_campus.png` | Clean head-to-toe studio / empty 9:16 plate (0 extra people) |
+| `@LOC14_CampusWalk` | `references/locations/LOC_14_outdoor_university_courtyard.png` | Clean head-to-toe studio / empty 9:16 plate (0 extra people) |
 | `@VEH02_StudentMoto` | `references/vehicles/VEH_02_matharo_2024_student_motorbike.png` | Clean head-to-toe studio / empty 9:16 plate (0 extra people) |
+| `@PROP04_Smartphone` | `references/props/PROP_04_black_smartphone.png` | Clean head-to-toe studio / empty 9:16 plate (0 extra people) |
 | `@LOC02_GamerRoom` | `references/locations/LOC_02_matharo_gamer_room.png` | Clean head-to-toe studio / empty 9:16 plate (0 extra people) |
 
 ---
@@ -68,12 +69,12 @@ Vertical 9:16 photorealistic 35mm live-action K-drama cinema set in Phnom Penh (
 ```
 
 ### 🎯 EP01_SH05 — BEST FRIEND ROAST OUTSIDE CAMPUS (`6s` · `26s - 32s`)
-- **Attach Ingredients (`3/3`):** `@Matharo2018` (`CHAR_01A_matharo_2018_uniform.png`) + `@Vuthy` (`CHAR_05_vuthy_flannel.png`) + `@LOC04_Campus` (`LOC_04_university_library_campus.png`)
+- **Attach Ingredients (`3/3`):** `@Matharo2018` (`CHAR_01A_matharo_2018_uniform.png`) + `@Vuthy` (`CHAR_05_vuthy_flannel.png`) + `@LOC14_CampusWalk` (`LOC_14_outdoor_university_courtyard.png`)
 - **Recommended Model:** `Veo 3.1 - Fast` (`20` credits) · Set clip duration to **`6s`**
 - **Spoken Line (`1.0x` Normal Speed):** **Vuthy:** *"Six whole months and you still didn't ask for her number?! Bro, ask her tomorrow at five!"*
 
 ```text
-Vertical 9:16 photorealistic 35mm live-action K-drama cinema set in Phnom Penh (fictional original character, no celebrities, no prominent people). SUBJECT COUNT LOCK: Strictly TWO people total in frame (@Matharo2018 left, @Vuthy right — zero background pedestrians or duplicates). CAMERA & 1.0x REAL-TIME BLOCKING: Energetic medium tracking two-shot walking forward toward camera (that's where the camera is). At 1.0x real-life walking speed along @LOC04_Campus sunlit walkway, both boys walk briskly STRAIGHT TOWARD the camera; @Vuthy claps @Matharo2018 on the shoulder laughing and gesturing animatedly while @Matharo2018 groans and rubs his neck. All body movement, footsteps, hand gestures, and head turns happen at crisp 1.0x real-life human speed with natural physics and solid ground contact. AUDIO & SPEECH: Live on-camera dialogue with accurate lip-sync — Vuthy speaks English at normal brisk 1.0x real-life conversational speed (145 WPM, natural human emotion and lively pacing, never speaking at reduced tempo) and says: Six whole months and you still didn't ask for her number?! Bro, ask her tomorrow at five!. Ambient sound: Lively outdoor campus ambience, crisp friendly shoulder slap, upbeat banter. Strictly zero burned-in subtitles, zero on-screen text, zero watermarks, zero extra background people.
+Vertical 9:16 photorealistic 35mm live-action K-drama cinema set in Phnom Penh (fictional original character, no celebrities, no prominent people). SUBJECT COUNT LOCK: Strictly TWO people total in frame (@Matharo2018 left, @Vuthy right — zero background pedestrians or duplicates). CAMERA & 1.0x REAL-TIME BLOCKING: Energetic medium tracking two-shot walking forward toward camera (that's where the camera is). At 1.0x real-life walking speed along @LOC14_CampusWalk sunlit walkway, both boys walk briskly STRAIGHT TOWARD the camera; @Vuthy claps @Matharo2018 on the shoulder laughing and gesturing animatedly while @Matharo2018 groans and rubs his neck. All body movement, footsteps, hand gestures, and head turns happen at crisp 1.0x real-life human speed with natural physics and solid ground contact. AUDIO & SPEECH: Live on-camera dialogue with accurate lip-sync — Vuthy speaks English at normal brisk 1.0x real-life conversational speed (145 WPM, natural human emotion and lively pacing, never speaking at reduced tempo) and says: Six whole months and you still didn't ask for her number?! Bro, ask her tomorrow at five!. Ambient sound: Lively outdoor campus ambience, crisp friendly shoulder slap, upbeat banter. Strictly zero burned-in subtitles, zero on-screen text, zero watermarks, zero extra background people.
 ```
 
 ### 🎯 EP01_SH06 — THE CONFESSION RUN — EMPTY STAIRWELL TWIST (`6s` · `32s - 38s`)
@@ -95,8 +96,7 @@ Vertical 9:16 photorealistic 35mm live-action K-drama cinema set in Phnom Penh (
 ```
 
 ### 🎯 EP01_SH08 — EPISODE 1 CLIFFHANGER (`8s` · `44s - 52s`)
-- **Attach Ingredients (`2/3`):** `@Matharo2024` (`CHAR_01B_matharo_2024_hoodie.png`) + `@LOC02_GamerRoom` (`LOC_02_matharo_gamer_room.png`)
-- **Optional Vehicle/Prop Slot:** `@PROP04_Smartphone` (`references/props/PROP_04_black_smartphone.png`) — *QUEUED_BATCH_2*
+- **Attach Ingredients (`3/3`):** `@Matharo2024` (`CHAR_01B_matharo_2024_hoodie.png`) + `@PROP04_Smartphone` (`PROP_04_black_smartphone.png`) + `@LOC02_GamerRoom` (`LOC_02_matharo_gamer_room.png`)
 - **Recommended Model:** `Veo 3.1 - Fast` (`20` credits) · Set clip duration to **`8s`**
 - **Spoken Line (`1.0x` Normal Speed):** **Matharo:** *"No way... Aneya?! She actually just sent me a friend request—and she's typing right now!"*
 

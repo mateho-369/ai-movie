@@ -7,9 +7,9 @@
 ---
 
 ### EP08_SH01 (00s - 06s · 6s) — COLD-OPEN CHAMPION TROPHY LIFT
-- **Refs:** @Matharo2026Jersey, @Sreymom, @LOC07_EsportsArena
+- **Refs:** @Matharo2026Jersey, @Sreymom, @LOC15_ChampArena
 - **Camera:** Dynamic low-angle medium two-shot on the lit championship stage (that's where the camera is)
-- **Action (1.0x):** At 1.0x real-time speed under golden stage lights in @LOC07_EsportsArena, @Matharo2026Jersey hoists a gleaming gold championship cup high with one arm while @Sreymom claps proudly beside him as golden confetti falls.
+- **Action (1.0x):** At 1.0x real-time speed under golden stage lights in @LOC15_ChampArena, @Matharo2026Jersey hoists a gleaming gold championship cup high with one arm while @Sreymom claps proudly beside him as golden confetti falls.
 - **Sreymom:** "National MVP and half-a-million sponsorship signed—take a bow, Matharo!"
 
 ### EP08_SH02 (06s - 12s · 6s) — 2026 SKYLINE PENTHOUSE MORNING

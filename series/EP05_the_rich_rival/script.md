@@ -7,19 +7,19 @@
 ---
 
 ### EP05_SH01 (00s - 08s · 8s) — COLD-OPEN CURBSIDE CONFRONTATION HOOK
-- **Refs:** @Matharo2024, @Piseth, @LOC04_Campus
+- **Refs:** @Matharo2024, @Piseth, @LOC14_CampusWalk
 - **Camera:** Tense eye-level medium two-shot framing @Matharo2024 and @Piseth nose-to-nose (that's where the camera is)
-- **Action (1.0x):** At 1.0x real-time speed on @LOC04_Campus walkway, @Matharo2024 steps squarely in front of @Piseth without flinching, jaw set firm, while @Piseth looks him up and down from hoodie to sneakers with a mocking laugh.
+- **Action (1.0x):** At 1.0x real-time speed on @LOC14_CampusWalk walkway, @Matharo2024 steps squarely in front of @Piseth without flinching, jaw set firm, while @Piseth looks him up and down from hoodie to sneakers with a mocking laugh.
 - **Piseth:** "Wait—this kid in a faded hoodie with a secondhand scooter is who kept you busy while I was abroad?"
 
 ### EP05_SH02 (08s - 14s · 6s) — MATHARO STANDS HIS GROUND — ANEYA WAVERS
-- **Refs:** @Matharo2024, @Aneya2024, @LOC04_Campus
+- **Refs:** @Matharo2024, @Aneya2024, @LOC14_CampusWalk
 - **Camera:** Tight medium two-shot on @Matharo2024 turning to @Aneya2024 for backup (that's where the camera is)
 - **Action (1.0x):** At 1.0x real-time speed, @Matharo2024 reaches calmly for @Aneya2024's hand to walk away together, but she hesitates half a step and pulls her fingers back anxiously to stop the argument.
 - **Aneya:** "Stop, both of you! Matharo, go ahead first—let me tell Piseth to leave so there isn't a scene!"
 
 ### EP05_SH03 (14s - 20s · 6s) — PISETH'S MANIPULATIVE PLAY
-- **Refs:** @Piseth, @Aneya2024, @LOC04_Campus
+- **Refs:** @Piseth, @Aneya2024, @LOC14_CampusWalk
 - **Camera:** Tight medium two-shot past @Piseth's blazer shoulder onto @Aneya2024 (that's where the camera is)
 - **Action (1.0x):** At 1.0x real-time speed once Matharo walks off, @Piseth drops the smirk, steps close to @Aneya2024 with practiced charm, and places the red roses directly into her arms.
 - **Piseth:** "I messed up leaving you hanging, Aneya. Give me one dinner tonight—you know you never got over me."
@@ -31,9 +31,9 @@
 - **Chariya:** "Piseth ghosted you for another girl, and the minute he snaps his fingers you're lying to Matharo?!"
 
 ### EP05_SH05 (28s - 34s · 6s) — MATHARO WAITING ALONE AT RIVERSIDE
-- **Refs:** @Matharo2024, @PROP03_BobaCups, @LOC06_Riverside
+- **Refs:** @Matharo2024, @PROP03_BobaCups, @LOC06_NightPark
 - **Camera:** Medium eye-level shot facing @Matharo2024 on the dusk promenade bench (that's where the camera is)
-- **Action (1.0x):** At 1.0x real-time speed as dusk settles over @LOC06_Riverside, @Matharo2024 sits beside two melting iced boba cups, checks his glowing phone screen quickly, and frowns as her 'Sorry, family dinner' text pops up.
+- **Action (1.0x):** At 1.0x real-time speed as dusk settles over @LOC06_NightPark, @Matharo2024 sits beside two melting iced boba cups, checks his glowing phone screen quickly, and frowns as her 'Sorry, family dinner' text pops up.
 - **Matharo:** "Family dinner again...? That's the third night in a row she canceled last minute."
 
 ### EP05_SH06 (34s - 40s · 6s) — MATHARO DRIVES OVER WITH MEDICINE & TEA

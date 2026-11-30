@@ -25,27 +25,27 @@
 - **Chariya:** "You fought for the right man this time, Aneya. Hold onto him tight!"
 
 ### EP16_SH04 (18s - 24s · 6s) — PRIVATE STROLL ALONG GOLDEN RIVERSIDE
-- **Refs:** @Matharo2026, @Aneya2026, @LOC06_Riverside
+- **Refs:** @Matharo2026, @Aneya2026, @LOC16_GoldenRiver
 - **Camera:** Cinematic front tracking medium two-shot moving smoothly backward ahead of them (that's where the camera is)
-- **Action (1.0x):** At 1.0x relaxed natural walking speed along golden @LOC06_Riverside, @Matharo2026 and @Aneya2026 walk hand-in-hand STRAIGHT TOWARD the camera as amber sunlight shimmers across the Mekong water.
+- **Action (1.0x):** At 1.0x relaxed natural walking speed along golden @LOC16_GoldenRiver, @Matharo2026 and @Aneya2026 walk hand-in-hand STRAIGHT TOWARD the camera as amber sunlight shimmers across the Mekong water.
 - **Matharo:** "Same river, two years wiser. No ghosts standing between us anymore."
 
 ### EP16_SH05 (24s - 32s · 8s) — THE SILVER PROMISE RING SURPRISE
-- **Refs:** @Matharo2026, @Aneya2026, @LOC06_Riverside
-- **Camera:** Tight emotional medium two-shot at the golden river railing on @LOC06_Riverside (that's where the camera is)
-- **Action (1.0x):** At 1.0x real-time speed on @LOC06_Riverside, @Matharo2026 stops, pulls a sleek matte-black ring box from his pocket, snaps it open with one thumb revealing a clean silver diamond band, and takes her left hand.
+- **Refs:** @Matharo2026, @Aneya2026, @LOC16_GoldenRiver
+- **Camera:** Tight emotional medium two-shot at the golden river railing on @LOC16_GoldenRiver (that's where the camera is)
+- **Action (1.0x):** At 1.0x real-time speed on @LOC16_GoldenRiver, @Matharo2026 stops, pulls a sleek matte-black ring box from his pocket, snaps it open with one thumb revealing a clean silver diamond band, and takes her left hand.
 - **Matharo:** "Self-respect taught me how to walk away. Loving you right taught me when to stay—be my first and last choice, Aneya."
 
 ### EP16_SH06 (32s - 38s · 6s) — RING SLIDES ON — 'YES, ALWAYS!'
-- **Refs:** @Aneya2026, @Matharo2026, @LOC06_Riverside
+- **Refs:** @Aneya2026, @Matharo2026, @LOC16_GoldenRiver
 - **Camera:** Close-up favoring @Aneya2026's radiant tear-streaked smile as he slips the ring onto her finger (that's where the camera is)
 - **Action (1.0x):** At 1.0x real-time speed, @Matharo2026 slides the silver ring cleanly onto @Aneya2026's finger; she throws both arms around his neck laughing through happy tears.
 - **Aneya:** "Yes! First, last, and only choice—for the rest of our lives!"
 
 ### EP16_SH07 (38s - 44s · 6s) — GOLDEN SUNSET KISS BY THE RIVER
-- **Refs:** @Matharo2026, @Aneya2026, @LOC06_Riverside
+- **Refs:** @Matharo2026, @Aneya2026, @LOC16_GoldenRiver
 - **Camera:** Romantic 35mm close two-shot backlit by blazing amber Mekong sunset flare (that's where the camera is)
-- **Action (1.0x):** At 1.0x natural romantic speed on @LOC06_Riverside, @Matharo2026 tilts @Aneya2026's chin up gently and kisses her in warm golden sunset light, before resting his forehead happily against hers.
+- **Action (1.0x):** At 1.0x natural romantic speed on @LOC16_GoldenRiver, @Matharo2026 tilts @Aneya2026's chin up gently and kisses her in warm golden sunset light, before resting his forehead happily against hers.
 - **Matharo (VO):** "Never beg to be someone's second choice—build yourself until true love meets you eye to eye."
 
 ### EP16_SH08 (44s - 50s · 6s) — SERIES FINALE — NEW FRAMED PHOTO IN PENTHOUSE

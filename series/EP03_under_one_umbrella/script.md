@@ -37,9 +37,9 @@
 - **Matharo:** "Rain stopped—hop on, I'll have you at your front gate in ten minutes flat."
 
 ### EP03_SH06 (32s - 40s · 8s) — DROPPING HER OFF — LINGERING GOODNIGHT SPARK
-- **Refs:** @Matharo2024, @Aneya2024Cardigan, @LOC05_RainyStreet
+- **Refs:** @Matharo2024, @Aneya2024Cardigan, @LOC12_AneyaVilla
 - **Camera:** Eye-level medium close two-shot under warm gate light (that's where the camera is)
-- **Action (1.0x):** At 1.0x real-time speed outside her gate, @Aneya2024Cardigan hands the helmet back to @Matharo2024, then unexpectedly steps forward and presses a warm canned coffee from her bag into his cold wet hands.
+- **Action (1.0x):** At 1.0x real-time speed outside @LOC12_AneyaVilla, @Aneya2024Cardigan hands the helmet back to @Matharo2024, then unexpectedly steps forward and presses a warm canned coffee from her bag into his cold wet hands.
 - **Aneya:** "Text me the second you get home, okay? Don't ride fast on wet roads."
 
 ### EP03_SH07 (40s - 46s · 6s) — MATHARO SMILING HOME IN HIS ROOM
@@ -49,7 +49,7 @@
 - **Matharo:** "Worth getting soaked a hundred times over."
 
 ### EP03_SH08 (46s - 52s · 6s) — EPISODE 3 HOOK — ANEYA'S UNREAD MISSED CALL FROM PISETH
-- **Refs:** @Aneya2024Cardigan, @LOC03_AneyaRoom
+- **Refs:** @Aneya2024Cardigan, @PROP04_Smartphone, @LOC03_AneyaRoom
 - **Camera:** Tight medium close-up on @Aneya2024Cardigan sitting on her bed edge (that's where the camera is)
 - **Action (1.0x):** At 1.0x real-time speed in @LOC03_AneyaRoom, @Aneya2024Cardigan smiles reading Matharo's 'Made it home' text—until a second notification banner flashes at the top of her phone and her smile drops into conflicted hesitation.
 - **Aneya:** "Piseth...? Why is he texting me 'I miss you' after ignoring me for a month?"

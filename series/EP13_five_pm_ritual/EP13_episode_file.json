@@ -45,14 +45,14 @@
         {
           "flow_tag": "@LOC05_RainyStreet",
           "id": "LOC_05",
-          "name": "Rainy Phnom Penh Shophouse Street at Night",
+          "name": "Rain-Slicked Phnom Penh Shophouse Street at Night",
           "path": "references/locations/LOC_05_phnom_penh_shophouse_street.png"
         }
       ],
       "optional_prop_or_vehicle_upgrade": {
         "flow_tag": "@PROP02_Umbrella",
         "id": "PROP_02",
-        "name": "Classic Full-Size Matte-Black Rain Umbrella",
+        "name": "Classic Open Matte-Black Rain Umbrella",
         "path": "references/props/PROP_02_matte_black_umbrella.png",
         "status": "READY",
         "swap_rule": "Optional alternate Slot-3 reference (READY): @PROP02_Umbrella -> references/props/PROP_02_matte_black_umbrella.png (always keep total attached ingredients <= 3)."
@@ -95,14 +95,14 @@
         {
           "flow_tag": "@LOC05_RainyStreet",
           "id": "LOC_05",
-          "name": "Rainy Phnom Penh Shophouse Street at Night",
+          "name": "Rain-Slicked Phnom Penh Shophouse Street at Night",
           "path": "references/locations/LOC_05_phnom_penh_shophouse_street.png"
         }
       ],
       "optional_prop_or_vehicle_upgrade": {
         "flow_tag": "@PROP02_Umbrella",
         "id": "PROP_02",
-        "name": "Classic Full-Size Matte-Black Rain Umbrella",
+        "name": "Classic Open Matte-Black Rain Umbrella",
         "path": "references/props/PROP_02_matte_black_umbrella.png",
         "status": "READY",
         "swap_rule": "Optional alternate Slot-3 reference (READY): @PROP02_Umbrella -> references/props/PROP_02_matte_black_umbrella.png (always keep total attached ingredients <= 3)."
@@ -145,14 +145,14 @@
         {
           "flow_tag": "@LOC05_RainyStreet",
           "id": "LOC_05",
-          "name": "Rainy Phnom Penh Shophouse Street at Night",
+          "name": "Rain-Slicked Phnom Penh Shophouse Street at Night",
           "path": "references/locations/LOC_05_phnom_penh_shophouse_street.png"
         }
       ],
       "optional_prop_or_vehicle_upgrade": {
         "flow_tag": "@VEH03_MatharoCoupe",
         "id": "VEH_03",
-        "name": "Matharo's 2026 Matte-Black Champion Sport Coupe",
+        "name": "Matharo's 2026 Satin Matte-Black Champion Coupe",
         "path": "references/vehicles/VEH_03_matharo_2026_matte_black_coupe.png",
         "status": "READY",
         "swap_rule": "Optional alternate Slot-3 reference (READY): @VEH03_MatharoCoupe -> references/vehicles/VEH_03_matharo_2026_matte_black_coupe.png (always keep total attached ingredients <= 3)."
@@ -189,7 +189,7 @@
         {
           "flow_tag": "@Chariya",
           "id": "CHAR_04",
-          "name": "Chariya (Age 21 · Aneya's Best Friend)",
+          "name": "Chariya (Age 21–23 · Aneya's Best Friend)",
           "path": "references/characters/CHAR_04_chariya_cardigan.png"
         },
         {
@@ -204,8 +204,8 @@
         "id": "PROP_04",
         "name": "Sleek Matte-Black Smartphone (Glowing Chat UI)",
         "path": "references/props/PROP_04_black_smartphone.png",
-        "status": "QUEUED_BATCH_2",
-        "swap_rule": "Optional alternate Slot-3 reference (QUEUED_BATCH_2): @PROP04_Smartphone -> references/props/PROP_04_black_smartphone.png (always keep total attached ingredients <= 3)."
+        "status": "READY",
+        "swap_rule": "Optional alternate Slot-3 reference (READY): @PROP04_Smartphone -> references/props/PROP_04_black_smartphone.png (always keep total attached ingredients <= 3)."
       },
       "camera": "Urgent medium two-shot inside @LOC03_AneyaRoom that night (that's where the camera is)",
       "subject_count_lock": "Strictly TWO people total in frame (@Aneya2026 and @Chariya ONLY — zero extras)",
@@ -254,8 +254,8 @@
         "id": "PROP_04",
         "name": "Sleek Matte-Black Smartphone (Glowing Chat UI)",
         "path": "references/props/PROP_04_black_smartphone.png",
-        "status": "QUEUED_BATCH_2",
-        "swap_rule": "Optional alternate Slot-3 reference (QUEUED_BATCH_2): @PROP04_Smartphone -> references/props/PROP_04_black_smartphone.png (always keep total attached ingredients <= 3)."
+        "status": "READY",
+        "swap_rule": "Optional alternate Slot-3 reference (READY): @PROP04_Smartphone -> references/props/PROP_04_black_smartphone.png (always keep total attached ingredients <= 3)."
       },
       "camera": "Tense medium two-shot in @LOC08_Penthouse by the city window (that's where the camera is)",
       "subject_count_lock": "Strictly TWO people total in frame (@Matharo2026 left, @Sreymom right holding phone — zero extras)",
@@ -321,7 +321,7 @@
       "credits_recommended_hybrid": 20,
       "beat_type": "PISETH CALLS ANEYA TO BLACKMAIL HER INTO LEAVING",
       "era": "2026 (Role-Reversed Rainy Umbrella Callback & Rising Storm)",
-      "ingredients_count": 2,
+      "ingredients_count": 3,
       "ingredients": [
         {
           "flow_tag": "@Aneya2026",
@@ -330,20 +330,19 @@
           "path": "references/characters/CHAR_02D_aneya_2026_velvet_dress.png"
         },
         {
+          "flow_tag": "@PROP04_Smartphone",
+          "id": "PROP_04",
+          "name": "Sleek Matte-Black Smartphone (Glowing Chat UI)",
+          "path": "references/props/PROP_04_black_smartphone.png"
+        },
+        {
           "flow_tag": "@LOC03_AneyaRoom",
           "id": "LOC_03",
           "name": "Aneya's Warm Bedroom & Study Desk",
           "path": "references/locations/LOC_03_aneya_bedroom.png"
         }
       ],
-      "optional_prop_or_vehicle_upgrade": {
-        "flow_tag": "@PROP04_Smartphone",
-        "id": "PROP_04",
-        "name": "Sleek Matte-Black Smartphone (Glowing Chat UI)",
-        "path": "references/props/PROP_04_black_smartphone.png",
-        "status": "QUEUED_BATCH_2",
-        "swap_rule": "Optional alternate Slot-3 reference (QUEUED_BATCH_2): @PROP04_Smartphone -> references/props/PROP_04_black_smartphone.png (always keep total attached ingredients <= 3)."
-      },
+      "optional_prop_or_vehicle_upgrade": null,
       "camera": "Tight medium close-up on @Aneya2026 answering her ringing phone furiously (that's where the camera is)",
       "subject_count_lock": "Strictly ONE person total in frame (@Aneya2026 ONLY — zero extras)",
       "action_1x": "At 1.0x real-time speed in @LOC03_AneyaRoom, @Aneya2026 stands up gripping her phone with fierce anger instead of fear.",
@@ -376,7 +375,7 @@
         {
           "flow_tag": "@Chariya",
           "id": "CHAR_04",
-          "name": "Chariya (Age 21 · Aneya's Best Friend)",
+          "name": "Chariya (Age 21–23 · Aneya's Best Friend)",
           "path": "references/characters/CHAR_04_chariya_cardigan.png"
         },
         {
@@ -391,8 +390,8 @@
         "id": "PROP_04",
         "name": "Sleek Matte-Black Smartphone (Glowing Chat UI)",
         "path": "references/props/PROP_04_black_smartphone.png",
-        "status": "QUEUED_BATCH_2",
-        "swap_rule": "Optional alternate Slot-3 reference (QUEUED_BATCH_2): @PROP04_Smartphone -> references/props/PROP_04_black_smartphone.png (always keep total attached ingredients <= 3)."
+        "status": "READY",
+        "swap_rule": "Optional alternate Slot-3 reference (READY): @PROP04_Smartphone -> references/props/PROP_04_black_smartphone.png (always keep total attached ingredients <= 3)."
       },
       "camera": "Tight two-shot as @Aneya2026 taps voice-recorder ready with @Chariya nodding (that's where the camera is)",
       "subject_count_lock": "Strictly TWO people total in frame (@Aneya2026 and @Chariya ONLY — zero extras)",

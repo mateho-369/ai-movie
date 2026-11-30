@@ -18,6 +18,7 @@
 | `@Aneya2026` | `references/characters/CHAR_02D_aneya_2026_velvet_dress.png` | Clean head-to-toe studio / empty 9:16 plate (0 extra people) |
 | `@LOC10_SunsetRoof` | `references/locations/LOC_10_campus_sunset_rooftop.png` | Clean head-to-toe studio / empty 9:16 plate (0 extra people) |
 | `@Piseth` | `references/characters/CHAR_03_piseth_suit.png` | Clean head-to-toe studio / empty 9:16 plate (0 extra people) |
+| `@PROP04_Smartphone` | `references/props/PROP_04_black_smartphone.png` | Clean head-to-toe studio / empty 9:16 plate (0 extra people) |
 | `@LOC09_GlassCafe` | `references/locations/LOC_09_upscale_2026_cafe.png` | Clean head-to-toe studio / empty 9:16 plate (0 extra people) |
 
 ---
@@ -26,7 +27,6 @@
 
 ### 🎯 EP12_SH01 — COLD-OPEN WRIST SPASM SCARE IN SCRIMS (`6s` · `00s - 06s`)
 - **Attach Ingredients (`3/3`):** `@Matharo2026` (`CHAR_01D_matharo_2026_black_knit.png`) + `@Vuthy` (`CHAR_05_vuthy_flannel.png`) + `@LOC08_Penthouse` (`LOC_08_matharo_2026_penthouse.png`)
-- **Optional Vehicle/Prop Slot:** `@PROP05_GamingGear` (`references/props/PROP_05_pro_gaming_gear.png`) — *QUEUED_BATCH_2*
 - **Recommended Model:** `Veo 3.1 - Fast` (`20` credits) · Set clip duration to **`6s`**
 - **Spoken Line (`1.0x` Normal Speed):** **Vuthy:** *"Twelve hours straight—stop, bro! Ice that wrist tonight or you won't lift a mouse in finals!"*
 
@@ -81,7 +81,7 @@ Vertical 9:16 photorealistic 35mm live-action K-drama cinema set in Phnom Penh (
 
 ### 🎯 EP12_SH07 — TAKING A NEW SUNSET PHOTO — REPLACING THE PAST (`6s` · `38s - 44s`)
 - **Attach Ingredients (`3/3`):** `@Matharo2026` (`CHAR_01D_matharo_2026_black_knit.png`) + `@Aneya2026` (`CHAR_02D_aneya_2026_velvet_dress.png`) + `@LOC10_SunsetRoof` (`LOC_10_campus_sunset_rooftop.png`)
-- **Optional Vehicle/Prop Slot:** `@PROP04_Smartphone` (`references/props/PROP_04_black_smartphone.png`) — *QUEUED_BATCH_2*
+- **Optional Vehicle/Prop Slot:** `@PROP04_Smartphone` (`references/props/PROP_04_black_smartphone.png`) — *READY*
 - **Recommended Model:** `Veo 3.1 - Fast` (`20` credits) · Set clip duration to **`6s`**
 - **Spoken Line (`1.0x` Normal Speed):** **Aneya:** *"Wait—you threw away our old sunset photo, didn't you? Don't you dare delete this one!"*
 
@@ -90,8 +90,7 @@ Vertical 9:16 photorealistic 35mm live-action K-drama cinema set in Phnom Penh (
 ```
 
 ### 🎯 EP12_SH08 — EPISODE 12 CLIFFHANGER — PISETH PLANS SABOTAGE (`6s` · `44s - 50s`)
-- **Attach Ingredients (`2/3`):** `@Piseth` (`CHAR_03_piseth_suit.png`) + `@LOC09_GlassCafe` (`LOC_09_upscale_2026_cafe.png`)
-- **Optional Vehicle/Prop Slot:** `@PROP04_Smartphone` (`references/props/PROP_04_black_smartphone.png`) — *QUEUED_BATCH_2*
+- **Attach Ingredients (`3/3`):** `@Piseth` (`CHAR_03_piseth_suit.png`) + `@PROP04_Smartphone` (`PROP_04_black_smartphone.png`) + `@LOC09_GlassCafe` (`LOC_09_upscale_2026_cafe.png`)
 - **Recommended Model:** `Veo 3.1 - Fast` (`20` credits) · Set clip duration to **`6s`**
 - **Spoken Line (`1.0x` Normal Speed):** **Piseth:** *"Think you can embarrass me and ride off happy? Let's see how Aneya handles a front-page scandal before his finals."*
 

@@ -31,9 +31,9 @@
 - **Matharo:** "Uh—yeah! My class just ends right here. See you tomorrow!"
 
 ### EP01_SH05 (26s - 32s · 6s) — BEST FRIEND ROAST OUTSIDE CAMPUS
-- **Refs:** @Matharo2018, @Vuthy, @LOC04_Campus
+- **Refs:** @Matharo2018, @Vuthy, @LOC14_CampusWalk
 - **Camera:** Energetic medium tracking two-shot walking forward toward camera (that's where the camera is)
-- **Action (1.0x):** At 1.0x real-life walking speed along @LOC04_Campus sunlit walkway, both boys walk briskly STRAIGHT TOWARD the camera; @Vuthy claps @Matharo2018 on the shoulder laughing and gesturing animatedly while @Matharo2018 groans and rubs his neck.
+- **Action (1.0x):** At 1.0x real-life walking speed along @LOC14_CampusWalk sunlit walkway, both boys walk briskly STRAIGHT TOWARD the camera; @Vuthy claps @Matharo2018 on the shoulder laughing and gesturing animatedly while @Matharo2018 groans and rubs his neck.
 - **Vuthy:** "Six whole months and you still didn't ask for her number?! Bro, ask her tomorrow at five!"
 
 ### EP01_SH06 (32s - 38s · 6s) — THE CONFESSION RUN — EMPTY STAIRWELL TWIST
@@ -49,7 +49,7 @@
 - **Matharo (VO):** "She transferred schools that exact week. Six years of silence—until midnight tonight."
 
 ### EP01_SH08 (44s - 52s · 8s) — EPISODE 1 CLIFFHANGER
-- **Refs:** @Matharo2024, @LOC02_GamerRoom
+- **Refs:** @Matharo2024, @PROP04_Smartphone, @LOC02_GamerRoom
 - **Camera:** Tight chest-up close-up facing @Matharo2024 directly at desk level (that's where the camera is)
 - **Action (1.0x):** At 1.0x real-time speed, @Matharo2024 snatches his glowing smartphone off the desk in @LOC02_GamerRoom, eyes widening in pure shock as cool screen light hits his face; he pushes his gaming chair back fast and stands up.
 - **Matharo:** "No way... Aneya?! She actually just sent me a friend request—and she's typing right now!"

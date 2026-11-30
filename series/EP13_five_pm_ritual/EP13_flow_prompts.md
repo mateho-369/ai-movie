@@ -19,6 +19,7 @@
 | `@LOC03_AneyaRoom` | `references/locations/LOC_03_aneya_bedroom.png` | Clean head-to-toe studio / empty 9:16 plate (0 extra people) |
 | `@Sreymom` | `references/characters/CHAR_06_sreymom_denim.png` | Clean head-to-toe studio / empty 9:16 plate (0 extra people) |
 | `@LOC08_Penthouse` | `references/locations/LOC_08_matharo_2026_penthouse.png` | Clean head-to-toe studio / empty 9:16 plate (0 extra people) |
+| `@PROP04_Smartphone` | `references/props/PROP_04_black_smartphone.png` | Clean head-to-toe studio / empty 9:16 plate (0 extra people) |
 
 ---
 
@@ -56,7 +57,7 @@ Vertical 9:16 photorealistic 35mm live-action K-drama cinema set in Phnom Penh (
 
 ### 🎯 EP13_SH04 — CHARIYA CALLS IN A PANIC — VIRAL SMEAR POST DROPS (`6s` · `20s - 26s`)
 - **Attach Ingredients (`3/3`):** `@Aneya2026` (`CHAR_02D_aneya_2026_velvet_dress.png`) + `@Chariya` (`CHAR_04_chariya_cardigan.png`) + `@LOC03_AneyaRoom` (`LOC_03_aneya_bedroom.png`)
-- **Optional Vehicle/Prop Slot:** `@PROP04_Smartphone` (`references/props/PROP_04_black_smartphone.png`) — *QUEUED_BATCH_2*
+- **Optional Vehicle/Prop Slot:** `@PROP04_Smartphone` (`references/props/PROP_04_black_smartphone.png`) — *READY*
 - **Recommended Model:** `Veo 3.1 - Fast` (`20` credits) · Set clip duration to **`6s`**
 - **Spoken Line (`1.0x` Normal Speed):** **Chariya:** *"Aneya, Piseth leaked cropped photos online calling you a gold-digger distracting Matharo right before Grand Finals!"*
 
@@ -66,7 +67,7 @@ Vertical 9:16 photorealistic 35mm live-action K-drama cinema set in Phnom Penh (
 
 ### 🎯 EP13_SH05 — SREYMOM CONFRONTS THE PR STORM WITH MATHARO (`6s` · `26s - 32s`)
 - **Attach Ingredients (`3/3`):** `@Matharo2026` (`CHAR_01D_matharo_2026_black_knit.png`) + `@Sreymom` (`CHAR_06_sreymom_denim.png`) + `@LOC08_Penthouse` (`LOC_08_matharo_2026_penthouse.png`)
-- **Optional Vehicle/Prop Slot:** `@PROP04_Smartphone` (`references/props/PROP_04_black_smartphone.png`) — *QUEUED_BATCH_2*
+- **Optional Vehicle/Prop Slot:** `@PROP04_Smartphone` (`references/props/PROP_04_black_smartphone.png`) — *READY*
 - **Recommended Model:** `Veo 3.1 - Fast` (`20` credits) · Set clip duration to **`6s`**
 - **Spoken Line (`1.0x` Normal Speed):** **Sreymom:** *"Sponsors are asking for a statement tonight, Matharo. If we deny knowing her, the heat on you disappears."*
 
@@ -84,8 +85,7 @@ Vertical 9:16 photorealistic 35mm live-action K-drama cinema set in Phnom Penh (
 ```
 
 ### 🎯 EP13_SH07 — PISETH CALLS ANEYA TO BLACKMAIL HER INTO LEAVING (`6s` · `38s - 44s`)
-- **Attach Ingredients (`2/3`):** `@Aneya2026` (`CHAR_02D_aneya_2026_velvet_dress.png`) + `@LOC03_AneyaRoom` (`LOC_03_aneya_bedroom.png`)
-- **Optional Vehicle/Prop Slot:** `@PROP04_Smartphone` (`references/props/PROP_04_black_smartphone.png`) — *QUEUED_BATCH_2*
+- **Attach Ingredients (`3/3`):** `@Aneya2026` (`CHAR_02D_aneya_2026_velvet_dress.png`) + `@PROP04_Smartphone` (`PROP_04_black_smartphone.png`) + `@LOC03_AneyaRoom` (`LOC_03_aneya_bedroom.png`)
 - **Recommended Model:** `Veo 3.1 - Fast` (`20` credits) · Set clip duration to **`6s`**
 - **Spoken Line (`1.0x` Normal Speed):** **Aneya:** *"You think blackmailing me will make me run away again, Piseth? Keep dreaming!"*
 
@@ -95,7 +95,7 @@ Vertical 9:16 photorealistic 35mm live-action K-drama cinema set in Phnom Penh (
 
 ### 🎯 EP13_SH08 — EPISODE 13 CLIFFHANGER — ANEYA SETS A RECORDING TRAP (`6s` · `44s - 50s`)
 - **Attach Ingredients (`3/3`):** `@Aneya2026` (`CHAR_02D_aneya_2026_velvet_dress.png`) + `@Chariya` (`CHAR_04_chariya_cardigan.png`) + `@LOC03_AneyaRoom` (`LOC_03_aneya_bedroom.png`)
-- **Optional Vehicle/Prop Slot:** `@PROP04_Smartphone` (`references/props/PROP_04_black_smartphone.png`) — *QUEUED_BATCH_2*
+- **Optional Vehicle/Prop Slot:** `@PROP04_Smartphone` (`references/props/PROP_04_black_smartphone.png`) — *READY*
 - **Recommended Model:** `Veo 3.1 - Fast` (`20` credits) · Set clip duration to **`6s`**
 - **Spoken Line (`1.0x` Normal Speed):** **Aneya:** *"Piseth wants me to meet him at the café before finals to delete the post—come with me, we're recording every word!"*
 

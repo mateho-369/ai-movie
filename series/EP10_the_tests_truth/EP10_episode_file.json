@@ -45,14 +45,14 @@
         {
           "flow_tag": "@LOC13_NightMarket",
           "id": "LOC_13",
-          "name": "Phnom Penh Glowing Night Market & Boba Street",
+          "name": "Phnom Penh Glowing Night Market & Boba Alley",
           "path": "references/locations/LOC_13_phnom_penh_night_market.png"
         }
       ],
       "optional_prop_or_vehicle_upgrade": {
         "flow_tag": "@VEH03_MatharoCoupe",
         "id": "VEH_03",
-        "name": "Matharo's 2026 Matte-Black Champion Sport Coupe",
+        "name": "Matharo's 2026 Satin Matte-Black Champion Coupe",
         "path": "references/vehicles/VEH_03_matharo_2026_matte_black_coupe.png",
         "status": "READY",
         "swap_rule": "Optional alternate Slot-3 reference (READY): @VEH03_MatharoCoupe -> references/vehicles/VEH_03_matharo_2026_matte_black_coupe.png (always keep total attached ingredients <= 3)."
@@ -95,7 +95,7 @@
         {
           "flow_tag": "@LOC13_NightMarket",
           "id": "LOC_13",
-          "name": "Phnom Penh Glowing Night Market & Boba Street",
+          "name": "Phnom Penh Glowing Night Market & Boba Alley",
           "path": "references/locations/LOC_13_phnom_penh_night_market.png"
         }
       ],
@@ -145,18 +145,18 @@
         {
           "flow_tag": "@LOC13_NightMarket",
           "id": "LOC_13",
-          "name": "Phnom Penh Glowing Night Market & Boba Street",
+          "name": "Phnom Penh Glowing Night Market & Boba Alley",
           "path": "references/locations/LOC_13_phnom_penh_night_market.png"
         }
       ],
       "optional_prop_or_vehicle_upgrade": null,
       "camera": "Tense medium two-shot as @Piseth steps abruptly into frame beside the table (that's where the camera is)",
-      "subject_count_lock": "Strictly TWO people total in frame (@Piseth standing left in navy suit, @Aneya2026 rising right — zero background extras)",
+      "subject_count_lock": "Strictly TWO people total in frame (@Piseth standing left in tailored grey suit, @Aneya2026 rising right — zero background extras)",
       "action_1x": "At 1.0x real-time speed on @LOC13_NightMarket, @Piseth strolls up smugly, glancing down at their plastic boba cups before reaching to grab @Aneya2026's wrist.",
       "speaker": "Piseth",
       "dialogue": "Seriously, Aneya? Back to cheap street drinks with the gamer kid? Come to my VIP lounge.",
       "sfx": "Abrupt footsteps, arrogant laugh",
-      "google_flow_prompt": "Vertical 9:16 photorealistic 35mm live-action K-drama cinema set in Phnom Penh (fictional original character, no celebrities, no prominent people). SUBJECT COUNT LOCK: Strictly TWO people total in frame (@Piseth standing left in navy suit, @Aneya2026 rising right — zero background extras). CAMERA & 1.0x REAL-TIME BLOCKING: Tense medium two-shot as @Piseth steps abruptly into frame beside the table (that's where the camera is). At 1.0x real-time speed on @LOC13_NightMarket, @Piseth strolls up smugly, glancing down at their plastic boba cups before reaching to grab @Aneya2026's wrist. All body movement, footsteps, hand gestures, and head turns happen at crisp 1.0x real-life human speed with natural physics and solid ground contact. AUDIO & SPEECH: Live on-camera dialogue with accurate lip-sync — Piseth speaks English at normal brisk 1.0x real-life conversational speed (145 WPM, natural human emotion and lively pacing, never speaking at reduced tempo) and says: Seriously, Aneya? Back to cheap street drinks with the gamer kid? Come to my VIP lounge.. Ambient sound: Abrupt footsteps, arrogant laugh. Strictly zero burned-in subtitles, zero on-screen text, zero watermarks, zero extra background people."
+      "google_flow_prompt": "Vertical 9:16 photorealistic 35mm live-action K-drama cinema set in Phnom Penh (fictional original character, no celebrities, no prominent people). SUBJECT COUNT LOCK: Strictly TWO people total in frame (@Piseth standing left in tailored grey suit, @Aneya2026 rising right — zero background extras). CAMERA & 1.0x REAL-TIME BLOCKING: Tense medium two-shot as @Piseth steps abruptly into frame beside the table (that's where the camera is). At 1.0x real-time speed on @LOC13_NightMarket, @Piseth strolls up smugly, glancing down at their plastic boba cups before reaching to grab @Aneya2026's wrist. All body movement, footsteps, hand gestures, and head turns happen at crisp 1.0x real-life human speed with natural physics and solid ground contact. AUDIO & SPEECH: Live on-camera dialogue with accurate lip-sync — Piseth speaks English at normal brisk 1.0x real-life conversational speed (145 WPM, natural human emotion and lively pacing, never speaking at reduced tempo) and says: Seriously, Aneya? Back to cheap street drinks with the gamer kid? Come to my VIP lounge.. Ambient sound: Abrupt footsteps, arrogant laugh. Strictly zero burned-in subtitles, zero on-screen text, zero watermarks, zero extra background people."
     },
     {
       "shot_id": "EP10_SH04",
@@ -188,7 +188,7 @@
         {
           "flow_tag": "@LOC13_NightMarket",
           "id": "LOC_13",
-          "name": "Phnom Penh Glowing Night Market & Boba Street",
+          "name": "Phnom Penh Glowing Night Market & Boba Alley",
           "path": "references/locations/LOC_13_phnom_penh_night_market.png"
         }
       ],
@@ -231,14 +231,14 @@
         {
           "flow_tag": "@LOC05_RainyStreet",
           "id": "LOC_05",
-          "name": "Rainy Phnom Penh Shophouse Street at Night",
+          "name": "Rain-Slicked Phnom Penh Shophouse Street at Night",
           "path": "references/locations/LOC_05_phnom_penh_shophouse_street.png"
         }
       ],
       "optional_prop_or_vehicle_upgrade": {
         "flow_tag": "@VEH03_MatharoCoupe",
         "id": "VEH_03",
-        "name": "Matharo's 2026 Matte-Black Champion Sport Coupe",
+        "name": "Matharo's 2026 Satin Matte-Black Champion Coupe",
         "path": "references/vehicles/VEH_03_matharo_2026_matte_black_coupe.png",
         "status": "READY",
         "swap_rule": "Optional alternate Slot-3 reference (READY): @VEH03_MatharoCoupe -> references/vehicles/VEH_03_matharo_2026_matte_black_coupe.png (always keep total attached ingredients <= 3)."
@@ -275,7 +275,7 @@
         {
           "flow_tag": "@LOC05_RainyStreet",
           "id": "LOC_05",
-          "name": "Rainy Phnom Penh Shophouse Street at Night",
+          "name": "Rain-Slicked Phnom Penh Shophouse Street at Night",
           "path": "references/locations/LOC_05_phnom_penh_shophouse_street.png"
         }
       ],
@@ -318,7 +318,7 @@
         {
           "flow_tag": "@LOC13_NightMarket",
           "id": "LOC_13",
-          "name": "Phnom Penh Glowing Night Market & Boba Street",
+          "name": "Phnom Penh Glowing Night Market & Boba Alley",
           "path": "references/locations/LOC_13_phnom_penh_night_market.png"
         }
       ],
@@ -368,7 +368,7 @@
         {
           "flow_tag": "@LOC13_NightMarket",
           "id": "LOC_13",
-          "name": "Phnom Penh Glowing Night Market & Boba Street",
+          "name": "Phnom Penh Glowing Night Market & Boba Alley",
           "path": "references/locations/LOC_13_phnom_penh_night_market.png"
         }
       ],

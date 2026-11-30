@@ -14,7 +14,7 @@
 | :--- | :--- | :--- |
 | `@Matharo2026Jersey` | `references/characters/CHAR_01E_matharo_2026_esports_jersey.png` | Clean head-to-toe studio / empty 9:16 plate (0 extra people) |
 | `@Sreymom` | `references/characters/CHAR_06_sreymom_denim.png` | Clean head-to-toe studio / empty 9:16 plate (0 extra people) |
-| `@LOC07_EsportsArena` | `references/locations/LOC_07_esports_practice_arena.png` | Clean head-to-toe studio / empty 9:16 plate (0 extra people) |
+| `@LOC15_ChampArena` | `references/locations/LOC_15_championship_stage_arena.png` | Clean head-to-toe studio / empty 9:16 plate (0 extra people) |
 | `@Matharo2026` | `references/characters/CHAR_01D_matharo_2026_black_knit.png` | Clean head-to-toe studio / empty 9:16 plate (0 extra people) |
 | `@LOC08_Penthouse` | `references/locations/LOC_08_matharo_2026_penthouse.png` | Clean head-to-toe studio / empty 9:16 plate (0 extra people) |
 | `@Aneya2026` | `references/characters/CHAR_02D_aneya_2026_velvet_dress.png` | Clean head-to-toe studio / empty 9:16 plate (0 extra people) |
@@ -27,13 +27,13 @@
 ## 🚀 Step-by-Step One-by-One Shot Prompts (Copy & Paste Into Google Flow)
 
 ### 🎯 EP08_SH01 — COLD-OPEN CHAMPION TROPHY LIFT (`6s` · `00s - 06s`)
-- **Attach Ingredients (`3/3`):** `@Matharo2026Jersey` (`CHAR_01E_matharo_2026_esports_jersey.png`) + `@Sreymom` (`CHAR_06_sreymom_denim.png`) + `@LOC07_EsportsArena` (`LOC_07_esports_practice_arena.png`)
-- **Optional Vehicle/Prop Slot:** `@PROP06_GoldTrophy` (`references/props/PROP_06_gold_esports_trophy.png`) — *QUEUED_BATCH_2*
+- **Attach Ingredients (`3/3`):** `@Matharo2026Jersey` (`CHAR_01E_matharo_2026_esports_jersey.png`) + `@Sreymom` (`CHAR_06_sreymom_denim.png`) + `@LOC15_ChampArena` (`LOC_15_championship_stage_arena.png`)
+- **Optional Vehicle/Prop Slot:** `@PROP06_GoldTrophy` (`references/props/PROP_06_gold_esports_trophy.png`) — *READY*
 - **Recommended Model:** `Veo 3.1 - Fast` (`20` credits) · Set clip duration to **`6s`**
 - **Spoken Line (`1.0x` Normal Speed):** **Sreymom:** *"National MVP and half-a-million sponsorship signed—take a bow, Matharo!"*
 
 ```text
-Vertical 9:16 photorealistic 35mm live-action K-drama cinema set in Phnom Penh (fictional original character, no celebrities, no prominent people). SUBJECT COUNT LOCK: Strictly TWO people total in frame (@Matharo2026Jersey center-left, @Sreymom applauding right — zero background extras). CAMERA & 1.0x REAL-TIME BLOCKING: Dynamic low-angle medium two-shot on the lit championship stage (that's where the camera is). At 1.0x real-time speed under golden stage lights in @LOC07_EsportsArena, @Matharo2026Jersey hoists a gleaming gold championship cup high with one arm while @Sreymom claps proudly beside him as golden confetti falls. All body movement, footsteps, hand gestures, and head turns happen at crisp 1.0x real-life human speed with natural physics and solid ground contact. AUDIO & SPEECH: Live on-camera dialogue with accurate lip-sync — Sreymom speaks English at normal brisk 1.0x real-life conversational speed (145 WPM, natural human emotion and lively pacing, never speaking at reduced tempo) and says: National MVP and half-a-million sponsorship signed—take a bow, Matharo!. Ambient sound: Confetti cannon pop, roaring arena celebration. Strictly zero burned-in subtitles, zero on-screen text, zero watermarks, zero extra background people.
+Vertical 9:16 photorealistic 35mm live-action K-drama cinema set in Phnom Penh (fictional original character, no celebrities, no prominent people). SUBJECT COUNT LOCK: Strictly TWO people total in frame (@Matharo2026Jersey center-left, @Sreymom applauding right — zero background extras). CAMERA & 1.0x REAL-TIME BLOCKING: Dynamic low-angle medium two-shot on the lit championship stage (that's where the camera is). At 1.0x real-time speed under golden stage lights in @LOC15_ChampArena, @Matharo2026Jersey hoists a gleaming gold championship cup high with one arm while @Sreymom claps proudly beside him as golden confetti falls. All body movement, footsteps, hand gestures, and head turns happen at crisp 1.0x real-life human speed with natural physics and solid ground contact. AUDIO & SPEECH: Live on-camera dialogue with accurate lip-sync — Sreymom speaks English at normal brisk 1.0x real-life conversational speed (145 WPM, natural human emotion and lively pacing, never speaking at reduced tempo) and says: National MVP and half-a-million sponsorship signed—take a bow, Matharo!. Ambient sound: Confetti cannon pop, roaring arena celebration. Strictly zero burned-in subtitles, zero on-screen text, zero watermarks, zero extra background people.
 ```
 
 ### 🎯 EP08_SH02 — 2026 SKYLINE PENTHOUSE MORNING (`6s` · `06s - 12s`)

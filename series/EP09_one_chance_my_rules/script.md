@@ -43,13 +43,13 @@
 - **Sreymom:** "Words are cheap, Captain. If you still care, test her actions—not her tears."
 
 ### EP09_SH07 (40s - 46s · 6s) — MATHARO SENDS ONE MESSAGE AT 5:00 PM
-- **Refs:** @Matharo2026, @LOC08_Penthouse
+- **Refs:** @Matharo2026, @PROP04_Smartphone, @LOC08_Penthouse
 - **Camera:** Medium close-up on @Matharo2026 typing briskly on his phone by the skyline window (that's where the camera is)
 - **Action (1.0x):** At 1.0x real-time speed in @LOC08_Penthouse, @Matharo2026 types one short message, hits send decisively, and slips his phone into his black trouser pocket.
 - **Matharo:** "Riverside bench, five PM sharp. Let's set the rules straight."
 
 ### EP09_SH08 (46s - 54s · 8s) — EPISODE 9 CLIFFHANGER — THE BOUNDARY CONTRACT
-- **Refs:** @Matharo2026, @Aneya2026, @LOC06_Riverside
-- **Camera:** Dramatic golden-hour medium two-shot facing both along @LOC06_Riverside railing (that's where the camera is)
-- **Action (1.0x):** At 1.0x real-time speed in golden sunset on @LOC06_Riverside, @Matharo2026 stands tall with hands in his pockets facing @Aneya2026, laying down his non-negotiable rule while she nods firmly.
+- **Refs:** @Matharo2026, @Aneya2026, @LOC16_GoldenRiver
+- **Camera:** Dramatic golden-hour medium two-shot facing both along @LOC16_GoldenRiver railing (that's where the camera is)
+- **Action (1.0x):** At 1.0x real-time speed in golden sunset on @LOC16_GoldenRiver, @Matharo2026 stands tall with hands in his pockets facing @Aneya2026, laying down his non-negotiable rule while she nods firmly.
 - **Matharo:** "One chance, my rules: zero secrets, zero backup games. Break my trust once and you never see me again."

@@ -15,7 +15,9 @@
 | `@Matharo2024` | `references/characters/CHAR_01B_matharo_2024_hoodie.png` | Clean head-to-toe studio / empty 9:16 plate (0 extra people) |
 | `@Aneya2024Cardigan` | `references/characters/CHAR_02C_aneya_2024_date_cardigan.png` | Clean head-to-toe studio / empty 9:16 plate (0 extra people) |
 | `@LOC05_RainyStreet` | `references/locations/LOC_05_phnom_penh_shophouse_street.png` | Clean head-to-toe studio / empty 9:16 plate (0 extra people) |
+| `@LOC12_AneyaVilla` | `references/locations/LOC_12_aneya_villa_house_driveway.png` | Clean head-to-toe studio / empty 9:16 plate (0 extra people) |
 | `@LOC02_GamerRoom` | `references/locations/LOC_02_matharo_gamer_room.png` | Clean head-to-toe studio / empty 9:16 plate (0 extra people) |
+| `@PROP04_Smartphone` | `references/props/PROP_04_black_smartphone.png` | Clean head-to-toe studio / empty 9:16 plate (0 extra people) |
 | `@LOC03_AneyaRoom` | `references/locations/LOC_03_aneya_bedroom.png` | Clean head-to-toe studio / empty 9:16 plate (0 extra people) |
 
 ---
@@ -72,13 +74,12 @@ Vertical 9:16 photorealistic 35mm live-action K-drama cinema set in Phnom Penh (
 ```
 
 ### 🎯 EP03_SH06 — DROPPING HER OFF — LINGERING GOODNIGHT SPARK (`8s` · `32s - 40s`)
-- **Attach Ingredients (`3/3`):** `@Matharo2024` (`CHAR_01B_matharo_2024_hoodie.png`) + `@Aneya2024Cardigan` (`CHAR_02C_aneya_2024_date_cardigan.png`) + `@LOC05_RainyStreet` (`LOC_05_phnom_penh_shophouse_street.png`)
-- **Optional Vehicle/Prop Slot:** `@LOC12_AneyaVilla` (`references/locations/LOC_12_aneya_villa_house_driveway.png`) — *QUEUED_BATCH_1*
+- **Attach Ingredients (`3/3`):** `@Matharo2024` (`CHAR_01B_matharo_2024_hoodie.png`) + `@Aneya2024Cardigan` (`CHAR_02C_aneya_2024_date_cardigan.png`) + `@LOC12_AneyaVilla` (`LOC_12_aneya_villa_house_driveway.png`)
 - **Recommended Model:** `Veo 3.1 - Fast` (`20` credits) · Set clip duration to **`8s`**
 - **Spoken Line (`1.0x` Normal Speed):** **Aneya:** *"Text me the second you get home, okay? Don't ride fast on wet roads."*
 
 ```text
-Vertical 9:16 photorealistic 35mm live-action K-drama cinema set in Phnom Penh (fictional original character, no celebrities, no prominent people). SUBJECT COUNT LOCK: Strictly TWO people total in frame (@Matharo2024 and @Aneya2024Cardigan ONLY — zero extras). CAMERA & 1.0x REAL-TIME BLOCKING: Eye-level medium close two-shot under warm gate light (that's where the camera is). At 1.0x real-time speed outside her gate, @Aneya2024Cardigan hands the helmet back to @Matharo2024, then unexpectedly steps forward and presses a warm canned coffee from her bag into his cold wet hands. All body movement, footsteps, hand gestures, and head turns happen at crisp 1.0x real-life human speed with natural physics and solid ground contact. AUDIO & SPEECH: Live on-camera dialogue with accurate lip-sync — Aneya speaks English at normal brisk 1.0x real-life conversational speed (145 WPM, natural human emotion and lively pacing, never speaking at reduced tempo) and says: Text me the second you get home, okay? Don't ride fast on wet roads.. Ambient sound: Warm metal can clink, soft night crickets after rain. Strictly zero burned-in subtitles, zero on-screen text, zero watermarks, zero extra background people.
+Vertical 9:16 photorealistic 35mm live-action K-drama cinema set in Phnom Penh (fictional original character, no celebrities, no prominent people). SUBJECT COUNT LOCK: Strictly TWO people total in frame (@Matharo2024 and @Aneya2024Cardigan ONLY — zero extras). CAMERA & 1.0x REAL-TIME BLOCKING: Eye-level medium close two-shot under warm gate light (that's where the camera is). At 1.0x real-time speed outside @LOC12_AneyaVilla, @Aneya2024Cardigan hands the helmet back to @Matharo2024, then unexpectedly steps forward and presses a warm canned coffee from her bag into his cold wet hands. All body movement, footsteps, hand gestures, and head turns happen at crisp 1.0x real-life human speed with natural physics and solid ground contact. AUDIO & SPEECH: Live on-camera dialogue with accurate lip-sync — Aneya speaks English at normal brisk 1.0x real-life conversational speed (145 WPM, natural human emotion and lively pacing, never speaking at reduced tempo) and says: Text me the second you get home, okay? Don't ride fast on wet roads.. Ambient sound: Warm metal can clink, soft night crickets after rain. Strictly zero burned-in subtitles, zero on-screen text, zero watermarks, zero extra background people.
 ```
 
 ### 🎯 EP03_SH07 — MATHARO SMILING HOME IN HIS ROOM (`6s` · `40s - 46s`)
@@ -91,8 +92,7 @@ Vertical 9:16 photorealistic 35mm live-action K-drama cinema set in Phnom Penh (
 ```
 
 ### 🎯 EP03_SH08 — EPISODE 3 HOOK — ANEYA'S UNREAD MISSED CALL FROM PISETH (`6s` · `46s - 52s`)
-- **Attach Ingredients (`2/3`):** `@Aneya2024Cardigan` (`CHAR_02C_aneya_2024_date_cardigan.png`) + `@LOC03_AneyaRoom` (`LOC_03_aneya_bedroom.png`)
-- **Optional Vehicle/Prop Slot:** `@PROP04_Smartphone` (`references/props/PROP_04_black_smartphone.png`) — *QUEUED_BATCH_2*
+- **Attach Ingredients (`3/3`):** `@Aneya2024Cardigan` (`CHAR_02C_aneya_2024_date_cardigan.png`) + `@PROP04_Smartphone` (`PROP_04_black_smartphone.png`) + `@LOC03_AneyaRoom` (`LOC_03_aneya_bedroom.png`)
 - **Recommended Model:** `Veo 3.1 - Fast` (`20` credits) · Set clip duration to **`6s`**
 - **Spoken Line (`1.0x` Normal Speed):** **Aneya:** *"Piseth...? Why is he texting me 'I miss you' after ignoring me for a month?"*
 

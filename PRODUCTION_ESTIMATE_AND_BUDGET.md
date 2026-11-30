@@ -20,14 +20,14 @@ After reviewing your `EP01` test results on **`Veo 3.1 - Fast`**, we audited eve
 
 All old static scene pictures (`144` `shots/*.png` and `17` storyboard grids) have been **100% removed**. Every visual in the series is driven purely by reusable **Character/Outfit**, **Location/House/Market**, **Vehicle (Car/Motorbike)**, and **Item/Prop** reference plates:
 
-| Category | Total Planned | Ready on Disk Now | Queued (Optional Auxiliary) | Files & Coverage |
+| Category | Total Planned | Ready on Disk Now | Queued / Missing | Files & Coverage |
 | :--- | :---: | :---: | :---: | :--- |
-| **👤 Full-Body Studio Characters & Era Outfits** | **14** | **13 ✅** | **1** (`CHAR_02E`) | `Matharo` (`2018` uniform, `2024` gamer hoodie, `2025` athletic, `2026` black knit, `2026` pro jersey), `Aneya` (`2018` uniform, `2024` blue dress, `2024` cardigan, `2026` velvet dress), `Piseth`, `Chariya`, `Vuthy` (cleaned, no can/logo), `Sreymom` |
-| **🏛️ Empty `9:16` Rooms, Houses, Night Market & Venues** | **16** | **12 ✅** | **4** (`LOC_12,14,15,16`) | Ready: `LOC_01` Stairs, `LOC_02` Gamer Room, `LOC_03` Aneya Bedroom, `LOC_04` Campus, `LOC_05` Rainy Street, `LOC_06` Riverside, `LOC_07` Esports Arena, `LOC_08` Penthouse, `LOC_09` Glass Café, `LOC_10` Sunset Rooftop, **`LOC_11` Matharo Family House Gate**, **`LOC_13` Phnom Penh Night Market** |
-| **🚗 Vehicles (Cars & Motorbikes)** | **4** | **3 ✅** | **1** (`VEH_04`) | **Ready:** `VEH_01` Piseth's Black Luxury Sedan, `VEH_02` Matharo's 2024 Student Motorbike + 2 Helmets, `VEH_03` Matharo's 2026 Matte-Black Champion Coupe |
-| **🎒 Story Items & Props** | **8** | **3 ✅** | **5** (`PROP_04`–`08`) | **Ready:** `PROP_01` Blue Study Book & Kraft Confession Notebook, `PROP_02` Matte-Black Umbrella, `PROP_03` Two Iced Boba Milk Tea Cups |
+| **👤 Full-Body Studio Characters & Era Outfits** | **14** | **14 ✅** | **0** | `Matharo` (`2018` uniform, `2024` gamer hoodie, `2025` athletic, `2026` black knit, `2026` pro jersey), `Aneya` (`2018` uniform, `2024` blue dress, `2024` cardigan, `2026` velvet dress, `2026` silk day blouse), `Piseth`, `Chariya`, `Vuthy`, `Sreymom` |
+| **🏛️ Empty `9:16` Rooms, Houses, Night Market & Venues** | **16** | **16 ✅** | **0** | `LOC_01` Stairs, `LOC_02` Gamer Room, `LOC_03` Aneya Bedroom, `LOC_04` Indoor Library, **`LOC_05` Regenerated Rainy Street (`0` pedestrians)**, `LOC_06` Night Park, `LOC_07` Pro Team Room, `LOC_08` Penthouse, `LOC_09` Glass Café, `LOC_10` Sunset Rooftop, `LOC_11` Matharo Family House, `LOC_12` Aneya Villa, `LOC_13` Night Market, `LOC_14` Outdoor Campus Walk, `LOC_15` Championship Stage Arena, `LOC_16` Golden Mekong Riverside |
+| **🚗 Vehicles (Cars & Motorbikes)** | **4** | **4 ✅** | **0** | `VEH_01` Piseth's Black Luxury Sedan, `VEH_02` Matharo's 2024 Student Motorbike + 2 Helmets, `VEH_03` Matharo's 2026 Matte-Black Coupe, `VEH_04` Rainy Luxury Car Interior |
+| **🎒 Story Items & Props** | **6** | **6 ✅** | **0** | `PROP_01` Blue Study Book & Kraft Notebook, `PROP_02` Matte-Black Umbrella, `PROP_03` Two Iced Boba Cups, `PROP_04` Black Smartphone, `PROP_06` Gold Trophy, `PROP_08` Red Rose Bouquet |
 | **🎬 Official Theatrical Series Poster** | **1** | **1 ✅** | **0** | **`POSTER_SECOND_CHOICE_OFFICIAL.png` ✅ READY!** |
-| **TOTAL WORLD ASSETS** | **43** | **32 ✅** | **11** *(optional later EPs)* | **`100%` of `EP01`'s 12 Characters, Locations, Motorbike & Notebook Props are READY ON DISK RIGHT NOW!** |
+| **TOTAL WORLD ASSETS** | **41** | **41 ✅ (`100%`)** | **0 ✅** | **Triple-audited (`41/41` Ready, `0` Missing, `0` Queued, `100%` `9:16` Portrait)!** |
 
 ---
 

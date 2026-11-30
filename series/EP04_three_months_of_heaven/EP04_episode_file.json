@@ -43,10 +43,10 @@
           "path": "references/characters/CHAR_02B_aneya_2024_blue_dress.png"
         },
         {
-          "flow_tag": "@LOC06_Riverside",
-          "id": "LOC_06",
-          "name": "Mekong / Tonle Sap Sunset Riverside Promenade",
-          "path": "references/locations/LOC_06_riverside_park_bench.png"
+          "flow_tag": "@LOC16_GoldenRiver",
+          "id": "LOC_16",
+          "name": "Golden-Hour Sunset Mekong Riverside Promenade",
+          "path": "references/locations/LOC_16_golden_mekong_riverside.png"
         }
       ],
       "optional_prop_or_vehicle_upgrade": {
@@ -54,16 +54,16 @@
         "id": "PROP_04",
         "name": "Sleek Matte-Black Smartphone (Glowing Chat UI)",
         "path": "references/props/PROP_04_black_smartphone.png",
-        "status": "QUEUED_BATCH_2",
-        "swap_rule": "Optional alternate Slot-3 reference (QUEUED_BATCH_2): @PROP04_Smartphone -> references/props/PROP_04_black_smartphone.png (always keep total attached ingredients <= 3)."
+        "status": "READY",
+        "swap_rule": "Optional alternate Slot-3 reference (READY): @PROP04_Smartphone -> references/props/PROP_04_black_smartphone.png (always keep total attached ingredients <= 3)."
       },
       "camera": "Vibrant eye-level close two-shot facing both at the river railing (that's where the camera is)",
       "subject_count_lock": "Strictly TWO people total in frame (@Matharo2024 left, @Aneya2024 right — zero background pedestrians)",
-      "action_1x": "At 1.0x real-time speed in glowing golden sunset on @LOC06_Riverside, @Aneya2024 holds up her phone to snap a quick selfie with @Matharo2024; right as the shutter clicks, he turns his head to look at her laughing face instead of the lens.",
+      "action_1x": "At 1.0x real-time speed in glowing golden sunset on @LOC16_GoldenRiver, @Aneya2024 holds up her phone to snap a quick selfie with @Matharo2024; right as the shutter clicks, he turns his head to look at her laughing face instead of the lens.",
       "speaker": "Aneya",
       "dialogue": "Hey! Look at the camera, not at me—we're taking an actual good photo!",
       "sfx": "Smartphone camera shutter click, breezy Mekong river waves, bright laughter",
-      "google_flow_prompt": "Vertical 9:16 photorealistic 35mm live-action K-drama cinema set in Phnom Penh (fictional original character, no celebrities, no prominent people). SUBJECT COUNT LOCK: Strictly TWO people total in frame (@Matharo2024 left, @Aneya2024 right — zero background pedestrians). CAMERA & 1.0x REAL-TIME BLOCKING: Vibrant eye-level close two-shot facing both at the river railing (that's where the camera is). At 1.0x real-time speed in glowing golden sunset on @LOC06_Riverside, @Aneya2024 holds up her phone to snap a quick selfie with @Matharo2024; right as the shutter clicks, he turns his head to look at her laughing face instead of the lens. All body movement, footsteps, hand gestures, and head turns happen at crisp 1.0x real-life human speed with natural physics and solid ground contact. AUDIO & SPEECH: Live on-camera dialogue with accurate lip-sync — Aneya speaks English at normal brisk 1.0x real-life conversational speed (145 WPM, natural human emotion and lively pacing, never speaking at reduced tempo) and says: Hey! Look at the camera, not at me—we're taking an actual good photo!. Ambient sound: Smartphone camera shutter click, breezy Mekong river waves, bright laughter. Strictly zero burned-in subtitles, zero on-screen text, zero watermarks, zero extra background people."
+      "google_flow_prompt": "Vertical 9:16 photorealistic 35mm live-action K-drama cinema set in Phnom Penh (fictional original character, no celebrities, no prominent people). SUBJECT COUNT LOCK: Strictly TWO people total in frame (@Matharo2024 left, @Aneya2024 right — zero background pedestrians). CAMERA & 1.0x REAL-TIME BLOCKING: Vibrant eye-level close two-shot facing both at the river railing (that's where the camera is). At 1.0x real-time speed in glowing golden sunset on @LOC16_GoldenRiver, @Aneya2024 holds up her phone to snap a quick selfie with @Matharo2024; right as the shutter clicks, he turns his head to look at her laughing face instead of the lens. All body movement, footsteps, hand gestures, and head turns happen at crisp 1.0x real-life human speed with natural physics and solid ground contact. AUDIO & SPEECH: Live on-camera dialogue with accurate lip-sync — Aneya speaks English at normal brisk 1.0x real-life conversational speed (145 WPM, natural human emotion and lively pacing, never speaking at reduced tempo) and says: Hey! Look at the camera, not at me—we're taking an actual good photo!. Ambient sound: Smartphone camera shutter click, breezy Mekong river waves, bright laughter. Strictly zero burned-in subtitles, zero on-screen text, zero watermarks, zero extra background people."
     },
     {
       "shot_id": "EP04_SH02",
@@ -95,7 +95,7 @@
         {
           "flow_tag": "@LOC13_NightMarket",
           "id": "LOC_13",
-          "name": "Phnom Penh Glowing Night Market & Boba Street",
+          "name": "Phnom Penh Glowing Night Market & Boba Alley",
           "path": "references/locations/LOC_13_phnom_penh_night_market.png"
         }
       ],
@@ -136,27 +136,27 @@
           "path": "references/characters/CHAR_02B_aneya_2024_blue_dress.png"
         },
         {
-          "flow_tag": "@LOC04_Campus",
+          "flow_tag": "@LOC04_Library",
           "id": "LOC_04",
-          "name": "Phnom Penh University Courtyard & Walkway",
+          "name": "Indoor Sunlit University Library Study Hall",
           "path": "references/locations/LOC_04_university_library_campus.png"
         }
       ],
       "optional_prop_or_vehicle_upgrade": {
         "flow_tag": "@PROP01_Notebook",
         "id": "PROP_01",
-        "name": "Sky-Blue Study Book & Kraft Confession Notebook",
+        "name": "Sky-Blue Study Book, Kraft Confession Notebook & Pen",
         "path": "references/props/PROP_01_textbook_and_kraft_notebook.png",
         "status": "READY",
         "swap_rule": "Optional alternate Slot-3 reference (READY): @PROP01_Notebook -> references/props/PROP_01_textbook_and_kraft_notebook.png (always keep total attached ingredients <= 3)."
       },
-      "camera": "Crisp medium two-shot across an outdoor stone study bench (that's where the camera is)",
+      "camera": "Crisp medium two-shot across a sunlit wooden library study table (that's where the camera is)",
       "subject_count_lock": "Strictly TWO people total in frame (@Matharo2024 and @Aneya2024 ONLY — zero background extras)",
-      "action_1x": "At 1.0x real-time speed on @LOC04_Campus, @Matharo2024 slides a neatly highlighted kraft notebook across the table straight into @Aneya2024's hands; she flips it open quickly with wide impressed eyes.",
+      "action_1x": "At 1.0x real-time speed in @LOC04_Library, @Matharo2024 slides a neatly highlighted kraft notebook across the table straight into @Aneya2024's hands; she flips it open quickly with wide impressed eyes.",
       "speaker": "Aneya",
       "dialogue": "Wait—you stayed up summarizing all three chapters for my exam?! You're crazy!",
       "sfx": "Crisp notebook pages flipping, daytime birdsong",
-      "google_flow_prompt": "Vertical 9:16 photorealistic 35mm live-action K-drama cinema set in Phnom Penh (fictional original character, no celebrities, no prominent people). SUBJECT COUNT LOCK: Strictly TWO people total in frame (@Matharo2024 and @Aneya2024 ONLY — zero background extras). CAMERA & 1.0x REAL-TIME BLOCKING: Crisp medium two-shot across an outdoor stone study bench (that's where the camera is). At 1.0x real-time speed on @LOC04_Campus, @Matharo2024 slides a neatly highlighted kraft notebook across the table straight into @Aneya2024's hands; she flips it open quickly with wide impressed eyes. All body movement, footsteps, hand gestures, and head turns happen at crisp 1.0x real-life human speed with natural physics and solid ground contact. AUDIO & SPEECH: Live on-camera dialogue with accurate lip-sync — Aneya speaks English at normal brisk 1.0x real-life conversational speed (145 WPM, natural human emotion and lively pacing, never speaking at reduced tempo) and says: Wait—you stayed up summarizing all three chapters for my exam?! You're crazy!. Ambient sound: Crisp notebook pages flipping, daytime birdsong. Strictly zero burned-in subtitles, zero on-screen text, zero watermarks, zero extra background people."
+      "google_flow_prompt": "Vertical 9:16 photorealistic 35mm live-action K-drama cinema set in Phnom Penh (fictional original character, no celebrities, no prominent people). SUBJECT COUNT LOCK: Strictly TWO people total in frame (@Matharo2024 and @Aneya2024 ONLY — zero background extras). CAMERA & 1.0x REAL-TIME BLOCKING: Crisp medium two-shot across a sunlit wooden library study table (that's where the camera is). At 1.0x real-time speed in @LOC04_Library, @Matharo2024 slides a neatly highlighted kraft notebook across the table straight into @Aneya2024's hands; she flips it open quickly with wide impressed eyes. All body movement, footsteps, hand gestures, and head turns happen at crisp 1.0x real-life human speed with natural physics and solid ground contact. AUDIO & SPEECH: Live on-camera dialogue with accurate lip-sync — Aneya speaks English at normal brisk 1.0x real-life conversational speed (145 WPM, natural human emotion and lively pacing, never speaking at reduced tempo) and says: Wait—you stayed up summarizing all three chapters for my exam?! You're crazy!. Ambient sound: Crisp notebook pages flipping, daytime birdsong. Strictly zero burned-in subtitles, zero on-screen text, zero watermarks, zero extra background people."
     },
     {
       "shot_id": "EP04_SH04",
@@ -182,7 +182,7 @@
         {
           "flow_tag": "@Vuthy",
           "id": "CHAR_05",
-          "name": "Vuthy (Age 21–24 · Matharo's Best Friend & Teammate)",
+          "name": "Vuthy (Age 18–24 · Matharo's Best Friend & Teammate)",
           "path": "references/characters/CHAR_05_vuthy_flannel.png"
         },
         {
@@ -192,14 +192,7 @@
           "path": "references/locations/LOC_02_matharo_gamer_room.png"
         }
       ],
-      "optional_prop_or_vehicle_upgrade": {
-        "flow_tag": "@PROP07_SunsetFrame",
-        "id": "PROP_07",
-        "name": "Walnut Desk Frame with Sunset Silhouette Photo",
-        "path": "references/props/PROP_07_wooden_sunset_photo_frame.png",
-        "status": "QUEUED_BATCH_2",
-        "swap_rule": "Optional alternate Slot-3 reference (QUEUED_BATCH_2): @PROP07_SunsetFrame -> references/props/PROP_07_wooden_sunset_photo_frame.png (always keep total attached ingredients <= 3)."
-      },
+      "optional_prop_or_vehicle_upgrade": null,
       "camera": "Medium two-shot inside @LOC02_GamerRoom beside the desk (that's where the camera is)",
       "subject_count_lock": "Strictly TWO people total in frame (@Matharo2024 seated, @Vuthy standing beside desk — zero extras)",
       "action_1x": "At 1.0x natural speed in @LOC02_GamerRoom, @Vuthy picks up a small wooden desk frame holding the riverside sunset photo and points at @Matharo2024 with a knowing grin.",
@@ -236,20 +229,20 @@
           "path": "references/characters/CHAR_02B_aneya_2024_blue_dress.png"
         },
         {
-          "flow_tag": "@LOC06_Riverside",
-          "id": "LOC_06",
-          "name": "Mekong / Tonle Sap Sunset Riverside Promenade",
-          "path": "references/locations/LOC_06_riverside_park_bench.png"
+          "flow_tag": "@LOC16_GoldenRiver",
+          "id": "LOC_16",
+          "name": "Golden-Hour Sunset Mekong Riverside Promenade",
+          "path": "references/locations/LOC_16_golden_mekong_riverside.png"
         }
       ],
       "optional_prop_or_vehicle_upgrade": null,
       "camera": "Tight emotional medium two-shot at golden sunset along the river railing (that's where the camera is)",
       "subject_count_lock": "Strictly TWO people total in frame (@Matharo2024 left, @Aneya2024 right — zero background extras)",
-      "action_1x": "At 1.0x real-time speed on @LOC06_Riverside in warm amber light, @Matharo2024 turns squarely toward @Aneya2024, takes a steady breath, and gently takes her right hand in his.",
+      "action_1x": "At 1.0x real-time speed on @LOC16_GoldenRiver in warm amber light, @Matharo2024 turns squarely toward @Aneya2024, takes a steady breath, and gently takes her right hand in his.",
       "speaker": "Matharo",
       "dialogue": "Aneya, I've liked you since those five PM stairs in high school. Be my girlfriend—for real.",
       "sfx": "Gentle river wind, warm sincere heartbeat closeness",
-      "google_flow_prompt": "Vertical 9:16 photorealistic 35mm live-action K-drama cinema set in Phnom Penh (fictional original character, no celebrities, no prominent people). SUBJECT COUNT LOCK: Strictly TWO people total in frame (@Matharo2024 left, @Aneya2024 right — zero background extras). CAMERA & 1.0x REAL-TIME BLOCKING: Tight emotional medium two-shot at golden sunset along the river railing (that's where the camera is). At 1.0x real-time speed on @LOC06_Riverside in warm amber light, @Matharo2024 turns squarely toward @Aneya2024, takes a steady breath, and gently takes her right hand in his. All body movement, footsteps, hand gestures, and head turns happen at crisp 1.0x real-life human speed with natural physics and solid ground contact. AUDIO & SPEECH: Live on-camera dialogue with accurate lip-sync — Matharo speaks English at normal brisk 1.0x real-life conversational speed (145 WPM, natural human emotion and lively pacing, never speaking at reduced tempo) and says: Aneya, I've liked you since those five PM stairs in high school. Be my girlfriend—for real.. Ambient sound: Gentle river wind, warm sincere heartbeat closeness. Strictly zero burned-in subtitles, zero on-screen text, zero watermarks, zero extra background people."
+      "google_flow_prompt": "Vertical 9:16 photorealistic 35mm live-action K-drama cinema set in Phnom Penh (fictional original character, no celebrities, no prominent people). SUBJECT COUNT LOCK: Strictly TWO people total in frame (@Matharo2024 left, @Aneya2024 right — zero background extras). CAMERA & 1.0x REAL-TIME BLOCKING: Tight emotional medium two-shot at golden sunset along the river railing (that's where the camera is). At 1.0x real-time speed on @LOC16_GoldenRiver in warm amber light, @Matharo2024 turns squarely toward @Aneya2024, takes a steady breath, and gently takes her right hand in his. All body movement, footsteps, hand gestures, and head turns happen at crisp 1.0x real-life human speed with natural physics and solid ground contact. AUDIO & SPEECH: Live on-camera dialogue with accurate lip-sync — Matharo speaks English at normal brisk 1.0x real-life conversational speed (145 WPM, natural human emotion and lively pacing, never speaking at reduced tempo) and says: Aneya, I've liked you since those five PM stairs in high school. Be my girlfriend—for real.. Ambient sound: Gentle river wind, warm sincere heartbeat closeness. Strictly zero burned-in subtitles, zero on-screen text, zero watermarks, zero extra background people."
     },
     {
       "shot_id": "EP04_SH06",
@@ -279,10 +272,10 @@
           "path": "references/characters/CHAR_02B_aneya_2024_blue_dress.png"
         },
         {
-          "flow_tag": "@LOC06_Riverside",
-          "id": "LOC_06",
-          "name": "Mekong / Tonle Sap Sunset Riverside Promenade",
-          "path": "references/locations/LOC_06_riverside_park_bench.png"
+          "flow_tag": "@LOC16_GoldenRiver",
+          "id": "LOC_16",
+          "name": "Golden-Hour Sunset Mekong Riverside Promenade",
+          "path": "references/locations/LOC_16_golden_mekong_riverside.png"
         }
       ],
       "optional_prop_or_vehicle_upgrade": null,
@@ -322,10 +315,10 @@
           "path": "references/characters/CHAR_02B_aneya_2024_blue_dress.png"
         },
         {
-          "flow_tag": "@LOC04_Campus",
-          "id": "LOC_04",
-          "name": "Phnom Penh University Courtyard & Walkway",
-          "path": "references/locations/LOC_04_university_library_campus.png"
+          "flow_tag": "@LOC14_CampusWalk",
+          "id": "LOC_14",
+          "name": "Sunlit Outdoor Phnom Penh University Courtyard & Gate",
+          "path": "references/locations/LOC_14_outdoor_university_courtyard.png"
         }
       ],
       "optional_prop_or_vehicle_upgrade": {
@@ -338,11 +331,11 @@
       },
       "camera": "Medium two-shot at the campus walkway edge looking toward the street (that's where the camera is)",
       "subject_count_lock": "Strictly TWO people total in frame (@Matharo2024 and @Aneya2024 ONLY — zero background extras)",
-      "action_1x": "Next afternoon on @LOC04_Campus, @Matharo2024 and @Aneya2024 walk briskly hand-in-hand TOWARD camera laughing—until a sharp double luxury-car horn sounds off-camera and both snap their heads sharply toward the curb.",
+      "action_1x": "Next afternoon on @LOC14_CampusWalk, @Matharo2024 and @Aneya2024 walk briskly hand-in-hand TOWARD camera laughing—until a sharp double luxury-car horn sounds off-camera and both snap their heads sharply toward the curb.",
       "speaker": "Matharo",
       "dialogue": "Huh? Who's parked right across the gate honking like that?",
       "sfx": "Crisp luxury sedan double horn tap, footsteps stopping abruptly",
-      "google_flow_prompt": "Vertical 9:16 photorealistic 35mm live-action K-drama cinema set in Phnom Penh (fictional original character, no celebrities, no prominent people). SUBJECT COUNT LOCK: Strictly TWO people total in frame (@Matharo2024 and @Aneya2024 ONLY — zero background extras). CAMERA & 1.0x REAL-TIME BLOCKING: Medium two-shot at the campus walkway edge looking toward the street (that's where the camera is). Next afternoon on @LOC04_Campus, @Matharo2024 and @Aneya2024 walk briskly hand-in-hand TOWARD camera laughing—until a sharp double luxury-car horn sounds off-camera and both snap their heads sharply toward the curb. All body movement, footsteps, hand gestures, and head turns happen at crisp 1.0x real-life human speed with natural physics and solid ground contact. AUDIO & SPEECH: Live on-camera dialogue with accurate lip-sync — Matharo speaks English at normal brisk 1.0x real-life conversational speed (145 WPM, natural human emotion and lively pacing, never speaking at reduced tempo) and says: Huh? Who's parked right across the gate honking like that?. Ambient sound: Crisp luxury sedan double horn tap, footsteps stopping abruptly. Strictly zero burned-in subtitles, zero on-screen text, zero watermarks, zero extra background people."
+      "google_flow_prompt": "Vertical 9:16 photorealistic 35mm live-action K-drama cinema set in Phnom Penh (fictional original character, no celebrities, no prominent people). SUBJECT COUNT LOCK: Strictly TWO people total in frame (@Matharo2024 and @Aneya2024 ONLY — zero background extras). CAMERA & 1.0x REAL-TIME BLOCKING: Medium two-shot at the campus walkway edge looking toward the street (that's where the camera is). Next afternoon on @LOC14_CampusWalk, @Matharo2024 and @Aneya2024 walk briskly hand-in-hand TOWARD camera laughing—until a sharp double luxury-car horn sounds off-camera and both snap their heads sharply toward the curb. All body movement, footsteps, hand gestures, and head turns happen at crisp 1.0x real-life human speed with natural physics and solid ground contact. AUDIO & SPEECH: Live on-camera dialogue with accurate lip-sync — Matharo speaks English at normal brisk 1.0x real-life conversational speed (145 WPM, natural human emotion and lively pacing, never speaking at reduced tempo) and says: Huh? Who's parked right across the gate honking like that?. Ambient sound: Crisp luxury sedan double horn tap, footsteps stopping abruptly. Strictly zero burned-in subtitles, zero on-screen text, zero watermarks, zero extra background people."
     },
     {
       "shot_id": "EP04_SH08",
@@ -357,7 +350,7 @@
       "credits_recommended_hybrid": 20,
       "beat_type": "EPISODE 4 CLIFFHANGER — PISETH ARRIVES",
       "era": "2024 (Riverside Sunset, Night Market Dates & Confession)",
-      "ingredients_count": 2,
+      "ingredients_count": 3,
       "ingredients": [
         {
           "flow_tag": "@Piseth",
@@ -366,27 +359,26 @@
           "path": "references/characters/CHAR_03_piseth_suit.png"
         },
         {
-          "flow_tag": "@LOC04_Campus",
-          "id": "LOC_04",
-          "name": "Phnom Penh University Courtyard & Walkway",
-          "path": "references/locations/LOC_04_university_library_campus.png"
+          "flow_tag": "@PROP08_RoseBouquet",
+          "id": "PROP_08",
+          "name": "Piseth's Black-Wrapped Red Rose Bouquet",
+          "path": "references/props/PROP_08_red_rose_bouquet.png"
+        },
+        {
+          "flow_tag": "@LOC14_CampusWalk",
+          "id": "LOC_14",
+          "name": "Sunlit Outdoor Phnom Penh University Courtyard & Gate",
+          "path": "references/locations/LOC_14_outdoor_university_courtyard.png"
         }
       ],
-      "optional_prop_or_vehicle_upgrade": {
-        "flow_tag": "@PROP08_RoseBouquet",
-        "id": "PROP_08",
-        "name": "Piseth's Luxury Black-Wrapped Red Rose Bouquet",
-        "path": "references/props/PROP_08_red_rose_bouquet.png",
-        "status": "QUEUED_BATCH_2",
-        "swap_rule": "Optional alternate Slot-3 reference (QUEUED_BATCH_2): @PROP08_RoseBouquet -> references/props/PROP_08_red_rose_bouquet.png (always keep total attached ingredients <= 3)."
-      },
+      "optional_prop_or_vehicle_upgrade": null,
       "camera": "Low-angle medium power shot facing @Piseth stepping onto the curb (that's where the camera is)",
       "subject_count_lock": "Strictly ONE person total in frame (@Piseth ONLY — zero background pedestrians)",
-      "action_1x": "At 1.0x real-time speed at the edge of @LOC04_Campus, @Piseth in his tailored navy blazer takes off dark sunglasses with one hand, flashes an arrogant smirk straight toward Aneya, and holds up a bouquet of red roses.",
+      "action_1x": "At 1.0x real-time speed at the edge of @LOC14_CampusWalk, @Piseth in his tailored tailored grey suit jacket takes off dark sunglasses with one hand, flashes an arrogant smirk straight toward Aneya, and holds up a bouquet of red roses.",
       "speaker": "Piseth",
       "dialogue": "Surprise, Aneya. My trip ended early—get in, I reserved our favorite rooftop table.",
       "sfx": "Crisp car door thud, low tense bass pulse",
-      "google_flow_prompt": "Vertical 9:16 photorealistic 35mm live-action K-drama cinema set in Phnom Penh (fictional original character, no celebrities, no prominent people). SUBJECT COUNT LOCK: Strictly ONE person total in frame (@Piseth ONLY — zero background pedestrians). CAMERA & 1.0x REAL-TIME BLOCKING: Low-angle medium power shot facing @Piseth stepping onto the curb (that's where the camera is). At 1.0x real-time speed at the edge of @LOC04_Campus, @Piseth in his tailored navy blazer takes off dark sunglasses with one hand, flashes an arrogant smirk straight toward Aneya, and holds up a bouquet of red roses. All body movement, footsteps, hand gestures, and head turns happen at crisp 1.0x real-life human speed with natural physics and solid ground contact. AUDIO & SPEECH: Live on-camera dialogue with accurate lip-sync — Piseth speaks English at normal brisk 1.0x real-life conversational speed (145 WPM, natural human emotion and lively pacing, never speaking at reduced tempo) and says: Surprise, Aneya. My trip ended early—get in, I reserved our favorite rooftop table.. Ambient sound: Crisp car door thud, low tense bass pulse. Strictly zero burned-in subtitles, zero on-screen text, zero watermarks, zero extra background people."
+      "google_flow_prompt": "Vertical 9:16 photorealistic 35mm live-action K-drama cinema set in Phnom Penh (fictional original character, no celebrities, no prominent people). SUBJECT COUNT LOCK: Strictly ONE person total in frame (@Piseth ONLY — zero background pedestrians). CAMERA & 1.0x REAL-TIME BLOCKING: Low-angle medium power shot facing @Piseth stepping onto the curb (that's where the camera is). At 1.0x real-time speed at the edge of @LOC14_CampusWalk, @Piseth in his tailored tailored grey suit jacket takes off dark sunglasses with one hand, flashes an arrogant smirk straight toward Aneya, and holds up a bouquet of red roses. All body movement, footsteps, hand gestures, and head turns happen at crisp 1.0x real-life human speed with natural physics and solid ground contact. AUDIO & SPEECH: Live on-camera dialogue with accurate lip-sync — Piseth speaks English at normal brisk 1.0x real-life conversational speed (145 WPM, natural human emotion and lively pacing, never speaking at reduced tempo) and says: Surprise, Aneya. My trip ended early—get in, I reserved our favorite rooftop table.. Ambient sound: Crisp car door thud, low tense bass pulse. Strictly zero burned-in subtitles, zero on-screen text, zero watermarks, zero extra background people."
     }
   ]
 }

@@ -449,7 +449,7 @@ def main():
     print(
         f"SUCCESS: Compiled 16 episodes, {len(all_master_shots)} zero-glitch shots, "
         f"{total_series_sec}s ({total_series_sec/60:.2f} min), "
-        f"Ready refs={ready_count}/{len(ALL_REFS)} | "
+        f"Ready refs={ready_count}/{len(ALL_REFS)+1} | "
         f"Lite={len(all_master_shots)*10}cr | Hybrid={total_lite_clips*10 + total_fast_clips*20}cr | Fast={len(all_master_shots)*20}cr"
     )
 

@@ -43,7 +43,7 @@
 - **Matharo:** "Zero chance I throw her to wolves to save PR. Keep the cameras ready tomorrow—I'll settle Piseth myself."
 
 ### EP13_SH07 (38s - 44s · 6s) — PISETH CALLS ANEYA TO BLACKMAIL HER INTO LEAVING
-- **Refs:** @Aneya2026, @LOC03_AneyaRoom
+- **Refs:** @Aneya2026, @PROP04_Smartphone, @LOC03_AneyaRoom
 - **Camera:** Tight medium close-up on @Aneya2026 answering her ringing phone furiously (that's where the camera is)
 - **Action (1.0x):** At 1.0x real-time speed in @LOC03_AneyaRoom, @Aneya2026 stands up gripping her phone with fierce anger instead of fear.
 - **Aneya:** "You think blackmailing me will make me run away again, Piseth? Keep dreaming!"

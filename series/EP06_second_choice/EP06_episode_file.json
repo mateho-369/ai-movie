@@ -45,7 +45,7 @@
         {
           "flow_tag": "@LOC05_RainyStreet",
           "id": "LOC_05",
-          "name": "Rainy Phnom Penh Shophouse Street at Night",
+          "name": "Rain-Slicked Phnom Penh Shophouse Street at Night",
           "path": "references/locations/LOC_05_phnom_penh_shophouse_street.png"
         }
       ],
@@ -88,7 +88,7 @@
         {
           "flow_tag": "@LOC05_RainyStreet",
           "id": "LOC_05",
-          "name": "Rainy Phnom Penh Shophouse Street at Night",
+          "name": "Rain-Slicked Phnom Penh Shophouse Street at Night",
           "path": "references/locations/LOC_05_phnom_penh_shophouse_street.png"
         }
       ],
@@ -131,7 +131,7 @@
         {
           "flow_tag": "@LOC05_RainyStreet",
           "id": "LOC_05",
-          "name": "Rainy Phnom Penh Shophouse Street at Night",
+          "name": "Rain-Slicked Phnom Penh Shophouse Street at Night",
           "path": "references/locations/LOC_05_phnom_penh_shophouse_street.png"
         }
       ],
@@ -175,13 +175,13 @@
         {
           "flow_tag": "@PROP02_Umbrella",
           "id": "PROP_02",
-          "name": "Classic Full-Size Matte-Black Rain Umbrella",
+          "name": "Classic Open Matte-Black Rain Umbrella",
           "path": "references/props/PROP_02_matte_black_umbrella.png"
         },
         {
           "flow_tag": "@LOC05_RainyStreet",
           "id": "LOC_05",
-          "name": "Rainy Phnom Penh Shophouse Street at Night",
+          "name": "Rain-Slicked Phnom Penh Shophouse Street at Night",
           "path": "references/locations/LOC_05_phnom_penh_shophouse_street.png"
         }
       ],
@@ -218,7 +218,7 @@
         {
           "flow_tag": "@LOC05_RainyStreet",
           "id": "LOC_05",
-          "name": "Rainy Phnom Penh Shophouse Street at Night",
+          "name": "Rain-Slicked Phnom Penh Shophouse Street at Night",
           "path": "references/locations/LOC_05_phnom_penh_shophouse_street.png"
         }
       ],
@@ -259,14 +259,7 @@
           "path": "references/locations/LOC_02_matharo_gamer_room.png"
         }
       ],
-      "optional_prop_or_vehicle_upgrade": {
-        "flow_tag": "@PROP07_SunsetFrame",
-        "id": "PROP_07",
-        "name": "Walnut Desk Frame with Sunset Silhouette Photo",
-        "path": "references/props/PROP_07_wooden_sunset_photo_frame.png",
-        "status": "QUEUED_BATCH_2",
-        "swap_rule": "Optional alternate Slot-3 reference (QUEUED_BATCH_2): @PROP07_SunsetFrame -> references/props/PROP_07_wooden_sunset_photo_frame.png (always keep total attached ingredients <= 3)."
-      },
+      "optional_prop_or_vehicle_upgrade": null,
       "camera": "Crisp medium shot beside the RGB desk in @LOC02_GamerRoom (that's where the camera is)",
       "subject_count_lock": "Strictly ONE person total in frame (@Matharo2024 ONLY — zero extras)",
       "action_1x": "At 1.0x real-time speed in @LOC02_GamerRoom, soaked @Matharo2024 grabs the framed riverside sunset photo off his desk, drops it straight into the metal wastebin with a sharp clatter, and taps 'Block & Delete' on his phone.",
@@ -299,7 +292,7 @@
         {
           "flow_tag": "@Vuthy",
           "id": "CHAR_05",
-          "name": "Vuthy (Age 21–24 · Matharo's Best Friend & Teammate)",
+          "name": "Vuthy (Age 18–24 · Matharo's Best Friend & Teammate)",
           "path": "references/characters/CHAR_05_vuthy_flannel.png"
         },
         {
@@ -346,14 +339,7 @@
           "path": "references/locations/LOC_02_matharo_gamer_room.png"
         }
       ],
-      "optional_prop_or_vehicle_upgrade": {
-        "flow_tag": "@PROP05_GamingGear",
-        "id": "PROP_05",
-        "name": "Pro Wireless Headset & RGB Mechanical Keyboard",
-        "path": "references/props/PROP_05_pro_gaming_gear.png",
-        "status": "QUEUED_BATCH_2",
-        "swap_rule": "Optional alternate Slot-3 reference (QUEUED_BATCH_2): @PROP05_GamingGear -> references/props/PROP_05_pro_gaming_gear.png (always keep total attached ingredients <= 3)."
-      },
+      "optional_prop_or_vehicle_upgrade": null,
       "camera": "Tight medium close-up facing @Matharo2024 locking into his gaming rig (that's where the camera is)",
       "subject_count_lock": "Strictly ONE person total in frame (@Matharo2024 ONLY — zero extras)",
       "action_1x": "At 1.0x real-time speed in @LOC02_GamerRoom, @Matharo2024 snaps his black pro headset firmly over both ears, fingers flying rapidly across his RGB mechanical keyboard with razor-sharp focus.",
