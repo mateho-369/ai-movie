@@ -1,0 +1,334 @@
+{
+  "episode": "EP11",
+  "slug": "EP11_disconnected_number",
+  "title": "Disconnected Number",
+  "khmer_title": "លេខទូរស័ព្ទដែលទាក់ទងលែងបាន",
+  "era": "2025 (Too Late to Turn Back vs Captain Matharo)",
+  "hook_summary": "Aneya discovers Matharo disconnected his number, left campus, and vanished from her reach—Even when she searches his old family gate—while pro manager Sreymom names Matharo team captain.",
+  "shot_count": 6,
+  "duration_sec": 37,
+  "credits_omni_360p_draft": 37,
+  "credits_smart_hybrid": 111,
+  "credits_omni_720p": 111,
+  "credits_all_lite": 37,
+  "credits_hybrid_recommended": 111,
+  "credits_all_fast": 111,
+  "lite_shots": 0,
+  "omni_shots": 6,
+  "workflow_mode": "Google Flow -> Omni 1.2 Flash -> Ingredients to Video (up to 10 refs + Voice Lock) -> Portrait 9:16 -> x1 Output",
+  "human_realism_engine": "v3.0 (Unretouched Skin Pores + Natural Blinks + Subtle Handheld Drift + Unquoted Colon Dialogue + 1s Precision)",
+  "shots": [
+    {
+      "shot_id": "EP11_SH01",
+      "episode": "EP11",
+      "episode_title": "Disconnected Number",
+      "shot_number": 1,
+      "duration_sec": 6,
+      "time_window": "00s - 06s",
+      "primary_model": "Omni 1.2 Flash",
+      "recommended_veo_model": "Omni 1.2 Flash (720p -> 1080p Free)",
+      "credits_omni_360p_draft": 6,
+      "credits_omni_720p": 18,
+      "credits_smart_hybrid": 18,
+      "credits_lite": 6,
+      "credits_fast": 18,
+      "credits_recommended_hybrid": 18,
+      "beat_type": "COLD-OPEN DISCONNECTED TONE IN HER BEDROOM",
+      "era": "2025 (Too Late to Turn Back vs Captain Matharo)",
+      "ingredients_count": 4,
+      "ingredients": [
+        {
+          "flow_tag": "@Aneya2024Cardigan",
+          "id": "CHAR_02C",
+          "name": "Aneya (2024 · Evening / Rainy Date Cardigan)",
+          "path": "references/characters/CHAR_02C_aneya_2024_date_cardigan.png"
+        },
+        {
+          "flow_tag": "@Chariya",
+          "id": "CHAR_04",
+          "name": "Chariya (Age 21–23 · Aneya's Best Friend)",
+          "path": "references/characters/CHAR_04_chariya_cardigan.png"
+        },
+        {
+          "flow_tag": "@PROP04_Smartphone",
+          "id": "PROP_04",
+          "name": "Sleek Matte-Black Smartphone (Glowing Chat UI)",
+          "path": "references/props/PROP_04_black_smartphone.png"
+        },
+        {
+          "flow_tag": "@LOC03_AneyaRoom",
+          "id": "LOC_03",
+          "name": "Aneya's Warm Bedroom & Study Desk",
+          "path": "references/locations/LOC_03_aneya_bedroom.png"
+        }
+      ],
+      "locked_voice_tag": "@Voice_Chariya",
+      "voice_style": "honest, sympathetic best-friend voice",
+      "camera": "Candid handheld medium two-shot, warm lamp light, rain streaking bedroom window",
+      "subject_count_lock": "Only @Aneya2024Cardigan on the bed edge and @Chariya beside her appear in @LOC03_AneyaRoom",
+      "human_realism_cues": "exhausted puffy eyes, damp hair wrapped in towel, compassionate sigh from Chariya",
+      "action_1x": "In @LOC03_AneyaRoom, @Chariya drapes a dry towel around @Aneya2024Cardigan's shoulders as @PROP04_Smartphone plays three sharp disconnected beeps.",
+      "speaker": "Chariya",
+      "dialogue": "His number's gone, Aneya. He took pro leave from campus and cut every tie cleanly.",
+      "sfx": "three sharp disconnected phone tones, soft rain against glass",
+      "google_flow_prompt": "Vertical 9:16 real-camera footage. Only @Aneya2024Cardigan on the bed edge and @Chariya beside her appear in @LOC03_AneyaRoom. Candid handheld medium two-shot, warm lamp light, rain streaking bedroom window, subtle sensor grain, exhausted puffy eyes, damp hair wrapped in towel, compassionate sigh from Chariya. In @LOC03_AneyaRoom, @Chariya drapes a dry towel around @Aneya2024Cardigan's shoulders as @PROP04_Smartphone plays three sharp disconnected beeps. In a honest, sympathetic best-friend voice, @Chariya says: His number's gone, Aneya. He took pro leave from campus and cut every tie cleanly. Sound design: three sharp disconnected phone tones, soft rain against glass. No music. Single continuous shot.",
+      "omni_talk_to_edit_fix": "Keep the characters, voices, dialogue, and blocking identical. Make skin texture raw and unretouched with visible pores, natural blinks, and authentic handheld camera lighting.",
+      "prompt_word_count": 99
+    },
+    {
+      "shot_id": "EP11_SH02",
+      "episode": "EP11",
+      "episode_title": "Disconnected Number",
+      "shot_number": 2,
+      "duration_sec": 6,
+      "time_window": "06s - 12s",
+      "primary_model": "Omni 1.2 Flash",
+      "recommended_veo_model": "Omni 1.2 Flash (720p -> 1080p Free)",
+      "credits_omni_360p_draft": 6,
+      "credits_omni_720p": 18,
+      "credits_smart_hybrid": 18,
+      "credits_lite": 6,
+      "credits_fast": 18,
+      "credits_recommended_hybrid": 18,
+      "beat_type": "SEARCHING HIS EMPTY OLD FAMILY GATE",
+      "era": "2025 (Too Late to Turn Back vs Captain Matharo)",
+      "ingredients_count": 3,
+      "ingredients": [
+        {
+          "flow_tag": "@Aneya2024",
+          "id": "CHAR_02B",
+          "name": "Aneya (2024 · Age 19 Sky-Blue Campus Dress)",
+          "path": "references/characters/CHAR_02B_aneya_2024_blue_dress.png"
+        },
+        {
+          "flow_tag": "@PROP01_Notebook",
+          "id": "PROP_01",
+          "name": "Sky-Blue Study Book, Kraft Confession Notebook & Pen",
+          "path": "references/props/PROP_01_textbook_and_kraft_notebook.png"
+        },
+        {
+          "flow_tag": "@LOC11_MatharoHouse",
+          "id": "LOC_11",
+          "name": "Matharo's Cambodian Family Shophouse Gate & Porch",
+          "path": "references/locations/LOC_11_matharo_family_house_gate.png"
+        }
+      ],
+      "locked_voice_tag": "@Voice_Aneya",
+      "voice_style": "quiet, remorseful young woman's voice",
+      "camera": "Handheld medium shot at dusk outside the closed gate, gentle camera breathing, muted warm tones",
+      "subject_count_lock": "Only @Aneya2024 stands outside the padlocked iron gate of @LOC11_MatharoHouse",
+      "human_realism_cues": "natural unretouched skin, bittersweet downward blink, fingers clutching worn kraft notebook",
+      "action_1x": "Standing alone outside @LOC11_MatharoHouse at dusk holding the study notes from @PROP01_Notebook to her chest, @Aneya2024 looks through the quiet empty porch.",
+      "speaker": "Aneya",
+      "dialogue": "He moved out to the team house... I didn't even get to say I'm sorry.",
+      "sfx": "evening Phnom Penh street breeze, iron gate chain clink",
+      "google_flow_prompt": "Vertical 9:16 real-camera footage. Only @Aneya2024 stands outside the padlocked iron gate of @LOC11_MatharoHouse. Handheld medium shot at dusk outside the closed gate, gentle camera breathing, muted warm tones, subtle sensor grain, natural unretouched skin, bittersweet downward blink, fingers clutching worn kraft notebook. Standing alone outside @LOC11_MatharoHouse at dusk holding the study notes from @PROP01_Notebook to her chest, @Aneya2024 looks through the quiet empty porch. In a quiet, remorseful young woman's voice, @Aneya2024 says: He moved out to the team house... I didn't even get to say I'm sorry. Sound design: evening Phnom Penh street breeze, iron gate chain clink. No music. Single continuous shot.",
+      "omni_talk_to_edit_fix": "Keep the characters, voices, dialogue, and blocking identical. Make skin texture raw and unretouched with visible pores, natural blinks, and authentic handheld camera lighting.",
+      "prompt_word_count": 105
+    },
+    {
+      "shot_id": "EP11_SH03",
+      "episode": "EP11",
+      "episode_title": "Disconnected Number",
+      "shot_number": 3,
+      "duration_sec": 7,
+      "time_window": "12s - 19s",
+      "primary_model": "Omni 1.2 Flash",
+      "recommended_veo_model": "Omni 1.2 Flash (720p -> 1080p Free)",
+      "credits_omni_360p_draft": 7,
+      "credits_omni_720p": 21,
+      "credits_smart_hybrid": 21,
+      "credits_lite": 7,
+      "credits_fast": 21,
+      "credits_recommended_hybrid": 21,
+      "beat_type": "SMASH-CUT: SREYMOM NAMES MATHARO STARTING CAPTAIN",
+      "era": "2025 (Too Late to Turn Back vs Captain Matharo)",
+      "ingredients_count": 3,
+      "ingredients": [
+        {
+          "flow_tag": "@Matharo2025",
+          "id": "CHAR_01C",
+          "name": "Matharo (2025 · Age 22 Athletic Rebuild)",
+          "path": "references/characters/CHAR_01C_matharo_2025_athletic.png"
+        },
+        {
+          "flow_tag": "@Sreymom",
+          "id": "CHAR_06",
+          "name": "Sreymom (Age 23 · Pro Esports Team Manager)",
+          "path": "references/characters/CHAR_06_sreymom_denim.png"
+        },
+        {
+          "flow_tag": "@LOC07_TeamRoom",
+          "id": "LOC_07",
+          "name": "Pro Esports 4-PC Team Practice & Scrim Room",
+          "path": "references/locations/LOC_07_esports_practice_arena.png"
+        }
+      ],
+      "locked_voice_tag": "@Voice_Sreymom",
+      "voice_style": "crisp, confident young woman manager's voice",
+      "camera": "Crisp eye-level handheld two-shot, cool pro-studio LED lighting, shallow depth of field",
+      "subject_count_lock": "Only @Matharo2025 on the left and @Sreymom on the right stand inside bright @LOC07_TeamRoom",
+      "human_realism_cues": "sculpted athletic posture on Matharo, sharp confident smile on Sreymom, firm natural handshake",
+      "action_1x": "Inside @LOC07_TeamRoom, pro manager @Sreymom hands @Matharo2025 a captaincy contract folder and shakes his hand firmly.",
+      "speaker": "Sreymom",
+      "dialogue": "Number-one MVP stats three months running, Matharo. Starting today, you're team captain and brand face.",
+      "sfx": "firm handshake clasp, crisp paper folder tap",
+      "google_flow_prompt": "Vertical 9:16 real-camera footage. Only @Matharo2025 on the left and @Sreymom on the right stand inside bright @LOC07_TeamRoom. Crisp eye-level handheld two-shot, cool pro-studio LED lighting, shallow depth of field, subtle sensor grain, sculpted athletic posture on Matharo, sharp confident smile on Sreymom, firm natural handshake. Inside @LOC07_TeamRoom, pro manager @Sreymom hands @Matharo2025 a captaincy contract folder and shakes his hand firmly. In a crisp, confident young woman manager's voice, @Sreymom says: Number-one MVP stats three months running, Matharo. Starting today, you're team captain and brand face. Sound design: firm handshake clasp, crisp paper folder tap. No music. Single continuous shot.",
+      "omni_talk_to_edit_fix": "Keep the characters, voices, dialogue, and blocking identical. Make skin texture raw and unretouched with visible pores, natural blinks, and authentic handheld camera lighting.",
+      "prompt_word_count": 101
+    },
+    {
+      "shot_id": "EP11_SH04",
+      "episode": "EP11",
+      "episode_title": "Disconnected Number",
+      "shot_number": 4,
+      "duration_sec": 6,
+      "time_window": "19s - 25s",
+      "primary_model": "Omni 1.2 Flash",
+      "recommended_veo_model": "Omni 1.2 Flash (720p -> 1080p Free)",
+      "credits_omni_360p_draft": 6,
+      "credits_omni_720p": 18,
+      "credits_smart_hybrid": 18,
+      "credits_lite": 6,
+      "credits_fast": 18,
+      "credits_recommended_hybrid": 18,
+      "beat_type": "LATE-NIGHT CAPTAIN DISCIPLINE",
+      "era": "2025 (Too Late to Turn Back vs Captain Matharo)",
+      "ingredients_count": 3,
+      "ingredients": [
+        {
+          "flow_tag": "@Matharo2025",
+          "id": "CHAR_01C",
+          "name": "Matharo (2025 · Age 22 Athletic Rebuild)",
+          "path": "references/characters/CHAR_01C_matharo_2025_athletic.png"
+        },
+        {
+          "flow_tag": "@Sreymom",
+          "id": "CHAR_06",
+          "name": "Sreymom (Age 23 · Pro Esports Team Manager)",
+          "path": "references/characters/CHAR_06_sreymom_denim.png"
+        },
+        {
+          "flow_tag": "@LOC07_TeamRoom",
+          "id": "LOC_07",
+          "name": "Pro Esports 4-PC Team Practice & Scrim Room",
+          "path": "references/locations/LOC_07_esports_practice_arena.png"
+        }
+      ],
+      "locked_voice_tag": "@Voice_Matharo",
+      "voice_style": "calm, focused 22-year-old baritone",
+      "camera": "Intimate medium two-shot across the illuminated gaming monitor, subtle handheld drift",
+      "subject_count_lock": "Only @Matharo2025 seated at his monitor and @Sreymom standing beside the desk appear in @LOC07_TeamRoom",
+      "human_realism_cues": "focused unblinking intensity followed by calm blink, visible skin pores under monitor light",
+      "action_1x": "@Sreymom sets an iced black coffee beside @Matharo2025's mouse pad in @LOC07_TeamRoom while he reviews match replays without taking his hand off the mouse.",
+      "speaker": "Matharo",
+      "dialogue": "Playoffs aren't enough, Sreymom. I want the national trophy and total independence by next season.",
+      "sfx": "cup set on desk, crisp mouse clicks, quiet AC hum",
+      "google_flow_prompt": "Vertical 9:16 real-camera footage. Only @Matharo2025 seated at his monitor and @Sreymom standing beside the desk appear in @LOC07_TeamRoom. Intimate medium two-shot across the illuminated gaming monitor, subtle handheld drift, subtle sensor grain, focused unblinking intensity followed by calm blink, visible skin pores under monitor light. @Sreymom sets an iced black coffee beside @Matharo2025's mouse pad in @LOC07_TeamRoom while he reviews match replays without taking his hand off the mouse. In a calm, focused 22-year-old baritone, @Matharo2025 says: Playoffs aren't enough, Sreymom. I want the national trophy and total independence by next season. Sound design: cup set on desk, crisp mouse clicks, quiet AC hum. No music. Single continuous shot.",
+      "omni_talk_to_edit_fix": "Keep the characters, voices, dialogue, and blocking identical. Make skin texture raw and unretouched with visible pores, natural blinks, and authentic handheld camera lighting.",
+      "prompt_word_count": 110
+    },
+    {
+      "shot_id": "EP11_SH05",
+      "episode": "EP11",
+      "episode_title": "Disconnected Number",
+      "shot_number": 5,
+      "duration_sec": 6,
+      "time_window": "25s - 31s",
+      "primary_model": "Omni 1.2 Flash",
+      "recommended_veo_model": "Omni 1.2 Flash (720p -> 1080p Free)",
+      "credits_omni_360p_draft": 6,
+      "credits_omni_720p": 18,
+      "credits_smart_hybrid": 18,
+      "credits_lite": 6,
+      "credits_fast": 18,
+      "credits_recommended_hybrid": 18,
+      "beat_type": "SEMIFINAL 3-0 SWEEP WITH VUTHY",
+      "era": "2025 (Too Late to Turn Back vs Captain Matharo)",
+      "ingredients_count": 3,
+      "ingredients": [
+        {
+          "flow_tag": "@Matharo2026Jersey",
+          "id": "CHAR_01E",
+          "name": "Matharo (2026 · Pro Esports Champion Jacket)",
+          "path": "references/characters/CHAR_01E_matharo_2026_esports_jersey.png"
+        },
+        {
+          "flow_tag": "@Vuthy",
+          "id": "CHAR_05",
+          "name": "Vuthy (Age 18–24 · Matharo's Best Friend & Teammate)",
+          "path": "references/characters/CHAR_05_vuthy_flannel.png"
+        },
+        {
+          "flow_tag": "@LOC15_ChampArena",
+          "id": "LOC_15",
+          "name": "Grand 2026 Pro Esports Championship Main Stage Arena",
+          "path": "references/locations/LOC_15_championship_stage_arena.png"
+        }
+      ],
+      "locked_voice_tag": "@Voice_Vuthy",
+      "voice_style": "ecstatic, high-energy young man's voice",
+      "camera": "Dynamic handheld two-shot on the lit stage booth, warm golden stage beams, natural motion blur",
+      "subject_count_lock": "Only @Matharo2026Jersey and @Vuthy celebrate at the player booth on @LOC15_ChampArena stage",
+      "human_realism_cues": "flushed victorious skin, wide genuine grin on Vuthy, composed confident smile on Matharo",
+      "action_1x": "Under bright beams in @LOC15_ChampArena, @Matharo2026Jersey pulls off his headset cleanly and stands to slap a crisp chest-high five with ecstatic @Vuthy.",
+      "speaker": "Vuthy",
+      "dialogue": "Three-zero sweep! Straight to the National Grand Finals, Captain!",
+      "sfx": "sharp palm high-five slap, booming arena horn and distant crowd roar",
+      "google_flow_prompt": "Vertical 9:16 real-camera footage. Only @Matharo2026Jersey and @Vuthy celebrate at the player booth on @LOC15_ChampArena stage. Dynamic handheld two-shot on the lit stage booth, warm golden stage beams, natural motion blur, subtle sensor grain, flushed victorious skin, wide genuine grin on Vuthy, composed confident smile on Matharo. Under bright beams in @LOC15_ChampArena, @Matharo2026Jersey pulls off his headset cleanly and stands to slap a crisp chest-high five with ecstatic @Vuthy. In a ecstatic, high-energy young man's voice, @Vuthy says: Three-zero sweep! Straight to the National Grand Finals, Captain! Sound design: sharp palm high-five slap, booming arena horn and distant crowd roar. No music. Single continuous shot.",
+      "omni_talk_to_edit_fix": "Keep the characters, voices, dialogue, and blocking identical. Make skin texture raw and unretouched with visible pores, natural blinks, and authentic handheld camera lighting.",
+      "prompt_word_count": 105
+    },
+    {
+      "shot_id": "EP11_SH06",
+      "episode": "EP11",
+      "episode_title": "Disconnected Number",
+      "shot_number": 6,
+      "duration_sec": 6,
+      "time_window": "31s - 37s",
+      "primary_model": "Omni 1.2 Flash",
+      "recommended_veo_model": "Omni 1.2 Flash (720p -> 1080p Free)",
+      "credits_omni_360p_draft": 6,
+      "credits_omni_720p": 18,
+      "credits_smart_hybrid": 18,
+      "credits_lite": 6,
+      "credits_fast": 18,
+      "credits_recommended_hybrid": 18,
+      "beat_type": "EP11 CLIFFHANGER — TWO YEARS LATER CHAMPION GAZE",
+      "era": "2025 (Too Late to Turn Back vs Captain Matharo)",
+      "ingredients_count": 3,
+      "ingredients": [
+        {
+          "flow_tag": "@Matharo2026Jersey",
+          "id": "CHAR_01E",
+          "name": "Matharo (2026 · Pro Esports Champion Jacket)",
+          "path": "references/characters/CHAR_01E_matharo_2026_esports_jersey.png"
+        },
+        {
+          "flow_tag": "@PROP06_GoldTrophy",
+          "id": "PROP_06",
+          "name": "2026 Brushed-Gold & Crystal Championship Trophy",
+          "path": "references/props/PROP_06_gold_esports_trophy.png"
+        },
+        {
+          "flow_tag": "@LOC15_ChampArena",
+          "id": "LOC_15",
+          "name": "Grand 2026 Pro Esports Championship Main Stage Arena",
+          "path": "references/locations/LOC_15_championship_stage_arena.png"
+        }
+      ],
+      "locked_voice_tag": "@Voice_Matharo",
+      "voice_style": "deep, composed 24-year-old baritone voiceover",
+      "camera": "Low-angle handheld close-up pushing gently toward @Matharo2026Jersey, golden stage spotlight rim",
+      "subject_count_lock": "Only 24-year-old @Matharo2026Jersey stands beside @PROP06_GoldTrophy on @LOC15_ChampArena stage",
+      "human_realism_cues": "mature sculpted jawline, curtain wolf-cut hair, visible skin pores, calm untouchable blink",
+      "action_1x": "Standing beside gleaming @PROP06_GoldTrophy in @LOC15_ChampArena, @Matharo2026Jersey looks calmly into the lens with quiet, self-made authority.",
+      "speaker": "Matharo (VO)",
+      "dialogue": "Two years later, all of Phnom Penh knew my name—and fate brought us back into the same room.",
+      "sfx": "deep arena bass resonance, applause fading into crisp silence",
+      "google_flow_prompt": "Vertical 9:16 real-camera footage. Only 24-year-old @Matharo2026Jersey stands beside @PROP06_GoldTrophy on @LOC15_ChampArena stage. Low-angle handheld close-up pushing gently toward @Matharo2026Jersey, golden stage spotlight rim, subtle sensor grain, mature sculpted jawline, curtain wolf-cut hair, visible skin pores, calm untouchable blink. Standing beside gleaming @PROP06_GoldTrophy in @LOC15_ChampArena, @Matharo2026Jersey looks calmly into the lens with quiet, self-made authority. In a deep, composed 24-year-old baritone voiceover, narrator Matharo says: Two years later, all of Phnom Penh knew my name—and fate brought us back into the same room. Sound design: deep arena bass resonance, applause fading into crisp silence. No music. Single continuous shot.",
+      "omni_talk_to_edit_fix": "Keep the characters, voices, dialogue, and blocking identical. Make skin texture raw and unretouched with visible pores, natural blinks, and authentic handheld camera lighting.",
+      "prompt_word_count": 99
+    }
+  ]
+}

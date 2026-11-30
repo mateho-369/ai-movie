@@ -1,0 +1,340 @@
+{
+  "episode": "EP22",
+  "slug": "EP22_the_voice_memo_trap",
+  "title": "The Voice-Memo Trap",
+  "khmer_title": "អន្ទាក់សំឡេងថតទុក",
+  "era": "2026 (Standing Together & Setting the Sting)",
+  "hook_summary": "Matharo refuses to throw Aneya under the bus to appease sponsors; when Piseth calls Aneya to blackmail her into leaving Matharo before Grand Finals, Aneya and Chariya set a live audio-recording trap.",
+  "shot_count": 6,
+  "duration_sec": 38,
+  "credits_omni_360p_draft": 38,
+  "credits_smart_hybrid": 114,
+  "credits_omni_720p": 114,
+  "credits_all_lite": 38,
+  "credits_hybrid_recommended": 114,
+  "credits_all_fast": 114,
+  "lite_shots": 0,
+  "omni_shots": 6,
+  "workflow_mode": "Google Flow -> Omni 1.2 Flash -> Ingredients to Video (up to 10 refs + Voice Lock) -> Portrait 9:16 -> x1 Output",
+  "human_realism_engine": "v3.0 (Unretouched Skin Pores + Natural Blinks + Subtle Handheld Drift + Unquoted Colon Dialogue + 1s Precision)",
+  "shots": [
+    {
+      "shot_id": "EP22_SH01",
+      "episode": "EP22",
+      "episode_title": "The Voice-Memo Trap",
+      "shot_number": 1,
+      "duration_sec": 6,
+      "time_window": "00s - 06s",
+      "primary_model": "Omni 1.2 Flash",
+      "recommended_veo_model": "Omni 1.2 Flash (720p -> 1080p Free)",
+      "credits_omni_360p_draft": 6,
+      "credits_omni_720p": 18,
+      "credits_smart_hybrid": 18,
+      "credits_lite": 6,
+      "credits_fast": 18,
+      "credits_recommended_hybrid": 18,
+      "beat_type": "COLD-OPEN MATHARO PROTECTS HER WITHOUT HESITATION",
+      "era": "2026 (Standing Together & Setting the Sting)",
+      "ingredients_count": 3,
+      "ingredients": [
+        {
+          "flow_tag": "@Matharo2026",
+          "id": "CHAR_01D",
+          "name": "Matharo (2026 · Age 24 Master Black Knit)",
+          "path": "references/characters/CHAR_01D_matharo_2026_black_knit.png"
+        },
+        {
+          "flow_tag": "@Sreymom",
+          "id": "CHAR_06",
+          "name": "Sreymom (Age 23 · Pro Esports Team Manager)",
+          "path": "references/characters/CHAR_06_sreymom_denim.png"
+        },
+        {
+          "flow_tag": "@LOC08_Penthouse",
+          "id": "LOC_08",
+          "name": "Matharo's 2026 Modern Skyline Penthouse",
+          "path": "references/locations/LOC_08_matharo_2026_penthouse.png"
+        }
+      ],
+      "locked_voice_tag": "@Voice_Matharo",
+      "voice_style": "fierce, unwavering baritone",
+      "camera": "Sharp handheld close-up on @Matharo2026 shaking his head once, city lights behind him",
+      "subject_count_lock": "Only @Matharo2026 center-left and @Sreymom right stand inside @LOC08_Penthouse",
+      "human_realism_cues": "iron jaw resolve, visible skin pores, decisive hand grabbing car keys",
+      "action_1x": "@Matharo2026 shakes his head firmly in @LOC08_Penthouse and snatches his car keys off the marble counter.",
+      "speaker": "Matharo",
+      "dialogue": "Zero chance I throw her to wolves for PR. Keep legal ready tomorrow—I stand beside her.",
+      "sfx": "sharp metallic key snatch, decisive footsteps",
+      "google_flow_prompt": "Vertical 9:16 real-camera footage. Only @Matharo2026 center-left and @Sreymom right stand inside @LOC08_Penthouse. Sharp handheld close-up on @Matharo2026 shaking his head once, city lights behind him, subtle sensor grain, iron jaw resolve, visible skin pores, decisive hand grabbing car keys. @Matharo2026 shakes his head firmly in @LOC08_Penthouse and snatches his car keys off the marble counter. In a fierce, unwavering baritone, @Matharo2026 says: Zero chance I throw her to wolves for PR. Keep legal ready tomorrow—I stand beside her. Sound design: sharp metallic key snatch, decisive footsteps. No music. Single continuous shot.",
+      "omni_talk_to_edit_fix": "Keep the characters, voices, dialogue, and blocking identical. Make skin texture raw and unretouched with visible pores, natural blinks, and authentic handheld camera lighting.",
+      "prompt_word_count": 92
+    },
+    {
+      "shot_id": "EP22_SH02",
+      "episode": "EP22",
+      "episode_title": "The Voice-Memo Trap",
+      "shot_number": 2,
+      "duration_sec": 6,
+      "time_window": "06s - 12s",
+      "primary_model": "Omni 1.2 Flash",
+      "recommended_veo_model": "Omni 1.2 Flash (720p -> 1080p Free)",
+      "credits_omni_360p_draft": 6,
+      "credits_omni_720p": 18,
+      "credits_smart_hybrid": 18,
+      "credits_lite": 6,
+      "credits_fast": 18,
+      "credits_recommended_hybrid": 18,
+      "beat_type": "PISETH CALLS TO BLACKMAIL ANEYA",
+      "era": "2026 (Standing Together & Setting the Sting)",
+      "ingredients_count": 3,
+      "ingredients": [
+        {
+          "flow_tag": "@Aneya2026",
+          "id": "CHAR_02D",
+          "name": "Aneya (2026 · Age 23 Black Velvet Midi Dress)",
+          "path": "references/characters/CHAR_02D_aneya_2026_velvet_dress.png"
+        },
+        {
+          "flow_tag": "@PROP04_Smartphone",
+          "id": "PROP_04",
+          "name": "Sleek Matte-Black Smartphone (Glowing Chat UI)",
+          "path": "references/props/PROP_04_black_smartphone.png"
+        },
+        {
+          "flow_tag": "@LOC03_AneyaRoom",
+          "id": "LOC_03",
+          "name": "Aneya's Warm Bedroom & Study Desk",
+          "path": "references/locations/LOC_03_aneya_bedroom.png"
+        }
+      ],
+      "locked_voice_tag": "@Voice_Aneya",
+      "voice_style": "fierce, fearless young woman's voice",
+      "camera": "Tight handheld close-up at eye level, warm bedroom lamp cutting across her fierce expression",
+      "subject_count_lock": "Only @Aneya2026 stands gripping @PROP04_Smartphone inside @LOC03_AneyaRoom",
+      "human_realism_cues": "zero cowardice, flushed angry cheeks, steady blink switching from anger to sharp calculation",
+      "action_1x": "Answering @PROP04_Smartphone in @LOC03_AneyaRoom, @Aneya2026 listens to Piseth's smug ultimatum with fierce clarity instead of tears.",
+      "speaker": "Aneya",
+      "dialogue": "You think blackmailing me will make me run out on him twice, Piseth? Tell me where to meet!",
+      "sfx": "crisp phone call audio, sharp focused breath",
+      "google_flow_prompt": "Vertical 9:16 real-camera footage. Only @Aneya2026 stands gripping @PROP04_Smartphone inside @LOC03_AneyaRoom. Tight handheld close-up at eye level, warm bedroom lamp cutting across her fierce expression, subtle sensor grain, zero cowardice, flushed angry cheeks, steady blink switching from anger to sharp calculation. Answering @PROP04_Smartphone in @LOC03_AneyaRoom, @Aneya2026 listens to Piseth's smug ultimatum with fierce clarity instead of tears. In a fierce, fearless young woman's voice, @Aneya2026 says: You think blackmailing me will make me run out on him twice, Piseth? Tell me where to meet! Sound design: crisp phone call audio, sharp focused breath. No music. Single continuous shot.",
+      "omni_talk_to_edit_fix": "Keep the characters, voices, dialogue, and blocking identical. Make skin texture raw and unretouched with visible pores, natural blinks, and authentic handheld camera lighting.",
+      "prompt_word_count": 98
+    },
+    {
+      "shot_id": "EP22_SH03",
+      "episode": "EP22",
+      "episode_title": "The Voice-Memo Trap",
+      "shot_number": 3,
+      "duration_sec": 6,
+      "time_window": "12s - 18s",
+      "primary_model": "Omni 1.2 Flash",
+      "recommended_veo_model": "Omni 1.2 Flash (720p -> 1080p Free)",
+      "credits_omni_360p_draft": 6,
+      "credits_omni_720p": 18,
+      "credits_smart_hybrid": 18,
+      "credits_lite": 6,
+      "credits_fast": 18,
+      "credits_recommended_hybrid": 18,
+      "beat_type": "ARMING THE VOICE RECORDER WITH CHARIYA",
+      "era": "2026 (Standing Together & Setting the Sting)",
+      "ingredients_count": 4,
+      "ingredients": [
+        {
+          "flow_tag": "@Aneya2026",
+          "id": "CHAR_02D",
+          "name": "Aneya (2026 · Age 23 Black Velvet Midi Dress)",
+          "path": "references/characters/CHAR_02D_aneya_2026_velvet_dress.png"
+        },
+        {
+          "flow_tag": "@Chariya",
+          "id": "CHAR_04",
+          "name": "Chariya (Age 21–23 · Aneya's Best Friend)",
+          "path": "references/characters/CHAR_04_chariya_cardigan.png"
+        },
+        {
+          "flow_tag": "@PROP04_Smartphone",
+          "id": "PROP_04",
+          "name": "Sleek Matte-Black Smartphone (Glowing Chat UI)",
+          "path": "references/props/PROP_04_black_smartphone.png"
+        },
+        {
+          "flow_tag": "@LOC03_AneyaRoom",
+          "id": "LOC_03",
+          "name": "Aneya's Warm Bedroom & Study Desk",
+          "path": "references/locations/LOC_03_aneya_bedroom.png"
+        }
+      ],
+      "locked_voice_tag": "@Voice_Aneya",
+      "voice_style": "crisp, strategic young woman's voice",
+      "camera": "Tight handheld two-shot tilting from the red recording screen of @PROP04_Smartphone up to their determined faces",
+      "subject_count_lock": "Only @Aneya2026 and @Chariya stand ready by the desk in @LOC03_AneyaRoom",
+      "human_realism_cues": "focused adrenaline blinks, determined nod from Chariya, realistic finger tap on record",
+      "action_1x": "In @LOC03_AneyaRoom, @Aneya2026 taps the red voice-memo record button on @PROP04_Smartphone, slips it half-open into her handbag pocket, and looks at @Chariya.",
+      "speaker": "Aneya",
+      "dialogue": "He wants me at the glass café ten AM before finals to delete the posts—come record the backup video!",
+      "sfx": "crisp voice-recorder start beep, handbag clasp click",
+      "google_flow_prompt": "Vertical 9:16 real-camera footage. Only @Aneya2026 and @Chariya stand ready by the desk in @LOC03_AneyaRoom. Tight handheld two-shot tilting from the red recording screen of @PROP04_Smartphone up to their determined faces, subtle sensor grain, focused adrenaline blinks, determined nod from Chariya, realistic finger tap on record. In @LOC03_AneyaRoom, @Aneya2026 taps the red voice-memo record button on @PROP04_Smartphone, slips it half-open into her handbag pocket, and looks at @Chariya. In a crisp, strategic young woman's voice, @Aneya2026 says: He wants me at the glass café ten AM before finals to delete the posts—come record the backup video! Sound design: crisp voice-recorder start beep, handbag clasp click. No music. Single continuous shot.",
+      "omni_talk_to_edit_fix": "Keep the characters, voices, dialogue, and blocking identical. Make skin texture raw and unretouched with visible pores, natural blinks, and authentic handheld camera lighting.",
+      "prompt_word_count": 110
+    },
+    {
+      "shot_id": "EP22_SH04",
+      "episode": "EP22",
+      "episode_title": "The Voice-Memo Trap",
+      "shot_number": 4,
+      "duration_sec": 6,
+      "time_window": "18s - 24s",
+      "primary_model": "Omni 1.2 Flash",
+      "recommended_veo_model": "Omni 1.2 Flash (720p -> 1080p Free)",
+      "credits_omni_360p_draft": 6,
+      "credits_omni_720p": 18,
+      "credits_smart_hybrid": 18,
+      "credits_lite": 6,
+      "credits_fast": 18,
+      "credits_recommended_hybrid": 18,
+      "beat_type": "MORNING CAFÉ STING — BAITING PISETH",
+      "era": "2026 (Standing Together & Setting the Sting)",
+      "ingredients_count": 3,
+      "ingredients": [
+        {
+          "flow_tag": "@Piseth",
+          "id": "CHAR_03",
+          "name": "Piseth (Age 24 · Wealthy Rival)",
+          "path": "references/characters/CHAR_03_piseth_suit.png"
+        },
+        {
+          "flow_tag": "@Aneya2026",
+          "id": "CHAR_02D",
+          "name": "Aneya (2026 · Age 23 Black Velvet Midi Dress)",
+          "path": "references/characters/CHAR_02D_aneya_2026_velvet_dress.png"
+        },
+        {
+          "flow_tag": "@LOC09_GlassCafe",
+          "id": "LOC_09",
+          "name": "Upscale Phnom Penh Glass-Wall Rainy Café",
+          "path": "references/locations/LOC_09_upscale_2026_cafe.png"
+        }
+      ],
+      "locked_voice_tag": "@Voice_Aneya",
+      "voice_style": "calm, baiting young woman's voice",
+      "camera": "Tense eye-level handheld two-shot across the corner table, bright morning window daylight",
+      "subject_count_lock": "Only @Piseth leaning back smugly left and @Aneya2026 calm right sit in @LOC09_GlassCafe",
+      "human_realism_cues": "arrogant relaxed grin on Piseth, calm steady hands on Aneya keeping handbag mic angled toward him",
+      "action_1x": "Across the corner table of @LOC09_GlassCafe, @Aneya2026 sits coolly with her open handbag angled toward @Piseth as he leans back bragging.",
+      "speaker": "Aneya",
+      "dialogue": "Admit it clearly first, Piseth—you paid those pages to doctor old photos of us, didn't you?",
+      "sfx": "quiet morning café room tone, espresso cup set down",
+      "google_flow_prompt": "Vertical 9:16 real-camera footage. Only @Piseth leaning back smugly left and @Aneya2026 calm right sit in @LOC09_GlassCafe. Tense eye-level handheld two-shot across the corner table, bright morning window daylight, subtle sensor grain, arrogant relaxed grin on Piseth, calm steady hands on Aneya keeping handbag mic angled toward him. Across the corner table of @LOC09_GlassCafe, @Aneya2026 sits coolly with her open handbag angled toward @Piseth as he leans back bragging. In a calm, baiting young woman's voice, @Aneya2026 says: Admit it clearly first, Piseth—you paid those pages to doctor old photos of us, didn't you? Sound design: quiet morning café room tone, espresso cup set down. No music. Single continuous shot.",
+      "omni_talk_to_edit_fix": "Keep the characters, voices, dialogue, and blocking identical. Make skin texture raw and unretouched with visible pores, natural blinks, and authentic handheld camera lighting.",
+      "prompt_word_count": 110
+    },
+    {
+      "shot_id": "EP22_SH05",
+      "episode": "EP22",
+      "episode_title": "The Voice-Memo Trap",
+      "shot_number": 5,
+      "duration_sec": 7,
+      "time_window": "24s - 31s",
+      "primary_model": "Omni 1.2 Flash",
+      "recommended_veo_model": "Omni 1.2 Flash (720p -> 1080p Free)",
+      "credits_omni_360p_draft": 7,
+      "credits_omni_720p": 21,
+      "credits_smart_hybrid": 21,
+      "credits_lite": 7,
+      "credits_fast": 21,
+      "credits_recommended_hybrid": 21,
+      "beat_type": "PISETH BRAGS RIGHT INTO THE LIVE MIC",
+      "era": "2026 (Standing Together & Setting the Sting)",
+      "ingredients_count": 3,
+      "ingredients": [
+        {
+          "flow_tag": "@Piseth",
+          "id": "CHAR_03",
+          "name": "Piseth (Age 24 · Wealthy Rival)",
+          "path": "references/characters/CHAR_03_piseth_suit.png"
+        },
+        {
+          "flow_tag": "@Aneya2026",
+          "id": "CHAR_02D",
+          "name": "Aneya (2026 · Age 23 Black Velvet Midi Dress)",
+          "path": "references/characters/CHAR_02D_aneya_2026_velvet_dress.png"
+        },
+        {
+          "flow_tag": "@LOC09_GlassCafe",
+          "id": "LOC_09",
+          "name": "Upscale Phnom Penh Glass-Wall Rainy Café",
+          "path": "references/locations/LOC_09_upscale_2026_cafe.png"
+        }
+      ],
+      "locked_voice_tag": "@Voice_Piseth",
+      "voice_style": "smug, bragging baritone",
+      "camera": "Close handheld shot favoring @Piseth's smug face, shallow depth of field",
+      "subject_count_lock": "Only @Piseth sharp left and @Aneya2026 right edge appear in @LOC09_GlassCafe",
+      "human_realism_cues": "cocky laugh lines, arrogant hand wave, visible skin pores in morning daylight",
+      "action_1x": "Unsuspecting in @LOC09_GlassCafe, @Piseth chuckles arrogantly and leans forward across the marble table.",
+      "speaker": "Piseth",
+      "dialogue": "Of course I paid them to crop those photos! Dump Matharo before match one today and I'll wipe them clean.",
+      "sfx": "smug laugh, crisp clear room acoustics",
+      "google_flow_prompt": "Vertical 9:16 real-camera footage. Only @Piseth sharp left and @Aneya2026 right edge appear in @LOC09_GlassCafe. Close handheld shot favoring @Piseth's smug face, shallow depth of field, subtle sensor grain, cocky laugh lines, arrogant hand wave, visible skin pores in morning daylight. Unsuspecting in @LOC09_GlassCafe, @Piseth chuckles arrogantly and leans forward across the marble table. In a smug, bragging baritone, @Piseth says: Of course I paid them to crop those photos! Dump Matharo before match one today and I'll wipe them clean. Sound design: smug laugh, crisp clear room acoustics. No music. Single continuous shot.",
+      "omni_talk_to_edit_fix": "Keep the characters, voices, dialogue, and blocking identical. Make skin texture raw and unretouched with visible pores, natural blinks, and authentic handheld camera lighting.",
+      "prompt_word_count": 94
+    },
+    {
+      "shot_id": "EP22_SH06",
+      "episode": "EP22",
+      "episode_title": "The Voice-Memo Trap",
+      "shot_number": 6,
+      "duration_sec": 7,
+      "time_window": "31s - 38s",
+      "primary_model": "Omni 1.2 Flash",
+      "recommended_veo_model": "Omni 1.2 Flash (720p -> 1080p Free)",
+      "credits_omni_360p_draft": 7,
+      "credits_omni_720p": 21,
+      "credits_smart_hybrid": 21,
+      "credits_lite": 7,
+      "credits_fast": 21,
+      "credits_recommended_hybrid": 21,
+      "beat_type": "EP22 CLIFFHANGER — LIVE WAVEFORM SENT TO PRESS DESK",
+      "era": "2026 (Standing Together & Setting the Sting)",
+      "ingredients_count": 4,
+      "ingredients": [
+        {
+          "flow_tag": "@Aneya2026",
+          "id": "CHAR_02D",
+          "name": "Aneya (2026 · Age 23 Black Velvet Midi Dress)",
+          "path": "references/characters/CHAR_02D_aneya_2026_velvet_dress.png"
+        },
+        {
+          "flow_tag": "@Piseth",
+          "id": "CHAR_03",
+          "name": "Piseth (Age 24 · Wealthy Rival)",
+          "path": "references/characters/CHAR_03_piseth_suit.png"
+        },
+        {
+          "flow_tag": "@PROP04_Smartphone",
+          "id": "PROP_04",
+          "name": "Sleek Matte-Black Smartphone (Glowing Chat UI)",
+          "path": "references/props/PROP_04_black_smartphone.png"
+        },
+        {
+          "flow_tag": "@LOC09_GlassCafe",
+          "id": "LOC_09",
+          "name": "Upscale Phnom Penh Glass-Wall Rainy Café",
+          "path": "references/locations/LOC_09_upscale_2026_cafe.png"
+        }
+      ],
+      "locked_voice_tag": "@Voice_Aneya",
+      "voice_style": "triumphant, crystal-clear young woman's voice",
+      "camera": "Sharp handheld close-up as @Aneya2026 lifts @PROP04_Smartphone showing the live audio waveform",
+      "subject_count_lock": "Only @Piseth paling left and triumphant @Aneya2026 standing right appear in @LOC09_GlassCafe",
+      "human_realism_cues": "blood draining shock on Piseth, razor-sharp victorious smile and blink on Aneya",
+      "action_1x": "@Aneya2026 lifts @PROP04_Smartphone smoothly from her bag in @LOC09_GlassCafe, taps send to Sreymom's legal desk right in front of @Piseth, and rises.",
+      "speaker": "Aneya",
+      "dialogue": "Every word recorded in HD—and just sent straight to his team's legal press desk. Enjoy court, Piseth!",
+      "sfx": "crisp file-sent chime, Piseth's chair scraping back in panic",
+      "google_flow_prompt": "Vertical 9:16 real-camera footage. Only @Piseth paling left and triumphant @Aneya2026 standing right appear in @LOC09_GlassCafe. Sharp handheld close-up as @Aneya2026 lifts @PROP04_Smartphone showing the live audio waveform, subtle sensor grain, blood draining shock on Piseth, razor-sharp victorious smile and blink on Aneya. @Aneya2026 lifts @PROP04_Smartphone smoothly from her bag in @LOC09_GlassCafe, taps send to Sreymom's legal desk right in front of @Piseth, and rises. In a triumphant, crystal-clear young woman's voice, @Aneya2026 says: Every word recorded in HD—and just sent straight to his team's legal press desk. Enjoy court, Piseth! Sound design: crisp file-sent chime, Piseth's chair scraping back in panic. No music. Single continuous shot.",
+      "omni_talk_to_edit_fix": "Keep the characters, voices, dialogue, and blocking identical. Make skin texture raw and unretouched with visible pores, natural blinks, and authentic handheld camera lighting.",
+      "prompt_word_count": 107
+    }
+  ]
+}

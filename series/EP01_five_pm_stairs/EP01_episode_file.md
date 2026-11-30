@@ -1,138 +1,96 @@
-# EP01 EPISODE FILE — 5:00 PM on the Stairs (ជណ្តើរម៉ោង៥ល្ងាច)
-- **Era:** `2018` · **Approved Shots:** `9/9` (`12/12 PASS`)
-- **Storyboard:** `series/EP01_five_pm_stairs/EP01_STORYBOARD.png`
+# 🎬 EP01 — Five PM Stairs (ជណ្តើរម៉ោងប្រាំល្ងាច) · Omni 1.2 Flash v3.0
 
-## [SHOT ID] `EP01_SC01_SH01`
-- **[Location]:** `LOC_01` (`locations/LOC_01_school_stairwell.png`)
-- **[Characters]:** `None (Architectural Establishing)`
-- **[Time & Light]:** Era `2018` · Mood `nostalgic_2018`
-- **[Camera]:** `EWS` · Eye-Level Establishing · Move: *Slow push-in through golden dust* (`4.0s`)
-- **[Action & Emotion]:** Empty cream-concrete stairwell glows with warm 5:00 PM sunbeams slanting through wooden louver shutters; dust motes drift in golden air.
-- **[Spoken Dialogue — KM]:** **MATHARO (VO):** ឆ្នាំ២០១៨ ម៉ោង៥ល្ងាចគត់។ រឿងរ៉ាវស្នេហារបស់បង ចាប់ផ្តើមនៅលើជណ្តើរសាលាភាសាអង់គ្លេសដ៏ចាស់មួយនេះ។
-- **[Spoken Dialogue — EN]:** **MATHARO (VO):** 2018. Exactly 5:00 PM. My whole love story began on this old English-school staircase.
-- **[IMAGE PROMPT]:** EWS (Eye-Level Establishing) in LOC_01 (2018). Empty cream-concrete stairwell glows with warm 5:00 PM sunbeams slanting through wooden louver shutters; dust motes drift in golden air. Vertical 9:16 photorealistic 35mm cinema film frame, romantic Korean drama poster aesthetic set in modern Phnom Penh, Cambodia, natural skin texture, shallow depth of field, cinematic color grading, subtle 35mm film grain, zero camera stare, zero unwanted text or watermarks.
-- **[NEGATIVE PROMPT]:** anime, cartoon, CGI, 3D render, illustration, looking at camera, extra fingers, deformed hands, duplicate umbrella, wrong outfit, gibberish text, Hangul, watermarks, subtitles, collage, split-screen
-- **[References used]:** `locations/LOC_01_school_stairwell.png`
-- **[Video motion note]:** Slow push-in through golden dust (4.0s). Maintain strict face, hair, and prop lock.
-- **[Continuity notes]:** LOC_01 architectural lock: cream walls, left louver shutters, grey terrazzo steps, right cream iron handrail.
-- **[12-Point QC Gate]:** `12/12 PASS` (All 12 checks verified)
+- **Era:** 2024 Rain Betrayal Hook → 2018 Golden Stairs
+- **Viral Micro-Drama Format:** `6` crisp cuts (`38s` golden TikTok/ReelShort retention length)
+- **Google Flow Settings:** `Video` · Model: **`Omni 1.2 Flash`** · `Ingredients to Video` · `Portrait (9:16)` · `x1` Output
+- **Credit Cost (`EP01`):** `360p` Draft = **`38` credits** | Smart Hybrid = **`106` credits** | Full `Omni 720p -> 1080p` = **`114` credits**
+- **Story Hook:** Opens on the pouring 2024 rain breakup ('You were only my second choice'), smash-cuts six years back to 18-year-old Matharo rushing out his Phnom Penh gate, catching Aneya's falling textbook on the 5:00 PM stairs, and resolving to ask for her number tomorrow.
 
-## [SHOT ID] `EP01_SC01_SH02`
-- **[Location]:** `LOC_01` (`locations/LOC_01_school_stairwell.png`)
-- **[Characters]:** `CHAR_02A`
-- **[Time & Light]:** Era `2018` · Mood `nostalgic_2018`
-- **[Camera]:** `WS` · Slight Low-Angle POV · Move: *Slow dreamy push-in (subtle slow-mo)* (`4.5s`)
-- **[Action & Emotion]:** 17-year-old Aneya descends the left lane in her white uniform blouse and navy pleated skirt, holding her English textbook gently against her chest.
-- **[Spoken Dialogue — KM]:** **MATHARO (VO):** រៀងរាល់ថ្ងៃម៉ោង៥ នាងដើរចុះមកក្រោម។ ពន្លឺថ្ងៃលិចចាំងមកលើនាង ហាក់ដូចជាពិភពលោកទាំងមូលឈប់វិល។
-- **[Spoken Dialogue — EN]:** **MATHARO (VO):** Every day at five, she walked down. Golden sunlight hit her hair like the whole world had stopped.
-- **[IMAGE PROMPT]:** WS (Slight Low-Angle POV) in LOC_01 (2018). 17-year-old Aneya descends the left lane in her white uniform blouse and navy pleated skirt, holding her English textbook gently against her chest. Vertical 9:16 photorealistic 35mm cinema film frame, romantic Korean drama poster aesthetic set in modern Phnom Penh, Cambodia, natural skin texture, shallow depth of field, cinematic color grading, subtle 35mm film grain, zero camera stare, zero unwanted text or watermarks.
-- **[NEGATIVE PROMPT]:** anime, cartoon, CGI, 3D render, illustration, looking at camera, extra fingers, deformed hands, duplicate umbrella, wrong outfit, gibberish text, Hangul, watermarks, subtitles, collage, split-screen
-- **[References used]:** `locations/LOC_01_school_stairwell.png`, `characters/aneya_2024_student.png`
-- **[Video motion note]:** Slow dreamy push-in (subtle slow-mo) (4.5s). Maintain strict face, hair, and prop lock.
-- **[Continuity notes]:** CHAR_02A lock: full straight bangs, Mary-Jane shoes with white ankle socks, PROP_01 textbook.
-- **[12-Point QC Gate]:** `12/12 PASS` (All 12 checks verified)
+---
 
-## [SHOT ID] `EP01_SC01_SH03`
-- **[Location]:** `LOC_01` (`locations/LOC_01_school_stairwell.png`)
-- **[Characters]:** `CHAR_02A`
-- **[Time & Light]:** Era `2018` · Mood `nostalgic_2018`
-- **[Camera]:** `CU` · 85mm Portrait Close-Up · Move: *Gentle rack focus onto eyes & textbook* (`4.0s`)
-- **[Action & Emotion]:** Tight 85mm close-up on Aneya's serene eyes, soft bangs, and hands clutching her blue English workbook as golden shutter light warms her cheek.
-- **[Spoken Dialogue — KM]:** **MATHARO (VO):** នាងមិនដែលដឹងទេ ថាមានក្មេងប្រុសម្នាក់ចាំមើលនាងរាល់ល្ងាច ដោយគ្រាន់តែចង់ឃើញស្នាមញញឹមស្ងប់ស្ងាត់របស់នាង។
-- **[Spoken Dialogue — EN]:** **MATHARO (VO):** She never knew a boy timed his whole day just to catch two seconds of her quiet expression.
-- **[IMAGE PROMPT]:** CU (85mm Portrait Close-Up) in LOC_01 (2018). Tight 85mm close-up on Aneya's serene eyes, soft bangs, and hands clutching her blue English workbook as golden shutter light warms her cheek. Vertical 9:16 photorealistic 35mm cinema film frame, romantic Korean drama poster aesthetic set in modern Phnom Penh, Cambodia, natural skin texture, shallow depth of field, cinematic color grading, subtle 35mm film grain, zero camera stare, zero unwanted text or watermarks.
-- **[NEGATIVE PROMPT]:** anime, cartoon, CGI, 3D render, illustration, looking at camera, extra fingers, deformed hands, duplicate umbrella, wrong outfit, gibberish text, Hangul, watermarks, subtitles, collage, split-screen
-- **[References used]:** `locations/LOC_01_school_stairwell.png`, `characters/aneya_2024_student.png`
-- **[Video motion note]:** Gentle rack focus onto eyes & textbook (4.0s). Maintain strict face, hair, and prop lock.
-- **[Continuity notes]:** Zero jewelry in 2018 era; natural teen innocence; warm golden halation.
-- **[12-Point QC Gate]:** `12/12 PASS` (All 12 checks verified)
+## 📦 Step 0 — Attach Only These Clean Reference Plates Into Your Flow Project
 
-## [SHOT ID] `EP01_SC01_SH04`
-- **[Location]:** `LOC_01` (`locations/LOC_01_school_stairwell.png`)
-- **[Characters]:** `CHAR_01A`
-- **[Time & Light]:** Era `2018` · Mood `nostalgic_2018`
-- **[Camera]:** `MS` · Side-Profile Tracking · Move: *Upward tracking climb* (`4.5s`)
-- **[Action & Emotion]:** 17-year-old Matharo climbs the right lane beside the iron handrail, olive canvas backpack over his white uniform shirt, gripping the rail nervously.
-- **[Spoken Dialogue — KM]:** **MATHARO (VO):** ហើយបង គឺជាក្មេងប្រុសពាក់វ៉ែនតាស្ងៀមស្ងាត់ម្នាក់ ដែលដើរឡើងទៅលើ រៀងរាល់ម៉ោង៥ល្ងាចដូចគ្នា។
-- **[Spoken Dialogue — EN]:** **MATHARO (VO):** And I was just a quiet kid in glasses climbing up at 5:00 PM on the opposite side.
-- **[IMAGE PROMPT]:** MS (Side-Profile Tracking) in LOC_01 (2018). 17-year-old Matharo climbs the right lane beside the iron handrail, olive canvas backpack over his white uniform shirt, gripping the rail nervously. Vertical 9:16 photorealistic 35mm cinema film frame, romantic Korean drama poster aesthetic set in modern Phnom Penh, Cambodia, natural skin texture, shallow depth of field, cinematic color grading, subtle 35mm film grain, zero camera stare, zero unwanted text or watermarks.
-- **[NEGATIVE PROMPT]:** anime, cartoon, CGI, 3D render, illustration, looking at camera, extra fingers, deformed hands, duplicate umbrella, wrong outfit, gibberish text, Hangul, watermarks, subtitles, collage, split-screen
-- **[References used]:** `locations/LOC_01_school_stairwell.png`, `characters/matharo_2018_nerd.png`
-- **[Video motion note]:** Upward tracking climb (4.5s). Maintain strict face, hair, and prop lock.
-- **[Continuity notes]:** CHAR_01A lock: thin rectangular nerd glasses, olive backpack PROP_03, shy posture.
-- **[12-Point QC Gate]:** `12/12 PASS` (All 12 checks verified)
+| Flow Tag | Reference File (Upload to Flow) | Role in Omni 1.2 Flash |
+| :--- | :--- | :--- |
+| `@Matharo2024` | `references/characters/CHAR_01B_matharo_2024_hoodie.png` | Clean head-to-toe / empty 9:16 plate (0 extra people) |
+| `@Aneya2024Cardigan` | `references/characters/CHAR_02C_aneya_2024_date_cardigan.png` | Clean head-to-toe / empty 9:16 plate (0 extra people) |
+| `@VEH01_PisethSedan` | `references/vehicles/VEH_01_piseth_black_luxury_sedan.png` | Clean head-to-toe / empty 9:16 plate (0 extra people) |
+| `@LOC05_RainyStreet` | `references/locations/LOC_05_phnom_penh_shophouse_street.png` | Clean head-to-toe / empty 9:16 plate (0 extra people) |
+| `@Matharo2018` | `references/characters/CHAR_01A_matharo_2018_uniform.png` | Clean head-to-toe / empty 9:16 plate (0 extra people) |
+| `@PROP01_Notebook` | `references/props/PROP_01_textbook_and_kraft_notebook.png` | Clean head-to-toe / empty 9:16 plate (0 extra people) |
+| `@LOC11_MatharoHouse` | `references/locations/LOC_11_matharo_family_house_gate.png` | Clean head-to-toe / empty 9:16 plate (0 extra people) |
+| `@Aneya2018` | `references/characters/CHAR_02A_aneya_2018_uniform.png` | Clean head-to-toe / empty 9:16 plate (0 extra people) |
+| `@LOC01_Stairs` | `references/locations/LOC_01_school_stairwell.png` | Clean head-to-toe / empty 9:16 plate (0 extra people) |
+| `@Vuthy` | `references/characters/CHAR_05_vuthy_flannel.png` | Clean head-to-toe / empty 9:16 plate (0 extra people) |
+| `@LOC14_CampusWalk` | `references/locations/LOC_14_outdoor_university_courtyard.png` | Clean head-to-toe / empty 9:16 plate (0 extra people) |
+| `@LOC02_GamerRoom` | `references/locations/LOC_02_matharo_gamer_room.png` | Clean head-to-toe / empty 9:16 plate (0 extra people) |
 
-## [SHOT ID] `EP01_SC01_SH05`
-- **[Location]:** `LOC_01` (`locations/LOC_01_school_stairwell.png`)
-- **[Characters]:** `CHAR_02A, CHAR_01A`
-- **[Time & Light]:** Era `2018` · Mood `nostalgic_2018`
-- **[Camera]:** `WS` · Three-Quarter Two-Shot · Move: *Micro-pause as their steps align* (`4.5s`)
-- **[Action & Emotion]:** Aneya descends frame-left while Matharo climbs frame-right; they pass within arm's reach in golden light, neither speaking.
-- **[Spoken Dialogue — KM]:** **MATHARO (VO):** វិនាទីដែលយើងដើរកាត់គ្នា បេះដូងបងលោតញាប់ស្ទើរផ្ទុះ។ បងហាត់និយាយពាក្យថា «សួស្តី» ក្នុងចិត្តរាប់រយដង។
-- **[Spoken Dialogue — EN]:** **MATHARO (VO):** The second we crossed paths on the middle step, my heart hammered. I practiced 'Hello' a hundred times.
-- **[IMAGE PROMPT]:** WS (Three-Quarter Two-Shot) in LOC_01 (2018). Aneya descends frame-left while Matharo climbs frame-right; they pass within arm's reach in golden light, neither speaking. Vertical 9:16 photorealistic 35mm cinema film frame, romantic Korean drama poster aesthetic set in modern Phnom Penh, Cambodia, natural skin texture, shallow depth of field, cinematic color grading, subtle 35mm film grain, zero camera stare, zero unwanted text or watermarks.
-- **[NEGATIVE PROMPT]:** anime, cartoon, CGI, 3D render, illustration, looking at camera, extra fingers, deformed hands, duplicate umbrella, wrong outfit, gibberish text, Hangul, watermarks, subtitles, collage, split-screen
-- **[References used]:** `locations/LOC_01_school_stairwell.png`, `characters/aneya_2024_student.png`, `characters/matharo_2018_nerd.png`
-- **[Video motion note]:** Micro-pause as their steps align (4.5s). Maintain strict face, hair, and prop lock.
-- **[Continuity notes]:** 180-degree stairwell axis locked: Aneya left lane descending, Matharo right lane ascending.
-- **[12-Point QC Gate]:** `12/12 PASS` (All 12 checks verified)
+---
 
-## [SHOT ID] `EP01_SC01_SH06`
-- **[Location]:** `LOC_01` (`locations/LOC_01_school_stairwell.png`)
-- **[Characters]:** `CHAR_01A`
-- **[Time & Light]:** Era `2018` · Mood `nostalgic_2018`
-- **[Camera]:** `CU` · Tight Reaction Close-Up · Move: *Static breath-held tension* (`4.0s`)
-- **[Action & Emotion]:** Close-up on Matharo's nervous eyes behind thin glasses, throat swallowing hard as golden light glints across his frames.
-- **[Spoken Dialogue — KM]:** **MATHARO (THOUGHT):** «គ្រាន់តែនិយាយថា សួស្តី... និយាយទៅម៉ាថារ៉ូ...» — ប៉ុន្តែបបូរមាត់បងបែរជារឹងកំព្រឹស។
-- **[Spoken Dialogue — EN]:** **MATHARO (THOUGHT):** 'Just say hello... say it, Matharo...' — Yet my lips froze completely shut.
-- **[IMAGE PROMPT]:** CU (Tight Reaction Close-Up) in LOC_01 (2018). Close-up on Matharo's nervous eyes behind thin glasses, throat swallowing hard as golden light glints across his frames. Vertical 9:16 photorealistic 35mm cinema film frame, romantic Korean drama poster aesthetic set in modern Phnom Penh, Cambodia, natural skin texture, shallow depth of field, cinematic color grading, subtle 35mm film grain, zero camera stare, zero unwanted text or watermarks.
-- **[NEGATIVE PROMPT]:** anime, cartoon, CGI, 3D render, illustration, looking at camera, extra fingers, deformed hands, duplicate umbrella, wrong outfit, gibberish text, Hangul, watermarks, subtitles, collage, split-screen
-- **[References used]:** `locations/LOC_01_school_stairwell.png`, `characters/matharo_2018_nerd.png`
-- **[Video motion note]:** Static breath-held tension (4.0s). Maintain strict face, hair, and prop lock.
-- **[Continuity notes]:** Micro-expression of teenage self-doubt; thin metal glasses clean and sharp.
-- **[12-Point QC Gate]:** `12/12 PASS` (All 12 checks verified)
+## 🚀 Step-by-Step Omni 1.2 Flash Real-Human Prompts (`Shot 1` → `Shot 6`)
 
-## [SHOT ID] `EP01_SC01_SH07`
-- **[Location]:** `LOC_01` (`locations/LOC_01_school_stairwell.png`)
-- **[Characters]:** `CHAR_01A, CHAR_02A`
-- **[Time & Light]:** Era `2018` · Mood `nostalgic_2018`
-- **[Camera]:** `OTS` · Over-Shoulder Depth Shot · Move: *Rack focus from his shy smile to her silhouette* (`4.5s`)
-- **[Action & Emotion]:** Foreground Matharo glances back shyly over his shoulder with a wistful half-smile while Aneya walks out into golden glow below.
-- **[Spoken Dialogue — KM]:** **MATHARO (VO):** រាល់ដង បងបានត្រឹមតែឈប់ងាកមើលផែនខ្នងរបស់នាង ដើរចេញទៅឆ្ងាយ។
-- **[Spoken Dialogue — EN]:** **MATHARO (VO):** Every single time, all I could do was stop and watch her back disappear down the sunlit landing.
-- **[IMAGE PROMPT]:** OTS (Over-Shoulder Depth Shot) in LOC_01 (2018). Foreground Matharo glances back shyly over his shoulder with a wistful half-smile while Aneya walks out into golden glow below. Vertical 9:16 photorealistic 35mm cinema film frame, romantic Korean drama poster aesthetic set in modern Phnom Penh, Cambodia, natural skin texture, shallow depth of field, cinematic color grading, subtle 35mm film grain, zero camera stare, zero unwanted text or watermarks.
-- **[NEGATIVE PROMPT]:** anime, cartoon, CGI, 3D render, illustration, looking at camera, extra fingers, deformed hands, duplicate umbrella, wrong outfit, gibberish text, Hangul, watermarks, subtitles, collage, split-screen
-- **[References used]:** `locations/LOC_01_school_stairwell.png`, `characters/matharo_2018_nerd.png`, `characters/aneya_2024_student.png`
-- **[Video motion note]:** Rack focus from his shy smile to her silhouette (4.5s). Maintain strict face, hair, and prop lock.
-- **[Continuity notes]:** Depth separation reinforces emotional distance in 2018.
-- **[12-Point QC Gate]:** `12/12 PASS` (All 12 checks verified)
+### 🎯 EP01_SH01 — COLD-OPEN RAIN BETRAYAL HOOK (2024) (`7s` · `00s - 07s`)
+- **Attach Ingredients (`4/10`):** `@Matharo2024` (`CHAR_01B_matharo_2024_hoodie.png`) + `@Aneya2024Cardigan` (`CHAR_02C_aneya_2024_date_cardigan.png`) + `@VEH01_PisethSedan` (`VEH_01_piseth_black_luxury_sedan.png`) + `@LOC05_RainyStreet` (`LOC_05_phnom_penh_shophouse_street.png`)
+- **Locked Character Voice:** `@Voice_Aneya` (*trembling, guilty young woman's natural voice*)
+- **Model & Duration:** **`Omni 1.2 Flash`** · Set clip duration to **`7s`** (`720p` = `21` cr | `360p` draft = `7` cr)
+- **Spoken Line (`1.0x` Natural Human Pace):** **Aneya:** *"I'm sorry Matharo, you were good to me, but you were only my second choice."*
 
-## [SHOT ID] `EP01_SC02_SH08`
-- **[Location]:** `LOC_01` (`locations/LOC_01_school_stairwell.png`)
-- **[Characters]:** `CHAR_01A, CHAR_02A`
-- **[Time & Light]:** Era `2018` · Mood `nostalgic_2018`
-- **[Camera]:** `WS` · High-Window Downward Angle · Move: *Slow lean toward open wooden shutter* (`4.5s`)
-- **[Action & Emotion]:** From the upper stairwell window, Matharo rests his hand on the wooden louver sill looking down at tiny Aneya crossing the courtyard below.
-- **[Spoken Dialogue — KM]:** **MATHARO:** «...សួស្តី។» (ខ្សឹបតិចៗម្នាក់ឯង ពេលនាងដើរចេញផុតទៅហើយ)
-- **[Spoken Dialogue — EN]:** **MATHARO:** '...Hello.' (whispered softly to empty air once she is already far across the courtyard)
-- **[IMAGE PROMPT]:** WS (High-Window Downward Angle) in LOC_01 (2018). From the upper stairwell window, Matharo rests his hand on the wooden louver sill looking down at tiny Aneya crossing the courtyard below. Vertical 9:16 photorealistic 35mm cinema film frame, romantic Korean drama poster aesthetic set in modern Phnom Penh, Cambodia, natural skin texture, shallow depth of field, cinematic color grading, subtle 35mm film grain, zero camera stare, zero unwanted text or watermarks.
-- **[NEGATIVE PROMPT]:** anime, cartoon, CGI, 3D render, illustration, looking at camera, extra fingers, deformed hands, duplicate umbrella, wrong outfit, gibberish text, Hangul, watermarks, subtitles, collage, split-screen
-- **[References used]:** `locations/LOC_01_school_stairwell.png`, `characters/matharo_2018_nerd.png`, `characters/aneya_2024_student.png`
-- **[Video motion note]:** Slow lean toward open wooden shutter (4.5s). Maintain strict face, hair, and prop lock.
-- **[Continuity notes]:** First spoken word of the series — whispered when she cannot hear him.
-- **[12-Point QC Gate]:** `12/12 PASS` (All 12 checks verified)
+```text
+Vertical 9:16 real-camera footage. Only @Aneya2024Cardigan on the left beside parked @VEH01_PisethSedan and @Matharo2024 on the right appear on empty @LOC05_RainyStreet. Eye-level handheld medium two-shot, subtle operator breathing drift, shallow depth of field, wet sodium streetlight reflections, subtle sensor grain, unretouched Southeast Asian skin pores, rain-soaked stray hair strands, natural blinks, quick guilty breath. @Aneya2024Cardigan swallows hard, glances away from @Matharo2024's outstretched wet hand, and steps back clutching her damp grey cardigan as rain splashes off his hoodie shoulders. In a trembling, guilty young woman's natural voice, @Aneya2024Cardigan says: I'm sorry Matharo, you were good to me, but you were only my second choice. Sound design: heavy tropical rain pattering wet asphalt and car roof, quiet shaky breath. No music. Single continuous shot.
+```
+- **🔧 Optional Talk-to-Edit Polish (if needed):** `Keep the characters, voices, dialogue, and blocking identical. Make skin texture raw and unretouched with visible pores, natural blinks, and authentic handheld camera lighting.`
 
-## [SHOT ID] `EP01_SC02_SH09`
-- **[Location]:** `LOC_01` (`locations/LOC_01_school_stairwell.png`)
-- **[Characters]:** `CHAR_01A`
-- **[Time & Light]:** Era `2018` · Mood `nostalgic_2018`
-- **[Camera]:** `MS` · Side-Profile Climb · Move: *Slow fade toward 6-year time jump* (`4.5s`)
-- **[Action & Emotion]:** Matharo climbs the golden steps carrying a kraft spiral notebook under his arm, looking up toward the empty landing as the memory fades.
-- **[Spoken Dialogue — KM]:** **MATHARO (VO):** ប្រាំមួយខែពេញ។ មិនដែលនិយាយសូម្បីមួយម៉ាត់។ រហូតដល់វគ្គសិក្សាចប់ ហើយនាងក៏បាត់ស្រមោលពីជីវិតបង...
-- **[Spoken Dialogue — EN]:** **MATHARO (VO):** Six full months. Not a single word spoken. Then the term ended, and she vanished from my life...
-- **[IMAGE PROMPT]:** MS (Side-Profile Climb) in LOC_01 (2018). Matharo climbs the golden steps carrying a kraft spiral notebook under his arm, looking up toward the empty landing as the memory fades. Vertical 9:16 photorealistic 35mm cinema film frame, romantic Korean drama poster aesthetic set in modern Phnom Penh, Cambodia, natural skin texture, shallow depth of field, cinematic color grading, subtle 35mm film grain, zero camera stare, zero unwanted text or watermarks.
-- **[NEGATIVE PROMPT]:** anime, cartoon, CGI, 3D render, illustration, looking at camera, extra fingers, deformed hands, duplicate umbrella, wrong outfit, gibberish text, Hangul, watermarks, subtitles, collage, split-screen
-- **[References used]:** `locations/LOC_01_school_stairwell.png`, `characters/matharo_2018_nerd.png`
-- **[Video motion note]:** Slow fade toward 6-year time jump (4.5s). Maintain strict face, hair, and prop lock.
-- **[Continuity notes]:** PROP_02 kraft notebook introduced; sets up the 6-year jump to EP02.
-- **[12-Point QC Gate]:** `12/12 PASS` (All 12 checks verified)
+### 🎯 EP01_SH02 — SMASH-CUT TO 2018 FAMILY GATE RUSH (`6s` · `07s - 13s`)
+- **Attach Ingredients (`3/10`):** `@Matharo2018` (`CHAR_01A_matharo_2018_uniform.png`) + `@PROP01_Notebook` (`PROP_01_textbook_and_kraft_notebook.png`) + `@LOC11_MatharoHouse` (`LOC_11_matharo_family_house_gate.png`)
+- **Locked Character Voice:** `@Voice_Matharo` (*earnest, reflective young man's natural voiceover*)
+- **Model & Duration:** **`Omni 1.2 Flash`** · Set clip duration to **`6s`** (`720p` = `18` cr | `360p` draft = `6` cr)
+- **Spoken Line (`1.0x` Natural Human Pace):** **Matharo (VO):** *"Six years before she broke me in the rain, my whole day revolved around five PM."*
+
+```text
+Vertical 9:16 real-camera footage. Only 18-year-old @Matharo2018 appears at sunlit @LOC11_MatharoHouse. Handheld front tracking medium shot moving backward outside the open iron gate, warm afternoon sun flare, shallow depth of field, subtle sensor grain, authentic teenage skin texture with visible pores, humid Phnom Penh forehead sheen, natural blinks. @Matharo2018 hurries briskly out through the iron gate straight toward camera clutching @PROP01_Notebook, pushing his wire glasses up and checking his wristwatch at 4:50 PM. In a earnest, reflective young man's natural voiceover, narrator Matharo says: Six years before she broke me in the rain, my whole day revolved around five PM. Sound design: iron gate latch clink, brisk sneakers on courtyard tiles, warm street air. No music. Single continuous shot.
+```
+- **🔧 Optional Talk-to-Edit Polish (if needed):** `Keep the characters, voices, dialogue, and blocking identical. Make skin texture raw and unretouched with visible pores, natural blinks, and authentic handheld camera lighting.`
+
+### 🎯 EP01_SH03 — THE BOOK-CATCH SPARK ON THE STAIRS (`8s` · `13s - 21s`)
+- **Attach Ingredients (`4/10`):** `@Matharo2018` (`CHAR_01A_matharo_2018_uniform.png`) + `@Aneya2018` (`CHAR_02A_aneya_2018_uniform.png`) + `@PROP01_Notebook` (`PROP_01_textbook_and_kraft_notebook.png`) + `@LOC01_Stairs` (`LOC_01_school_stairwell.png`)
+- **Locked Character Voice:** `@Voice_Aneya` (*bright, surprised teenage girl's natural voice*)
+- **Model & Duration:** **`Omni 1.2 Flash`** · Set clip duration to **`8s`** (`720p` = `24` cr | `360p` draft = `8` cr)
+- **Spoken Line (`1.0x` Natural Human Pace):** **Aneya:** *"Oh! You caught it—thank you! You're always on these stairs right at five, aren't you?"*
+
+```text
+Vertical 9:16 real-camera footage. Only @Aneya2018 on the left and @Matharo2018 on the right appear on sunlit @LOC01_Stairs. Candid chest-height vertical two-shot on the golden stair landing, slight handheld micro-drift, natural dust motes in warm sunbeams, subtle sensor grain, real unsmoothed teenage skin pores, stray dark hair catching sunlight, startled blink and genuine uneven smile. As @Aneya2018 walks briskly down @LOC01_Stairs, the blue study book from @PROP01_Notebook slips from her arm; @Matharo2018 lunges half a step, catches it cleanly with both hands, and offers it back. In a bright, surprised teenage girl's natural voice, @Aneya2018 says: Oh! You caught it—thank you! You're always on these stairs right at five, aren't you? Sound design: crisp paper catch slap, light sneakers on concrete steps, warm stairwell acoustics. No music. Single continuous shot.
+```
+- **🔧 Optional Talk-to-Edit Polish (if needed):** `Keep the characters, voices, dialogue, and blocking identical. Make skin texture raw and unretouched with visible pores, natural blinks, and authentic handheld camera lighting.`
+
+### 🎯 EP01_SH04 — SHY GLASSES-PUSH REACTION (`6s` · `21s - 27s`)
+- **Attach Ingredients (`3/10`):** `@Matharo2018` (`CHAR_01A_matharo_2018_uniform.png`) + `@Aneya2018` (`CHAR_02A_aneya_2018_uniform.png`) + `@LOC01_Stairs` (`LOC_01_school_stairwell.png`)
+- **Locked Character Voice:** `@Voice_Matharo` (*flustered, boyish 18-year-old natural voice*)
+- **Model & Duration:** **`Omni 1.2 Flash`** · Set clip duration to **`6s`** (`720p` = `18` cr | `360p` draft = `6` cr)
+- **Spoken Line (`1.0x` Natural Human Pace):** **Matharo:** *"Uh—yeah! My class just ends right here. See you tomorrow!"*
+
+```text
+Vertical 9:16 real-camera footage. Only @Aneya2018 in soft left foreground and @Matharo2018 sharp center-right appear on @LOC01_Stairs. Intimate over-the-shoulder close-up, gentle focus breathing onto @Matharo2018's face, warm golden window key light, subtle sensor grain, flushed skin tone on cheeks and ears, visible skin pores, nervous rapid blink and slight weight shift. @Matharo2018 nudges his wire glasses up his nose nervously as @Aneya2018 takes her book with a warm wave and steps briskly down past the camera. In a flustered, boyish 18-year-old natural voice, @Matharo2018 says: Uh—yeah! My class just ends right here. See you tomorrow! Sound design: quick footsteps descending concrete stairs, nervous exhale. No music. Single continuous shot.
+```
+- **🔧 Optional Talk-to-Edit Polish (if needed):** `Keep the characters, voices, dialogue, and blocking identical. Make skin texture raw and unretouched with visible pores, natural blinks, and authentic handheld camera lighting.`
+
+### 🎯 EP01_SH05 — VUTHY ROASTS HIM OUTSIDE CAMPUS (`6s` · `27s - 33s`)
+- **Attach Ingredients (`3/10`):** `@Matharo2018` (`CHAR_01A_matharo_2018_uniform.png`) + `@Vuthy` (`CHAR_05_vuthy_flannel.png`) + `@LOC14_CampusWalk` (`LOC_14_outdoor_university_courtyard.png`)
+- **Locked Character Voice:** `@Voice_Vuthy` (*lively, teasing best-friend young man's voice*)
+- **Model & Duration:** **`Omni 1.2 Flash`** · Set clip duration to **`6s`** (`720p` = `18` cr | `360p` draft = `6` cr)
+- **Spoken Line (`1.0x` Natural Human Pace):** **Vuthy:** *"Six whole months and you still didn't ask for her number?! Ask her tomorrow at five, bro!"*
+
+```text
+Vertical 9:16 real-camera footage. Only @Matharo2018 on the left and @Vuthy on the right walk along sunlit @LOC14_CampusWalk. Casual side-front handheld tracking two-shot at eye level, candid documentary feel, natural afternoon sunlight, subtle sensor grain, natural Southeast Asian skin texture, slight afternoon sweat sheen, candid blinks and relaxed shoulder posture. Walking briskly forward together on @LOC14_CampusWalk, @Vuthy claps @Matharo2018's shoulder laughing while @Matharo2018 rubs the back of his neck with a sheepish grin. In a lively, teasing best-friend young man's voice, @Vuthy says: Six whole months and you still didn't ask for her number?! Ask her tomorrow at five, bro! Sound design: friendly palm slap on cotton shirt, brisk footsteps on stone courtyard, afternoon breeze. No music. Single continuous shot.
+```
+- **🔧 Optional Talk-to-Edit Polish (if needed):** `Keep the characters, voices, dialogue, and blocking identical. Make skin texture raw and unretouched with visible pores, natural blinks, and authentic handheld camera lighting.`
+
+### 🎯 EP01_SH06 — EP01 CLIFFHANGER — FOLDING THE CONFESSION NOTE (`5s` · `33s - 38s`)
+- **Attach Ingredients (`3/10`):** `@Matharo2018` (`CHAR_01A_matharo_2018_uniform.png`) + `@PROP01_Notebook` (`PROP_01_textbook_and_kraft_notebook.png`) + `@LOC02_GamerRoom` (`LOC_02_matharo_gamer_room.png`)
+- **Locked Character Voice:** `@Voice_Matharo` (*quietly determined 18-year-old natural voice*)
+- **Model & Duration:** **`Omni 1.2 Flash`** · Set clip duration to **`5s`** (`720p` = `15` cr | `360p` draft = `5` cr)
+- **Spoken Line (`1.0x` Natural Human Pace):** **Matharo:** *"Tomorrow at five PM sharp—no more chickening out."*
+
+```text
+Vertical 9:16 real-camera footage. Only @Matharo2018 sits at his study desk inside @LOC02_GamerRoom. Tight handheld close-up from desk level pushing slightly in, warm practical desk lamp key light, shallow depth of field, subtle sensor grain, visible skin texture, focused eyes behind wire glasses, natural blink and hopeful inhale. At his desk in @LOC02_GamerRoom, @Matharo2018 finishes writing on a kraft note from @PROP01_Notebook, folds it crisply in half, and taps it against his palm with determined nerves. In a quietly determined 18-year-old natural voice, @Matharo2018 says: Tomorrow at five PM sharp—no more chickening out. Sound design: crisp kraft paper fold crease, desk lamp room tone. No music. Single continuous shot.
+```
+- **🔧 Optional Talk-to-Edit Polish (if needed):** `Keep the characters, voices, dialogue, and blocking identical. Make skin texture raw and unretouched with visible pores, natural blinks, and authentic handheld camera lighting.`

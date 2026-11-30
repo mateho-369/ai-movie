@@ -1,0 +1,346 @@
+{
+  "episode": "EP17",
+  "slug": "EP17_sponsorship_checkmate",
+  "title": "Sponsorship Checkmate",
+  "khmer_title": "បំបាក់មុខគូប្រជែងដោយស្ងៀមស្ងាត់",
+  "era": "2026 (Silent Power Flex & First Warm Smile)",
+  "hook_summary": "Matharo flashes his satin-black coupe and reveals his company holds Piseth's family sponsorship contract, sending Piseth retreating in humiliation—and earning Aneya Matharo's first genuine smile in two years.",
+  "shot_count": 6,
+  "duration_sec": 35,
+  "credits_omni_360p_draft": 35,
+  "credits_smart_hybrid": 100,
+  "credits_omni_720p": 105,
+  "credits_all_lite": 35,
+  "credits_hybrid_recommended": 100,
+  "credits_all_fast": 105,
+  "lite_shots": 1,
+  "omni_shots": 5,
+  "workflow_mode": "Google Flow -> Omni 1.2 Flash -> Ingredients to Video (up to 10 refs + Voice Lock) -> Portrait 9:16 -> x1 Output",
+  "human_realism_engine": "v3.0 (Unretouched Skin Pores + Natural Blinks + Subtle Handheld Drift + Unquoted Colon Dialogue + 1s Precision)",
+  "shots": [
+    {
+      "shot_id": "EP17_SH01",
+      "episode": "EP17",
+      "episode_title": "Sponsorship Checkmate",
+      "shot_number": 1,
+      "duration_sec": 7,
+      "time_window": "00s - 07s",
+      "primary_model": "Omni 1.2 Flash",
+      "recommended_veo_model": "Omni 1.2 Flash (720p -> 1080p Free)",
+      "credits_omni_360p_draft": 7,
+      "credits_omni_720p": 21,
+      "credits_smart_hybrid": 21,
+      "credits_lite": 7,
+      "credits_fast": 21,
+      "credits_recommended_hybrid": 21,
+      "beat_type": "COLD-OPEN HEADLIGHT FLASH & SPONSORSHIP CHECKMATE",
+      "era": "2026 (Silent Power Flex & First Warm Smile)",
+      "ingredients_count": 4,
+      "ingredients": [
+        {
+          "flow_tag": "@Matharo2026",
+          "id": "CHAR_01D",
+          "name": "Matharo (2026 · Age 24 Master Black Knit)",
+          "path": "references/characters/CHAR_01D_matharo_2026_black_knit.png"
+        },
+        {
+          "flow_tag": "@Piseth",
+          "id": "CHAR_03",
+          "name": "Piseth (Age 24 · Wealthy Rival)",
+          "path": "references/characters/CHAR_03_piseth_suit.png"
+        },
+        {
+          "flow_tag": "@VEH03_MatharoCoupe",
+          "id": "VEH_03",
+          "name": "Matharo's 2026 Satin Matte-Black Champion Coupe",
+          "path": "references/vehicles/VEH_03_matharo_2026_matte_black_coupe.png"
+        },
+        {
+          "flow_tag": "@LOC13_NightMarket",
+          "id": "LOC_13",
+          "name": "Phnom Penh Glowing Night Market & Boba Alley",
+          "path": "references/locations/LOC_13_phnom_penh_night_market.png"
+        }
+      ],
+      "locked_voice_tag": "@Voice_Matharo",
+      "voice_style": "calm, surgical 24-year-old baritone",
+      "camera": "Handheld medium two-shot as crisp LED headlights of @VEH03_MatharoCoupe flash behind them",
+      "subject_count_lock": "Only @Matharo2026 left and @Piseth right stand in front of @VEH03_MatharoCoupe at @LOC13_NightMarket",
+      "human_realism_cues": "color draining from Piseth's face, relaxed composed blink on Matharo, authentic skin texture",
+      "action_1x": "As @VEH03_MatharoCoupe flashes its LED headlights behind them at @LOC13_NightMarket, @Matharo2026 speaks quietly without raising his voice an inch.",
+      "speaker": "Matharo",
+      "dialogue": "My agency just signed the title sponsorship your father begged us for this morning. Walk away, Piseth.",
+      "sfx": "crisp luxury coupe double-chirp, Piseth's stunned breath catch",
+      "google_flow_prompt": "Vertical 9:16 real-camera footage. Only @Matharo2026 left and @Piseth right stand in front of @VEH03_MatharoCoupe at @LOC13_NightMarket. Handheld medium two-shot as crisp LED headlights of @VEH03_MatharoCoupe flash behind them, subtle sensor grain, color draining from Piseth's face, relaxed composed blink on Matharo, authentic skin texture. As @VEH03_MatharoCoupe flashes its LED headlights behind them at @LOC13_NightMarket, @Matharo2026 speaks quietly without raising his voice an inch. In a calm, surgical 24-year-old baritone, @Matharo2026 says: My agency just signed the title sponsorship your father begged us for this morning. Walk away, Piseth. Sound design: crisp luxury coupe double-chirp, Piseth's stunned breath catch. No music. Single continuous shot.",
+      "omni_talk_to_edit_fix": "Keep the characters, voices, dialogue, and blocking identical. Make skin texture raw and unretouched with visible pores, natural blinks, and authentic handheld camera lighting.",
+      "prompt_word_count": 104
+    },
+    {
+      "shot_id": "EP17_SH02",
+      "episode": "EP17",
+      "episode_title": "Sponsorship Checkmate",
+      "shot_number": 2,
+      "duration_sec": 5,
+      "time_window": "07s - 12s",
+      "primary_model": "Omni 1.2 Flash",
+      "recommended_veo_model": "Omni 1.2 Flash (or Veo 3.1 - Lite 10cr)",
+      "credits_omni_360p_draft": 5,
+      "credits_omni_720p": 15,
+      "credits_smart_hybrid": 10,
+      "credits_lite": 5,
+      "credits_fast": 15,
+      "credits_recommended_hybrid": 10,
+      "beat_type": "PISETH RETREATS HUMILIATED",
+      "era": "2026 (Silent Power Flex & First Warm Smile)",
+      "ingredients_count": 2,
+      "ingredients": [
+        {
+          "flow_tag": "@Piseth",
+          "id": "CHAR_03",
+          "name": "Piseth (Age 24 · Wealthy Rival)",
+          "path": "references/characters/CHAR_03_piseth_suit.png"
+        },
+        {
+          "flow_tag": "@LOC13_NightMarket",
+          "id": "LOC_13",
+          "name": "Phnom Penh Glowing Night Market & Boba Alley",
+          "path": "references/locations/LOC_13_phnom_penh_night_market.png"
+        }
+      ],
+      "locked_voice_tag": "@Voice_Piseth",
+      "voice_style": "bitter, muttered baritone",
+      "camera": "Handheld medium shot watching @Piseth back off and turn away under night-market lights",
+      "subject_count_lock": "Only @Piseth walks rapidly away down @LOC13_NightMarket",
+      "human_realism_cues": "clenched red jaw, stiff humiliated shoulder tug on grey suit blazer",
+      "action_1x": "Speechless with embarrassment, @Piseth tugs his grey suit jacket straight, turns away from camera, and strides rapidly out of @LOC13_NightMarket.",
+      "speaker": "Piseth",
+      "dialogue": "Unbelievable...!",
+      "sfx": "hard leather dress shoes retreating fast on pavement",
+      "google_flow_prompt": "Vertical 9:16 real-camera footage. Only @Piseth walks rapidly away down @LOC13_NightMarket. Handheld medium shot watching @Piseth back off and turn away under night-market lights, subtle sensor grain, clenched red jaw, stiff humiliated shoulder tug on grey suit blazer. Speechless with embarrassment, @Piseth tugs his grey suit jacket straight, turns away from camera, and strides rapidly out of @LOC13_NightMarket. In a bitter, muttered baritone, @Piseth says: Unbelievable...! Sound design: hard leather dress shoes retreating fast on pavement. No music. Single continuous shot.",
+      "omni_talk_to_edit_fix": "Keep the characters, voices, dialogue, and blocking identical. Make skin texture raw and unretouched with visible pores, natural blinks, and authentic handheld camera lighting.",
+      "prompt_word_count": 81
+    },
+    {
+      "shot_id": "EP17_SH03",
+      "episode": "EP17",
+      "episode_title": "Sponsorship Checkmate",
+      "shot_number": 3,
+      "duration_sec": 6,
+      "time_window": "12s - 18s",
+      "primary_model": "Omni 1.2 Flash",
+      "recommended_veo_model": "Omni 1.2 Flash (720p -> 1080p Free)",
+      "credits_omni_360p_draft": 6,
+      "credits_omni_720p": 18,
+      "credits_smart_hybrid": 18,
+      "credits_lite": 6,
+      "credits_fast": 18,
+      "credits_recommended_hybrid": 18,
+      "beat_type": "MATHARO'S FIRST REAL SMILE IN TWO YEARS",
+      "era": "2026 (Silent Power Flex & First Warm Smile)",
+      "ingredients_count": 4,
+      "ingredients": [
+        {
+          "flow_tag": "@Matharo2026",
+          "id": "CHAR_01D",
+          "name": "Matharo (2026 · Age 24 Master Black Knit)",
+          "path": "references/characters/CHAR_01D_matharo_2026_black_knit.png"
+        },
+        {
+          "flow_tag": "@Aneya2026",
+          "id": "CHAR_02D",
+          "name": "Aneya (2026 · Age 23 Black Velvet Midi Dress)",
+          "path": "references/characters/CHAR_02D_aneya_2026_velvet_dress.png"
+        },
+        {
+          "flow_tag": "@PROP03_BobaCups",
+          "id": "PROP_03",
+          "name": "Two Iced Brown-Sugar Boba Milk Tea Cups",
+          "path": "references/props/PROP_03_iced_boba_milk_tea_pair.png"
+        },
+        {
+          "flow_tag": "@LOC13_NightMarket",
+          "id": "LOC_13",
+          "name": "Phnom Penh Glowing Night Market & Boba Alley",
+          "path": "references/locations/LOC_13_phnom_penh_night_market.png"
+        }
+      ],
+      "locked_voice_tag": "@Voice_Matharo",
+      "voice_style": "warmed, softer baritone",
+      "camera": "Intimate eye-level handheld two-shot, warm golden lantern glow, shallow depth of field",
+      "subject_count_lock": "Only @Matharo2026 and @Aneya2026 stand beside the table at @LOC13_NightMarket",
+      "human_realism_cues": "icy guard melting half a degree into a faint warm corner-mouth smile, visible skin pores",
+      "action_1x": "Turning back to @Aneya2026 at @LOC13_NightMarket, @Matharo2026 hands her iced cup from @PROP03_BobaCups back with a subtle, genuine smile.",
+      "speaker": "Matharo",
+      "dialogue": "Not bad. Two years ago you froze—tonight you didn't hesitate for a second.",
+      "sfx": "iced cup handoff, Aneya's soft exhale of relief",
+      "google_flow_prompt": "Vertical 9:16 real-camera footage. Only @Matharo2026 and @Aneya2026 stand beside the table at @LOC13_NightMarket. Intimate eye-level handheld two-shot, warm golden lantern glow, shallow depth of field, subtle sensor grain, icy guard melting half a degree into a faint warm corner-mouth smile, visible skin pores. Turning back to @Aneya2026 at @LOC13_NightMarket, @Matharo2026 hands her iced cup from @PROP03_BobaCups back with a subtle, genuine smile. In a warmed, softer baritone, @Matharo2026 says: Not bad. Two years ago you froze—tonight you didn't hesitate for a second. Sound design: iced cup handoff, Aneya's soft exhale of relief. No music. Single continuous shot.",
+      "omni_talk_to_edit_fix": "Keep the characters, voices, dialogue, and blocking identical. Make skin texture raw and unretouched with visible pores, natural blinks, and authentic handheld camera lighting.",
+      "prompt_word_count": 98
+    },
+    {
+      "shot_id": "EP17_SH04",
+      "episode": "EP17",
+      "episode_title": "Sponsorship Checkmate",
+      "shot_number": 4,
+      "duration_sec": 6,
+      "time_window": "18s - 24s",
+      "primary_model": "Omni 1.2 Flash",
+      "recommended_veo_model": "Omni 1.2 Flash (720p -> 1080p Free)",
+      "credits_omni_360p_draft": 6,
+      "credits_omni_720p": 18,
+      "credits_smart_hybrid": 18,
+      "credits_lite": 6,
+      "credits_fast": 18,
+      "credits_recommended_hybrid": 18,
+      "beat_type": "ANEYA VOWS IT'S HER TURN TO CHASE HIM",
+      "era": "2026 (Silent Power Flex & First Warm Smile)",
+      "ingredients_count": 4,
+      "ingredients": [
+        {
+          "flow_tag": "@Aneya2026",
+          "id": "CHAR_02D",
+          "name": "Aneya (2026 · Age 23 Black Velvet Midi Dress)",
+          "path": "references/characters/CHAR_02D_aneya_2026_velvet_dress.png"
+        },
+        {
+          "flow_tag": "@Matharo2026",
+          "id": "CHAR_01D",
+          "name": "Matharo (2026 · Age 24 Master Black Knit)",
+          "path": "references/characters/CHAR_01D_matharo_2026_black_knit.png"
+        },
+        {
+          "flow_tag": "@PROP03_BobaCups",
+          "id": "PROP_03",
+          "name": "Two Iced Brown-Sugar Boba Milk Tea Cups",
+          "path": "references/props/PROP_03_iced_boba_milk_tea_pair.png"
+        },
+        {
+          "flow_tag": "@LOC13_NightMarket",
+          "id": "LOC_13",
+          "name": "Phnom Penh Glowing Night Market & Boba Alley",
+          "path": "references/locations/LOC_13_phnom_penh_night_market.png"
+        }
+      ],
+      "locked_voice_tag": "@Voice_Aneya",
+      "voice_style": "warm, spirited young woman's voice",
+      "camera": "Tight over-the-shoulder close-up onto @Aneya2026's bright eyes, soft bokeh lanterns",
+      "subject_count_lock": "Only @Matharo2026 in left foreground and @Aneya2026 sharp right stand at @LOC13_NightMarket",
+      "human_realism_cues": "lively dimple smile, natural blinks, authentic warm night skin sheen",
+      "action_1x": "@Aneya2026 takes a quick sip from @PROP03_BobaCups and looks straight up at @Matharo2026 with playful determination.",
+      "speaker": "Aneya",
+      "dialogue": "That was just step one. Wait until you see how stubborn I am when it's my turn to chase you.",
+      "sfx": "straw sip, light warm chuckle, night breeze",
+      "google_flow_prompt": "Vertical 9:16 real-camera footage. Only @Matharo2026 in left foreground and @Aneya2026 sharp right stand at @LOC13_NightMarket. Tight over-the-shoulder close-up onto @Aneya2026's bright eyes, soft bokeh lanterns, subtle sensor grain, lively dimple smile, natural blinks, authentic warm night skin sheen. @Aneya2026 takes a quick sip from @PROP03_BobaCups and looks straight up at @Matharo2026 with playful determination. In a warm, spirited young woman's voice, @Aneya2026 says: That was just step one. Wait until you see how stubborn I am when it's my turn to chase you. Sound design: straw sip, light warm chuckle, night breeze. No music. Single continuous shot.",
+      "omni_talk_to_edit_fix": "Keep the characters, voices, dialogue, and blocking identical. Make skin texture raw and unretouched with visible pores, natural blinks, and authentic handheld camera lighting.",
+      "prompt_word_count": 98
+    },
+    {
+      "shot_id": "EP17_SH05",
+      "episode": "EP17",
+      "episode_title": "Sponsorship Checkmate",
+      "shot_number": 5,
+      "duration_sec": 6,
+      "time_window": "24s - 30s",
+      "primary_model": "Omni 1.2 Flash",
+      "recommended_veo_model": "Omni 1.2 Flash (720p -> 1080p Free)",
+      "credits_omni_360p_draft": 6,
+      "credits_omni_720p": 18,
+      "credits_smart_hybrid": 18,
+      "credits_lite": 6,
+      "credits_fast": 18,
+      "credits_recommended_hybrid": 18,
+      "beat_type": "DROPPING HER AT HER VILLA IN THE COUPE",
+      "era": "2026 (Silent Power Flex & First Warm Smile)",
+      "ingredients_count": 4,
+      "ingredients": [
+        {
+          "flow_tag": "@Matharo2026",
+          "id": "CHAR_01D",
+          "name": "Matharo (2026 · Age 24 Master Black Knit)",
+          "path": "references/characters/CHAR_01D_matharo_2026_black_knit.png"
+        },
+        {
+          "flow_tag": "@Aneya2026",
+          "id": "CHAR_02D",
+          "name": "Aneya (2026 · Age 23 Black Velvet Midi Dress)",
+          "path": "references/characters/CHAR_02D_aneya_2026_velvet_dress.png"
+        },
+        {
+          "flow_tag": "@VEH03_MatharoCoupe",
+          "id": "VEH_03",
+          "name": "Matharo's 2026 Satin Matte-Black Champion Coupe",
+          "path": "references/vehicles/VEH_03_matharo_2026_matte_black_coupe.png"
+        },
+        {
+          "flow_tag": "@LOC12_AneyaVilla",
+          "id": "LOC_12",
+          "name": "Aneya's Upscale Phnom Penh Villa Gate & Wet Driveway",
+          "path": "references/locations/LOC_12_aneya_villa_house_driveway.png"
+        }
+      ],
+      "locked_voice_tag": "@Voice_Aneya",
+      "voice_style": "gentle, affectionate evening voice",
+      "camera": "Candid medium two-shot under warm villa gate pillar lamps, subtle handheld drift",
+      "subject_count_lock": "Only @Matharo2026 and @Aneya2026 stand beside @VEH03_MatharoCoupe at @LOC12_AneyaVilla gate",
+      "human_realism_cues": "soft nostalgic smile recalling 2024 motorbike drop-offs, natural blinks, unretouched skin",
+      "action_1x": "Outside @LOC12_AneyaVilla beside @VEH03_MatharoCoupe, @Aneya2026 pauses at the passenger door looking warmly across the roof at @Matharo2026.",
+      "speaker": "Aneya",
+      "dialogue": "Text me when you reach your penthouse, okay? Even in a nicer car.",
+      "sfx": "quiet night crickets, soft hand tap on car roof",
+      "google_flow_prompt": "Vertical 9:16 real-camera footage. Only @Matharo2026 and @Aneya2026 stand beside @VEH03_MatharoCoupe at @LOC12_AneyaVilla gate. Candid medium two-shot under warm villa gate pillar lamps, subtle handheld drift, subtle sensor grain, soft nostalgic smile recalling 2024 motorbike drop-offs, natural blinks, unretouched skin. Outside @LOC12_AneyaVilla beside @VEH03_MatharoCoupe, @Aneya2026 pauses at the passenger door looking warmly across the roof at @Matharo2026. In a gentle, affectionate evening voice, @Aneya2026 says: Text me when you reach your penthouse, okay? Even in a nicer car. Sound design: quiet night crickets, soft hand tap on car roof. No music. Single continuous shot.",
+      "omni_talk_to_edit_fix": "Keep the characters, voices, dialogue, and blocking identical. Make skin texture raw and unretouched with visible pores, natural blinks, and authentic handheld camera lighting.",
+      "prompt_word_count": 94
+    },
+    {
+      "shot_id": "EP17_SH06",
+      "episode": "EP17",
+      "episode_title": "Sponsorship Checkmate",
+      "shot_number": 6,
+      "duration_sec": 5,
+      "time_window": "30s - 35s",
+      "primary_model": "Omni 1.2 Flash",
+      "recommended_veo_model": "Omni 1.2 Flash (720p -> 1080p Free)",
+      "credits_omni_360p_draft": 5,
+      "credits_omni_720p": 15,
+      "credits_smart_hybrid": 15,
+      "credits_lite": 5,
+      "credits_fast": 15,
+      "credits_recommended_hybrid": 15,
+      "beat_type": "EP17 CLIFFHANGER — INVITING HER BACKSTAGE",
+      "era": "2026 (Silent Power Flex & First Warm Smile)",
+      "ingredients_count": 3,
+      "ingredients": [
+        {
+          "flow_tag": "@Matharo2026",
+          "id": "CHAR_01D",
+          "name": "Matharo (2026 · Age 24 Master Black Knit)",
+          "path": "references/characters/CHAR_01D_matharo_2026_black_knit.png"
+        },
+        {
+          "flow_tag": "@VEH03_MatharoCoupe",
+          "id": "VEH_03",
+          "name": "Matharo's 2026 Satin Matte-Black Champion Coupe",
+          "path": "references/vehicles/VEH_03_matharo_2026_matte_black_coupe.png"
+        },
+        {
+          "flow_tag": "@LOC12_AneyaVilla",
+          "id": "LOC_12",
+          "name": "Aneya's Upscale Phnom Penh Villa Gate & Wet Driveway",
+          "path": "references/locations/LOC_12_aneya_villa_house_driveway.png"
+        }
+      ],
+      "locked_voice_tag": "@Voice_Matharo",
+      "voice_style": "warm, casual baritone",
+      "camera": "Tight handheld close-up on @Matharo2026, warm amber gate light across his cheekbones",
+      "subject_count_lock": "Only @Matharo2026 leans by the driver door of @VEH03_MatharoCoupe outside @LOC12_AneyaVilla",
+      "human_realism_cues": "relaxed half-grin, natural blink, silver chain catching gate light",
+      "action_1x": "Leaning one hand on the open door of @VEH03_MatharoCoupe at @LOC12_AneyaVilla, @Matharo2026 offers an unexpected invitation.",
+      "speaker": "Matharo",
+      "dialogue": "Team practice ends at five tomorrow. Bring ginger tea if you're serious.",
+      "sfx": "quiet evening air, coupe door latch click",
+      "google_flow_prompt": "Vertical 9:16 real-camera footage. Only @Matharo2026 leans by the driver door of @VEH03_MatharoCoupe outside @LOC12_AneyaVilla. Tight handheld close-up on @Matharo2026, warm amber gate light across his cheekbones, subtle sensor grain, relaxed half-grin, natural blink, silver chain catching gate light. Leaning one hand on the open door of @VEH03_MatharoCoupe at @LOC12_AneyaVilla, @Matharo2026 offers an unexpected invitation. In a warm, casual baritone, @Matharo2026 says: Team practice ends at five tomorrow. Bring ginger tea if you're serious. Sound design: quiet evening air, coupe door latch click. No music. Single continuous shot.",
+      "omni_talk_to_edit_fix": "Keep the characters, voices, dialogue, and blocking identical. Make skin texture raw and unretouched with visible pores, natural blinks, and authentic handheld camera lighting.",
+      "prompt_word_count": 88
+    }
+  ]
+}

@@ -1,0 +1,334 @@
+{
+  "episode": "EP15",
+  "slug": "EP15_one_chance_my_rules",
+  "title": "One Chance, My Rules",
+  "khmer_title": "ឱកាសតែមួយ ច្បាប់របស់ខ្ញុំ",
+  "era": "2026 (Penthouse Counsel & The Sunset Boundary Deal)",
+  "hook_summary": "Vuthy warns Matharo not to get hurt twice, while manager Sreymom advises him to test Aneya's actions rather than her tears—leading to Matharo's non-negotiable 5:00 PM boundary deal by the Mekong.",
+  "shot_count": 6,
+  "duration_sec": 37,
+  "credits_omni_360p_draft": 37,
+  "credits_smart_hybrid": 98,
+  "credits_omni_720p": 111,
+  "credits_all_lite": 37,
+  "credits_hybrid_recommended": 98,
+  "credits_all_fast": 111,
+  "lite_shots": 2,
+  "omni_shots": 4,
+  "workflow_mode": "Google Flow -> Omni 1.2 Flash -> Ingredients to Video (up to 10 refs + Voice Lock) -> Portrait 9:16 -> x1 Output",
+  "human_realism_engine": "v3.0 (Unretouched Skin Pores + Natural Blinks + Subtle Handheld Drift + Unquoted Colon Dialogue + 1s Precision)",
+  "shots": [
+    {
+      "shot_id": "EP15_SH01",
+      "episode": "EP15",
+      "episode_title": "One Chance, My Rules",
+      "shot_number": 1,
+      "duration_sec": 6,
+      "time_window": "00s - 06s",
+      "primary_model": "Omni 1.2 Flash",
+      "recommended_veo_model": "Omni 1.2 Flash (720p -> 1080p Free)",
+      "credits_omni_360p_draft": 6,
+      "credits_omni_720p": 18,
+      "credits_smart_hybrid": 18,
+      "credits_lite": 6,
+      "credits_fast": 18,
+      "credits_recommended_hybrid": 18,
+      "beat_type": "COLD-OPEN VUTHY'S PROTECTIVE WARNING",
+      "era": "2026 (Penthouse Counsel & The Sunset Boundary Deal)",
+      "ingredients_count": 4,
+      "ingredients": [
+        {
+          "flow_tag": "@Matharo2026",
+          "id": "CHAR_01D",
+          "name": "Matharo (2026 · Age 24 Master Black Knit)",
+          "path": "references/characters/CHAR_01D_matharo_2026_black_knit.png"
+        },
+        {
+          "flow_tag": "@Vuthy",
+          "id": "CHAR_05",
+          "name": "Vuthy (Age 18–24 · Matharo's Best Friend & Teammate)",
+          "path": "references/characters/CHAR_05_vuthy_flannel.png"
+        },
+        {
+          "flow_tag": "@PROP01_Notebook",
+          "id": "PROP_01",
+          "name": "Sky-Blue Study Book, Kraft Confession Notebook & Pen",
+          "path": "references/props/PROP_01_textbook_and_kraft_notebook.png"
+        },
+        {
+          "flow_tag": "@LOC08_Penthouse",
+          "id": "LOC_08",
+          "name": "Matharo's 2026 Modern Skyline Penthouse",
+          "path": "references/locations/LOC_08_matharo_2026_penthouse.png"
+        }
+      ],
+      "locked_voice_tag": "@Voice_Vuthy",
+      "voice_style": "protective, animated best-friend voice",
+      "camera": "Candid handheld medium two-shot at dusk, glowing Phnom Penh skyline outside, warm penthouse lamps",
+      "subject_count_lock": "Only @Matharo2026 by the glass wall and @Vuthy beside the sofa stand in @LOC08_Penthouse",
+      "human_realism_cues": "expressive hand wave from Vuthy, calm thoughtful posture on Matharo holding notebook, natural skin pores",
+      "action_1x": "Inside @LOC08_Penthouse at dusk, @Vuthy gestures animatedly with both hands while @Matharo2026 turns @PROP01_Notebook calmly in his fingers.",
+      "speaker": "Vuthy",
+      "dialogue": "Careful, bro! She left you soaked in the rain once—don't hand your heart back for free!",
+      "sfx": "quiet upscale room tone, soft paper tap",
+      "google_flow_prompt": "Vertical 9:16 real-camera footage. Only @Matharo2026 by the glass wall and @Vuthy beside the sofa stand in @LOC08_Penthouse. Candid handheld medium two-shot at dusk, glowing Phnom Penh skyline outside, warm penthouse lamps, subtle sensor grain, expressive hand wave from Vuthy, calm thoughtful posture on Matharo holding notebook, natural skin pores. Inside @LOC08_Penthouse at dusk, @Vuthy gestures animatedly with both hands while @Matharo2026 turns @PROP01_Notebook calmly in his fingers. In a protective, animated best-friend voice, @Vuthy says: Careful, bro! She left you soaked in the rain once—don't hand your heart back for free! Sound design: quiet upscale room tone, soft paper tap. No music. Single continuous shot.",
+      "omni_talk_to_edit_fix": "Keep the characters, voices, dialogue, and blocking identical. Make skin texture raw and unretouched with visible pores, natural blinks, and authentic handheld camera lighting.",
+      "prompt_word_count": 106
+    },
+    {
+      "shot_id": "EP15_SH02",
+      "episode": "EP15",
+      "episode_title": "One Chance, My Rules",
+      "shot_number": 2,
+      "duration_sec": 6,
+      "time_window": "06s - 12s",
+      "primary_model": "Omni 1.2 Flash",
+      "recommended_veo_model": "Omni 1.2 Flash (720p -> 1080p Free)",
+      "credits_omni_360p_draft": 6,
+      "credits_omni_720p": 18,
+      "credits_smart_hybrid": 18,
+      "credits_lite": 6,
+      "credits_fast": 18,
+      "credits_recommended_hybrid": 18,
+      "beat_type": "SREYMOM'S RAZOR-SMART ADVICE",
+      "era": "2026 (Penthouse Counsel & The Sunset Boundary Deal)",
+      "ingredients_count": 3,
+      "ingredients": [
+        {
+          "flow_tag": "@Matharo2026",
+          "id": "CHAR_01D",
+          "name": "Matharo (2026 · Age 24 Master Black Knit)",
+          "path": "references/characters/CHAR_01D_matharo_2026_black_knit.png"
+        },
+        {
+          "flow_tag": "@Sreymom",
+          "id": "CHAR_06",
+          "name": "Sreymom (Age 23 · Pro Esports Team Manager)",
+          "path": "references/characters/CHAR_06_sreymom_denim.png"
+        },
+        {
+          "flow_tag": "@LOC08_Penthouse",
+          "id": "LOC_08",
+          "name": "Matharo's 2026 Modern Skyline Penthouse",
+          "path": "references/locations/LOC_08_matharo_2026_penthouse.png"
+        }
+      ],
+      "locked_voice_tag": "@Voice_Sreymom",
+      "voice_style": "cool, perceptive young woman's voice",
+      "camera": "Eye-level handheld two-shot across the kitchen counter, warm pendant lighting, shallow focus",
+      "subject_count_lock": "Only @Matharo2026 on the left and @Sreymom on the right stand at the marble island of @LOC08_Penthouse",
+      "human_realism_cues": "knowing perceptive smile on Sreymom, slight nod of agreement on Matharo, authentic skin detail",
+      "action_1x": "Leaning cleanly against the marble counter in @LOC08_Penthouse, @Sreymom folds her arms with sharp manager clarity.",
+      "speaker": "Sreymom",
+      "dialogue": "Apologies are easy, Captain. If you still care about her, test her actions—never her tears.",
+      "sfx": "clean penthouse acoustics, subtle fabric rustle",
+      "google_flow_prompt": "Vertical 9:16 real-camera footage. Only @Matharo2026 on the left and @Sreymom on the right stand at the marble island of @LOC08_Penthouse. Eye-level handheld two-shot across the kitchen counter, warm pendant lighting, shallow focus, subtle sensor grain, knowing perceptive smile on Sreymom, slight nod of agreement on Matharo, authentic skin detail. Leaning cleanly against the marble counter in @LOC08_Penthouse, @Sreymom folds her arms with sharp manager clarity. In a cool, perceptive young woman's voice, @Sreymom says: Apologies are easy, Captain. If you still care about her, test her actions—never her tears. Sound design: clean penthouse acoustics, subtle fabric rustle. No music. Single continuous shot.",
+      "omni_talk_to_edit_fix": "Keep the characters, voices, dialogue, and blocking identical. Make skin texture raw and unretouched with visible pores, natural blinks, and authentic handheld camera lighting.",
+      "prompt_word_count": 103
+    },
+    {
+      "shot_id": "EP15_SH03",
+      "episode": "EP15",
+      "episode_title": "One Chance, My Rules",
+      "shot_number": 3,
+      "duration_sec": 5,
+      "time_window": "12s - 17s",
+      "primary_model": "Omni 1.2 Flash",
+      "recommended_veo_model": "Omni 1.2 Flash (or Veo 3.1 - Lite 10cr)",
+      "credits_omni_360p_draft": 5,
+      "credits_omni_720p": 15,
+      "credits_smart_hybrid": 10,
+      "credits_lite": 5,
+      "credits_fast": 15,
+      "credits_recommended_hybrid": 10,
+      "beat_type": "SENDING ONE TEXT AT 4:30 PM",
+      "era": "2026 (Penthouse Counsel & The Sunset Boundary Deal)",
+      "ingredients_count": 3,
+      "ingredients": [
+        {
+          "flow_tag": "@Matharo2026",
+          "id": "CHAR_01D",
+          "name": "Matharo (2026 · Age 24 Master Black Knit)",
+          "path": "references/characters/CHAR_01D_matharo_2026_black_knit.png"
+        },
+        {
+          "flow_tag": "@PROP04_Smartphone",
+          "id": "PROP_04",
+          "name": "Sleek Matte-Black Smartphone (Glowing Chat UI)",
+          "path": "references/props/PROP_04_black_smartphone.png"
+        },
+        {
+          "flow_tag": "@LOC08_Penthouse",
+          "id": "LOC_08",
+          "name": "Matharo's 2026 Modern Skyline Penthouse",
+          "path": "references/locations/LOC_08_matharo_2026_penthouse.png"
+        }
+      ],
+      "locked_voice_tag": "@Voice_Matharo",
+      "voice_style": "decisive, calm baritone",
+      "camera": "Tight handheld medium close-up, warm late-afternoon sun across his face",
+      "subject_count_lock": "Only @Matharo2026 stands by the skyline window of @LOC08_Penthouse with @PROP04_Smartphone",
+      "human_realism_cues": "decisive thumb send, steady blink, crisp black knit shoulder silhouette",
+      "action_1x": "By the glass wall of @LOC08_Penthouse, @Matharo2026 types one short message on @PROP04_Smartphone, taps send, and pockets the phone.",
+      "speaker": "Matharo",
+      "dialogue": "Mekong promenade, five PM sharp. Let's see if she shows.",
+      "sfx": "crisp message send swoosh, phone sliding into pocket",
+      "google_flow_prompt": "Vertical 9:16 real-camera footage. Only @Matharo2026 stands by the skyline window of @LOC08_Penthouse with @PROP04_Smartphone. Tight handheld medium close-up, warm late-afternoon sun across his face, subtle sensor grain, decisive thumb send, steady blink, crisp black knit shoulder silhouette. By the glass wall of @LOC08_Penthouse, @Matharo2026 types one short message on @PROP04_Smartphone, taps send, and pockets the phone. In a decisive, calm baritone, @Matharo2026 says: Mekong promenade, five PM sharp. Let's see if she shows. Sound design: crisp message send swoosh, phone sliding into pocket. No music. Single continuous shot.",
+      "omni_talk_to_edit_fix": "Keep the characters, voices, dialogue, and blocking identical. Make skin texture raw and unretouched with visible pores, natural blinks, and authentic handheld camera lighting.",
+      "prompt_word_count": 89
+    },
+    {
+      "shot_id": "EP15_SH04",
+      "episode": "EP15",
+      "episode_title": "One Chance, My Rules",
+      "shot_number": 4,
+      "duration_sec": 6,
+      "time_window": "17s - 23s",
+      "primary_model": "Omni 1.2 Flash",
+      "recommended_veo_model": "Omni 1.2 Flash (or Veo 3.1 - Lite 10cr)",
+      "credits_omni_360p_draft": 6,
+      "credits_omni_720p": 18,
+      "credits_smart_hybrid": 10,
+      "credits_lite": 6,
+      "credits_fast": 18,
+      "credits_recommended_hybrid": 10,
+      "beat_type": "ANEYA ARRIVES TEN MINUTES EARLY",
+      "era": "2026 (Penthouse Counsel & The Sunset Boundary Deal)",
+      "ingredients_count": 2,
+      "ingredients": [
+        {
+          "flow_tag": "@Aneya2026",
+          "id": "CHAR_02D",
+          "name": "Aneya (2026 · Age 23 Black Velvet Midi Dress)",
+          "path": "references/characters/CHAR_02D_aneya_2026_velvet_dress.png"
+        },
+        {
+          "flow_tag": "@LOC16_GoldenRiver",
+          "id": "LOC_16",
+          "name": "Golden-Hour Sunset Mekong Riverside Promenade",
+          "path": "references/locations/LOC_16_golden_mekong_riverside.png"
+        }
+      ],
+      "locked_voice_tag": "@Voice_Aneya",
+      "voice_style": "warm, slightly breathless young woman's voice",
+      "camera": "Handheld tracking medium shot approaching @Aneya2026 in glowing 4:50 PM amber light",
+      "subject_count_lock": "Only @Aneya2026 stands waiting beside the sunlit railing of @LOC16_GoldenRiver",
+      "human_realism_cues": "wind-kissed loose hair tendrils, hopeful nervous breath, natural blink turning toward footsteps",
+      "action_1x": "Already waiting early along golden @LOC16_GoldenRiver, @Aneya2026 smooths her black velvet dress nervously and turns brightly as Matharo arrives.",
+      "speaker": "Aneya",
+      "dialogue": "Four-fifty! I wasn't risking being a single minute late.",
+      "sfx": "Mekong river breeze, heels turning on promenade stone",
+      "google_flow_prompt": "Vertical 9:16 real-camera footage. Only @Aneya2026 stands waiting beside the sunlit railing of @LOC16_GoldenRiver. Handheld tracking medium shot approaching @Aneya2026 in glowing 4:50 PM amber light, subtle sensor grain, wind-kissed loose hair tendrils, hopeful nervous breath, natural blink turning toward footsteps. Already waiting early along golden @LOC16_GoldenRiver, @Aneya2026 smooths her black velvet dress nervously and turns brightly as Matharo arrives. In a warm, slightly breathless young woman's voice, @Aneya2026 says: Four-fifty! I wasn't risking being a single minute late. Sound design: Mekong river breeze, heels turning on promenade stone. No music. Single continuous shot.",
+      "omni_talk_to_edit_fix": "Keep the characters, voices, dialogue, and blocking identical. Make skin texture raw and unretouched with visible pores, natural blinks, and authentic handheld camera lighting.",
+      "prompt_word_count": 94
+    },
+    {
+      "shot_id": "EP15_SH05",
+      "episode": "EP15",
+      "episode_title": "One Chance, My Rules",
+      "shot_number": 5,
+      "duration_sec": 8,
+      "time_window": "23s - 31s",
+      "primary_model": "Omni 1.2 Flash",
+      "recommended_veo_model": "Omni 1.2 Flash (720p -> 1080p Free)",
+      "credits_omni_360p_draft": 8,
+      "credits_omni_720p": 24,
+      "credits_smart_hybrid": 24,
+      "credits_lite": 8,
+      "credits_fast": 24,
+      "credits_recommended_hybrid": 24,
+      "beat_type": "THE NON-NEGOTIABLE BOUNDARY CONTRACT",
+      "era": "2026 (Penthouse Counsel & The Sunset Boundary Deal)",
+      "ingredients_count": 3,
+      "ingredients": [
+        {
+          "flow_tag": "@Matharo2026",
+          "id": "CHAR_01D",
+          "name": "Matharo (2026 · Age 24 Master Black Knit)",
+          "path": "references/characters/CHAR_01D_matharo_2026_black_knit.png"
+        },
+        {
+          "flow_tag": "@Aneya2026",
+          "id": "CHAR_02D",
+          "name": "Aneya (2026 · Age 23 Black Velvet Midi Dress)",
+          "path": "references/characters/CHAR_02D_aneya_2026_velvet_dress.png"
+        },
+        {
+          "flow_tag": "@LOC16_GoldenRiver",
+          "id": "LOC_16",
+          "name": "Golden-Hour Sunset Mekong Riverside Promenade",
+          "path": "references/locations/LOC_16_golden_mekong_riverside.png"
+        }
+      ],
+      "locked_voice_tag": "@Voice_Matharo",
+      "voice_style": "firm, resonant 24-year-old baritone",
+      "camera": "Dramatic eye-level handheld two-shot in rich golden sunset, subtle operator breathing drift, shallow focus",
+      "subject_count_lock": "Only @Matharo2026 on the left and @Aneya2026 on the right face each other on @LOC16_GoldenRiver",
+      "human_realism_cues": "warm amber light on unretouched skin pores, firm grounded posture on Matharo, resolute nod from Aneya",
+      "action_1x": "Standing tall with hands in his trouser pockets along @LOC16_GoldenRiver, @Matharo2026 lays down his clear terms eye-to-eye.",
+      "speaker": "Matharo",
+      "dialogue": "One chance, my rules: zero secrets, zero backup games. Break my trust once and you never see me again.",
+      "sfx": "warm river wind, clear unwavering dialogue",
+      "google_flow_prompt": "Vertical 9:16 real-camera footage. Only @Matharo2026 on the left and @Aneya2026 on the right face each other on @LOC16_GoldenRiver. Dramatic eye-level handheld two-shot in rich golden sunset, subtle operator breathing drift, shallow focus, subtle sensor grain, warm amber light on unretouched skin pores, firm grounded posture on Matharo, resolute nod from Aneya. Standing tall with hands in his trouser pockets along @LOC16_GoldenRiver, @Matharo2026 lays down his clear terms eye-to-eye. In a firm, resonant 24-year-old baritone, @Matharo2026 says: One chance, my rules: zero secrets, zero backup games. Break my trust once and you never see me again. Sound design: warm river wind, clear unwavering dialogue. No music. Single continuous shot.",
+      "omni_talk_to_edit_fix": "Keep the characters, voices, dialogue, and blocking identical. Make skin texture raw and unretouched with visible pores, natural blinks, and authentic handheld camera lighting.",
+      "prompt_word_count": 109
+    },
+    {
+      "shot_id": "EP15_SH06",
+      "episode": "EP15",
+      "episode_title": "One Chance, My Rules",
+      "shot_number": 6,
+      "duration_sec": 6,
+      "time_window": "31s - 37s",
+      "primary_model": "Omni 1.2 Flash",
+      "recommended_veo_model": "Omni 1.2 Flash (720p -> 1080p Free)",
+      "credits_omni_360p_draft": 6,
+      "credits_omni_720p": 18,
+      "credits_smart_hybrid": 18,
+      "credits_lite": 6,
+      "credits_fast": 18,
+      "credits_recommended_hybrid": 18,
+      "beat_type": "EP15 CLIFFHANGER — TEST ONE STARTS RIGHT NOW",
+      "era": "2026 (Penthouse Counsel & The Sunset Boundary Deal)",
+      "ingredients_count": 4,
+      "ingredients": [
+        {
+          "flow_tag": "@Aneya2026",
+          "id": "CHAR_02D",
+          "name": "Aneya (2026 · Age 23 Black Velvet Midi Dress)",
+          "path": "references/characters/CHAR_02D_aneya_2026_velvet_dress.png"
+        },
+        {
+          "flow_tag": "@Matharo2026",
+          "id": "CHAR_01D",
+          "name": "Matharo (2026 · Age 24 Master Black Knit)",
+          "path": "references/characters/CHAR_01D_matharo_2026_black_knit.png"
+        },
+        {
+          "flow_tag": "@VEH03_MatharoCoupe",
+          "id": "VEH_03",
+          "name": "Matharo's 2026 Satin Matte-Black Champion Coupe",
+          "path": "references/vehicles/VEH_03_matharo_2026_matte_black_coupe.png"
+        },
+        {
+          "flow_tag": "@LOC16_GoldenRiver",
+          "id": "LOC_16",
+          "name": "Golden-Hour Sunset Mekong Riverside Promenade",
+          "path": "references/locations/LOC_16_golden_mekong_riverside.png"
+        }
+      ],
+      "locked_voice_tag": "@Voice_Aneya",
+      "voice_style": "clear, determined young woman's voice",
+      "camera": "Tight handheld two-shot favoring @Aneya2026's determined smile, sunset rim light",
+      "subject_count_lock": "Only @Aneya2026 and @Matharo2026 stand near parked @VEH03_MatharoCoupe by @LOC16_GoldenRiver",
+      "human_realism_cues": "confident sparkle in eyes, natural blink, hint of a challenge on Matharo's lips",
+      "action_1x": "@Aneya2026 nods without a flicker of hesitation on @LOC16_GoldenRiver as @Matharo2026 gestures toward @VEH03_MatharoCoupe.",
+      "speaker": "Aneya",
+      "dialogue": "Deal. Your rules, full honesty—starting tonight.",
+      "sfx": "coupe door unlock chirp, warm sunset breeze",
+      "google_flow_prompt": "Vertical 9:16 real-camera footage. Only @Aneya2026 and @Matharo2026 stand near parked @VEH03_MatharoCoupe by @LOC16_GoldenRiver. Tight handheld two-shot favoring @Aneya2026's determined smile, sunset rim light, subtle sensor grain, confident sparkle in eyes, natural blink, hint of a challenge on Matharo's lips. @Aneya2026 nods without a flicker of hesitation on @LOC16_GoldenRiver as @Matharo2026 gestures toward @VEH03_MatharoCoupe. In a clear, determined young woman's voice, @Aneya2026 says: Deal. Your rules, full honesty—starting tonight. Sound design: coupe door unlock chirp, warm sunset breeze. No music. Single continuous shot.",
+      "omni_talk_to_edit_fix": "Keep the characters, voices, dialogue, and blocking identical. Make skin texture raw and unretouched with visible pores, natural blinks, and authentic handheld camera lighting.",
+      "prompt_word_count": 83
+    }
+  ]
+}

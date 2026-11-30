@@ -1,0 +1,177 @@
+#!/usr/bin/env python3
+"""
+Master Reference World Catalog for SECOND CHOICE (ជម្រើសទីពីរ)
+Pure-Reference Architecture v2.1 — 100% Complete On-Disk Asset World (41/41 READY, 0 Queued/Missing)
+"""
+
+CHARACTER_REFS = [
+    {
+        "id": "CHAR_01A",
+        "flow_tag": "@Matharo2018",
+        "name": "Matharo (2018 · Age 18 Student Uniform)",
+        "era": "2018",
+        "path": "references/characters/CHAR_01A_matharo_2018_uniform.png",
+        "status": "READY",
+        "outfit": "Thin rectangular wire glasses, messy dark hair, crisp white short-sleeve student shirt, dark navy pleated trousers, white sneakers, olive canvas backpack on one shoulder",
+    },
+    {
+        "id": "CHAR_01B",
+        "flow_tag": "@Matharo2024",
+        "name": "Matharo (2024 · Age 20 Gamer Hoodie)",
+        "era": "2024",
+        "path": "references/characters/CHAR_01B_matharo_2024_hoodie.png",
+        "status": "READY",
+        "outfit": "Curtain fringe dark hair, oversized heather-grey hoodie, matte-black gaming headset resting around neck, silver chain & wrist bracelet, black cargo pants, black sneakers",
+    },
+    {
+        "id": "CHAR_01C",
+        "flow_tag": "@Matharo2025",
+        "name": "Matharo (2025 · Age 22 Athletic Rebuild)",
+        "era": "2025",
+        "path": "references/characters/CHAR_01C_matharo_2025_athletic.png",
+        "status": "READY",
+        "outfit": "Curtain wolf-cut dark hair, fitted matte-black zip training jacket over black tee, black athletic joggers, black running shoes",
+    },
+    {
+        "id": "CHAR_01D",
+        "flow_tag": "@Matharo2026",
+        "name": "Matharo (2026 · Age 24 Master Black Knit)",
+        "era": "2026",
+        "path": "references/characters/CHAR_01D_matharo_2026_black_knit.png",
+        "status": "READY",
+        "outfit": "Sculpted jawline, dark curtain wolf-cut, fitted black ribbed crew-neck knit sweater, silver chain & bracelet, tailored black trousers, black leather-trim sneakers",
+    },
+    {
+        "id": "CHAR_01E",
+        "flow_tag": "@Matharo2026Jersey",
+        "name": "Matharo (2026 · Pro Esports Champion Jacket)",
+        "era": "2026",
+        "path": "references/characters/CHAR_01E_matharo_2026_esports_jersey.png",
+        "status": "READY",
+        "outfit": "Matte-black pro esports champion zip jacket with subtle gold shoulder piping over plain black tee, tailored black trousers, black-and-white sneakers",
+    },
+    {
+        "id": "CHAR_02A",
+        "flow_tag": "@Aneya2018",
+        "name": "Aneya (2018 · Age 16 Academy Uniform)",
+        "era": "2018",
+        "path": "references/characters/CHAR_02A_aneya_2018_uniform.png",
+        "status": "READY",
+        "outfit": "Long straight black hair with neat bangs, crisp white short-sleeve collared blouse, navy knee-length pleated skirt, white socks, black Mary-Jane flats",
+    },
+    {
+        "id": "CHAR_02B",
+        "flow_tag": "@Aneya2024",
+        "name": "Aneya (2024 · Age 19 Sky-Blue Campus Dress)",
+        "era": "2024",
+        "path": "references/characters/CHAR_02B_aneya_2024_blue_dress.png",
+        "status": "READY",
+        "outfit": "Long straight black hair with straight bangs, pale sky-blue short-sleeve knee-length dress, white canvas sneakers",
+    },
+    {
+        "id": "CHAR_02C",
+        "flow_tag": "@Aneya2024Cardigan",
+        "name": "Aneya (2024 · Evening / Rainy Date Cardigan)",
+        "era": "2024",
+        "path": "references/characters/CHAR_02C_aneya_2024_date_cardigan.png",
+        "status": "READY",
+        "outfit": "Long straight black hair with bangs, heather-grey knit zip cardigan over white top, dark charcoal straight jeans, white sneakers",
+    },
+    {
+        "id": "CHAR_02D",
+        "flow_tag": "@Aneya2026",
+        "name": "Aneya (2026 · Age 23 Black Velvet Midi Dress)",
+        "era": "2026",
+        "path": "references/characters/CHAR_02D_aneya_2026_velvet_dress.png",
+        "status": "READY",
+        "outfit": "Low bun with loose face-framing tendrils, pearl drop earrings, sweetheart-wrap black velvet midi dress, black pointed-toe heels",
+    },
+    {
+        "id": "CHAR_02E",
+        "flow_tag": "@Aneya2026Day",
+        "name": "Aneya (2026 · Cream Silk Day Blouse & Midi Skirt)",
+        "era": "2026",
+        "path": "references/characters/CHAR_02E_aneya_2026_day_blouse.png",
+        "status": "READY",
+        "outfit": "Low bun with soft tendrils, pearl drop earrings, tailored cream silk long-sleeve wrap blouse, high-waisted black midi skirt, black heels",
+    },
+    {
+        "id": "CHAR_03",
+        "flow_tag": "@Piseth",
+        "name": "Piseth (Age 24 · Wealthy Rival)",
+        "era": "2024-2026",
+        "path": "references/characters/CHAR_03_piseth_suit.png",
+        "status": "READY",
+        "outfit": "Slicked side-part dark hair, tailored light-grey luxury suit over open-collar black dress shirt, gold luxury watch, black leather dress shoes",
+    },
+    {
+        "id": "CHAR_04",
+        "flow_tag": "@Chariya",
+        "name": "Chariya (Age 21–23 · Aneya's Best Friend)",
+        "era": "2024-2026",
+        "path": "references/characters/CHAR_04_chariya_cardigan.png",
+        "status": "READY",
+        "outfit": "Half-up dark hair with bangs, cream waffle-knit cardigan over white tee, light-blue straight jeans, white canvas sneakers, beige canvas tote bag",
+    },
+    {
+        "id": "CHAR_05",
+        "flow_tag": "@Vuthy",
+        "name": "Vuthy (Age 18–24 · Matharo's Best Friend & Teammate)",
+        "era": "2018-2026",
+        "path": "references/characters/CHAR_05_vuthy_flannel.png",
+        "status": "READY",
+        "outfit": "Short buzz-cut black hair, open green-and-black plaid flannel shirt over plain black tee, olive cargo joggers, white sneakers",
+    },
+    {
+        "id": "CHAR_06",
+        "flow_tag": "@Sreymom",
+        "name": "Sreymom (Age 23 · Pro Esports Team Manager)",
+        "era": "2025-2026",
+        "path": "references/characters/CHAR_06_sreymom_denim.png",
+        "status": "READY",
+        "outfit": "Sleek black bob haircut with gold hoop earrings, cropped white denim jacket over black top, high-waisted black jeans, white high-top sneakers",
+    },
+]
+
+LOCATION_REFS = [
+    {"id": "LOC_01", "flow_tag": "@LOC01_Stairs", "name": "5:00 PM Golden-Hour School Stairwell", "path": "references/locations/LOC_01_school_stairwell.png", "status": "READY"},
+    {"id": "LOC_02", "flow_tag": "@LOC02_GamerRoom", "name": "Matharo's 2024 Modest RGB Gamer Bedroom", "path": "references/locations/LOC_02_matharo_gamer_room.png", "status": "READY"},
+    {"id": "LOC_03", "flow_tag": "@LOC03_AneyaRoom", "name": "Aneya's Warm Bedroom & Study Desk", "path": "references/locations/LOC_03_aneya_bedroom.png", "status": "READY"},
+    {"id": "LOC_04", "flow_tag": "@LOC04_Library", "name": "Indoor Sunlit University Library Study Hall", "path": "references/locations/LOC_04_university_library_campus.png", "status": "READY"},
+    {"id": "LOC_05", "flow_tag": "@LOC05_RainyStreet", "name": "Rain-Slicked Phnom Penh Shophouse Street at Night", "path": "references/locations/LOC_05_phnom_penh_shophouse_street.png", "status": "READY"},
+    {"id": "LOC_06", "flow_tag": "@LOC06_NightPark", "name": "Evening Riverside Park Bench Promenade", "path": "references/locations/LOC_06_riverside_park_bench.png", "status": "READY"},
+    {"id": "LOC_07", "flow_tag": "@LOC07_TeamRoom", "name": "Pro Esports 4-PC Team Practice & Scrim Room", "path": "references/locations/LOC_07_esports_practice_arena.png", "status": "READY"},
+    {"id": "LOC_08", "flow_tag": "@LOC08_Penthouse", "name": "Matharo's 2026 Modern Skyline Penthouse", "path": "references/locations/LOC_08_matharo_2026_penthouse.png", "status": "READY"},
+    {"id": "LOC_09", "flow_tag": "@LOC09_GlassCafe", "name": "Upscale Phnom Penh Glass-Wall Rainy Café", "path": "references/locations/LOC_09_upscale_2026_cafe.png", "status": "READY"},
+    {"id": "LOC_10", "flow_tag": "@LOC10_SunsetRoof", "name": "Golden-Hour Sunset Rooftop", "path": "references/locations/LOC_10_campus_sunset_rooftop.png", "status": "READY"},
+    {"id": "LOC_11", "flow_tag": "@LOC11_MatharoHouse", "name": "Matharo's Cambodian Family Shophouse Gate & Porch", "path": "references/locations/LOC_11_matharo_family_house_gate.png", "status": "READY"},
+    {"id": "LOC_12", "flow_tag": "@LOC12_AneyaVilla", "name": "Aneya's Upscale Phnom Penh Villa Gate & Wet Driveway", "path": "references/locations/LOC_12_aneya_villa_house_driveway.png", "status": "READY"},
+    {"id": "LOC_13", "flow_tag": "@LOC13_NightMarket", "name": "Phnom Penh Glowing Night Market & Boba Alley", "path": "references/locations/LOC_13_phnom_penh_night_market.png", "status": "READY"},
+    {"id": "LOC_14", "flow_tag": "@LOC14_CampusWalk", "name": "Sunlit Outdoor Phnom Penh University Courtyard & Gate", "path": "references/locations/LOC_14_outdoor_university_courtyard.png", "status": "READY"},
+    {"id": "LOC_15", "flow_tag": "@LOC15_ChampArena", "name": "Grand 2026 Pro Esports Championship Main Stage Arena", "path": "references/locations/LOC_15_championship_stage_arena.png", "status": "READY"},
+    {"id": "LOC_16", "flow_tag": "@LOC16_GoldenRiver", "name": "Golden-Hour Sunset Mekong Riverside Promenade", "path": "references/locations/LOC_16_golden_mekong_riverside.png", "status": "READY"},
+]
+
+VEHICLE_REFS = [
+    {"id": "VEH_01", "flow_tag": "@VEH01_PisethSedan", "name": "Piseth's Jet-Black Executive Luxury Sedan", "path": "references/vehicles/VEH_01_piseth_black_luxury_sedan.png", "status": "READY"},
+    {"id": "VEH_02", "flow_tag": "@VEH02_StudentMoto", "name": "Matharo's 2024 Matte-Navy Student Motorbike + 2 Helmets", "path": "references/vehicles/VEH_02_matharo_2024_student_motorbike.png", "status": "READY"},
+    {"id": "VEH_03", "flow_tag": "@VEH03_MatharoCoupe", "name": "Matharo's 2026 Satin Matte-Black Champion Coupe", "path": "references/vehicles/VEH_03_matharo_2026_matte_black_coupe.png", "status": "READY"},
+    {"id": "VEH_04", "flow_tag": "@VEH04_LuxuryCarInterior", "name": "Rainy Night Luxury Car Leather Cabin Interior", "path": "references/vehicles/VEH_04_luxury_car_rainy_interior.png", "status": "READY"},
+]
+
+PROP_REFS = [
+    {"id": "PROP_01", "flow_tag": "@PROP01_Notebook", "name": "Sky-Blue Study Book, Kraft Confession Notebook & Pen", "path": "references/props/PROP_01_textbook_and_kraft_notebook.png", "status": "READY"},
+    {"id": "PROP_02", "flow_tag": "@PROP02_Umbrella", "name": "Classic Open Matte-Black Rain Umbrella", "path": "references/props/PROP_02_matte_black_umbrella.png", "status": "READY"},
+    {"id": "PROP_03", "flow_tag": "@PROP03_BobaCups", "name": "Two Iced Brown-Sugar Boba Milk Tea Cups", "path": "references/props/PROP_03_iced_boba_milk_tea_pair.png", "status": "READY"},
+    {"id": "PROP_04", "flow_tag": "@PROP04_Smartphone", "name": "Sleek Matte-Black Smartphone (Glowing Chat UI)", "path": "references/props/PROP_04_black_smartphone.png", "status": "READY"},
+    {"id": "PROP_06", "flow_tag": "@PROP06_GoldTrophy", "name": "2026 Brushed-Gold & Crystal Championship Trophy", "path": "references/props/PROP_06_gold_esports_trophy.png", "status": "READY"},
+    {"id": "PROP_08", "flow_tag": "@PROP08_RoseBouquet", "name": "Piseth's Black-Wrapped Red Rose Bouquet", "path": "references/props/PROP_08_red_rose_bouquet.png", "status": "READY"},
+]
+
+OFFICIAL_POSTER_SPEC = {
+    "id": "POSTER_01",
+    "flow_tag": "@OfficialPoster",
+    "name": "SECOND CHOICE — Official Theatrical Series Poster",
+    "path": "POSTER_SECOND_CHOICE_OFFICIAL.png",
+    "status": "READY",
+}

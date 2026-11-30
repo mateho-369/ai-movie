@@ -1,0 +1,322 @@
+{
+  "episode": "EP18",
+  "slug": "EP18_stepping_into_his_world",
+  "title": "Stepping Into His World",
+  "khmer_title": "ឈានជើងចូលពិភពលោករបស់គាត់",
+  "era": "2026 (Inside the Esports Team Room & Jealousy Spark)",
+  "hook_summary": "Aneya brings homemade meals and hot ginger tea into Matharo's pro training room, wins over a protective Vuthy with sincere gratitude, and feels a sudden pang of jealousy watching sharp-minded Sreymom beside Matharo.",
+  "shot_count": 6,
+  "duration_sec": 36,
+  "credits_omni_360p_draft": 36,
+  "credits_smart_hybrid": 108,
+  "credits_omni_720p": 108,
+  "credits_all_lite": 36,
+  "credits_hybrid_recommended": 108,
+  "credits_all_fast": 108,
+  "lite_shots": 0,
+  "omni_shots": 6,
+  "workflow_mode": "Google Flow -> Omni 1.2 Flash -> Ingredients to Video (up to 10 refs + Voice Lock) -> Portrait 9:16 -> x1 Output",
+  "human_realism_engine": "v3.0 (Unretouched Skin Pores + Natural Blinks + Subtle Handheld Drift + Unquoted Colon Dialogue + 1s Precision)",
+  "shots": [
+    {
+      "shot_id": "EP18_SH01",
+      "episode": "EP18",
+      "episode_title": "Stepping Into His World",
+      "shot_number": 1,
+      "duration_sec": 6,
+      "time_window": "00s - 06s",
+      "primary_model": "Omni 1.2 Flash",
+      "recommended_veo_model": "Omni 1.2 Flash (720p -> 1080p Free)",
+      "credits_omni_360p_draft": 6,
+      "credits_omni_720p": 18,
+      "credits_smart_hybrid": 18,
+      "credits_lite": 6,
+      "credits_fast": 18,
+      "credits_recommended_hybrid": 18,
+      "beat_type": "COLD-OPEN VUTHY BLOCKS THE TEAM ROOM DOOR",
+      "era": "2026 (Inside the Esports Team Room & Jealousy Spark)",
+      "ingredients_count": 3,
+      "ingredients": [
+        {
+          "flow_tag": "@Aneya2026",
+          "id": "CHAR_02D",
+          "name": "Aneya (2026 · Age 23 Black Velvet Midi Dress)",
+          "path": "references/characters/CHAR_02D_aneya_2026_velvet_dress.png"
+        },
+        {
+          "flow_tag": "@Vuthy",
+          "id": "CHAR_05",
+          "name": "Vuthy (Age 18–24 · Matharo's Best Friend & Teammate)",
+          "path": "references/characters/CHAR_05_vuthy_flannel.png"
+        },
+        {
+          "flow_tag": "@LOC07_TeamRoom",
+          "id": "LOC_07",
+          "name": "Pro Esports 4-PC Team Practice & Scrim Room",
+          "path": "references/locations/LOC_07_esports_practice_arena.png"
+        }
+      ],
+      "locked_voice_tag": "@Voice_Vuthy",
+      "voice_style": "protective, skeptical best-friend voice",
+      "camera": "Candid eye-level handheld two-shot inside the lit team room entrance, shallow depth of field",
+      "subject_count_lock": "Only @Aneya2026 holding lunch boxes on the left and @Vuthy folding arms on the right stand in @LOC07_TeamRoom",
+      "human_realism_cues": "protective squint on Vuthy, polite humble posture on Aneya, authentic unsmoothed skin texture",
+      "action_1x": "Arriving at @LOC07_TeamRoom carrying warm meal boxes and a thermos, @Aneya2026 meets @Vuthy standing protectively in the doorway.",
+      "speaker": "Vuthy",
+      "dialogue": "Whoa—Aneya?! Captain's got Grand Finals this week. You're not here to shake his focus again, right?",
+      "sfx": "quiet PC studio hum, paper lunch bag rustle",
+      "google_flow_prompt": "Vertical 9:16 real-camera footage. Only @Aneya2026 holding lunch boxes on the left and @Vuthy folding arms on the right stand in @LOC07_TeamRoom. Candid eye-level handheld two-shot inside the lit team room entrance, shallow depth of field, subtle sensor grain, protective squint on Vuthy, polite humble posture on Aneya, authentic unsmoothed skin texture. Arriving at @LOC07_TeamRoom carrying warm meal boxes and a thermos, @Aneya2026 meets @Vuthy standing protectively in the doorway. In a protective, skeptical best-friend voice, @Vuthy says: Whoa—Aneya?! Captain's got Grand Finals this week. You're not here to shake his focus again, right? Sound design: quiet PC studio hum, paper lunch bag rustle. No music. Single continuous shot.",
+      "omni_talk_to_edit_fix": "Keep the characters, voices, dialogue, and blocking identical. Make skin texture raw and unretouched with visible pores, natural blinks, and authentic handheld camera lighting.",
+      "prompt_word_count": 109
+    },
+    {
+      "shot_id": "EP18_SH02",
+      "episode": "EP18",
+      "episode_title": "Stepping Into His World",
+      "shot_number": 2,
+      "duration_sec": 6,
+      "time_window": "06s - 12s",
+      "primary_model": "Omni 1.2 Flash",
+      "recommended_veo_model": "Omni 1.2 Flash (720p -> 1080p Free)",
+      "credits_omni_360p_draft": 6,
+      "credits_omni_720p": 18,
+      "credits_smart_hybrid": 18,
+      "credits_lite": 6,
+      "credits_fast": 18,
+      "credits_recommended_hybrid": 18,
+      "beat_type": "WINNING VUTHY'S RESPECT WITH HONESTY",
+      "era": "2026 (Inside the Esports Team Room & Jealousy Spark)",
+      "ingredients_count": 3,
+      "ingredients": [
+        {
+          "flow_tag": "@Aneya2026",
+          "id": "CHAR_02D",
+          "name": "Aneya (2026 · Age 23 Black Velvet Midi Dress)",
+          "path": "references/characters/CHAR_02D_aneya_2026_velvet_dress.png"
+        },
+        {
+          "flow_tag": "@Vuthy",
+          "id": "CHAR_05",
+          "name": "Vuthy (Age 18–24 · Matharo's Best Friend & Teammate)",
+          "path": "references/characters/CHAR_05_vuthy_flannel.png"
+        },
+        {
+          "flow_tag": "@LOC07_TeamRoom",
+          "id": "LOC_07",
+          "name": "Pro Esports 4-PC Team Practice & Scrim Room",
+          "path": "references/locations/LOC_07_esports_practice_arena.png"
+        }
+      ],
+      "locked_voice_tag": "@Voice_Aneya",
+      "voice_style": "sincere, grateful young woman's voice",
+      "camera": "Warm handheld close two-shot favoring @Aneya2026 handing over an extra box",
+      "subject_count_lock": "Only @Aneya2026 and @Vuthy appear in close two-shot inside @LOC07_TeamRoom",
+      "human_realism_cues": "sincere respectful bow of head, Vuthy's guard dropping with a surprised blink and sheepish grin",
+      "action_1x": "@Aneya2026 bows her head sincerely in @LOC07_TeamRoom and hands @Vuthy his own labeled meal box.",
+      "speaker": "Aneya",
+      "dialogue": "You kept him standing when I hurt him, Vuthy—thank you. I packed double portions for you too.",
+      "sfx": "meal box handoff, Vuthy's softened chuckle",
+      "google_flow_prompt": "Vertical 9:16 real-camera footage. Only @Aneya2026 and @Vuthy appear in close two-shot inside @LOC07_TeamRoom. Warm handheld close two-shot favoring @Aneya2026 handing over an extra box, subtle sensor grain, sincere respectful bow of head, Vuthy's guard dropping with a surprised blink and sheepish grin. @Aneya2026 bows her head sincerely in @LOC07_TeamRoom and hands @Vuthy his own labeled meal box. In a sincere, grateful young woman's voice, @Aneya2026 says: You kept him standing when I hurt him, Vuthy—thank you. I packed double portions for you too. Sound design: meal box handoff, Vuthy's softened chuckle. No music. Single continuous shot.",
+      "omni_talk_to_edit_fix": "Keep the characters, voices, dialogue, and blocking identical. Make skin texture raw and unretouched with visible pores, natural blinks, and authentic handheld camera lighting.",
+      "prompt_word_count": 97
+    },
+    {
+      "shot_id": "EP18_SH03",
+      "episode": "EP18",
+      "episode_title": "Stepping Into His World",
+      "shot_number": 3,
+      "duration_sec": 7,
+      "time_window": "12s - 19s",
+      "primary_model": "Omni 1.2 Flash",
+      "recommended_veo_model": "Omni 1.2 Flash (720p -> 1080p Free)",
+      "credits_omni_360p_draft": 7,
+      "credits_omni_720p": 21,
+      "credits_smart_hybrid": 21,
+      "credits_lite": 7,
+      "credits_fast": 21,
+      "credits_recommended_hybrid": 21,
+      "beat_type": "SPARK OF JEALOUSY — SREYMOM BESIDE MATHARO'S RIG",
+      "era": "2026 (Inside the Esports Team Room & Jealousy Spark)",
+      "ingredients_count": 3,
+      "ingredients": [
+        {
+          "flow_tag": "@Matharo2026Jersey",
+          "id": "CHAR_01E",
+          "name": "Matharo (2026 · Pro Esports Champion Jacket)",
+          "path": "references/characters/CHAR_01E_matharo_2026_esports_jersey.png"
+        },
+        {
+          "flow_tag": "@Sreymom",
+          "id": "CHAR_06",
+          "name": "Sreymom (Age 23 · Pro Esports Team Manager)",
+          "path": "references/characters/CHAR_06_sreymom_denim.png"
+        },
+        {
+          "flow_tag": "@LOC07_TeamRoom",
+          "id": "LOC_07",
+          "name": "Pro Esports 4-PC Team Practice & Scrim Room",
+          "path": "references/locations/LOC_07_esports_practice_arena.png"
+        }
+      ],
+      "locked_voice_tag": "@Voice_Sreymom",
+      "voice_style": "sharp, lively pro manager voice",
+      "camera": "Handheld medium two-shot from Aneya's doorway perspective across @LOC07_TeamRoom",
+      "subject_count_lock": "Only @Matharo2026Jersey seated at his monitor and @Sreymom leaning beside him appear in @LOC07_TeamRoom",
+      "human_realism_cues": "effortless teammate rapport, natural smiles and rapid screen-tracking eye movements",
+      "action_1x": "At the scrim desk in @LOC07_TeamRoom, @Sreymom leans close beside @Matharo2026Jersey's shoulder pointing at replay map timings as both share an easy laugh.",
+      "speaker": "Sreymom",
+      "dialogue": "Run that aggressive flank in Game Two and their captain won't breathe for ten minutes!",
+      "sfx": "crisp gaming mouse clicks, easy shared laugh",
+      "google_flow_prompt": "Vertical 9:16 real-camera footage. Only @Matharo2026Jersey seated at his monitor and @Sreymom leaning beside him appear in @LOC07_TeamRoom. Handheld medium two-shot from Aneya's doorway perspective across @LOC07_TeamRoom, subtle sensor grain, effortless teammate rapport, natural smiles and rapid screen-tracking eye movements. At the scrim desk in @LOC07_TeamRoom, @Sreymom leans close beside @Matharo2026Jersey's shoulder pointing at replay map timings as both share an easy laugh. In a sharp, lively pro manager voice, @Sreymom says: Run that aggressive flank in Game Two and their captain won't breathe for ten minutes! Sound design: crisp gaming mouse clicks, easy shared laugh. No music. Single continuous shot.",
+      "omni_talk_to_edit_fix": "Keep the characters, voices, dialogue, and blocking identical. Make skin texture raw and unretouched with visible pores, natural blinks, and authentic handheld camera lighting.",
+      "prompt_word_count": 101
+    },
+    {
+      "shot_id": "EP18_SH04",
+      "episode": "EP18",
+      "episode_title": "Stepping Into His World",
+      "shot_number": 4,
+      "duration_sec": 5,
+      "time_window": "19s - 24s",
+      "primary_model": "Omni 1.2 Flash",
+      "recommended_veo_model": "Omni 1.2 Flash (720p -> 1080p Free)",
+      "credits_omni_360p_draft": 5,
+      "credits_omni_720p": 15,
+      "credits_smart_hybrid": 15,
+      "credits_lite": 5,
+      "credits_fast": 15,
+      "credits_recommended_hybrid": 15,
+      "beat_type": "ANEYA'S TINY JEALOUS BLINK",
+      "era": "2026 (Inside the Esports Team Room & Jealousy Spark)",
+      "ingredients_count": 2,
+      "ingredients": [
+        {
+          "flow_tag": "@Aneya2026",
+          "id": "CHAR_02D",
+          "name": "Aneya (2026 · Age 23 Black Velvet Midi Dress)",
+          "path": "references/characters/CHAR_02D_aneya_2026_velvet_dress.png"
+        },
+        {
+          "flow_tag": "@LOC07_TeamRoom",
+          "id": "LOC_07",
+          "name": "Pro Esports 4-PC Team Practice & Scrim Room",
+          "path": "references/locations/LOC_07_esports_practice_arena.png"
+        }
+      ],
+      "locked_voice_tag": "@Voice_Aneya",
+      "voice_style": "quiet, self-aware young woman's murmur at clear volume",
+      "camera": "Tight candid handheld close-up on @Aneya2026's face, cool studio sidelight",
+      "subject_count_lock": "Only @Aneya2026 stands quietly near the doorway of @LOC07_TeamRoom",
+      "human_realism_cues": "involuntary tiny pout and quick blink tightening her grip on the ginger-tea thermos, visible skin pores",
+      "action_1x": "Watching from across @LOC07_TeamRoom, @Aneya2026 blinks twice in quiet surprise at how close and capable Sreymom looks beside Matharo.",
+      "speaker": "Aneya",
+      "dialogue": "Oh... that must be his team manager Sreymom.",
+      "sfx": "quiet room tone, soft fingers tightening on steel thermos",
+      "google_flow_prompt": "Vertical 9:16 real-camera footage. Only @Aneya2026 stands quietly near the doorway of @LOC07_TeamRoom. Tight candid handheld close-up on @Aneya2026's face, cool studio sidelight, subtle sensor grain, involuntary tiny pout and quick blink tightening her grip on the ginger-tea thermos, visible skin pores. Watching from across @LOC07_TeamRoom, @Aneya2026 blinks twice in quiet surprise at how close and capable Sreymom looks beside Matharo. In a quiet, self-aware young woman's murmur at clear volume, @Aneya2026 says: Oh... that must be his team manager Sreymom. Sound design: quiet room tone, soft fingers tightening on steel thermos. No music. Single continuous shot.",
+      "omni_talk_to_edit_fix": "Keep the characters, voices, dialogue, and blocking identical. Make skin texture raw and unretouched with visible pores, natural blinks, and authentic handheld camera lighting.",
+      "prompt_word_count": 97
+    },
+    {
+      "shot_id": "EP18_SH05",
+      "episode": "EP18",
+      "episode_title": "Stepping Into His World",
+      "shot_number": 5,
+      "duration_sec": 6,
+      "time_window": "24s - 30s",
+      "primary_model": "Omni 1.2 Flash",
+      "recommended_veo_model": "Omni 1.2 Flash (720p -> 1080p Free)",
+      "credits_omni_360p_draft": 6,
+      "credits_omni_720p": 18,
+      "credits_smart_hybrid": 18,
+      "credits_lite": 6,
+      "credits_fast": 18,
+      "credits_recommended_hybrid": 18,
+      "beat_type": "SREYMOM CONFRONTS ANEYA EYE TO EYE",
+      "era": "2026 (Inside the Esports Team Room & Jealousy Spark)",
+      "ingredients_count": 3,
+      "ingredients": [
+        {
+          "flow_tag": "@Aneya2026",
+          "id": "CHAR_02D",
+          "name": "Aneya (2026 · Age 23 Black Velvet Midi Dress)",
+          "path": "references/characters/CHAR_02D_aneya_2026_velvet_dress.png"
+        },
+        {
+          "flow_tag": "@Sreymom",
+          "id": "CHAR_06",
+          "name": "Sreymom (Age 23 · Pro Esports Team Manager)",
+          "path": "references/characters/CHAR_06_sreymom_denim.png"
+        },
+        {
+          "flow_tag": "@LOC07_TeamRoom",
+          "id": "LOC_07",
+          "name": "Pro Esports 4-PC Team Practice & Scrim Room",
+          "path": "references/locations/LOC_07_esports_practice_arena.png"
+        }
+      ],
+      "locked_voice_tag": "@Voice_Sreymom",
+      "voice_style": "cool, protective manager mezzo voice",
+      "camera": "Sharp eye-level handheld two-shot, shallow depth of field, studio LED lighting",
+      "subject_count_lock": "Only @Aneya2026 on the left and @Sreymom on the right face each other in @LOC07_TeamRoom",
+      "human_realism_cues": "cool protective authority on Sreymom, steady poised posture on Aneya, natural skin texture",
+      "action_1x": "Stepping over in @LOC07_TeamRoom, @Sreymom folds her arms in her white denim jacket and sizes @Aneya2026 up directly.",
+      "speaker": "Sreymom",
+      "dialogue": "So you're the famous five PM girl. Matharo played through a fever last year to reach finals—don't become his weakness.",
+      "sfx": "crisp studio silence, subtle denim rustle",
+      "google_flow_prompt": "Vertical 9:16 real-camera footage. Only @Aneya2026 on the left and @Sreymom on the right face each other in @LOC07_TeamRoom. Sharp eye-level handheld two-shot, shallow depth of field, studio LED lighting, subtle sensor grain, cool protective authority on Sreymom, steady poised posture on Aneya, natural skin texture. Stepping over in @LOC07_TeamRoom, @Sreymom folds her arms in her white denim jacket and sizes @Aneya2026 up directly. In a cool, protective manager mezzo voice, @Sreymom says: So you're the famous five PM girl. Matharo played through a fever last year to reach finals—don't become his weakness. Sound design: crisp studio silence, subtle denim rustle. No music. Single continuous shot.",
+      "omni_talk_to_edit_fix": "Keep the characters, voices, dialogue, and blocking identical. Make skin texture raw and unretouched with visible pores, natural blinks, and authentic handheld camera lighting.",
+      "prompt_word_count": 106
+    },
+    {
+      "shot_id": "EP18_SH06",
+      "episode": "EP18",
+      "episode_title": "Stepping Into His World",
+      "shot_number": 6,
+      "duration_sec": 6,
+      "time_window": "30s - 36s",
+      "primary_model": "Omni 1.2 Flash",
+      "recommended_veo_model": "Omni 1.2 Flash (720p -> 1080p Free)",
+      "credits_omni_360p_draft": 6,
+      "credits_omni_720p": 18,
+      "credits_smart_hybrid": 18,
+      "credits_lite": 6,
+      "credits_fast": 18,
+      "credits_recommended_hybrid": 18,
+      "beat_type": "EP18 CLIFFHANGER — ANEYA'S GRACEFUL MATURITY",
+      "era": "2026 (Inside the Esports Team Room & Jealousy Spark)",
+      "ingredients_count": 3,
+      "ingredients": [
+        {
+          "flow_tag": "@Aneya2026",
+          "id": "CHAR_02D",
+          "name": "Aneya (2026 · Age 23 Black Velvet Midi Dress)",
+          "path": "references/characters/CHAR_02D_aneya_2026_velvet_dress.png"
+        },
+        {
+          "flow_tag": "@Sreymom",
+          "id": "CHAR_06",
+          "name": "Sreymom (Age 23 · Pro Esports Team Manager)",
+          "path": "references/characters/CHAR_06_sreymom_denim.png"
+        },
+        {
+          "flow_tag": "@LOC07_TeamRoom",
+          "id": "LOC_07",
+          "name": "Pro Esports 4-PC Team Practice & Scrim Room",
+          "path": "references/locations/LOC_07_esports_practice_arena.png"
+        }
+      ],
+      "locked_voice_tag": "@Voice_Aneya",
+      "voice_style": "calm, dignified young woman's voice",
+      "camera": "Tight handheld close-up favoring @Aneya2026 setting the thermos down neatly",
+      "subject_count_lock": "Only @Aneya2026 sharp left and @Sreymom right edge stand in @LOC07_TeamRoom",
+      "human_realism_cues": "calm dignified gaze without defensiveness, flickering respect on Sreymom's brow",
+      "action_1x": "@Aneya2026 sets the hot ginger thermos cleanly on the side table of @LOC07_TeamRoom without interrupting Matharo's scrim.",
+      "speaker": "Aneya",
+      "dialogue": "I'm here to protect his focus, not break it. Tell him the ginger tea is hot for his wrist break.",
+      "sfx": "thermos base set cleanly on table, quiet footsteps turning out",
+      "google_flow_prompt": "Vertical 9:16 real-camera footage. Only @Aneya2026 sharp left and @Sreymom right edge stand in @LOC07_TeamRoom. Tight handheld close-up favoring @Aneya2026 setting the thermos down neatly, subtle sensor grain, calm dignified gaze without defensiveness, flickering respect on Sreymom's brow. @Aneya2026 sets the hot ginger thermos cleanly on the side table of @LOC07_TeamRoom without interrupting Matharo's scrim. In a calm, dignified young woman's voice, @Aneya2026 says: I'm here to protect his focus, not break it. Tell him the ginger tea is hot for his wrist break. Sound design: thermos base set cleanly on table, quiet footsteps turning out. No music. Single continuous shot.",
+      "omni_talk_to_edit_fix": "Keep the characters, voices, dialogue, and blocking identical. Make skin texture raw and unretouched with visible pores, natural blinks, and authentic handheld camera lighting.",
+      "prompt_word_count": 101
+    }
+  ]
+}

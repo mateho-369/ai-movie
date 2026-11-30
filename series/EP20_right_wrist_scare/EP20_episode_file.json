@@ -1,0 +1,334 @@
+{
+  "episode": "EP20",
+  "slug": "EP20_right_wrist_scare",
+  "title": "Right Wrist Scare",
+  "khmer_title": "របួសកដៃមុនថ្ងៃផ្តាច់ព្រ័ត្រ",
+  "era": "2026 (Late-Night Penthouse Care & Near-Kiss Confession)",
+  "hook_summary": "Alerted by Vuthy, Aneya rushes to Matharo's penthouse with pharmacy wraps and hot soup, carefully bandages his strained right wrist—revealing she secretly watched every match he played for two years.",
+  "shot_count": 6,
+  "duration_sec": 38,
+  "credits_omni_360p_draft": 38,
+  "credits_smart_hybrid": 106,
+  "credits_omni_720p": 114,
+  "credits_all_lite": 38,
+  "credits_hybrid_recommended": 106,
+  "credits_all_fast": 114,
+  "lite_shots": 1,
+  "omni_shots": 5,
+  "workflow_mode": "Google Flow -> Omni 1.2 Flash -> Ingredients to Video (up to 10 refs + Voice Lock) -> Portrait 9:16 -> x1 Output",
+  "human_realism_engine": "v3.0 (Unretouched Skin Pores + Natural Blinks + Subtle Handheld Drift + Unquoted Colon Dialogue + 1s Precision)",
+  "shots": [
+    {
+      "shot_id": "EP20_SH01",
+      "episode": "EP20",
+      "episode_title": "Right Wrist Scare",
+      "shot_number": 1,
+      "duration_sec": 6,
+      "time_window": "00s - 06s",
+      "primary_model": "Omni 1.2 Flash",
+      "recommended_veo_model": "Omni 1.2 Flash (720p -> 1080p Free)",
+      "credits_omni_360p_draft": 6,
+      "credits_omni_720p": 18,
+      "credits_smart_hybrid": 18,
+      "credits_lite": 6,
+      "credits_fast": 18,
+      "credits_recommended_hybrid": 18,
+      "beat_type": "COLD-OPEN BREATHLESS ARRIVAL AT PENTHOUSE DOOR",
+      "era": "2026 (Late-Night Penthouse Care & Near-Kiss Confession)",
+      "ingredients_count": 3,
+      "ingredients": [
+        {
+          "flow_tag": "@Aneya2026",
+          "id": "CHAR_02D",
+          "name": "Aneya (2026 · Age 23 Black Velvet Midi Dress)",
+          "path": "references/characters/CHAR_02D_aneya_2026_velvet_dress.png"
+        },
+        {
+          "flow_tag": "@Matharo2026",
+          "id": "CHAR_01D",
+          "name": "Matharo (2026 · Age 24 Master Black Knit)",
+          "path": "references/characters/CHAR_01D_matharo_2026_black_knit.png"
+        },
+        {
+          "flow_tag": "@LOC08_Penthouse",
+          "id": "LOC_08",
+          "name": "Matharo's 2026 Modern Skyline Penthouse",
+          "path": "references/locations/LOC_08_matharo_2026_penthouse.png"
+        }
+      ],
+      "locked_voice_tag": "@Voice_Aneya",
+      "voice_style": "urgent, caring young woman's voice",
+      "camera": "Candid eye-level handheld two-shot, warm penthouse hallway light",
+      "subject_count_lock": "Only @Aneya2026 arriving left and @Matharo2026 opening the door right stand in @LOC08_Penthouse foyer",
+      "human_realism_cues": "slight breathless chest rise, flushed cheeks, surprised softened eyes on Matharo",
+      "action_1x": "@Matharo2026 opens the door of @LOC08_Penthouse with his left hand to find @Aneya2026 breathless holding a white pharmacy bag and hot soup container.",
+      "speaker": "Aneya",
+      "dialogue": "Vuthy texted me you refused to stop practicing! Sit on the sofa right now and give me your hand.",
+      "sfx": "penthouse door latch click, crisp pharmacy paper bag rustle",
+      "google_flow_prompt": "Vertical 9:16 real-camera footage. Only @Aneya2026 arriving left and @Matharo2026 opening the door right stand in @LOC08_Penthouse foyer. Candid eye-level handheld two-shot, warm penthouse hallway light, subtle sensor grain, slight breathless chest rise, flushed cheeks, surprised softened eyes on Matharo. @Matharo2026 opens the door of @LOC08_Penthouse with his left hand to find @Aneya2026 breathless holding a white pharmacy bag and hot soup container. In a urgent, caring young woman's voice, @Aneya2026 says: Vuthy texted me you refused to stop practicing! Sit on the sofa right now and give me your hand. Sound design: penthouse door latch click, crisp pharmacy paper bag rustle. No music. Single continuous shot.",
+      "omni_talk_to_edit_fix": "Keep the characters, voices, dialogue, and blocking identical. Make skin texture raw and unretouched with visible pores, natural blinks, and authentic handheld camera lighting.",
+      "prompt_word_count": 107
+    },
+    {
+      "shot_id": "EP20_SH02",
+      "episode": "EP20",
+      "episode_title": "Right Wrist Scare",
+      "shot_number": 2,
+      "duration_sec": 7,
+      "time_window": "06s - 13s",
+      "primary_model": "Omni 1.2 Flash",
+      "recommended_veo_model": "Omni 1.2 Flash (720p -> 1080p Free)",
+      "credits_omni_360p_draft": 7,
+      "credits_omni_720p": 21,
+      "credits_smart_hybrid": 21,
+      "credits_lite": 7,
+      "credits_fast": 21,
+      "credits_recommended_hybrid": 21,
+      "beat_type": "TENDER ELASTIC WRIST WRAP ON THE SOFA",
+      "era": "2026 (Late-Night Penthouse Care & Near-Kiss Confession)",
+      "ingredients_count": 3,
+      "ingredients": [
+        {
+          "flow_tag": "@Matharo2026",
+          "id": "CHAR_01D",
+          "name": "Matharo (2026 · Age 24 Master Black Knit)",
+          "path": "references/characters/CHAR_01D_matharo_2026_black_knit.png"
+        },
+        {
+          "flow_tag": "@Aneya2026",
+          "id": "CHAR_02D",
+          "name": "Aneya (2026 · Age 23 Black Velvet Midi Dress)",
+          "path": "references/characters/CHAR_02D_aneya_2026_velvet_dress.png"
+        },
+        {
+          "flow_tag": "@LOC08_Penthouse",
+          "id": "LOC_08",
+          "name": "Matharo's 2026 Modern Skyline Penthouse",
+          "path": "references/locations/LOC_08_matharo_2026_penthouse.png"
+        }
+      ],
+      "locked_voice_tag": "@Voice_Matharo",
+      "voice_style": "soft, curious low baritone",
+      "camera": "Intimate handheld close two-shot bathed in warm floor-lamp glow, shallow depth of field",
+      "subject_count_lock": "Only @Matharo2026 on the left and @Aneya2026 on the right sit close on the sofa of @LOC08_Penthouse",
+      "human_realism_cues": "gentle focused fingers wrapping bandage, visible skin pores, Matharo's quiet blink watching her eyelashes",
+      "action_1x": "Seated close on @LOC08_Penthouse sofa, @Aneya2026 wraps a cooling support bandage around @Matharo2026's right wrist with practiced gentleness.",
+      "speaker": "Matharo",
+      "dialogue": "When did an economics major learn how to tape a player's wrist tendon properly?",
+      "sfx": "soft elastic bandage stretch and velcro press, quiet warm room tone",
+      "google_flow_prompt": "Vertical 9:16 real-camera footage. Only @Matharo2026 on the left and @Aneya2026 on the right sit close on the sofa of @LOC08_Penthouse. Intimate handheld close two-shot bathed in warm floor-lamp glow, shallow depth of field, subtle sensor grain, gentle focused fingers wrapping bandage, visible skin pores, Matharo's quiet blink watching her eyelashes. Seated close on @LOC08_Penthouse sofa, @Aneya2026 wraps a cooling support bandage around @Matharo2026's right wrist with practiced gentleness. In a soft, curious low baritone, @Matharo2026 says: When did an economics major learn how to tape a player's wrist tendon properly? Sound design: soft elastic bandage stretch and velcro press, quiet warm room tone. No music. Single continuous shot.",
+      "omni_talk_to_edit_fix": "Keep the characters, voices, dialogue, and blocking identical. Make skin texture raw and unretouched with visible pores, natural blinks, and authentic handheld camera lighting.",
+      "prompt_word_count": 109
+    },
+    {
+      "shot_id": "EP20_SH03",
+      "episode": "EP20",
+      "episode_title": "Right Wrist Scare",
+      "shot_number": 3,
+      "duration_sec": 7,
+      "time_window": "13s - 20s",
+      "primary_model": "Omni 1.2 Flash",
+      "recommended_veo_model": "Omni 1.2 Flash (720p -> 1080p Free)",
+      "credits_omni_360p_draft": 7,
+      "credits_omni_720p": 21,
+      "credits_smart_hybrid": 21,
+      "credits_lite": 7,
+      "credits_fast": 21,
+      "credits_recommended_hybrid": 21,
+      "beat_type": "SHE WATCHED EVERY SINGLE MATCH FOR TWO YEARS",
+      "era": "2026 (Late-Night Penthouse Care & Near-Kiss Confession)",
+      "ingredients_count": 3,
+      "ingredients": [
+        {
+          "flow_tag": "@Aneya2026",
+          "id": "CHAR_02D",
+          "name": "Aneya (2026 · Age 23 Black Velvet Midi Dress)",
+          "path": "references/characters/CHAR_02D_aneya_2026_velvet_dress.png"
+        },
+        {
+          "flow_tag": "@Matharo2026",
+          "id": "CHAR_01D",
+          "name": "Matharo (2026 · Age 24 Master Black Knit)",
+          "path": "references/characters/CHAR_01D_matharo_2026_black_knit.png"
+        },
+        {
+          "flow_tag": "@LOC08_Penthouse",
+          "id": "LOC_08",
+          "name": "Matharo's 2026 Modern Skyline Penthouse",
+          "path": "references/locations/LOC_08_matharo_2026_penthouse.png"
+        }
+      ],
+      "locked_voice_tag": "@Voice_Aneya",
+      "voice_style": "soft, honest young woman's voice",
+      "camera": "Tight candid close-up onto @Aneya2026 glancing shyly up from his wrist, warm tungsten key light",
+      "subject_count_lock": "Only @Matharo2026 soft left and @Aneya2026 sharp right sit inches apart in @LOC08_Penthouse",
+      "human_realism_cues": "subtle blush across cheeks and nose bridge, honest vulnerable blink, unsmoothed skin texture",
+      "action_1x": "Fastening the wrap clip cleanly in @LOC08_Penthouse, @Aneya2026 looks up into @Matharo2026's eyes admitting her quiet devotion.",
+      "speaker": "Aneya",
+      "dialogue": "I watched every match livestream you played for two years. You always rub your right wrist after Game Three.",
+      "sfx": "small metal clip click, quiet breath in night apartment",
+      "google_flow_prompt": "Vertical 9:16 real-camera footage. Only @Matharo2026 soft left and @Aneya2026 sharp right sit inches apart in @LOC08_Penthouse. Tight candid close-up onto @Aneya2026 glancing shyly up from his wrist, warm tungsten key light, subtle sensor grain, subtle blush across cheeks and nose bridge, honest vulnerable blink, unsmoothed skin texture. Fastening the wrap clip cleanly in @LOC08_Penthouse, @Aneya2026 looks up into @Matharo2026's eyes admitting her quiet devotion. In a soft, honest young woman's voice, @Aneya2026 says: I watched every match livestream you played for two years. You always rub your right wrist after Game Three. Sound design: small metal clip click, quiet breath in night apartment. No music. Single continuous shot.",
+      "omni_talk_to_edit_fix": "Keep the characters, voices, dialogue, and blocking identical. Make skin texture raw and unretouched with visible pores, natural blinks, and authentic handheld camera lighting.",
+      "prompt_word_count": 109
+    },
+    {
+      "shot_id": "EP20_SH04",
+      "episode": "EP20",
+      "episode_title": "Right Wrist Scare",
+      "shot_number": 4,
+      "duration_sec": 6,
+      "time_window": "20s - 26s",
+      "primary_model": "Omni 1.2 Flash",
+      "recommended_veo_model": "Omni 1.2 Flash (720p -> 1080p Free)",
+      "credits_omni_360p_draft": 6,
+      "credits_omni_720p": 18,
+      "credits_smart_hybrid": 18,
+      "credits_lite": 6,
+      "credits_fast": 18,
+      "credits_recommended_hybrid": 18,
+      "beat_type": "HEARTBEAT NEAR-KISS — HIS ARMOR MELTS",
+      "era": "2026 (Late-Night Penthouse Care & Near-Kiss Confession)",
+      "ingredients_count": 3,
+      "ingredients": [
+        {
+          "flow_tag": "@Matharo2026",
+          "id": "CHAR_01D",
+          "name": "Matharo (2026 · Age 24 Master Black Knit)",
+          "path": "references/characters/CHAR_01D_matharo_2026_black_knit.png"
+        },
+        {
+          "flow_tag": "@Aneya2026",
+          "id": "CHAR_02D",
+          "name": "Aneya (2026 · Age 23 Black Velvet Midi Dress)",
+          "path": "references/characters/CHAR_02D_aneya_2026_velvet_dress.png"
+        },
+        {
+          "flow_tag": "@LOC08_Penthouse",
+          "id": "LOC_08",
+          "name": "Matharo's 2026 Modern Skyline Penthouse",
+          "path": "references/locations/LOC_08_matharo_2026_penthouse.png"
+        }
+      ],
+      "locked_voice_tag": "@Voice_Matharo",
+      "voice_style": "low, tender, unguarded baritone",
+      "camera": "Ultra-intimate handheld chest-up two-shot, subtle breathing drift, warm skyline bokeh behind them",
+      "subject_count_lock": "Only @Matharo2026 and @Aneya2026 appear in intimate close-up on @LOC08_Penthouse sofa",
+      "human_realism_cues": "natural throat swallow, soft eye saccades between eyes and lips, tender fingertip brush",
+      "action_1x": "In @LOC08_Penthouse, @Matharo2026 raises his left hand to gently tuck a loose tendril of hair behind @Aneya2026's pearl earring, leaning inches closer.",
+      "speaker": "Matharo",
+      "dialogue": "Careful, Aneya. Keep taking care of me like this and my walls won't last the week.",
+      "sfx": "soft hair and knit sleeve brush, quiet heartbeat stillness",
+      "google_flow_prompt": "Vertical 9:16 real-camera footage. Only @Matharo2026 and @Aneya2026 appear in intimate close-up on @LOC08_Penthouse sofa. Ultra-intimate handheld chest-up two-shot, subtle breathing drift, warm skyline bokeh behind them, subtle sensor grain, natural throat swallow, soft eye saccades between eyes and lips, tender fingertip brush. In @LOC08_Penthouse, @Matharo2026 raises his left hand to gently tuck a loose tendril of hair behind @Aneya2026's pearl earring, leaning inches closer. In a low, tender, unguarded baritone, @Matharo2026 says: Careful, Aneya. Keep taking care of me like this and my walls won't last the week. Sound design: soft hair and knit sleeve brush, quiet heartbeat stillness. No music. Single continuous shot.",
+      "omni_talk_to_edit_fix": "Keep the characters, voices, dialogue, and blocking identical. Make skin texture raw and unretouched with visible pores, natural blinks, and authentic handheld camera lighting.",
+      "prompt_word_count": 105
+    },
+    {
+      "shot_id": "EP20_SH05",
+      "episode": "EP20",
+      "episode_title": "Right Wrist Scare",
+      "shot_number": 5,
+      "duration_sec": 6,
+      "time_window": "26s - 32s",
+      "primary_model": "Omni 1.2 Flash",
+      "recommended_veo_model": "Omni 1.2 Flash (or Veo 3.1 - Lite 10cr)",
+      "credits_omni_360p_draft": 6,
+      "credits_omni_720p": 18,
+      "credits_smart_hybrid": 10,
+      "credits_lite": 6,
+      "credits_fast": 18,
+      "credits_recommended_hybrid": 10,
+      "beat_type": "PAIN-FREE SUNSET ROOFTOP BREATHER",
+      "era": "2026 (Late-Night Penthouse Care & Near-Kiss Confession)",
+      "ingredients_count": 3,
+      "ingredients": [
+        {
+          "flow_tag": "@Matharo2026",
+          "id": "CHAR_01D",
+          "name": "Matharo (2026 · Age 24 Master Black Knit)",
+          "path": "references/characters/CHAR_01D_matharo_2026_black_knit.png"
+        },
+        {
+          "flow_tag": "@Aneya2026",
+          "id": "CHAR_02D",
+          "name": "Aneya (2026 · Age 23 Black Velvet Midi Dress)",
+          "path": "references/characters/CHAR_02D_aneya_2026_velvet_dress.png"
+        },
+        {
+          "flow_tag": "@LOC10_SunsetRoof",
+          "id": "LOC_10",
+          "name": "Golden-Hour Sunset Rooftop",
+          "path": "references/locations/LOC_10_campus_sunset_rooftop.png"
+        }
+      ],
+      "locked_voice_tag": "@Voice_Matharo",
+      "voice_style": "relaxed, grateful baritone",
+      "camera": "Warm golden-hour handheld medium two-shot overlooking Phnom Penh at 5:00 PM",
+      "subject_count_lock": "Only @Matharo2026 and @Aneya2026 stand at the golden railing of @LOC10_SunsetRoof",
+      "human_realism_cues": "sun-warmed real skin texture, wind moving hair naturally, relaxed genuine smiles",
+      "action_1x": "Next afternoon on golden @LOC10_SunsetRoof, @Matharo2026 flexes his rested right wrist pain-free and clinks a cold coffee can lightly against @Aneya2026's.",
+      "speaker": "Matharo",
+      "dialogue": "Zero pain today. Guess my personal team doctor knows what she's doing.",
+      "sfx": "aluminum coffee can clink, warm rooftop breeze",
+      "google_flow_prompt": "Vertical 9:16 real-camera footage. Only @Matharo2026 and @Aneya2026 stand at the golden railing of @LOC10_SunsetRoof. Warm golden-hour handheld medium two-shot overlooking Phnom Penh at 5:00 PM, subtle sensor grain, sun-warmed real skin texture, wind moving hair naturally, relaxed genuine smiles. Next afternoon on golden @LOC10_SunsetRoof, @Matharo2026 flexes his rested right wrist pain-free and clinks a cold coffee can lightly against @Aneya2026's. In a relaxed, grateful baritone, @Matharo2026 says: Zero pain today. Guess my personal team doctor knows what she's doing. Sound design: aluminum coffee can clink, warm rooftop breeze. No music. Single continuous shot.",
+      "omni_talk_to_edit_fix": "Keep the characters, voices, dialogue, and blocking identical. Make skin texture raw and unretouched with visible pores, natural blinks, and authentic handheld camera lighting.",
+      "prompt_word_count": 94
+    },
+    {
+      "shot_id": "EP20_SH06",
+      "episode": "EP20",
+      "episode_title": "Right Wrist Scare",
+      "shot_number": 6,
+      "duration_sec": 6,
+      "time_window": "32s - 38s",
+      "primary_model": "Omni 1.2 Flash",
+      "recommended_veo_model": "Omni 1.2 Flash (720p -> 1080p Free)",
+      "credits_omni_360p_draft": 6,
+      "credits_omni_720p": 18,
+      "credits_smart_hybrid": 18,
+      "credits_lite": 6,
+      "credits_fast": 18,
+      "credits_recommended_hybrid": 18,
+      "beat_type": "EP20 HOOK — TAKING A NEW SUNSET PHOTO",
+      "era": "2026 (Late-Night Penthouse Care & Near-Kiss Confession)",
+      "ingredients_count": 4,
+      "ingredients": [
+        {
+          "flow_tag": "@Matharo2026",
+          "id": "CHAR_01D",
+          "name": "Matharo (2026 · Age 24 Master Black Knit)",
+          "path": "references/characters/CHAR_01D_matharo_2026_black_knit.png"
+        },
+        {
+          "flow_tag": "@Aneya2026",
+          "id": "CHAR_02D",
+          "name": "Aneya (2026 · Age 23 Black Velvet Midi Dress)",
+          "path": "references/characters/CHAR_02D_aneya_2026_velvet_dress.png"
+        },
+        {
+          "flow_tag": "@PROP04_Smartphone",
+          "id": "PROP_04",
+          "name": "Sleek Matte-Black Smartphone (Glowing Chat UI)",
+          "path": "references/props/PROP_04_black_smartphone.png"
+        },
+        {
+          "flow_tag": "@LOC10_SunsetRoof",
+          "id": "LOC_10",
+          "name": "Golden-Hour Sunset Rooftop",
+          "path": "references/locations/LOC_10_campus_sunset_rooftop.png"
+        }
+      ],
+      "locked_voice_tag": "@Voice_Aneya",
+      "voice_style": "bright, teasing happy voice",
+      "camera": "Tight joyful handheld two-shot backlit by blazing amber sunset flare",
+      "subject_count_lock": "Only @Matharo2026 and @Aneya2026 pose close together on @LOC10_SunsetRoof",
+      "human_realism_cues": "candid laughing eye crinkles, warm arm around her shoulder, authentic skin pores",
+      "action_1x": "On @LOC10_SunsetRoof, @Matharo2026 holds up his own @PROP04_Smartphone this time and pulls @Aneya2026 smoothly against his shoulder as the shutter clicks.",
+      "speaker": "Aneya",
+      "dialogue": "You threw out our old sunset photo, didn't you? Promise me you'll never delete this one!",
+      "sfx": "crisp phone camera shutter click, joyful laugh",
+      "google_flow_prompt": "Vertical 9:16 real-camera footage. Only @Matharo2026 and @Aneya2026 pose close together on @LOC10_SunsetRoof. Tight joyful handheld two-shot backlit by blazing amber sunset flare, subtle sensor grain, candid laughing eye crinkles, warm arm around her shoulder, authentic skin pores. On @LOC10_SunsetRoof, @Matharo2026 holds up his own @PROP04_Smartphone this time and pulls @Aneya2026 smoothly against his shoulder as the shutter clicks. In a bright, teasing happy voice, @Aneya2026 says: You threw out our old sunset photo, didn't you? Promise me you'll never delete this one! Sound design: crisp phone camera shutter click, joyful laugh. No music. Single continuous shot.",
+      "omni_talk_to_edit_fix": "Keep the characters, voices, dialogue, and blocking identical. Make skin texture raw and unretouched with visible pores, natural blinks, and authentic handheld camera lighting.",
+      "prompt_word_count": 97
+    }
+  ]
+}

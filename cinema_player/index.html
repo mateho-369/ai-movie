@@ -3,1169 +3,848 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>SECOND CHOICE (ជម្រើសទីពីរ) — 16-Episode Director's Cut Cinema Player</title>
+  <title>SECOND CHOICE (ជម្រើសទីពីរ) — Pure-Reference Studio & Internet AI Model Check</title>
   <style>
     :root {
-      --bg: #080a0e;
-      --panel: #10141d;
-      --panel-2: #161c28;
-      --border: rgba(255, 255, 255, 0.09);
-      --gold: #f5c869;
-      --gold-soft: rgba(245, 200, 105, 0.16);
-      --emerald: #4ade80;
-      --cyan: #38bdf8;
-      --rose: #fb7185;
-      --text: #f3f6fc;
-      --muted: #9aa6bc;
+      --bg: #0a0b0f;
+      --panel: #13151d;
+      --panel-2: #1b1e2a;
+      --border: #282d3e;
+      --gold: #f4c96b;
+      --accent: #56b4ff;
+      --green: #38d399;
+      --red: #ff6b7a;
+      --text: #f3f5fa;
+      --muted: #9aa3b8;
     }
     * { box-sizing: border-box; margin: 0; padding: 0; }
-    html, body {
-      height: 100%;
-      background: radial-gradient(circle at 50% 15%, #171e2e 0%, #07090d 70%);
+    body {
+      background: var(--bg);
       color: var(--text);
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans Khmer", sans-serif;
-      overflow: hidden;
-    }
-    .app {
-      display: grid;
-      grid-template-columns: 300px minmax(0, 1fr) 340px;
-      height: 100vh;
-      width: 100vw;
-    }
-    /* Left Sidebar: Episode List */
-    .sidebar {
-      background: rgba(13, 17, 25, 0.94);
-      border-right: 1px solid var(--border);
-      display: flex;
-      flex-direction: column;
-      overflow: hidden;
-    }
-    .brand {
-      padding: 16px 18px 14px;
-      border-bottom: 1px solid var(--border);
-      background: linear-gradient(180deg, rgba(245,200,105,0.09), transparent);
-    }
-    .brand-kicker {
-      font-size: 10px;
-      letter-spacing: 0.14em;
-      text-transform: uppercase;
-      color: var(--gold);
-      font-weight: 700;
-    }
-    .brand-title {
-      font-size: 18px;
-      font-weight: 800;
-      margin-top: 3px;
-      display: flex;
-      align-items: baseline;
-      gap: 8px;
-    }
-    .brand-title span {
-      font-size: 13px;
-      color: var(--muted);
-      font-weight: 500;
-    }
-    .brand-stats {
-      margin-top: 6px;
-      font-size: 11px;
-      color: var(--muted);
-      display: flex;
-      gap: 8px;
-      flex-wrap: wrap;
-    }
-    .stat-pill {
-      padding: 2px 7px;
-      border-radius: 99px;
-      background: rgba(255,255,255,0.05);
-      border: 1px solid var(--border);
-    }
-    .ep-list {
-      flex: 1;
-      overflow-y: auto;
-      padding: 10px;
-      display: flex;
-      flex-direction: column;
-      gap: 6px;
-    }
-    .ep-card {
-      padding: 10px 12px;
-      border-radius: 10px;
-      background: rgba(255,255,255,0.025);
-      border: 1px solid transparent;
-      cursor: pointer;
-      transition: all 0.16s ease;
-      text-align: left;
-      color: inherit;
-    }
-    .ep-card:hover {
-      background: rgba(255,255,255,0.06);
-      border-color: rgba(255,255,255,0.12);
-    }
-    .ep-card.active {
-      background: var(--gold-soft);
-      border-color: rgba(245, 200, 105, 0.55);
-      box-shadow: 0 4px 18px rgba(0,0,0,0.35);
-    }
-    .ep-card-top {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      font-size: 11px;
-      color: var(--gold);
-      font-weight: 700;
-    }
-    .era-tag {
-      font-size: 10px;
-      padding: 1px 6px;
-      border-radius: 99px;
-      background: rgba(255,255,255,0.08);
-      color: var(--text);
-      font-weight: 600;
-    }
-    .ep-card-title {
-      font-size: 13px;
-      font-weight: 700;
-      margin-top: 3px;
-      color: #fff;
-    }
-    .ep-card-km {
-      font-size: 11.5px;
-      color: var(--muted);
-      margin-top: 2px;
-    }
-
-    /* Center Stage: 9:16 Vertical Cinema Screen */
-    .stage {
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      padding: 12px 16px;
-      position: relative;
-      min-width: 0;
-    }
-    .top-bar {
-      width: 100%;
-      max-width: 520px;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      margin-bottom: 8px;
-      gap: 8px;
-    }
-    .btn {
-      background: rgba(255,255,255,0.07);
-      border: 1px solid var(--border);
-      color: var(--text);
-      padding: 6px 11px;
-      border-radius: 8px;
-      font-size: 12px;
-      font-weight: 600;
-      cursor: pointer;
-      transition: all 0.15s ease;
-      display: inline-flex;
-      align-items: center;
-      gap: 5px;
-    }
-    .btn:hover { background: rgba(255,255,255,0.13); }
-    .btn.gold {
-      background: rgba(245, 200, 105, 0.18);
-      border-color: rgba(245, 200, 105, 0.55);
-      color: var(--gold);
-    }
-    .btn.active-sound {
-      background: rgba(74, 222, 128, 0.18);
-      border-color: rgba(74, 222, 128, 0.55);
-      color: var(--emerald);
-    }
-
-    .phone-frame {
-      position: relative;
-      height: calc(100vh - 122px);
-      max-height: 830px;
-      aspect-ratio: 9 / 16;
-      background: #000;
-      border-radius: 22px;
-      overflow: hidden;
-      box-shadow: 0 24px 70px rgba(0, 0, 0, 0.85), 0 0 0 1px rgba(255,255,255,0.14);
-      user-select: none;
-    }
-    .frame-layer {
-      position: absolute;
-      inset: 0;
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      will-change: transform, opacity;
-      transform-origin: center center;
-      transition: opacity 0.42s ease;
-    }
-    #fxCanvas {
-      position: absolute;
-      inset: 0;
-      width: 100%;
-      height: 100%;
-      pointer-events: none;
-      z-index: 4;
-    }
-    .cinema-vignette {
-      position: absolute;
-      inset: 0;
-      background: linear-gradient(
-        180deg,
-        rgba(0,0,0,0.52) 0%,
-        rgba(0,0,0,0.04) 22%,
-        rgba(0,0,0,0.06) 56%,
-        rgba(0,0,0,0.84) 86%,
-        rgba(0,0,0,0.95) 100%
-      );
-      pointer-events: none;
-      z-index: 5;
-    }
-    /* Story-segment progress bars at top of 9:16 screen */
-    .story-bars {
-      position: absolute;
-      top: 10px;
-      left: 12px;
-      right: 12px;
-      display: flex;
-      gap: 4px;
-      z-index: 10;
-    }
-    .story-seg {
-      flex: 1;
-      height: 3px;
-      background: rgba(255,255,255,0.24);
-      border-radius: 99px;
-      overflow: hidden;
-      cursor: pointer;
-    }
-    .story-seg-fill {
-      height: 100%;
-      width: 0%;
-      background: var(--gold);
-      border-radius: 99px;
-    }
-    /* Top HUD inside 9:16 screen */
-    .screen-hud-top {
-      position: absolute;
-      top: 20px;
-      left: 14px;
-      right: 14px;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      z-index: 10;
-      pointer-events: none;
-    }
-    .ep-pill {
-      background: rgba(8, 10, 15, 0.68);
-      backdrop-filter: blur(8px);
-      border: 1px solid rgba(255,255,255,0.15);
-      padding: 4px 10px;
-      border-radius: 99px;
-      font-size: 11px;
-      font-weight: 700;
-      color: #fff;
-    }
-    .ep-pill em {
-      font-style: normal;
-      color: var(--gold);
-      margin-right: 5px;
-    }
-    .cam-pill {
-      background: rgba(8, 10, 15, 0.68);
-      backdrop-filter: blur(8px);
-      border: 1px solid rgba(56, 189, 248, 0.35);
-      padding: 4px 9px;
-      border-radius: 99px;
-      font-size: 10px;
-      font-weight: 700;
-      color: var(--cyan);
-      letter-spacing: 0.04em;
-    }
-
-    /* Episode Title Splash Banner */
-    .ep-splash {
-      position: absolute;
-      top: 62px;
-      left: 16px;
-      right: 16px;
-      text-align: center;
-      z-index: 9;
-      pointer-events: none;
-      opacity: 0;
-      transform: translateY(-6px);
-      transition: all 0.45s ease;
-    }
-    .ep-splash.visible {
-      opacity: 1;
-      transform: translateY(0);
-    }
-    .ep-splash-era {
-      display: inline-block;
-      padding: 2px 10px;
-      border-radius: 99px;
-      background: rgba(245, 200, 105, 0.22);
-      border: 1px solid rgba(245, 200, 105, 0.6);
-      color: var(--gold);
-      font-size: 11px;
-      font-weight: 800;
-      letter-spacing: 0.1em;
-    }
-    .ep-splash-name {
-      margin-top: 5px;
-      font-size: 17px;
-      font-weight: 800;
-      text-shadow: 0 2px 14px rgba(0,0,0,0.95);
-    }
-
-    /* Subtitle Box at Bottom of 9:16 Screen */
-    .subtitle-zone {
-      position: absolute;
-      left: 14px;
-      right: 14px;
-      bottom: 16px;
-      z-index: 10;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      text-align: center;
-      gap: 6px;
-      pointer-events: none;
-    }
-    .speaker-badge {
-      padding: 3px 11px;
-      border-radius: 99px;
-      font-size: 10.5px;
-      font-weight: 800;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      background: rgba(245, 200, 105, 0.22);
-      border: 1px solid rgba(245, 200, 105, 0.65);
-      color: var(--gold);
-      box-shadow: 0 4px 12px rgba(0,0,0,0.5);
-    }
-    .sub-card {
-      width: 100%;
-      background: rgba(7, 9, 14, 0.76);
-      backdrop-filter: blur(10px);
-      border: 1px solid rgba(255,255,255,0.13);
-      border-radius: 14px;
-      padding: 10px 13px;
-      box-shadow: 0 8px 28px rgba(0,0,0,0.65);
-    }
-    .sub-km {
-      font-size: 14px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
       line-height: 1.5;
-      font-weight: 600;
-      color: #fff8e7;
-      text-shadow: 0 1px 4px rgba(0,0,0,0.9);
     }
-    .sub-en {
-      font-size: 12.5px;
-      line-height: 1.42;
-      color: #d7e0f2;
-      margin-top: 5px;
-      font-weight: 500;
-    }
-    .action-caption {
-      font-size: 10.5px;
-      color: #9fb0cc;
-      font-style: italic;
-      margin-top: 5px;
-      border-top: 1px solid rgba(255,255,255,0.08);
-      padding-top: 4px;
-    }
-
-    /* Bottom Transport Controls */
-    .controls {
-      margin-top: 9px;
+    header {
+      background: linear-gradient(135deg, #121521 0%, #0a0b0f 100%);
+      border-bottom: 1px solid var(--border);
+      padding: 20px 28px;
       display: flex;
-      align-items: center;
-      gap: 8px;
       flex-wrap: wrap;
-      justify-content: center;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
     }
-
-    /* Right Inspector: Director's Continuity, Camera & Detail Panel */
-    .inspector {
-      background: rgba(13, 17, 25, 0.94);
-      border-left: 1px solid var(--border);
-      padding: 16px;
-      overflow-y: auto;
-      display: flex;
-      flex-direction: column;
+    .brand h1 {
+      font-size: 1.3rem;
+      letter-spacing: 0.03em;
+      color: var(--gold);
+    }
+    .brand p { color: var(--muted); font-size: 0.86rem; margin-top: 2px; }
+    .nav-tabs { display: flex; gap: 8px; flex-wrap: wrap; }
+    .tab-btn {
+      background: var(--panel-2);
+      color: var(--text);
+      border: 1px solid var(--border);
+      padding: 9px 15px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-weight: 600;
+      font-size: 0.86rem;
+      transition: all 0.15s;
+    }
+    .tab-btn.active, .tab-btn:hover {
+      background: var(--gold);
+      color: #0b0c10;
+      border-color: var(--gold);
+    }
+    main { max-width: 1420px; margin: 0 auto; padding: 24px; }
+    .stats-bar {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
       gap: 12px;
+      margin-bottom: 22px;
     }
-    .ins-card {
+    .stat-card {
       background: var(--panel);
       border: 1px solid var(--border);
       border-radius: 12px;
-      padding: 12px 14px;
+      padding: 14px 16px;
     }
-    .ins-label {
-      font-size: 10px;
-      font-weight: 800;
-      text-transform: uppercase;
-      letter-spacing: 0.11em;
-      color: var(--gold);
-      margin-bottom: 6px;
-    }
-    .ins-row {
-      font-size: 12.5px;
-      line-height: 1.48;
-      color: #dfe6f4;
-    }
-    .meta-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 7px;
-      margin-top: 6px;
-    }
-    .meta-box {
-      background: var(--panel-2);
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      padding: 7px 9px;
-    }
-    .meta-box small {
-      display: block;
-      font-size: 9.5px;
-      color: var(--muted);
-      text-transform: uppercase;
-    }
-    .meta-box strong {
-      font-size: 12px;
-      color: #fff;
-    }
-    .qc-badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      font-size: 11px;
-      font-weight: 700;
-      color: var(--emerald);
-      background: rgba(74, 222, 128, 0.12);
-      border: 1px solid rgba(74, 222, 128, 0.35);
-      padding: 4px 10px;
-      border-radius: 99px;
-    }
-    .shot-strip {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 6px;
-      margin-top: 6px;
-    }
-    .shot-thumb {
-      position: relative;
-      aspect-ratio: 9 / 16;
-      border-radius: 7px;
-      overflow: hidden;
-      border: 2px solid transparent;
-      cursor: pointer;
-      opacity: 0.68;
-      transition: all 0.15s ease;
-    }
-    .shot-thumb:hover { opacity: 0.95; }
-    .shot-thumb.active {
-      border-color: var(--gold);
-      opacity: 1;
-      box-shadow: 0 0 12px rgba(245,200,105,0.4);
-    }
-    .shot-thumb img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-    }
-    .shot-thumb span {
-      position: absolute;
-      bottom: 3px;
-      left: 3px;
-      right: 3px;
-      background: rgba(0,0,0,0.75);
-      font-size: 9px;
-      font-weight: 700;
-      padding: 1px 4px;
-      border-radius: 4px;
-      text-align: center;
-      color: #fff;
-    }
+    .stat-card .label { color: var(--muted); font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.06em; }
+    .stat-card .val { font-size: 1.3rem; font-weight: 700; color: var(--gold); margin-top: 4px; }
+    .stat-card .sub { color: var(--muted); font-size: 0.78rem; margin-top: 2px; }
 
-    /* Modal for Full Storyboard / Series Overview */
-    .modal {
-      position: fixed;
-      inset: 0;
-      background: rgba(4, 6, 10, 0.88);
-      backdrop-filter: blur(10px);
-      z-index: 100;
-      display: none;
-      align-items: center;
-      justify-content: center;
-      padding: 24px;
-    }
-    .modal.open { display: flex; }
-    .modal-inner {
-      max-width: 94vw;
-      max-height: 92vh;
+    /* 1-by-1 Internet AI Inspector Styles */
+    .inspector-shell {
       background: var(--panel);
       border: 1px solid var(--border);
       border-radius: 16px;
-      padding: 14px;
+      padding: 22px;
+      margin-bottom: 24px;
+    }
+    .step-bar {
       display: flex;
-      flex-direction: column;
-      gap: 10px;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      padding-bottom: 16px;
+      margin-bottom: 18px;
+      border-bottom: 1px solid var(--border);
     }
-    .modal-inner img {
-      max-height: calc(92vh - 70px);
-      max-width: 100%;
-      object-fit: contain;
-      border-radius: 10px;
+    .pill-row { display: flex; gap: 6px; flex-wrap: wrap; }
+    .num-pill {
+      background: var(--panel-2);
+      color: var(--text);
+      border: 1px solid var(--border);
+      padding: 7px 12px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-weight: 700;
+      font-size: 0.84rem;
     }
+    .num-pill.active {
+      background: var(--accent);
+      color: #081018;
+      border-color: var(--accent);
+    }
+    .nav-arrows { display: flex; gap: 10px; }
+    .arrow-btn {
+      background: var(--gold);
+      color: #0a0b0f;
+      border: none;
+      padding: 9px 18px;
+      border-radius: 8px;
+      font-weight: 700;
+      font-size: 0.9rem;
+      cursor: pointer;
+    }
+    .arrow-btn:disabled { opacity: 0.35; cursor: not-allowed; }
 
-    @media (max-width: 1080px) {
-      .app { grid-template-columns: 240px minmax(0, 1fr); }
-      .inspector { display: none; }
+    .inspector-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 22px;
+      align-items: start;
     }
-    @media (max-width: 720px) {
-      .app { grid-template-columns: 1fr; }
-      .sidebar { display: none; }
+    @media (max-width: 1024px) { .inspector-grid { grid-template-columns: 1fr; } }
+
+    .img-stage {
+      background: #07080c;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      overflow: hidden;
+      padding: 12px;
     }
+    .img-stage img.main-sample {
+      width: 100%;
+      max-height: 540px;
+      object-fit: contain;
+      display: block;
+      border-radius: 8px;
+      background: #000;
+    }
+    .our-compare-strip {
+      margin-top: 12px;
+      background: var(--panel-2);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 10px 12px;
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+    .our-compare-strip img {
+      width: 58px;
+      height: 102px;
+      object-fit: cover;
+      border-radius: 6px;
+      border: 1px solid var(--gold);
+      flex-shrink: 0;
+    }
+    .info-stack { display: flex; flex-direction: column; gap: 12px; }
+    .qa-box {
+      background: var(--panel-2);
+      border: 1px solid var(--border);
+      border-radius: 11px;
+      padding: 13px 15px;
+    }
+    .qa-box .q-title {
+      font-size: 0.76rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--gold);
+      font-weight: 700;
+      margin-bottom: 5px;
+    }
+    .qa-box .q-body { font-size: 0.92rem; color: var(--text); }
+    .qa-box a { color: var(--accent); text-decoration: underline; word-break: break-all; }
+    .verdict-good { border-left: 4px solid var(--green); }
+    .verdict-warn { border-left: 4px solid var(--gold); }
+    .verdict-bad { border-left: 4px solid var(--red); }
+
+    .layout-2col {
+      display: grid;
+      grid-template-columns: 310px 1fr;
+      gap: 20px;
+    }
+    @media (max-width: 960px) { .layout-2col { grid-template-columns: 1fr; } }
+
+    .ep-sidebar {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px;
+      max-height: 82vh;
+      overflow-y: auto;
+    }
+    .ep-item {
+      padding: 11px 12px;
+      border-radius: 8px;
+      cursor: pointer;
+      border: 1px solid transparent;
+      margin-bottom: 6px;
+    }
+    .ep-item:hover { background: var(--panel-2); }
+    .ep-item.active {
+      background: rgba(244, 201, 107, 0.12);
+      border-color: var(--gold);
+    }
+    .ep-item .ep-top { display: flex; justify-content: space-between; font-weight: 700; font-size: 0.9rem; }
+    .ep-item .ep-sub { color: var(--muted); font-size: 0.78rem; margin-top: 2px; }
+
+    .ep-header-card {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 18px 20px;
+      margin-bottom: 16px;
+    }
+    .badge {
+      display: inline-block;
+      padding: 3px 9px;
+      border-radius: 999px;
+      font-size: 0.75rem;
+      font-weight: 700;
+      background: var(--panel-2);
+      border: 1px solid var(--border);
+      margin-right: 6px;
+    }
+    .badge.fast { color: var(--gold); border-color: rgba(244,201,107,0.4); }
+    .badge.lite { color: var(--green); border-color: rgba(56,211,153,0.4); }
+
+    .shot-card {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 18px;
+      margin-bottom: 16px;
+    }
+    .shot-card.done { border-color: var(--green); background: rgba(56, 211, 153, 0.05); }
+    .shot-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+    .ing-strip {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 14px;
+    }
+    .ing-chip {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      background: var(--panel-2);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 6px 10px 6px 6px;
+    }
+    .ing-chip img {
+      width: 44px;
+      height: 76px;
+      object-fit: cover;
+      border-radius: 6px;
+      background: #000;
+    }
+    .ing-chip .tag { font-weight: 700; color: var(--accent); font-size: 0.84rem; }
+    .ing-chip .fn { color: var(--muted); font-size: 0.74rem; }
+
+    .dialogue-box {
+      background: rgba(86, 180, 255, 0.08);
+      border-left: 3px solid var(--accent);
+      padding: 10px 14px;
+      border-radius: 6px;
+      margin-bottom: 12px;
+      font-size: 0.92rem;
+    }
+    .prompt-pre {
+      background: #090a0e;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 12px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.82rem;
+      color: #dce3f2;
+      white-space: pre-wrap;
+      margin-bottom: 10px;
+    }
+    .btn-row { display: flex; gap: 10px; flex-wrap: wrap; }
+    .copy-btn, .done-btn {
+      padding: 8px 14px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      font-weight: 700;
+      font-size: 0.83rem;
+      cursor: pointer;
+    }
+    .copy-btn { background: var(--gold); color: #0a0b0f; border-color: var(--gold); }
+    .done-btn { background: var(--panel-2); color: var(--text); }
+
+    .ref-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(215px, 1fr));
+      gap: 16px;
+      margin-bottom: 28px;
+    }
+    .ref-card {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      overflow: hidden;
+    }
+    .ref-card img {
+      width: 100%;
+      aspect-ratio: 9 / 16;
+      object-fit: cover;
+      display: block;
+      background: #101218;
+    }
+    .ref-card .placeholder {
+      width: 100%;
+      aspect-ratio: 9 / 16;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      text-align: center;
+      color: var(--muted);
+      background: repeating-linear-gradient(45deg, #12141c, #12141c 10px, #171a24 10px, #171a24 20px);
+      font-size: 0.82rem;
+    }
+    .ref-card .meta { padding: 12px; }
+    .ref-card .meta .tag { color: var(--gold); font-weight: 700; font-size: 0.9rem; }
+    .ref-card .meta .nm { font-size: 0.84rem; margin-top: 2px; font-weight: 600; }
+    .ref-card .meta .desc { color: var(--muted); font-size: 0.76rem; margin-top: 4px; }
+
+    table.est-table {
+      width: 100%;
+      border-collapse: collapse;
+      background: var(--panel);
+      border-radius: 12px;
+      overflow: hidden;
+    }
+    table.est-table th, table.est-table td {
+      padding: 11px 14px;
+      border-bottom: 1px solid var(--border);
+      text-align: left;
+      font-size: 0.87rem;
+    }
+    table.est-table th { background: var(--panel-2); color: var(--gold); }
+    .hidden { display: none !important; }
   </style>
 </head>
 <body>
-  <div class="app">
-    <!-- Left Sidebar: All 16 Director's Cut Episodes -->
-    <aside class="sidebar">
-      <div class="brand">
-        <div class="brand-kicker">Director's Cut · Vertical 9:16 Movie</div>
-        <div class="brand-title">SECOND CHOICE <span>ជម្រើសទីពីរ</span></div>
-        <div class="brand-stats">
-          <span class="stat-pill">16 Episodes</span>
-          <span class="stat-pill">144 Multi-Angle Shots</span>
-          <span class="stat-pill">12/12 QC</span>
-        </div>
+  <header>
+    <div class="brand" style="display:flex;align-items:center;gap:16px;">
+      <img src="/POSTER_SECOND_CHOICE_OFFICIAL.png" alt="Official Poster" style="width:54px;height:96px;object-fit:cover;border-radius:8px;border:1px solid var(--gold);" />
+      <div>
+        <h1>🎬 SECOND CHOICE (ជម្រើសទីពីរ) — Omni 1.2 Flash Real-Human Studio v3.0</h1>
+        <p>24 Viral Micro-Episodes (144 Real-Human Cuts) · 41/41 Clean Refs Ready · Character Voice Lock · Indistinguishable From Live Camera</p>
       </div>
-      <div class="ep-list" id="epList"></div>
-    </aside>
-
-    <!-- Center 9:16 Vertical Cinema Screening Stage -->
-    <main class="stage">
-      <div class="top-bar">
-        <div style="display:flex; gap:6px;">
-          <button class="btn gold" id="soundBtn" title="Toggle WebAudio Cinema Score & Rain/Chime Ambience">🔇 Enable Sound</button>
-          <button class="btn" id="voiceBtn" title="Toggle Spoken Dialogue Voice Preview">🗣️ Voice Off</button>
-          <button class="btn" id="langBtn" title="Switch Subtitle Language Mode">🌐 KM + EN</button>
-        </div>
-        <div style="display:flex; gap:6px;">
-          <button class="btn" id="sbBtn">🎞️ EP Storyboard</button>
-          <button class="btn" id="overviewBtn">🗺️ All 16 EPs</button>
-        </div>
-      </div>
-
-      <div class="phone-frame" id="phoneFrame">
-        <img id="imgBack" class="frame-layer" alt="Previous shot" />
-        <img id="imgFront" class="frame-layer" alt="Active cinema keyframe" />
-        <canvas id="fxCanvas" width="450" height="800"></canvas>
-        <div class="cinema-vignette"></div>
-
-        <div class="story-bars" id="storyBars"></div>
-
-        <div class="screen-hud-top">
-          <div class="ep-pill" id="hudEp"><em id="hudEpCode">EP01</em> <span id="hudEpTitle">5:00 PM on the Stairs</span></div>
-          <div class="cam-pill" id="hudCam">EWS · Eye-Level</div>
-        </div>
-
-        <div class="ep-splash" id="epSplash">
-          <div class="ep-splash-era" id="splashEra">2018</div>
-          <div class="ep-splash-name" id="splashName">EP01 — 5:00 PM on the Stairs</div>
-        </div>
-
-        <div class="subtitle-zone">
-          <div class="speaker-badge" id="speakerBadge">MATHARO (VO)</div>
-          <div class="sub-card">
-            <div class="sub-km" id="subKm"></div>
-            <div class="sub-en" id="subEn"></div>
-            <div class="action-caption" id="subAction"></div>
-          </div>
-        </div>
-      </div>
-
-      <div class="controls">
-        <button class="btn" id="prevEpBtn">⏮ Prev EP</button>
-        <button class="btn" id="prevShotBtn">◀ Shot</button>
-        <button class="btn gold" id="playPauseBtn">⏸ Pause</button>
-        <button class="btn" id="nextShotBtn">Shot ▶</button>
-        <button class="btn" id="nextEpBtn">Next EP ⏭</button>
-        <button class="btn" id="speedBtn">⏱ 1.0x</button>
-      </div>
-    </main>
-
-    <!-- Right Inspector: Camera Lens, Continuity Prop Detail & Episode 9-Shot Strip -->
-    <aside class="inspector">
-      <div class="ins-card">
-        <div style="display:flex; justify-content:space-between; align-items:center;">
-          <div class="ins-label" style="margin:0;">Continuity & Camera Gate</div>
-          <span class="qc-badge">✓ 12/12 QC PASS</span>
-        </div>
-        <div class="meta-grid">
-          <div class="meta-box"><small>Shot ID</small><strong id="insShotId">EP01_SC01_SH01</strong></div>
-          <div class="meta-box"><small>Global Seq</small><strong id="insSeq">#001 / 144</strong></div>
-          <div class="meta-box"><small>Lens / Size</small><strong id="insSize">EWS</strong></div>
-          <div class="meta-box"><small>Location</small><strong id="insLoc">LOC_01</strong></div>
-        </div>
-        <div class="ins-row" style="margin-top:8px; font-size:11.5px; color:var(--muted);">
-          <strong style="color:#fff;">Camera Move:</strong> <span id="insMove"></span>
-        </div>
-      </div>
-
-      <div class="ins-card">
-        <div class="ins-label">Micro-Detail & Continuity Lock</div>
-        <div class="ins-row" id="insDetail"></div>
-      </div>
-
-      <div class="ins-card">
-        <div style="display:flex; justify-content:space-between; align-items:center; gap:6px;">
-          <div class="ins-label" style="margin:0;">AI Video & Moving Character</div>
-          <span class="qc-badge" id="insLipBadge" style="font-size:10px; padding:2px 8px;">LIP-SYNC</span>
-        </div>
-        <div class="ins-row" style="margin-top:6px; font-size:11px; color:var(--muted);">
-          <strong style="color:#fff;">Voice:</strong> <span id="insVoice">VOICE_01_VO</span>
-        </div>
-        <div class="ins-row" id="insCharMove" style="margin-top:5px; font-size:11px; color:#cbd5e1;"></div>
-        <div style="display:flex; gap:6px; margin-top:8px; flex-wrap:wrap;">
-          <button class="btn gold" id="copyVeoBtn" style="font-size:11px; padding:5px 9px;">📋 Copy Veo 3 + Talk</button>
-          <button class="btn" id="copyKlingBtn" style="font-size:11px; padding:5px 9px;">📋 Copy Kling I2V</button>
-        </div>
-      </div>
-
-      <div class="ins-card">
-        <div class="ins-label">Episode Story Arc & Cliffhanger</div>
-        <div class="ins-row" id="insSummary" style="font-size:12px;"></div>
-        <div class="ins-row" style="margin-top:7px; font-size:11.5px; color:var(--gold); font-weight:600;" id="insCliff"></div>
-      </div>
-
-      <div class="ins-card">
-        <div class="ins-label">9-Shot Multi-Angle Coverage (Tap to Jump)</div>
-        <div class="shot-strip" id="shotStrip"></div>
-      </div>
-    </aside>
-  </div>
-
-  <!-- Storyboard / Master Overview Modal -->
-  <div class="modal" id="imgModal">
-    <div class="modal-inner">
-      <div style="display:flex; justify-content:space-between; align-items:center; gap:16px;">
-        <strong id="modalTitle" style="color:var(--gold); font-size:14px;">Storyboard</strong>
-        <button class="btn" id="closeModalBtn">✕ Close</button>
-      </div>
-      <img id="modalImg" src="" alt="Sheet preview" />
     </div>
-  </div>
+    <div class="nav-tabs">
+      <button class="tab-btn active" onclick="switchTab('prompts', this)">🎬 1. Omni 1.2 Prompts (EP01–EP24)</button>
+      <button class="tab-btn" onclick="switchTab('refs', this)">🖼️ 2. 360° Reference Library (41/41 ✅)</button>
+      <button class="tab-btn" onclick="switchTab('budget', this)">💰 3. 24-EP Credit & Cost Estimator</button>
+      <button class="tab-btn" onclick="switchTab('compare', this)">🔍 4. Check 9 Internet AI Pictures</button>
+    </div>
+  </header>
+
+  <main>
+    <div class="stats-bar" id="statsBar"></div>
+
+    <section id="tab-compare" class="hidden">
+      <div class="ep-header-card">
+        <h2 style="color:var(--gold);margin-bottom:6px;">🌍 Check One-by-One: Real Internet AI Video Pictures, Exact Prices & Which Fits SECOND CHOICE</h2>
+        <p style="color:var(--muted);font-size:0.92rem;">
+          Click <strong>Next Picture ▶</strong> (or numbers <strong>1–9</strong>) to inspect real internet output frames from <strong>Google Veo 3/3.1 (Fast vs Quality)</strong>, <strong>ByteDance Seedance 2.0 (Dreamina)</strong>, <strong>Kling AI</strong>, <strong>Hailuo MiniMax</strong>, <strong>Runway Gen-4</strong>, and <strong>OpenAI Sora</strong> — including exact monthly price, per-clip cost, and where each fits our 16-episode Cambodian drama.
+        </p>
+      </div>
+
+      <div class="inspector-shell" id="inspectorShell"></div>
+
+      <div class="ep-header-card">
+        <h2 style="color:var(--gold);margin-bottom:10px;">🏆 Final Story-Fit Verdict for SECOND CHOICE (Under $5/Month Budget)</h2>
+        <table class="est-table">
+          <thead>
+            <tr>
+              <th>Part of Our SECOND CHOICE Story</th>
+              <th>Best AI Model to Use</th>
+              <th>What You Pay</th>
+              <th>Why It Fits Best</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>85% of Shots (~110 cuts)</strong><br/>Campus walk, Moto-dup ride, Coffee shop, Apartment chores, Esports room, Medium 2-person dialogue</td>
+              <td><strong>Google Flow — Veo 3.1 Fast / Lite</strong><br/><em>(ALWAYS attach our @Dara / @Aneya 35mm PNG cards — never text-only!)</em></td>
+              <td><strong>$1.29/mo promo</strong><br/>($4.99/mo normal)<br/>~$0.03–$0.06 / clip</td>
+              <td>Only platform on earth giving ~85–170 multi-reference lip-sync clips/month under $5. Our 35mm Kodak Portra studio cards remove 80% of text-only Veo's plastic skin.</td>
+            </tr>
+            <tr>
+              <td><strong>10% Emotional Climax Close-Ups (~12 cuts)</strong><br/>EP01_SH03 Aneya crying in rain, EP08 breakup, EP16 golden riverside tearful ending</td>
+              <td><strong>Kling AI (Free Daily 66 cr)</strong> <em>or</em> <strong>Google Flow Veo 3.1 Quality (100 cr)</strong></td>
+              <td><strong>$0.00 (Free daily login)</strong><br/>or inside same $1.29 Flow plan</td>
+              <td>Kling AI has #1 wet-rain crying Asian skin pores (see Picture #5 & #6). Logging in free for 10 days gives ~10 free hero shots — or switch Flow dropdown to <strong>Quality</strong> on just those close-ups!</td>
+            </tr>
+            <tr>
+              <td><strong>5% Bright Daylight Talking Close-Ups (~6 cuts)</strong><br/>Aneya 2026 villa & café daytime confessions</td>
+              <td><strong>ByteDance Seedance 2.0 / Dreamina</strong><br/><em>(Free daily login credits)</em></td>
+              <td><strong>$0.00 (Save 2–3 days free credits/clip)</strong><br/>($15/mo paid = too pricey)</td>
+              <td>#1 natural Asian daylight skin with zero plastic shine (see Picture #3), but paid plan costs ~$2.00 per clip (321 credits, Picture #4). Use free credits only for 4–6 hero shots!</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="tab-prompts">
+      <div class="layout-2col">
+        <div class="ep-sidebar" id="epSidebar"></div>
+        <div id="epDetail"></div>
+      </div>
+    </section>
+
+    <section id="tab-refs" class="hidden">
+      <h2 style="margin-bottom:12px;color:var(--gold);">👤 Head-to-Toe Isolated Studio Character & Outfit Cards (Zero Extra People)</h2>
+      <div class="ref-grid" id="charGrid"></div>
+      <h2 style="margin-bottom:12px;color:var(--gold);">🏛️ Empty 9:16 Rooms, Houses, Night Market & Venues</h2>
+      <div class="ref-grid" id="locGrid"></div>
+      <h2 style="margin-bottom:12px;color:var(--gold);">🚗 Vehicles (Cars & Motorbike) + 🎒 Story Items & Official Poster</h2>
+      <div class="ref-grid" id="vehPropGrid"></div>
+    </section>
+
+    <section id="tab-budget" class="hidden">
+      <div class="ep-header-card">
+        <h2 style="color:var(--gold);margin-bottom:6px;">💰 Full 24-Episode Gemini Omni 1.2 Flash Credit & Cambodia AI Plus ($1.29/mo) Estimate</h2>
+        <p style="color:var(--muted);font-size:0.9rem;">
+          Flow Settings: <strong>Omni 1.2 Flash · Ingredients to Video (up to 10 refs + 5 Voices) · Portrait 9:16 · x1 Output · Free 1080p Upscale</strong>.
+          Engineered with <strong>Real-Camera Imperfection</strong>, <strong>Unretouched Skin Pores & Natural Blinks</strong>, and <strong>Official Unquoted Colon Dialogue</strong>.
+        </p>
+      </div>
+      <table class="est-table" id="budgetTable"></table>
+    </section>
+  </main>
 
   <script>
-    let DATA = null;
-    let epShots = [];
-    let curEpIdx = 0;
-    let curShotIdx = 0;
-    let isPlaying = true;
-    let speedMult = 1.0;
-    let langMode = "BOTH"; // BOTH | KM | EN
-    let shotElapsed = 0;
-    let lastTs = performance.now();
-
-    // Procedural WebAudio Cinema Score & Rain/Chime Ambience
-    let audioCtx = null;
-    let soundOn = false;
-    let rainGain = null;
-    let chordTimer = null;
-
-    const SPEAKER_COLORS = {
-      "MATHARO": ["#38bdf8", "rgba(56,189,248,0.18)"],
-      "ANEYA": ["#fb7185", "rgba(251,113,133,0.18)"],
-      "PISETH": ["#f87171", "rgba(248,113,113,0.20)"],
-      "CHARIYA": ["#fde047", "rgba(253,224,71,0.18)"],
-      "VUTHY": ["#4ade80", "rgba(74,222,128,0.18)"],
-      "SREYMOM": ["#c084fc", "rgba(192,132,252,0.18)"],
-    };
-
-    function styleSpeakerBadge(speaker) {
-      const el = document.getElementById("speakerBadge");
-      el.textContent = speaker;
-      for (const [k, [fg, bg]] of Object.entries(SPEAKER_COLORS)) {
-        if (speaker.startsWith(k) && !speaker.includes("(VO)")) {
-          el.style.color = fg;
-          el.style.background = bg;
-          el.style.borderColor = fg;
-          return;
-        }
+    const INTERNET_SAMPLES = [
+      {
+        num: 1,
+        title: "Google Veo 3 / 3.1 — Fast (Text-Only, NO Reference Photo)",
+        img: "/cinema_player/internet_model_samples/01_Google_Veo3_Fast_TextOnly_GlossySkin.jpg",
+        fromModel: "Google Veo 3 / 3.1 - Fast (Pure Text-to-Video mode without character reference cards)",
+        fromSource: "Mashable Review — 'Influenders' AI Video Made with Google Veo 3",
+        sourceUrl: "https://mashable.com/article/google-veo-3-ai-video",
+        skinLook: "Notice the smooth, shiny, airbrushed 'plastic/wax doll' forehead and cheeks. This happens whenever Veo Fast invents a face from text alone — the exact issue you saw on your test Gmail!",
+        pricePaid: "• Free: 100 one-time credits (5 Fast clips total)\n• Paid: $1.29/mo (Cambodia 3-mo promo) or $4.99/mo Google AI Plus (~1,700 credits = 85 Fast clips/mo = ~$0.06 per clip)\n• Full 128-Shot Movie Cost: $2.58 – $4.99 total",
+        storyFit: "⚠️ DO NOT USE TEXT-ONLY FOR CLOSE-UPS (6/10 skin). ALWAYS attach our 35mm Kodak Portra studio cards (@Dara / @Aneya) in 'Ingredients to Video' — that forces Veo Fast to copy our real film skin texture and makes it 8.5/10 for 85% of SECOND CHOICE!",
+        verdictClass: "verdict-warn",
+        ourRefImg: "/references/characters/CHAR_02A_aneya_2022_student.png",
+        ourRefLabel: "Our Fix: @Aneya2022 (35mm skin pores locked in Ingredients to Video)"
+      },
+      {
+        num: 2,
+        title: "Google Veo 3 / 3.1 — Quality Mode (High-Detail Cinema Mode)",
+        img: "/cinema_player/internet_model_samples/02_Google_Veo3_Quality_Cinema_Pores.jpg",
+        fromModel: "Google Veo 3 / 3.1 - Quality (100-Credit High-Detail Model inside Google Flow)",
+        fromSource: "Axios — Official Google I/O 'Generated with Veo 3' Cinema Showcase",
+        sourceUrl: "https://www.axios.com/2025/05/23/google-ai-videos-veo-3",
+        skinLook: "Deep natural skin pores, micro-wrinkles, rough beard hair, and real 35mm movie lighting — zero plastic shine! Same Google Flow website, just switching dropdown from Fast (20 cr) to Quality (100 cr).",
+        pricePaid: "• Same $1.29–$4.99/mo Google AI Plus (or $19.99/mo Pro), BUT costs 100 credits per clip (~$0.29/clip, 17 clips/mo on AI Plus)\n• Full 128-Shot Movie if 100% Quality: 12,800 credits (~$38 – $75)",
+        storyFit: "✅ GREAT FOR HERO CLOSE-UPS INSIDE GOOGLE FLOW (9.0/10). Keep 85% of shots on Fast/Lite (10–20 cr), and switch to Quality (100 cr) ONLY on 6–8 biggest crying/emotional close-ups!",
+        verdictClass: "verdict-good",
+        ourRefImg: "/references/characters/CHAR_01A_dara_2022_moto_jacket.png",
+        ourRefLabel: "Matches @Dara2022Moto dramatic close-ups right inside Google Flow"
+      },
+      {
+        num: 3,
+        title: "ByteDance Seedance 2.0 / Dreamina — Reference Portrait to Video",
+        img: "/cinema_player/internet_model_samples/03_ByteDance_Seedance2_Natural_Asian_Skin.jpg",
+        fromModel: "ByteDance Seedance 2.0 / Dreamina (CapCut's AI Video Model — Multi-Reference Mode)",
+        fromSource: "Seedance Portrait Video Guide — Character Reference Output Frame",
+        sourceUrl: "https://seeddance.io/blog/seedance-portrait-video-guide",
+        skinLook: "🏆 #1 Most Natural Asian Daylight Skin in 2026! Soft window light, real skin undertone, tiny chin mole preserved from reference photo, natural teeth & lip-sync, natural talking hands — looks like a real Sony FX3 camera!",
+        pricePaid: "• Free: Small daily login credits (~60–120 cr/day, slow queue / watermark)\n• Paid: $15.00–$18.00/mo Standard ($0.29 1st-mo promo in US only) for 1,575 credits\n• Per Clip: ~220–321 credits per 7s audio clip = ONLY 5 to 7 clips/month (~$2.10/clip!)\n• Full 128-Shot Movie Cost: ~$250 – $300+",
+        storyFit: "🏆 SKIN QUALITY 9.8/10, BUDGET FIT 2/10. Way too expensive for all 128 shots, but PERFECT if you save 2–3 days of FREE Dreamina credits to generate 4–5 bright-daylight Aneya talking close-ups!",
+        verdictClass: "verdict-good",
+        ourRefImg: "/references/characters/CHAR_02E_aneya_2026_day_blouse.png",
+        ourRefLabel: "Ideal match for @Aneya2026Day bright daylight villa/café close-ups"
+      },
+      {
+        num: 4,
+        title: "ByteDance Seedance 2.0 — Real Credit Price Proof (321.3 Credits / 7s!)",
+        img: "/cinema_player/internet_model_samples/04_ByteDance_Seedance2_Real_Credit_Cost_Proof.jpg",
+        fromModel: "ByteDance Seedance 2.0 Official Reference-to-Video Node (9:16, 7s, Audio ON)",
+        fromSource: "Official ComfyUI Partner Node Documentation — ByteDance Seedance 2.0",
+        sourceUrl: "https://docs.comfy.org/tutorials/partner-nodes/bytedance/seedance-2-0",
+        skinLook: "Look at the middle panel bottom line: 'ratio: 9:16 | duration: 7 | generate_audio: ON | Price: 321.3 credits'. Accepts image_1, image_2, video_1, audio_1.",
+        pricePaid: "• Exact Verified Burn: 321.3 credits for ONE 7-second 9:16 clip with audio!\n• That proves why TikTok/YouTube creators making full Seedance 2.0 dramas pay ~$1.80–$2.50 per single shot ($240+ per series).",
+        storyFit: "📊 PRICE REALITY CHECK: Shows why Google Flow ($0.03–$0.06/clip) MUST be your 85% backbone for a 128-shot series when your budget is under $5/month!",
+        verdictClass: "verdict-warn",
+        ourRefImg: "/POSTER_SECOND_CHOICE_OFFICIAL.png",
+        ourRefLabel: "128 shots × 321 cr = ~41,000 Dreamina credits (~$260) vs $2.58 in Google Flow!"
+      },
+      {
+        num: 5,
+        title: "Kling AI (Kuaishou) — Rainy Night Emotional Crying Close-Up",
+        img: "/cinema_player/internet_model_samples/05_Kling_AI_Rainy_Night_Crying_CloseUp.jpg",
+        fromModel: "Kling AI (Kling 2.6 / 3.0 Cinema Mode + Elements Multi-Image Character Reference)",
+        fromSource: "Official Kling AI Cinematic Style Showcase",
+        sourceUrl: "https://kling.ai/explore/cinematic_style",
+        skinLook: "🏆 #1 Wet Rain, Tears & Moody Night Skin! Wet hair strands stuck to skin, glistening tear ducts, real skin pores, zero plastic CGI glow — looks like a $10M Korean/Asian Netflix drama!",
+        pricePaid: "• Free: 66 free credits EVERY DAY on login ($0, watermarked, slow queue)\n• Paid: $6.99 1st month → $8.80/mo Standard (660 credits/mo)\n• Per Clip: 60–96 credits per 1080p Elements+Audio clip = ONLY 7–11 clips/mo (~$0.85–$1.25/clip)\n• Full 128-Shot Movie Cost: ~$110 – $150",
+        storyFit: "🏆 PERFECT MATCH FOR EP01 BREAKUP IN THE RAIN (9.7/10 look)! Too pricey for all 128 shots, so use Kling's FREE 66 daily credits (or 1 single $6.99 pack) ONLY on our 8–10 heaviest crying close-ups!",
+        verdictClass: "verdict-good",
+        ourRefImg: "/references/locations/LOC_05_phnom_penh_shophouse_street.png",
+        ourRefLabel: "Exact mood of @LOC05_RainStreet (EP01 Dara & Aneya monsoon breakup)"
+      },
+      {
+        num: 6,
+        title: "Kling AI — Two Actors Inside Rainy Car Backseat",
+        img: "/cinema_player/internet_model_samples/06_Kling_AI_Rainy_Car_Backseat_TwoPeople.jpg",
+        fromModel: "Kling AI Official Image-to-Video / Frame Mode Showcase",
+        fromSource: "Kling AI Official Homepage Showcase (Rainy Backseat)",
+        sourceUrl: "https://kling.ai/image-to-video/frame-mode/new",
+        skinLook: "Look at the raindrops on the car window glass, two actors in moody blue overcast rain light, natural stubble and forehead creases, true 35mm film grain.",
+        pricePaid: "• Same Kling pricing: $6.99–$8.80/mo for ~7–11 Pro audio clips (~$0.85–$1.25/clip), or 1 free standard clip per day using daily 66 free login credits.",
+        storyFit: "🎬 LITERALLY LOOKS LIKE OUR EP01_SH04 (@VEH04_RainyCar — Aneya & Piseth inside the luxury car in Phnom Penh rain)! Great visual benchmark for rainy car scenes.",
+        verdictClass: "verdict-good",
+        ourRefImg: "/references/vehicles/VEH_04_luxury_car_rainy_interior.png",
+        ourRefLabel: "Our exact matching asset: @VEH04_RainyCar (EP01_SH04)"
+      },
+      {
+        num: 7,
+        title: "Hailuo AI (MiniMax 2.3) — Moody Asian Neon Romance Lighting",
+        img: "/cinema_player/internet_model_samples/07_Hailuo_MiniMax_Moody_Asian_Cinema.png",
+        fromModel: "Hailuo AI by MiniMax (Hailuo 02 / 2.3 Subject Reference Mode)",
+        fromSource: "Curious Refuge Review — Hailuo MiniMax AI Video Generator",
+        sourceUrl: "https://curiousrefuge.com/blog/hailuo-minimax2-ai-video-generator-review",
+        skinLook: "Gorgeous Wong Kar-wai style warm-gold & teal atmospheric haze, soft filmic Asian profile, very subtle micro-expressions (blinking, breathing, lip trembling).",
+        pricePaid: "• Free: Tiny signup trial only (watermarked)\n• Paid: $10.50–$14.99/mo Standard (1,000 credits = ~15–25 silent clips/mo, ~$0.60–$1.00/clip)\n• Full 128-Shot Movie Cost: ~$85 – $135 (plus extra tool needed for spoken dialogue lip-sync!)",
+        storyFit: "❌ WEAK WORKFLOW FIT FOR SECOND CHOICE (5.5/10). Subject Reference locks only 1 face (cannot lock @Dara + @Aneya + @Location together) and weak native 2-person spoken dialogue.",
+        verdictClass: "verdict-bad",
+        ourRefImg: "/references/locations/LOC_03_night_market_noodle_stall.png",
+        ourRefLabel: "Pretty mood like @LOC03_NoodleStall, but lacks 3-ingredient + dialogue lock"
+      },
+      {
+        num: 8,
+        title: "Runway Gen-4 — Hollywood Character Consistency (Day vs Night)",
+        img: "/cinema_player/internet_model_samples/08_Runway_Gen4_Character_Consistency_Split.jpg",
+        fromModel: "Runway Gen-4 (Character Reference — Outdoor Daylight vs Warm Indoor Light)",
+        fromSource: "PetaPixel Review — Runway Gen-4 Character Consistency",
+        sourceUrl: "https://petapixel.com/2025/04/01/runways-new-ai-video-model-gen-4-promises-character-consistency/",
+        skinLook: "Natural Western indie-movie skin texture; keeps the exact same actress from sunny outdoor woods (left) to dark warm indoor firelight (right).",
+        pricePaid: "• Free: 125 one-time signup credits (~2 clips ever)\n• Paid: $15.00/mo Standard (625 credits; 10 clips/mo at 60 cr per 5s clip = $1.50/clip SILENT — lip-sync voice costs extra!)\n• Full 128-Shot Movie Cost: ~$190 – $240+",
+        storyFit: "❌ POOR BUDGET & DIALOGUE FIT (5/10). Costs $15/mo for just 10 silent 5-second clips, leans Western/indie rather than Southeast Asian drama, and requires separate lip-sync.",
+        verdictClass: "verdict-bad",
+        ourRefImg: "/references/characters/CHAR_03A_piseth_2022_rich_suit.png",
+        ourRefLabel: "Good consistency, but 25x more expensive than Flow and silent by default"
+      },
+      {
+        num: 9,
+        title: "OpenAI Sora / Sora 2 — Wet Neon Asian Street Physics",
+        img: "/cinema_player/internet_model_samples/09_OpenAI_Sora_Rainy_Neon_Asian_Street.jpg",
+        fromModel: "OpenAI Sora / Sora 2 (ChatGPT Plus / Pro Video Generator)",
+        fromSource: "SlashGear — Official OpenAI Sora Tokyo Street Showcase",
+        sourceUrl: "https://www.slashgear.com/1520369/coolest-and-creepiest-videos-open-ai-sora/",
+        skinLook: "World-class wet street reflections, puddles, background depth, and walking camera physics — looks like a real stabilized gimbal street shot.",
+        pricePaid: "• Free: $0 tier not available for full video generation\n• Paid: $20.00/mo (ChatGPT Plus, ~50 priority clips) or $200.00/mo (ChatGPT Pro)\n• Full 128-Shot Movie Cost: $40 – $200",
+        storyFit: "❌ BAD FIT FOR CHARACTER-REFERENCE SERIES (4.5/10). $20/mo minimum, strict face-upload blocks on realistic human portraits, and cannot bind @Dara + @Aneya + @Location across 128 cuts.",
+        verdictClass: "verdict-bad",
+        ourRefImg: "/references/locations/LOC_06_riverside_park_bench_night.png",
+        ourRefLabel: "Great street physics, but blocks/drifts on uploaded human character cards"
       }
-      el.style.color = "#f5c869";
-      el.style.background = "rgba(245,200,105,0.20)";
-      el.style.borderColor = "rgba(245,200,105,0.65)";
+    ];
+
+    let curSampleIdx = 0;
+    let MASTER = null;
+    let CATALOG = null;
+    let currentEp = "EP01";
+    const doneSet = new Set(JSON.parse(localStorage.getItem("sc_done_v2") || "[]"));
+
+    function renderInspector() {
+      const item = INTERNET_SAMPLES[curSampleIdx];
+      const pills = INTERNET_SAMPLES.map((s, idx) => `
+        <button class="num-pill ${idx === curSampleIdx ? 'active' : ''}" onclick="goSample(${idx})">
+          #${s.num}
+        </button>
+      `).join("");
+
+      document.getElementById("inspectorShell").innerHTML = `
+        <div class="step-bar">
+          <div>
+            <span class="badge fast">PICTURE ${item.num} OF ${INTERNET_SAMPLES.length}</span>
+            <strong style="font-size:1.15rem;">${item.title}</strong>
+          </div>
+          <div class="pill-row">${pills}</div>
+          <div class="nav-arrows">
+            <button class="arrow-btn" onclick="goSample(${curSampleIdx - 1})" ${curSampleIdx === 0 ? 'disabled' : ''}>◀ Prev Picture</button>
+            <button class="arrow-btn" onclick="goSample(${curSampleIdx + 1})" ${curSampleIdx === INTERNET_SAMPLES.length - 1 ? 'disabled' : ''}>Next Picture ▶</button>
+          </div>
+        </div>
+
+        <div class="inspector-grid">
+          <div class="img-stage">
+            <img class="main-sample" src="${item.img}" alt="${item.title}" />
+            <div class="our-compare-strip">
+              <img src="${item.ourRefImg}" alt="Our SECOND CHOICE Reference" />
+              <div>
+                <div style="font-size:0.76rem;color:var(--gold);font-weight:700;text-transform:uppercase;">Side-by-Side vs Our SECOND CHOICE Asset</div>
+                <div style="font-size:0.88rem;font-weight:600;margin-top:2px;">${item.ourRefLabel}</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="info-stack">
+            <div class="qa-box">
+              <div class="q-title">1. This Picture Is From What AI Model?</div>
+              <div class="q-body"><strong>${item.fromModel}</strong></div>
+            </div>
+            <div class="qa-box">
+              <div class="q-title">2. Collected From What Internet Source & Skin Quality?</div>
+              <div class="q-body">
+                <div style="margin-bottom:6px;">${item.skinLook}</div>
+                <div style="font-size:0.8rem;color:var(--muted);">Source: <a href="${item.sourceUrl}" target="_blank" rel="noopener">${item.fromSource}</a></div>
+              </div>
+            </div>
+            <div class="qa-box">
+              <div class="q-title">3. How Much Price Do They Pay?</div>
+              <div class="q-body" style="white-space:pre-line;">${item.pricePaid}</div>
+            </div>
+            <div class="qa-box ${item.verdictClass}">
+              <div class="q-title">4. How Should Our SECOND CHOICE Story Fit With This One?</div>
+              <div class="q-body"><strong>${item.storyFit}</strong></div>
+            </div>
+          </div>
+        </div>
+      `;
     }
 
-    function computeMotionPreset(shot) {
-      const m = (shot.camera_move + " " + shot.shot_size + " " + shot.camera_angle).toLowerCase();
-      if (shot.shot_size === "GRAPHIC") return { s0: 1.0, s1: 1.03, x0: 0, x1: 0, y0: 0, y1: 0 };
-      if (m.includes("pull-back") || m.includes("pull-focus")) return { s0: 1.12, s1: 1.01, x0: 0, x1: 0, y0: -1.5, y1: 1.0 };
-      if (m.includes("upward") || m.includes("climb")) return { s0: 1.06, s1: 1.14, x0: 0, x1: 0, y0: 2.2, y1: -2.2 };
-      if (m.includes("lateral") || m.includes("pan") || m.includes("orbit")) return { s0: 1.08, s1: 1.12, x0: -2.0, x1: 2.0, y0: 0, y1: 0 };
-      if (m.includes("tracking")) return { s0: 1.04, s1: 1.13, x0: 1.5, x1: -1.5, y0: 1.0, y1: -1.0 };
-      return { s0: 1.01, s1: 1.11, x0: 0, x1: 0, y0: 0.8, y1: -1.2 };
+    function goSample(idx) {
+      if (idx < 0 || idx >= INTERNET_SAMPLES.length) return;
+      curSampleIdx = idx;
+      renderInspector();
     }
 
-    let activeMotion = { s0: 1.01, s1: 1.10, x0: 0, x1: 0, y0: 0, y1: 0 };
+    document.addEventListener("keydown", (e) => {
+      const cmpVisible = !document.getElementById("tab-compare").classList.contains("hidden");
+      if (!cmpVisible) return;
+      if (e.key === "ArrowRight") goSample(curSampleIdx + 1);
+      if (e.key === "ArrowLeft") goSample(curSampleIdx - 1);
+    });
 
-    function preloadUrl(url) {
-      const im = new Image();
-      im.src = "/" + url;
+    async function init() {
+      renderInspector();
+      const [mRes, cRes] = await Promise.all([
+        fetch("/MASTER_SHOT_LIST.json"),
+        fetch("/references/REFERENCE_CATALOG.json")
+      ]);
+      MASTER = await mRes.json();
+      CATALOG = await cRes.json();
+      renderStats();
+      renderSidebar();
+      renderEpisode(currentEp);
+      renderReferences();
+      renderBudget();
     }
 
-    function getShotDurationMs(shot) {
-      // Give generous cinema reading time so every Khmer + English dialogue line & action registers clearly
-      const words = (shot.dialogue_en || "").split(/\s+/).length;
-      const baseSec = Math.max(shot.duration_sec + 1.4, 4.8 + words * 0.12);
-      return (baseSec * 1000) / speedMult;
+    function switchTab(name, btn) {
+      document.querySelectorAll("main > section").forEach(s => s.classList.add("hidden"));
+      document.getElementById("tab-" + name).classList.remove("hidden");
+      document.querySelectorAll(".tab-btn").forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+    }
+
+    function renderStats() {
+      const c = CATALOG.summary_counts;
+      const cr = MASTER.credit_estimates;
+      document.getElementById("statsBar").innerHTML = `
+        <div class="stat-card"><div class="label">Primary Engine</div><div class="val">Omni 1.2 Flash</div><div class="sub">Real-Human Skin + 10 Refs + Voice Lock</div></div>
+        <div class="stat-card"><div class="label">Viral Series Scope</div><div class="val">${MASTER.total_episodes} EPs · ${MASTER.total_shots} Cuts</div><div class="sub">${MASTER.total_runtime_sec}s (${MASTER.total_runtime_min} min · 6 Cuts/EP)</div></div>
+        <div class="stat-card"><div class="label">Clean Studio Refs</div><div class="val">${c.ready_on_disk_now} / ${c.total_world_assets} Ready</div><div class="sub">14 Chars · 16 Locations · 10 Cars/Props</div></div>
+        <div class="stat-card"><div class="label">EP01 Tomorrow Cost</div><div class="val">38 cr / 114 cr</div><div class="sub">38 cr (360p Draft) | 114 cr (1080p Master)</div></div>
+        <div class="stat-card"><div class="label">Full 24-EP Total</div><div class="val">${cr.omni_360p_draft_all_credits}–${cr.omni_720p_to_1080p_all_credits} cr</div><div class="sub">$0 Free (18d) or $1.29–$2.58 AI Plus</div></div>
+      `;
     }
 
     function renderSidebar() {
-      const list = document.getElementById("epList");
-      list.innerHTML = "";
-      DATA.episodes.forEach((ep, idx) => {
-        const btn = document.createElement("button");
-        btn.className = "ep-card" + (idx === curEpIdx ? " active" : "");
-        btn.innerHTML = `
-          <div class="ep-card-top">
-            <span>${ep.episode} · 9 SHOTS</span>
-            <span class="era-tag">${ep.era}</span>
-          </div>
-          <div class="ep-card-title">${ep.title_en}</div>
-          <div class="ep-card-km">${ep.title_km}</div>
-        `;
-        btn.onclick = () => loadEpisode(idx, 0, true);
-        list.appendChild(btn);
-      });
+      const el = document.getElementById("epSidebar");
+      el.innerHTML = MASTER.episodes.map(ep => `
+        <div class="ep-item ${ep.episode === currentEp ? 'active' : ''}" onclick="selectEp('${ep.episode}')">
+          <div class="ep-top"><span>${ep.episode} · ${ep.title}</span><span>${ep.duration_sec}s</span></div>
+          <div class="ep-sub">${ep.khmer_title} · 360p: ${ep.credits_omni_360p_draft}cr | 720p→1080p: ${ep.credits_omni_720p}cr</div>
+        </div>
+      `).join("");
     }
 
-    function renderStoryBars() {
-      const wrap = document.getElementById("storyBars");
-      wrap.innerHTML = "";
-      const shots = epShots[curEpIdx];
-      shots.forEach((s, i) => {
-        const seg = document.createElement("div");
-        seg.className = "story-seg";
-        const fill = document.createElement("div");
-        fill.className = "story-seg-fill";
-        fill.id = "segFill_" + i;
-        fill.style.width = i < curShotIdx ? "100%" : "0%";
-        seg.appendChild(fill);
-        seg.onclick = (e) => { e.stopPropagation(); loadShot(i); };
-        wrap.appendChild(seg);
-      });
-    }
-
-    function renderShotStrip() {
-      const strip = document.getElementById("shotStrip");
-      strip.innerHTML = "";
-      epShots[curEpIdx].forEach((s, i) => {
-        const d = document.createElement("div");
-        d.className = "shot-thumb" + (i === curShotIdx ? " active" : "");
-        d.id = "thumb_" + i;
-        d.innerHTML = `<img src="/${s.keyframe_file}" loading="lazy" alt="${s.shot_id}"/><span>SH0${i+1} · ${s.shot_size}</span>`;
-        d.onclick = () => loadShot(i);
-        strip.appendChild(d);
-      });
-    }
-
-    function loadEpisode(epIdx, shotIdx = 0, showSplash = true) {
-      curEpIdx = (epIdx + DATA.episodes.length) % DATA.episodes.length;
+    function selectEp(epCode) {
+      currentEp = epCode;
       renderSidebar();
-      renderStoryBars();
-      renderShotStrip();
-
-      const ep = DATA.episodes[curEpIdx];
-      document.getElementById("hudEpCode").textContent = ep.episode;
-      document.getElementById("hudEpTitle").textContent = ep.title_en;
-      document.getElementById("insSummary").textContent = ep.summary;
-      document.getElementById("insCliff").textContent = "Cliffhanger: " + ep.cliffhanger;
-
-      if (showSplash) {
-        const sp = document.getElementById("epSplash");
-        document.getElementById("splashEra").textContent = "ERA · " + ep.era;
-        document.getElementById("splashName").textContent = `${ep.episode} — ${ep.title_en}`;
-        sp.classList.add("visible");
-        setTimeout(() => sp.classList.remove("visible"), 2600);
-      }
-
-      loadShot(shotIdx);
-      updateSoundscapeMood();
+      renderEpisode(epCode);
     }
 
-    function loadShot(shotIdx) {
-      const shots = epShots[curEpIdx];
-      curShotIdx = Math.max(0, Math.min(shots.length - 1, shotIdx));
-      shotElapsed = 0;
+    function renderEpisode(epCode) {
+      const ep = MASTER.episodes.find(e => e.episode === epCode);
+      const shots = MASTER.shots.filter(s => s.episode === epCode);
+      const container = document.getElementById("epDetail");
 
-      const shot = shots[curShotIdx];
-      const imgFront = document.getElementById("imgFront");
-      const imgBack = document.getElementById("imgBack");
-
-      if (imgFront.src) {
-        imgBack.src = imgFront.src;
-        imgBack.style.transform = imgFront.style.transform;
-      }
-      imgFront.style.opacity = "0";
-      imgFront.onload = () => { imgFront.style.opacity = "1"; };
-      imgFront.src = "/" + shot.keyframe_file;
-
-      activeMotion = computeMotionPreset(shot);
-
-      // Preload next 2 shots
-      if (shots[curShotIdx + 1]) preloadUrl(shots[curShotIdx + 1].keyframe_file);
-      if (shots[curShotIdx + 2]) preloadUrl(shots[curShotIdx + 2].keyframe_file);
-
-      // Update HUD & Subtitles
-      document.getElementById("hudCam").textContent = `${shot.shot_size} · ${shot.camera_angle}`;
-      styleSpeakerBadge(shot.speaker);
-
-      const kmEl = document.getElementById("subKm");
-      const enEl = document.getElementById("subEn");
-      kmEl.textContent = shot.dialogue_km;
-      enEl.textContent = shot.dialogue_en;
-      kmEl.style.display = (langMode === "EN") ? "none" : "block";
-      enEl.style.display = (langMode === "KM") ? "none" : "block";
-      document.getElementById("subAction").textContent = "🎬 " + shot.action_and_emotion;
-
-      // Update Inspector
-      document.getElementById("insShotId").textContent = shot.shot_id;
-      document.getElementById("insSeq").textContent = `#${String(shot.sequence_index).padStart(3, "0")} / 144`;
-      document.getElementById("insSize").textContent = `${shot.shot_size} (${shot.duration_sec}s)`;
-      document.getElementById("insLoc").textContent = shot.location_id;
-      document.getElementById("insMove").textContent = shot.camera_move;
-      document.getElementById("insDetail").textContent = shot.continuity_detail;
-      const lipEl = document.getElementById("insLipBadge");
-      const modeLabel = shot.lip_sync_mode === "ON_CAMERA_SPEAKING"
-        ? "🗣️ LIP-SYNC TALK"
-        : shot.lip_sync_mode === "VOICEOVER_LIPS_CLOSED"
-          ? "🎙️ VO (LIPS CLOSED)"
-          : "🌧️ AMBIENT MOTION";
-      lipEl.textContent = modeLabel;
-      document.getElementById("insVoice").textContent = `${shot.voice_id || "NONE"} — ${shot.voice_delivery || ""}`;
-      document.getElementById("insCharMove").textContent = shot.character_movement_arc || shot.video_motion_note;
-      speakShotDialogue(shot);
-
-      // Update story progress bars & strip active state
-      shots.forEach((_, i) => {
-        const fill = document.getElementById("segFill_" + i);
-        if (fill) fill.style.width = i < curShotIdx ? "100%" : "0%";
-        const th = document.getElementById("thumb_" + i);
-        if (th) th.classList.toggle("active", i === curShotIdx);
-      });
-
-      // Subtle notification chime on phone shots if sound enabled
-      if (soundOn && (shot.shot_size === "MACRO" || shot.shot_size === "GRAPHIC") && shot.action_and_emotion.toLowerCase().includes("phone")) {
-        playChime();
-      }
+      container.innerHTML = `
+        <div class="ep-header-card">
+          <div style="margin-bottom:8px;">
+            <span class="badge fast">${ep.episode} · 6 Viral Cuts (${ep.duration_sec}s)</span>
+            <span class="badge">${ep.era}</span>
+            <span class="badge lite">360p Draft: ${ep.credits_omni_360p_draft} cr | Smart Hybrid: ${ep.credits_smart_hybrid} cr | Omni 720p→1080p: ${ep.credits_omni_720p} cr</span>
+          </div>
+          <h2 style="font-size:1.35rem;margin-bottom:6px;">${ep.title} <span style="color:var(--gold);">(${ep.khmer_title})</span></h2>
+          <p style="color:var(--muted);font-size:0.92rem;">${ep.hook_summary}</p>
+        </div>
+        ${shots.map(s => {
+          const isDone = doneSet.has(s.shot_id);
+          const tierClass = s.recommended_veo_model.includes("Lite") ? "lite" : "fast";
+          return `
+            <div class="shot-card ${isDone ? 'done' : ''}" id="card-${s.shot_id}">
+              <div class="shot-top">
+                <div>
+                  <span class="badge ${tierClass}">${s.shot_id} · Set Duration: ${s.duration_sec}s (${s.time_window})</span>
+                  <span class="badge ${tierClass}">Omni 720p: ${s.credits_omni_720p} cr | 360p Draft: ${s.credits_omni_360p_draft} cr</span>
+                  <span class="badge">🎙️ ${s.locked_voice_tag}</span>
+                  <strong style="margin-left:4px;">${s.beat_type}</strong>
+                </div>
+                <span style="color:var(--muted);font-size:0.8rem;">Attach ${s.ingredients_count}/10 Ingredients · ${s.prompt_word_count}w</span>
+              </div>
+              <div class="ing-strip">
+                ${s.ingredients.map(ing => `
+                  <div class="ing-chip">
+                    <img src="/${ing.path}" alt="${ing.flow_tag}" loading="lazy" />
+                    <div>
+                      <div class="tag">${ing.flow_tag}</div>
+                      <div class="fn">${ing.path.split('/').pop()}</div>
+                    </div>
+                  </div>
+                `).join("")}
+              </div>
+              <div class="dialogue-box">
+                <strong>🗣️ ${s.speaker} (${s.voice_style}):</strong> ${s.dialogue}
+              </div>
+              <pre class="prompt-pre" id="pr-${s.shot_id}">${s.google_flow_prompt}</pre>
+              <div class="btn-row">
+                <button class="copy-btn" onclick="copyPrompt('${s.shot_id}', this)">📋 Copy Omni 1.2 Flash Prompt (${s.shot_id})</button>
+                <button class="done-btn" onclick="copyEditFix('${s.shot_id}', this)">🪄 Copy Talk-to-Edit Polish</button>
+                <button class="done-btn" onclick="toggleDone('${s.shot_id}')">${isDone ? '✅ Generated in Flow' : '⬜ Mark Shot Complete'}</button>
+              </div>
+            </div>
+          `;
+        }).join("")}
+      `;
     }
 
-    // Atmospheric Particle Overlay (Golden Dust / Rain / Championship Confetti)
-    const canvas = document.getElementById("fxCanvas");
-    const ctx = canvas.getContext("2d");
-    const particles = Array.from({ length: 58 }, () => ({
-      x: Math.random() * 450,
-      y: Math.random() * 800,
-      v: 0.4 + Math.random() * 1.4,
-      s: 1 + Math.random() * 2.2,
-      a: 0.2 + Math.random() * 0.55,
-    }));
+    function copyPrompt(shotId, btn) {
+      const txt = document.getElementById("pr-" + shotId).innerText;
+      navigator.clipboard.writeText(txt);
+      const old = btn.innerText;
+      btn.innerText = "✅ Copied Omni 1.2 Prompt!";
+      setTimeout(() => (btn.innerText = old), 1600);
+    }
 
-    function drawAtmosphere(shot, mood) {
-      ctx.clearRect(0, 0, canvas.width, canvas.height);
+    function copyEditFix(shotId, btn) {
+      const shot = MASTER.shots.find(x => x.shot_id === shotId);
       if (!shot) return;
-      const act = (shot.action_and_emotion + " " + mood).toLowerCase();
-      const isRain = act.includes("rain") || act.includes("storm") || act.includes("umbrella");
-      const isConfetti = act.includes("confetti");
-      const isGold = mood.includes("2018") || mood.includes("sacred") || mood.includes("catharsis") || mood.includes("finale") || act.includes("golden");
-
-      if (isRain) {
-        const goldRain = act.includes("sun-shower") || act.includes("golden rain");
-        ctx.strokeStyle = goldRain ? "rgba(255, 218, 130, 0.36)" : "rgba(185, 215, 255, 0.28)";
-        ctx.lineWidth = 1.2;
-        particles.forEach((p) => {
-          p.y += p.v * 9.5;
-          p.x -= p.v * 1.6;
-          if (p.y > 800) { p.y = -20; p.x = Math.random() * 480; }
-          ctx.beginPath();
-          ctx.moveTo(p.x, p.y);
-          ctx.lineTo(p.x - 3, p.y + 15);
-          ctx.stroke();
-        });
-      } else if (isConfetti) {
-        particles.slice(0, 32).forEach((p, idx) => {
-          p.y += p.v * 1.8;
-          p.x += Math.sin(p.y * 0.03 + idx) * 0.8;
-          if (p.y > 800) { p.y = -10; p.x = Math.random() * 450; }
-          ctx.fillStyle = idx % 2 === 0 ? "rgba(245, 204, 96, 0.65)" : "rgba(56, 189, 248, 0.45)";
-          ctx.fillRect(p.x, p.y, 4, 2.5);
-        });
-      } else if (isGold) {
-        particles.slice(0, 34).forEach((p) => {
-          p.y -= p.v * 0.35;
-          p.x += Math.sin(p.y * 0.02) * 0.3;
-          if (p.y < 0) { p.y = 800; p.x = Math.random() * 450; }
-          ctx.beginPath();
-          ctx.fillStyle = `rgba(255, 216, 135, ${p.a * 0.55})`;
-          ctx.arc(p.x, p.y, p.s, 0, Math.PI * 2);
-          ctx.fill();
-        });
-      }
+      navigator.clipboard.writeText(shot.omni_talk_to_edit_fix);
+      const old = btn.innerText;
+      btn.innerText = "✅ Copied Talk-to-Edit Fix!";
+      setTimeout(() => (btn.innerText = old), 1600);
     }
 
-    function tick(now) {
-      const dt = Math.min(100, now - lastTs);
-      lastTs = now;
+    function toggleDone(shotId) {
+      if (doneSet.has(shotId)) doneSet.delete(shotId);
+      else doneSet.add(shotId);
+      localStorage.setItem("sc_done_v2", JSON.stringify([...doneSet]));
+      renderEpisode(currentEp);
+    }
 
-      if (DATA && epShots.length) {
-        const shots = epShots[curEpIdx];
-        const shot = shots[curShotIdx];
-        const durMs = getShotDurationMs(shot);
-
-        if (isPlaying) {
-          shotElapsed += dt;
-          if (shotElapsed >= durMs) {
-            if (curShotIdx < shots.length - 1) {
-              loadShot(curShotIdx + 1);
-            } else {
-              loadEpisode((curEpIdx + 1) % DATA.episodes.length, 0, true);
-            }
+    function cardHtml(item) {
+      const ready = item.status === "READY";
+      return `
+        <div class="ref-card">
+          ${ready
+            ? `<img src="/${item.path}" alt="${item.name}" loading="lazy" />`
+            : `<div class="placeholder">⏳ Queued for Next Turn<br/><strong>${item.path.split('/').pop()}</strong></div>`
           }
-        }
-
-        const t = Math.min(1, shotElapsed / durMs);
-        const ease = t * (2 - t);
-        const sc = activeMotion.s0 + (activeMotion.s1 - activeMotion.s0) * ease;
-        const tx = activeMotion.x0 + (activeMotion.x1 - activeMotion.x0) * ease;
-        const ty = activeMotion.y0 + (activeMotion.y1 - activeMotion.y0) * ease;
-        document.getElementById("imgFront").style.transform = `scale(${sc.toFixed(4)}) translate(${tx.toFixed(2)}%, ${ty.toFixed(2)}%)`;
-
-        const curFill = document.getElementById("segFill_" + curShotIdx);
-        if (curFill) curFill.style.width = `${(t * 100).toFixed(1)}%`;
-
-        drawAtmosphere(shot, DATA.episodes[curEpIdx].mood);
-      }
-
-      requestAnimationFrame(tick);
+          <div class="meta">
+            <div class="tag">${item.flow_tag || '🎬 OFFICIAL POSTER'} · ${ready ? '✅ READY' : '⏳ QUEUED'}</div>
+            <div class="nm">${item.name || 'SECOND CHOICE Official Series Poster'}</div>
+            <div class="desc">${item.outfit || item.path}</div>
+          </div>
+        </div>
+      `;
     }
 
-    // Procedural WebAudio Score
-    function initAudio() {
-      if (audioCtx) return;
-      audioCtx = new (window.AudioContext || window.webkitAudioContext)();
-
-      // Gentle filtered rain noise channel
-      const bufferSize = audioCtx.sampleRate * 2;
-      const noiseBuffer = audioCtx.createBuffer(1, bufferSize, audioCtx.sampleRate);
-      const output = noiseBuffer.getChannelData(0);
-      for (let i = 0; i < bufferSize; i++) output[i] = Math.random() * 2 - 1;
-      const whiteNoise = audioCtx.createBufferSource();
-      whiteNoise.buffer = noiseBuffer;
-      whiteNoise.loop = true;
-      const filter = audioCtx.createBiquadFilter();
-      filter.type = "lowpass";
-      filter.frequency.value = 900;
-      rainGain = audioCtx.createGain();
-      rainGain.gain.value = 0.0;
-      whiteNoise.connect(filter);
-      filter.connect(rainGain);
-      rainGain.connect(audioCtx.destination);
-      whiteNoise.start(0);
+    function renderReferences() {
+      document.getElementById("charGrid").innerHTML = CATALOG.characters.map(cardHtml).join("");
+      document.getElementById("locGrid").innerHTML = CATALOG.locations.map(cardHtml).join("");
+      document.getElementById("vehPropGrid").innerHTML = [
+        CATALOG.official_poster,
+        ...CATALOG.vehicles,
+        ...CATALOG.props
+      ].map(cardHtml).join("");
     }
 
-    const MOOD_CHORDS = {
-      nostalgic_2018: [[261.6, 329.6, 392.0, 493.9], [220.0, 261.6, 329.6, 392.0]],
-      heartbreak_storm_2024: [[146.8, 174.6, 220.0, 261.6], [130.8, 164.8, 196.0, 246.9]],
-      cold_rain_2026: [[164.8, 196.0, 246.9, 293.7], [146.8, 174.6, 220.0, 261.6]],
-      default: [[261.6, 329.6, 392.0, 523.3], [196.0, 246.9, 293.7, 392.0]],
-    };
-    let chordStep = 0;
-
-    function playSoftPadChord() {
-      if (!soundOn || !audioCtx) return;
-      const mood = DATA.episodes[curEpIdx].mood;
-      const bank = MOOD_CHORDS[mood] || MOOD_CHORDS.default;
-      const notes = bank[chordStep++ % bank.length];
-      const now = audioCtx.currentTime;
-      notes.forEach((freq, i) => {
-        const osc = audioCtx.createOscillator();
-        const g = audioCtx.createGain();
-        osc.type = "sine";
-        osc.frequency.setValueAtTime(freq, now + i * 0.14);
-        g.gain.setValueAtTime(0.0001, now + i * 0.14);
-        g.gain.linearRampToValueAtTime(0.024, now + i * 0.14 + 0.5);
-        g.gain.exponentialRampToValueAtTime(0.0001, now + i * 0.14 + 3.4);
-        osc.connect(g);
-        g.connect(audioCtx.destination);
-        osc.start(now + i * 0.14);
-        osc.stop(now + i * 0.14 + 3.6);
-      });
+    function renderBudget() {
+      const rows = MASTER.episodes.map(e => `
+        <tr>
+          <td><strong>${e.episode}</strong></td>
+          <td>${e.title} <span style="color:var(--muted);">(${e.khmer_title})</span></td>
+          <td>${e.shot_count} cuts (${e.duration_sec}s)</td>
+          <td>${e.credits_omni_360p_draft} cr</td>
+          <td><strong>${e.credits_smart_hybrid} cr</strong></td>
+          <td>${e.credits_omni_720p} cr</td>
+        </tr>
+      `).join("");
+      document.getElementById("budgetTable").innerHTML = `
+        <thead>
+          <tr>
+            <th>EP</th><th>Title</th><th>Runtime</th><th>Omni 360p Draft (1cr/s)</th><th>Smart Hybrid (Omni + Lite)</th><th>100% Omni 720p→1080p (3cr/s)</th>
+          </tr>
+        </thead>
+        <tbody>
+          ${rows}
+          <tr style="background:var(--panel-2);font-weight:700;">
+            <td colspan="2">TOTAL (24 VIRAL EPISODES)</td>
+            <td>144 cuts (${MASTER.total_runtime_sec}s / ${MASTER.total_runtime_min}m)</td>
+            <td>${MASTER.credit_estimates.omni_360p_draft_all_credits} cr ($0 Free · ~18 days)</td>
+            <td style="color:var(--gold);">${MASTER.credit_estimates.smart_hybrid_omni_plus_lite_credits} cr (~$1.29–$2.58)</td>
+            <td>${MASTER.credit_estimates.omni_720p_to_1080p_all_credits} cr (~$2.58)</td>
+          </tr>
+        </tbody>
+      `;
     }
 
-    function playChime() {
-      if (!soundOn || !audioCtx) return;
-      const now = audioCtx.currentTime;
-      [880, 1174.7].forEach((f, i) => {
-        const osc = audioCtx.createOscillator();
-        const g = audioCtx.createGain();
-        osc.type = "triangle";
-        osc.frequency.value = f;
-        g.gain.setValueAtTime(0.04, now + i * 0.09);
-        g.gain.exponentialRampToValueAtTime(0.0001, now + i * 0.09 + 0.45);
-        osc.connect(g);
-        g.connect(audioCtx.destination);
-        osc.start(now + i * 0.09);
-        osc.stop(now + i * 0.09 + 0.5);
-      });
-    }
-
-    function updateSoundscapeMood() {
-      if (!rainGain || !audioCtx) return;
-      const mood = DATA.episodes[curEpIdx].mood;
-      const wantRain = soundOn && (mood.includes("rain") || mood.includes("storm") || mood === "romantic_2024");
-      rainGain.gain.setTargetAtTime(wantRain ? 0.028 : 0.0, audioCtx.currentTime, 0.4);
-    }
-
-    // Controls Binding
-    document.getElementById("playPauseBtn").onclick = () => {
-      isPlaying = !isPlaying;
-      document.getElementById("playPauseBtn").textContent = isPlaying ? "⏸ Pause" : "▶ Play";
-    };
-    document.getElementById("phoneFrame").onclick = () => document.getElementById("playPauseBtn").click();
-    document.getElementById("prevShotBtn").onclick = () => {
-      if (curShotIdx > 0) loadShot(curShotIdx - 1);
-      else loadEpisode(curEpIdx - 1, 8, true);
-    };
-    document.getElementById("nextShotBtn").onclick = () => {
-      if (curShotIdx < epShots[curEpIdx].length - 1) loadShot(curShotIdx + 1);
-      else loadEpisode(curEpIdx + 1, 0, true);
-    };
-    document.getElementById("prevEpBtn").onclick = () => loadEpisode(curEpIdx - 1, 0, true);
-    document.getElementById("nextEpBtn").onclick = () => loadEpisode(curEpIdx + 1, 0, true);
-
-    const SPEEDS = [0.75, 1.0, 1.35];
-    let speedIdx = 1;
-    document.getElementById("speedBtn").onclick = () => {
-      speedIdx = (speedIdx + 1) % SPEEDS.length;
-      speedMult = SPEEDS[speedIdx];
-      document.getElementById("speedBtn").textContent = `⏱ ${speedMult}x`;
-    };
-
-    const LANGS = ["BOTH", "KM", "EN"];
-    let langIdx = 0;
-    document.getElementById("langBtn").onclick = () => {
-      langIdx = (langIdx + 1) % LANGS.length;
-      langMode = LANGS[langIdx];
-      document.getElementById("langBtn").textContent = langMode === "BOTH" ? "🌐 KM + EN" : `🌐 ${langMode} Only`;
-      loadShot(curShotIdx);
-    };
-
-    let voicePreviewOn = false;
-    function speakShotDialogue(shot) {
-      if (!voicePreviewOn || !("speechSynthesis" in window)) return;
-      window.speechSynthesis.cancel();
-      if (shot.lip_sync_mode === "NO_SPEECH_AMBIENT" || !shot.dialogue_en) return;
-      const cleaned = shot.dialogue_en.replace(/^['"]|['"]$/g, "").replace(/\([^)]*\)/g, "").trim();
-      if (!cleaned) return;
-      const utt = new SpeechSynthesisUtterance(cleaned);
-      utt.lang = "en-US";
-      const spk = shot.speaker || "";
-      if (spk.startsWith("ANEYA") || spk.startsWith("CHARIYA") || spk.startsWith("SREYMOM")) {
-        utt.pitch = 1.18;
-        utt.rate = 0.96;
-      } else if (spk.startsWith("PISETH")) {
-        utt.pitch = 0.92;
-        utt.rate = 0.95;
-      } else if (spk.startsWith("VUTHY")) {
-        utt.pitch = 1.05;
-        utt.rate = 1.06;
-      } else {
-        utt.pitch = 0.88;
-        utt.rate = 0.94;
-      }
-      window.speechSynthesis.speak(utt);
-    }
-
-    document.getElementById("voiceBtn").onclick = () => {
-      voicePreviewOn = !voicePreviewOn;
-      const btn = document.getElementById("voiceBtn");
-      btn.textContent = voicePreviewOn ? "🗣️ Voice On" : "🗣️ Voice Off";
-      btn.classList.toggle("active-sound", voicePreviewOn);
-      if (voicePreviewOn && epShots[curEpIdx]) speakShotDialogue(epShots[curEpIdx][curShotIdx]);
-      else if ("speechSynthesis" in window) window.speechSynthesis.cancel();
-    };
-
-    document.getElementById("copyVeoBtn").onclick = async () => {
-      const s = epShots[curEpIdx][curShotIdx];
-      await navigator.clipboard.writeText(s.veo3_native_talking_prompt || "");
-      const b = document.getElementById("copyVeoBtn");
-      b.textContent = "✓ Copied Veo 3!";
-      setTimeout(() => { b.textContent = "📋 Copy Veo 3 + Talk"; }, 1400);
-    };
-
-    document.getElementById("copyKlingBtn").onclick = async () => {
-      const s = epShots[curEpIdx][curShotIdx];
-      await navigator.clipboard.writeText(s.i2v_visual_prompt || "");
-      const b = document.getElementById("copyKlingBtn");
-      b.textContent = "✓ Copied Kling!";
-      setTimeout(() => { b.textContent = "📋 Copy Kling I2V"; }, 1400);
-    };
-
-    document.getElementById("soundBtn").onclick = () => {
-      initAudio();
-      if (audioCtx.state === "suspended") audioCtx.resume();
-      soundOn = !soundOn;
-      const btn = document.getElementById("soundBtn");
-      btn.textContent = soundOn ? "🔊 Sound On" : "🔇 Enable Sound";
-      btn.classList.toggle("active-sound", soundOn);
-      updateSoundscapeMood();
-      if (chordTimer) clearInterval(chordTimer);
-      if (soundOn) {
-        playSoftPadChord();
-        chordTimer = setInterval(playSoftPadChord, 4200);
-      }
-    };
-
-    function openModal(title, src) {
-      document.getElementById("modalTitle").textContent = title;
-      document.getElementById("modalImg").src = "/" + src;
-      document.getElementById("imgModal").classList.add("open");
-    }
-    document.getElementById("sbBtn").onclick = () => {
-      const ep = DATA.episodes[curEpIdx];
-      openModal(`${ep.episode} — ${ep.title_en} (3x3 Multi-Angle Storyboard)`, ep.storyboard);
-    };
-    document.getElementById("overviewBtn").onclick = () => {
-      openModal("SECOND CHOICE — All 16 Episodes Master Overview (144 Shots)", DATA.overview_sheet);
-    };
-    document.getElementById("closeModalBtn").onclick = () => document.getElementById("imgModal").classList.remove("open");
-    document.getElementById("imgModal").onclick = (e) => {
-      if (e.target.id === "imgModal") document.getElementById("imgModal").classList.remove("open");
-    };
-
-    window.addEventListener("keydown", (e) => {
-      if (e.code === "Space") { e.preventDefault(); document.getElementById("playPauseBtn").click(); }
-      if (e.code === "ArrowRight") document.getElementById("nextShotBtn").click();
-      if (e.code === "ArrowLeft") document.getElementById("prevShotBtn").click();
-    });
-
-    fetch("/MASTER_SHOT_LIST.json")
-      .then((r) => r.json())
-      .then((json) => {
-        DATA = json;
-        epShots = DATA.episodes.map((ep) => DATA.shots.filter((s) => s.episode === ep.episode));
-        loadEpisode(0, 0, true);
-        requestAnimationFrame(tick);
-      });
+    init();
   </script>
 </body>
 </html>

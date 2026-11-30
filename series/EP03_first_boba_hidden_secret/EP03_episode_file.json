@@ -1,0 +1,340 @@
+{
+  "episode": "EP03",
+  "slug": "EP03_first_boba_hidden_secret",
+  "title": "First Boba & Hidden Secret",
+  "khmer_title": "តែគុជដំបូង និងអាថ៌កំបាំងលាក់ទុក",
+  "era": "2024 (Campus Reunion & First Red Flag)",
+  "hook_summary": "Vuthy hypes up a nervous Matharo before his face-to-face reunion with Aneya after six years; sparks fly over iced brown-sugar boba—until best friend Chariya catches Aneya hiding a text about her ex, Piseth.",
+  "shot_count": 6,
+  "duration_sec": 36,
+  "credits_omni_360p_draft": 36,
+  "credits_smart_hybrid": 98,
+  "credits_omni_720p": 108,
+  "credits_all_lite": 36,
+  "credits_hybrid_recommended": 98,
+  "credits_all_fast": 108,
+  "lite_shots": 2,
+  "omni_shots": 4,
+  "workflow_mode": "Google Flow -> Omni 1.2 Flash -> Ingredients to Video (up to 10 refs + Voice Lock) -> Portrait 9:16 -> x1 Output",
+  "human_realism_engine": "v3.0 (Unretouched Skin Pores + Natural Blinks + Subtle Handheld Drift + Unquoted Colon Dialogue + 1s Precision)",
+  "shots": [
+    {
+      "shot_id": "EP03_SH01",
+      "episode": "EP03",
+      "episode_title": "First Boba & Hidden Secret",
+      "shot_number": 1,
+      "duration_sec": 5,
+      "time_window": "00s - 05s",
+      "primary_model": "Omni 1.2 Flash",
+      "recommended_veo_model": "Omni 1.2 Flash (or Veo 3.1 - Lite 10cr)",
+      "credits_omni_360p_draft": 5,
+      "credits_omni_720p": 15,
+      "credits_smart_hybrid": 10,
+      "credits_lite": 5,
+      "credits_fast": 15,
+      "credits_recommended_hybrid": 10,
+      "beat_type": "COLD-OPEN MIRROR CHECK IN GAMER ROOM",
+      "era": "2024 (Campus Reunion & First Red Flag)",
+      "ingredients_count": 2,
+      "ingredients": [
+        {
+          "flow_tag": "@Matharo2024",
+          "id": "CHAR_01B",
+          "name": "Matharo (2024 · Age 20 Gamer Hoodie)",
+          "path": "references/characters/CHAR_01B_matharo_2024_hoodie.png"
+        },
+        {
+          "flow_tag": "@LOC02_GamerRoom",
+          "id": "LOC_02",
+          "name": "Matharo's 2024 Modest RGB Gamer Bedroom",
+          "path": "references/locations/LOC_02_matharo_gamer_room.png"
+        }
+      ],
+      "locked_voice_tag": "@Voice_Matharo",
+      "voice_style": "energized, nervous-excited 20-year-old voice",
+      "camera": "Handheld medium shot from desk corner, crisp afternoon window light, natural operator drift",
+      "subject_count_lock": "Only @Matharo2024 stands inside @LOC02_GamerRoom",
+      "human_realism_cues": "authentic skin texture, excited chest breath, natural hair movement and candid grin",
+      "action_1x": "In @LOC02_GamerRoom, @Matharo2024 pumps his fist once, straightens his grey hoodie, and briskly fixes his curtain-fringe hair before grabbing his keys.",
+      "speaker": "Matharo",
+      "dialogue": "Four PM outside the library—don't mess this up after six years, Matharo!",
+      "sfx": "hoodie fabric rustle, keys jingling crisply, quick footsteps",
+      "google_flow_prompt": "Vertical 9:16 real-camera footage. Only @Matharo2024 stands inside @LOC02_GamerRoom. Handheld medium shot from desk corner, crisp afternoon window light, natural operator drift, subtle sensor grain, authentic skin texture, excited chest breath, natural hair movement and candid grin. In @LOC02_GamerRoom, @Matharo2024 pumps his fist once, straightens his grey hoodie, and briskly fixes his curtain-fringe hair before grabbing his keys. In a energized, nervous-excited 20-year-old voice, @Matharo2024 says: Four PM outside the library—don't mess this up after six years, Matharo! Sound design: hoodie fabric rustle, keys jingling crisply, quick footsteps. No music. Single continuous shot.",
+      "omni_talk_to_edit_fix": "Keep the characters, voices, dialogue, and blocking identical. Make skin texture raw and unretouched with visible pores, natural blinks, and authentic handheld camera lighting.",
+      "prompt_word_count": 93
+    },
+    {
+      "shot_id": "EP03_SH02",
+      "episode": "EP03",
+      "episode_title": "First Boba & Hidden Secret",
+      "shot_number": 2,
+      "duration_sec": 6,
+      "time_window": "05s - 11s",
+      "primary_model": "Omni 1.2 Flash",
+      "recommended_veo_model": "Omni 1.2 Flash (720p -> 1080p Free)",
+      "credits_omni_360p_draft": 6,
+      "credits_omni_720p": 18,
+      "credits_smart_hybrid": 18,
+      "credits_lite": 6,
+      "credits_fast": 18,
+      "credits_recommended_hybrid": 18,
+      "beat_type": "VUTHY HYPES HIM UP BY HIS MOTORBIKE",
+      "era": "2024 (Campus Reunion & First Red Flag)",
+      "ingredients_count": 4,
+      "ingredients": [
+        {
+          "flow_tag": "@Matharo2024",
+          "id": "CHAR_01B",
+          "name": "Matharo (2024 · Age 20 Gamer Hoodie)",
+          "path": "references/characters/CHAR_01B_matharo_2024_hoodie.png"
+        },
+        {
+          "flow_tag": "@Vuthy",
+          "id": "CHAR_05",
+          "name": "Vuthy (Age 18–24 · Matharo's Best Friend & Teammate)",
+          "path": "references/characters/CHAR_05_vuthy_flannel.png"
+        },
+        {
+          "flow_tag": "@VEH02_StudentMoto",
+          "id": "VEH_02",
+          "name": "Matharo's 2024 Matte-Navy Student Motorbike + 2 Helmets",
+          "path": "references/vehicles/VEH_02_matharo_2024_student_motorbike.png"
+        },
+        {
+          "flow_tag": "@LOC14_CampusWalk",
+          "id": "LOC_14",
+          "name": "Sunlit Outdoor Phnom Penh University Courtyard & Gate",
+          "path": "references/locations/LOC_14_outdoor_university_courtyard.png"
+        }
+      ],
+      "locked_voice_tag": "@Voice_Vuthy",
+      "voice_style": "upbeat, supportive best-friend voice",
+      "camera": "Candid eye-level handheld medium two-shot, bright afternoon courtyard sunlight, shallow depth of field",
+      "subject_count_lock": "Only @Matharo2024 and @Vuthy stand beside parked @VEH02_StudentMoto on @LOC14_CampusWalk",
+      "human_realism_cues": "unretouched Southeast Asian skin with sun warmth, natural blinks, authentic buddy body language",
+      "action_1x": "Beside @VEH02_StudentMoto on @LOC14_CampusWalk, @Vuthy straightens @Matharo2024's hoodie collar with both hands like a corner coach and nudges him forward.",
+      "speaker": "Vuthy",
+      "dialogue": "No glasses, clean haircut—you look sharp! Go talk to her like a normal human, bro!",
+      "sfx": "crisp collar pat, campus courtyard breeze, lively banter",
+      "google_flow_prompt": "Vertical 9:16 real-camera footage. Only @Matharo2024 and @Vuthy stand beside parked @VEH02_StudentMoto on @LOC14_CampusWalk. Candid eye-level handheld medium two-shot, bright afternoon courtyard sunlight, shallow depth of field, subtle sensor grain, unretouched Southeast Asian skin with sun warmth, natural blinks, authentic buddy body language. Beside @VEH02_StudentMoto on @LOC14_CampusWalk, @Vuthy straightens @Matharo2024's hoodie collar with both hands like a corner coach and nudges him forward. In a upbeat, supportive best-friend voice, @Vuthy says: No glasses, clean haircut—you look sharp! Go talk to her like a normal human, bro! Sound design: crisp collar pat, campus courtyard breeze, lively banter. No music. Single continuous shot.",
+      "omni_talk_to_edit_fix": "Keep the characters, voices, dialogue, and blocking identical. Make skin texture raw and unretouched with visible pores, natural blinks, and authentic handheld camera lighting.",
+      "prompt_word_count": 101
+    },
+    {
+      "shot_id": "EP03_SH03",
+      "episode": "EP03",
+      "episode_title": "First Boba & Hidden Secret",
+      "shot_number": 3,
+      "duration_sec": 5,
+      "time_window": "11s - 16s",
+      "primary_model": "Omni 1.2 Flash",
+      "recommended_veo_model": "Omni 1.2 Flash (or Veo 3.1 - Lite 10cr)",
+      "credits_omni_360p_draft": 5,
+      "credits_omni_720p": 15,
+      "credits_smart_hybrid": 10,
+      "credits_lite": 5,
+      "credits_fast": 15,
+      "credits_recommended_hybrid": 10,
+      "beat_type": "ANEYA SPOTS HIM IN THE GOLDEN SUN",
+      "era": "2024 (Campus Reunion & First Red Flag)",
+      "ingredients_count": 2,
+      "ingredients": [
+        {
+          "flow_tag": "@Aneya2024",
+          "id": "CHAR_02B",
+          "name": "Aneya (2024 · Age 19 Sky-Blue Campus Dress)",
+          "path": "references/characters/CHAR_02B_aneya_2024_blue_dress.png"
+        },
+        {
+          "flow_tag": "@LOC14_CampusWalk",
+          "id": "LOC_14",
+          "name": "Sunlit Outdoor Phnom Penh University Courtyard & Gate",
+          "path": "references/locations/LOC_14_outdoor_university_courtyard.png"
+        }
+      ],
+      "locked_voice_tag": "@Voice_Aneya",
+      "voice_style": "cheerful, delighted young woman's voice",
+      "camera": "Front handheld tracking medium shot moving backward at walking pace, warm afternoon backlight rimming her hair",
+      "subject_count_lock": "Only @Aneya2024 walks across sunlit @LOC14_CampusWalk",
+      "human_realism_cues": "natural skin pores, sunlit stray bangs fluttering in breeze, bright eye squint and genuine smile",
+      "action_1x": "Walking across @LOC14_CampusWalk in her sky-blue dress, @Aneya2024 lights up recognizing him, raises her right hand in a cheerful wave, and walks briskly toward camera.",
+      "speaker": "Aneya",
+      "dialogue": "Matharo! Over here—wow, you really ditched the glasses!",
+      "sfx": "canvas sneakers stepping briskly on courtyard stone, warm breeze",
+      "google_flow_prompt": "Vertical 9:16 real-camera footage. Only @Aneya2024 walks across sunlit @LOC14_CampusWalk. Front handheld tracking medium shot moving backward at walking pace, warm afternoon backlight rimming her hair, subtle sensor grain, natural skin pores, sunlit stray bangs fluttering in breeze, bright eye squint and genuine smile. Walking across @LOC14_CampusWalk in her sky-blue dress, @Aneya2024 lights up recognizing him, raises her right hand in a cheerful wave, and walks briskly toward camera. In a cheerful, delighted young woman's voice, @Aneya2024 says: Matharo! Over here—wow, you really ditched the glasses! Sound design: canvas sneakers stepping briskly on courtyard stone, warm breeze. No music. Single continuous shot.",
+      "omni_talk_to_edit_fix": "Keep the characters, voices, dialogue, and blocking identical. Make skin texture raw and unretouched with visible pores, natural blinks, and authentic handheld camera lighting.",
+      "prompt_word_count": 102
+    },
+    {
+      "shot_id": "EP03_SH04",
+      "episode": "EP03",
+      "episode_title": "First Boba & Hidden Secret",
+      "shot_number": 4,
+      "duration_sec": 7,
+      "time_window": "16s - 23s",
+      "primary_model": "Omni 1.2 Flash",
+      "recommended_veo_model": "Omni 1.2 Flash (720p -> 1080p Free)",
+      "credits_omni_360p_draft": 7,
+      "credits_omni_720p": 21,
+      "credits_smart_hybrid": 21,
+      "credits_lite": 7,
+      "credits_fast": 21,
+      "credits_recommended_hybrid": 21,
+      "beat_type": "ICED BOBA HANDOFF & INSTANT CHEMISTRY",
+      "era": "2024 (Campus Reunion & First Red Flag)",
+      "ingredients_count": 4,
+      "ingredients": [
+        {
+          "flow_tag": "@Matharo2024",
+          "id": "CHAR_01B",
+          "name": "Matharo (2024 · Age 20 Gamer Hoodie)",
+          "path": "references/characters/CHAR_01B_matharo_2024_hoodie.png"
+        },
+        {
+          "flow_tag": "@Aneya2024",
+          "id": "CHAR_02B",
+          "name": "Aneya (2024 · Age 19 Sky-Blue Campus Dress)",
+          "path": "references/characters/CHAR_02B_aneya_2024_blue_dress.png"
+        },
+        {
+          "flow_tag": "@PROP03_BobaCups",
+          "id": "PROP_03",
+          "name": "Two Iced Brown-Sugar Boba Milk Tea Cups",
+          "path": "references/props/PROP_03_iced_boba_milk_tea_pair.png"
+        },
+        {
+          "flow_tag": "@LOC14_CampusWalk",
+          "id": "LOC_14",
+          "name": "Sunlit Outdoor Phnom Penh University Courtyard & Gate",
+          "path": "references/locations/LOC_14_outdoor_university_courtyard.png"
+        }
+      ],
+      "locked_voice_tag": "@Voice_Matharo",
+      "voice_style": "warm, charming 20-year-old natural voice",
+      "camera": "Intimate waist-up handheld two-shot, subtle camera breathing, dappled campus tree shade",
+      "subject_count_lock": "Only @Matharo2024 on the left and @Aneya2024 on the right stand on @LOC14_CampusWalk",
+      "human_realism_cues": "real skin texture and pores, natural micro-smiles, eye contact with natural blinks, realistic finger grip on cold cups",
+      "action_1x": "On @LOC14_CampusWalk, @Matharo2024 hands one iced milk tea from @PROP03_BobaCups to @Aneya2024; she pops the straw through the lid seal cleanly while looking up into his eyes.",
+      "speaker": "Matharo",
+      "dialogue": "Brown sugar milk tea, half sweet, extra pearls—I guessed on the ride over. Did I nail it?",
+      "sfx": "plastic straw popping cup film, ice cubes clinking, soft laugh",
+      "google_flow_prompt": "Vertical 9:16 real-camera footage. Only @Matharo2024 on the left and @Aneya2024 on the right stand on @LOC14_CampusWalk. Intimate waist-up handheld two-shot, subtle camera breathing, dappled campus tree shade, subtle sensor grain, real skin texture and pores, natural micro-smiles, eye contact with natural blinks, realistic finger grip on cold cups. On @LOC14_CampusWalk, @Matharo2024 hands one iced milk tea from @PROP03_BobaCups to @Aneya2024; she pops the straw through the lid seal cleanly while looking up into his eyes. In a warm, charming 20-year-old natural voice, @Matharo2024 says: Brown sugar milk tea, half sweet, extra pearls—I guessed on the ride over. Did I nail it? Sound design: plastic straw popping cup film, ice cubes clinking, soft laugh. No music. Single continuous shot.",
+      "omni_talk_to_edit_fix": "Keep the characters, voices, dialogue, and blocking identical. Make skin texture raw and unretouched with visible pores, natural blinks, and authentic handheld camera lighting.",
+      "prompt_word_count": 119
+    },
+    {
+      "shot_id": "EP03_SH05",
+      "episode": "EP03",
+      "episode_title": "First Boba & Hidden Secret",
+      "shot_number": 5,
+      "duration_sec": 6,
+      "time_window": "23s - 29s",
+      "primary_model": "Omni 1.2 Flash",
+      "recommended_veo_model": "Omni 1.2 Flash (720p -> 1080p Free)",
+      "credits_omni_360p_draft": 6,
+      "credits_omni_720p": 18,
+      "credits_smart_hybrid": 18,
+      "credits_lite": 6,
+      "credits_fast": 18,
+      "credits_recommended_hybrid": 18,
+      "beat_type": "STUDY HALL LAUGHTER — CATCHING UP",
+      "era": "2024 (Campus Reunion & First Red Flag)",
+      "ingredients_count": 4,
+      "ingredients": [
+        {
+          "flow_tag": "@Matharo2024",
+          "id": "CHAR_01B",
+          "name": "Matharo (2024 · Age 20 Gamer Hoodie)",
+          "path": "references/characters/CHAR_01B_matharo_2024_hoodie.png"
+        },
+        {
+          "flow_tag": "@Aneya2024",
+          "id": "CHAR_02B",
+          "name": "Aneya (2024 · Age 19 Sky-Blue Campus Dress)",
+          "path": "references/characters/CHAR_02B_aneya_2024_blue_dress.png"
+        },
+        {
+          "flow_tag": "@PROP03_BobaCups",
+          "id": "PROP_03",
+          "name": "Two Iced Brown-Sugar Boba Milk Tea Cups",
+          "path": "references/props/PROP_03_iced_boba_milk_tea_pair.png"
+        },
+        {
+          "flow_tag": "@LOC04_Library",
+          "id": "LOC_04",
+          "name": "Indoor Sunlit University Library Study Hall",
+          "path": "references/locations/LOC_04_university_library_campus.png"
+        }
+      ],
+      "locked_voice_tag": "@Voice_Aneya",
+      "voice_style": "warm, relaxed conversational voice",
+      "camera": "Candid medium two-shot across the wooden table, warm window sidelight, shallow depth of field",
+      "subject_count_lock": "Only @Matharo2024 and @Aneya2024 sit across a sunlit wood table in @LOC04_Library",
+      "human_realism_cues": "unsmoothed natural skin, slight head tilt, candid mid-sentence blink and genuine relaxed posture",
+      "action_1x": "Inside sunlit @LOC04_Library with @PROP03_BobaCups on the desk, @Aneya2024 leans her chin briefly on one hand laughing softly while @Matharo2024 watches her, completely smitten.",
+      "speaker": "Aneya",
+      "dialogue": "Six years passed and you're still the easiest person in Phnom Penh to talk to.",
+      "sfx": "quiet library room tone, iced cup condensation set on wood",
+      "google_flow_prompt": "Vertical 9:16 real-camera footage. Only @Matharo2024 and @Aneya2024 sit across a sunlit wood table in @LOC04_Library. Candid medium two-shot across the wooden table, warm window sidelight, shallow depth of field, subtle sensor grain, unsmoothed natural skin, slight head tilt, candid mid-sentence blink and genuine relaxed posture. Inside sunlit @LOC04_Library with @PROP03_BobaCups on the desk, @Aneya2024 leans her chin briefly on one hand laughing softly while @Matharo2024 watches her, completely smitten. In a warm, relaxed conversational voice, @Aneya2024 says: Six years passed and you're still the easiest person in Phnom Penh to talk to. Sound design: quiet library room tone, iced cup condensation set on wood. No music. Single continuous shot.",
+      "omni_talk_to_edit_fix": "Keep the characters, voices, dialogue, and blocking identical. Make skin texture raw and unretouched with visible pores, natural blinks, and authentic handheld camera lighting.",
+      "prompt_word_count": 110
+    },
+    {
+      "shot_id": "EP03_SH06",
+      "episode": "EP03",
+      "episode_title": "First Boba & Hidden Secret",
+      "shot_number": 6,
+      "duration_sec": 7,
+      "time_window": "29s - 36s",
+      "primary_model": "Omni 1.2 Flash",
+      "recommended_veo_model": "Omni 1.2 Flash (720p -> 1080p Free)",
+      "credits_omni_360p_draft": 7,
+      "credits_omni_720p": 21,
+      "credits_smart_hybrid": 21,
+      "credits_lite": 7,
+      "credits_fast": 21,
+      "credits_recommended_hybrid": 21,
+      "beat_type": "EP03 CLIFFHANGER — CHARIYA NAMES PISETH",
+      "era": "2024 (Campus Reunion & First Red Flag)",
+      "ingredients_count": 4,
+      "ingredients": [
+        {
+          "flow_tag": "@Aneya2024",
+          "id": "CHAR_02B",
+          "name": "Aneya (2024 · Age 19 Sky-Blue Campus Dress)",
+          "path": "references/characters/CHAR_02B_aneya_2024_blue_dress.png"
+        },
+        {
+          "flow_tag": "@Chariya",
+          "id": "CHAR_04",
+          "name": "Chariya (Age 21–23 · Aneya's Best Friend)",
+          "path": "references/characters/CHAR_04_chariya_cardigan.png"
+        },
+        {
+          "flow_tag": "@PROP04_Smartphone",
+          "id": "PROP_04",
+          "name": "Sleek Matte-Black Smartphone (Glowing Chat UI)",
+          "path": "references/props/PROP_04_black_smartphone.png"
+        },
+        {
+          "flow_tag": "@LOC14_CampusWalk",
+          "id": "LOC_14",
+          "name": "Sunlit Outdoor Phnom Penh University Courtyard & Gate",
+          "path": "references/locations/LOC_14_outdoor_university_courtyard.png"
+        }
+      ],
+      "locked_voice_tag": "@Voice_Chariya",
+      "voice_style": "direct, protective best-friend alto voice",
+      "camera": "Tight handheld two-shot, slight tense push-in, late-afternoon shade",
+      "subject_count_lock": "Only @Aneya2024 on the left and @Chariya on the right stand by the walkway column on @LOC14_CampusWalk",
+      "human_realism_cues": "guilty micro-flinch around the eyes, rapid blink, natural skin pores, tense finger grip on phone",
+      "action_1x": "Once Matharo walks ahead, @Chariya spots a message preview on @Aneya2024's @PROP04_Smartphone and raises a sharp eyebrow as @Aneya2024 quickly locks the screen.",
+      "speaker": "Chariya",
+      "dialogue": "Wait, Aneya—weren't you crying over Piseth last week? Please tell me this sweet guy isn't a rebound.",
+      "sfx": "sharp smartphone lock click, tense quiet breath",
+      "google_flow_prompt": "Vertical 9:16 real-camera footage. Only @Aneya2024 on the left and @Chariya on the right stand by the walkway column on @LOC14_CampusWalk. Tight handheld two-shot, slight tense push-in, late-afternoon shade, subtle sensor grain, guilty micro-flinch around the eyes, rapid blink, natural skin pores, tense finger grip on phone. Once Matharo walks ahead, @Chariya spots a message preview on @Aneya2024's @PROP04_Smartphone and raises a sharp eyebrow as @Aneya2024 quickly locks the screen. In a direct, protective best-friend alto voice, @Chariya says: Wait, Aneya—weren't you crying over Piseth last week? Please tell me this sweet guy isn't a rebound. Sound design: sharp smartphone lock click, tense quiet breath. No music. Single continuous shot.",
+      "omni_talk_to_edit_fix": "Keep the characters, voices, dialogue, and blocking identical. Make skin texture raw and unretouched with visible pores, natural blinks, and authentic handheld camera lighting.",
+      "prompt_word_count": 110
+    }
+  ]
+}

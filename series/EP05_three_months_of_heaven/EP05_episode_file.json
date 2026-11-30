@@ -1,0 +1,346 @@
+{
+  "episode": "EP05",
+  "slug": "EP05_three_months_of_heaven",
+  "title": "Three Months of Heaven",
+  "khmer_title": "បីខែដូចឋានសួគ៌",
+  "era": "2024 (Night Market Dates & Golden Riverside Confession)",
+  "hook_summary": "Despite a late-night 'I miss you' text from her ex Piseth, Aneya falls into three happy months of Phnom Penh night-market dates, exam notes, and Matharo's heartfelt golden-hour confession by the Mekong.",
+  "shot_count": 6,
+  "duration_sec": 37,
+  "credits_omni_360p_draft": 37,
+  "credits_smart_hybrid": 111,
+  "credits_omni_720p": 111,
+  "credits_all_lite": 37,
+  "credits_hybrid_recommended": 111,
+  "credits_all_fast": 111,
+  "lite_shots": 0,
+  "omni_shots": 6,
+  "workflow_mode": "Google Flow -> Omni 1.2 Flash -> Ingredients to Video (up to 10 refs + Voice Lock) -> Portrait 9:16 -> x1 Output",
+  "human_realism_engine": "v3.0 (Unretouched Skin Pores + Natural Blinks + Subtle Handheld Drift + Unquoted Colon Dialogue + 1s Precision)",
+  "shots": [
+    {
+      "shot_id": "EP05_SH01",
+      "episode": "EP05",
+      "episode_title": "Three Months of Heaven",
+      "shot_number": 1,
+      "duration_sec": 6,
+      "time_window": "00s - 06s",
+      "primary_model": "Omni 1.2 Flash",
+      "recommended_veo_model": "Omni 1.2 Flash (720p -> 1080p Free)",
+      "credits_omni_360p_draft": 6,
+      "credits_omni_720p": 18,
+      "credits_smart_hybrid": 18,
+      "credits_lite": 6,
+      "credits_fast": 18,
+      "credits_recommended_hybrid": 18,
+      "beat_type": "COLD-OPEN UNREAD MESSAGE FROM PISETH",
+      "era": "2024 (Night Market Dates & Golden Riverside Confession)",
+      "ingredients_count": 3,
+      "ingredients": [
+        {
+          "flow_tag": "@Aneya2024Cardigan",
+          "id": "CHAR_02C",
+          "name": "Aneya (2024 · Evening / Rainy Date Cardigan)",
+          "path": "references/characters/CHAR_02C_aneya_2024_date_cardigan.png"
+        },
+        {
+          "flow_tag": "@PROP04_Smartphone",
+          "id": "PROP_04",
+          "name": "Sleek Matte-Black Smartphone (Glowing Chat UI)",
+          "path": "references/props/PROP_04_black_smartphone.png"
+        },
+        {
+          "flow_tag": "@LOC03_AneyaRoom",
+          "id": "LOC_03",
+          "name": "Aneya's Warm Bedroom & Study Desk",
+          "path": "references/locations/LOC_03_aneya_bedroom.png"
+        }
+      ],
+      "locked_voice_tag": "@Voice_Aneya",
+      "voice_style": "uneasy, conflicted young woman's low voice",
+      "camera": "Tight handheld close-up, warm bedside lamp mixed with cool smartphone screen light, shallow focus",
+      "subject_count_lock": "Only @Aneya2024Cardigan sits on her bed edge inside @LOC03_AneyaRoom",
+      "human_realism_cues": "visible skin pores, smile fading naturally into conflicted brow furrow, quick blink",
+      "action_1x": "In @LOC03_AneyaRoom, @Aneya2024Cardigan smiles reading Matharo's arrival text on @PROP04_Smartphone until a second banner flashes up, making her freeze and turn the phone face-down.",
+      "speaker": "Aneya",
+      "dialogue": "Piseth...? Why is he texting me 'I miss you' after disappearing for a month?",
+      "sfx": "soft message chime followed by sharp double buzz, phone placed on duvet",
+      "google_flow_prompt": "Vertical 9:16 real-camera footage. Only @Aneya2024Cardigan sits on her bed edge inside @LOC03_AneyaRoom. Tight handheld close-up, warm bedside lamp mixed with cool smartphone screen light, shallow focus, subtle sensor grain, visible skin pores, smile fading naturally into conflicted brow furrow, quick blink. In @LOC03_AneyaRoom, @Aneya2024Cardigan smiles reading Matharo's arrival text on @PROP04_Smartphone until a second banner flashes up, making her freeze and turn the phone face-down. In a uneasy, conflicted young woman's low voice, @Aneya2024Cardigan says: Piseth...? Why is he texting me 'I miss you' after disappearing for a month? Sound design: soft message chime followed by sharp double buzz, phone placed on duvet. No music. Single continuous shot.",
+      "omni_talk_to_edit_fix": "Keep the characters, voices, dialogue, and blocking identical. Make skin texture raw and unretouched with visible pores, natural blinks, and authentic handheld camera lighting.",
+      "prompt_word_count": 109
+    },
+    {
+      "shot_id": "EP05_SH02",
+      "episode": "EP05",
+      "episode_title": "Three Months of Heaven",
+      "shot_number": 2,
+      "duration_sec": 6,
+      "time_window": "06s - 12s",
+      "primary_model": "Omni 1.2 Flash",
+      "recommended_veo_model": "Omni 1.2 Flash (720p -> 1080p Free)",
+      "credits_omni_360p_draft": 6,
+      "credits_omni_720p": 18,
+      "credits_smart_hybrid": 18,
+      "credits_lite": 6,
+      "credits_fast": 18,
+      "credits_recommended_hybrid": 18,
+      "beat_type": "GOLDEN MEKONG RIVERSIDE SELFIE",
+      "era": "2024 (Night Market Dates & Golden Riverside Confession)",
+      "ingredients_count": 4,
+      "ingredients": [
+        {
+          "flow_tag": "@Matharo2024",
+          "id": "CHAR_01B",
+          "name": "Matharo (2024 · Age 20 Gamer Hoodie)",
+          "path": "references/characters/CHAR_01B_matharo_2024_hoodie.png"
+        },
+        {
+          "flow_tag": "@Aneya2024",
+          "id": "CHAR_02B",
+          "name": "Aneya (2024 · Age 19 Sky-Blue Campus Dress)",
+          "path": "references/characters/CHAR_02B_aneya_2024_blue_dress.png"
+        },
+        {
+          "flow_tag": "@PROP04_Smartphone",
+          "id": "PROP_04",
+          "name": "Sleek Matte-Black Smartphone (Glowing Chat UI)",
+          "path": "references/props/PROP_04_black_smartphone.png"
+        },
+        {
+          "flow_tag": "@LOC16_GoldenRiver",
+          "id": "LOC_16",
+          "name": "Golden-Hour Sunset Mekong Riverside Promenade",
+          "path": "references/locations/LOC_16_golden_mekong_riverside.png"
+        }
+      ],
+      "locked_voice_tag": "@Voice_Aneya",
+      "voice_style": "playful, laughing young woman's voice",
+      "camera": "Candid close two-shot in warm 5:00 PM amber sunlight, slight handheld motion, river shimmer behind them",
+      "subject_count_lock": "Only @Matharo2024 and @Aneya2024 stand at the sunlit railing of @LOC16_GoldenRiver",
+      "human_realism_cues": "golden sunlight catching fine skin texture and stray hair, candid eye crinkle, unposed laughter",
+      "action_1x": "At @LOC16_GoldenRiver, @Aneya2024 holds up @PROP04_Smartphone for a sunset selfie; right as she snaps it, @Matharo2024 turns his head to look fondly at her laughing face instead of the camera.",
+      "speaker": "Aneya",
+      "dialogue": "Hey! Look at the lens, not at me—we're taking one proper photo!",
+      "sfx": "phone camera shutter click, Mekong river breeze, candid laughter",
+      "google_flow_prompt": "Vertical 9:16 real-camera footage. Only @Matharo2024 and @Aneya2024 stand at the sunlit railing of @LOC16_GoldenRiver. Candid close two-shot in warm 5:00 PM amber sunlight, slight handheld motion, river shimmer behind them, subtle sensor grain, golden sunlight catching fine skin texture and stray hair, candid eye crinkle, unposed laughter. At @LOC16_GoldenRiver, @Aneya2024 holds up @PROP04_Smartphone for a sunset selfie; right as she snaps it, @Matharo2024 turns his head to look fondly at her laughing face instead of the camera. In a playful, laughing young woman's voice, @Aneya2024 says: Hey! Look at the lens, not at me—we're taking one proper photo! Sound design: phone camera shutter click, Mekong river breeze, candid laughter. No music. Single continuous shot.",
+      "omni_talk_to_edit_fix": "Keep the characters, voices, dialogue, and blocking identical. Make skin texture raw and unretouched with visible pores, natural blinks, and authentic handheld camera lighting.",
+      "prompt_word_count": 115
+    },
+    {
+      "shot_id": "EP05_SH03",
+      "episode": "EP05",
+      "episode_title": "Three Months of Heaven",
+      "shot_number": 3,
+      "duration_sec": 6,
+      "time_window": "12s - 18s",
+      "primary_model": "Omni 1.2 Flash",
+      "recommended_veo_model": "Omni 1.2 Flash (720p -> 1080p Free)",
+      "credits_omni_360p_draft": 6,
+      "credits_omni_720p": 18,
+      "credits_smart_hybrid": 18,
+      "credits_lite": 6,
+      "credits_fast": 18,
+      "credits_recommended_hybrid": 18,
+      "beat_type": "PHNOM PENH NIGHT MARKET BOBA BANTER",
+      "era": "2024 (Night Market Dates & Golden Riverside Confession)",
+      "ingredients_count": 4,
+      "ingredients": [
+        {
+          "flow_tag": "@Matharo2024",
+          "id": "CHAR_01B",
+          "name": "Matharo (2024 · Age 20 Gamer Hoodie)",
+          "path": "references/characters/CHAR_01B_matharo_2024_hoodie.png"
+        },
+        {
+          "flow_tag": "@Aneya2024Cardigan",
+          "id": "CHAR_02C",
+          "name": "Aneya (2024 · Evening / Rainy Date Cardigan)",
+          "path": "references/characters/CHAR_02C_aneya_2024_date_cardigan.png"
+        },
+        {
+          "flow_tag": "@PROP03_BobaCups",
+          "id": "PROP_03",
+          "name": "Two Iced Brown-Sugar Boba Milk Tea Cups",
+          "path": "references/props/PROP_03_iced_boba_milk_tea_pair.png"
+        },
+        {
+          "flow_tag": "@LOC13_NightMarket",
+          "id": "LOC_13",
+          "name": "Phnom Penh Glowing Night Market & Boba Alley",
+          "path": "references/locations/LOC_13_phnom_penh_night_market.png"
+        }
+      ],
+      "locked_voice_tag": "@Voice_Matharo",
+      "voice_style": "cheerful, teasing young man's voice",
+      "camera": "Lively front handheld tracking two-shot, warm tungsten food-stall lights, shallow depth of field",
+      "subject_count_lock": "Only @Matharo2024 and @Aneya2024Cardigan walk through lantern-lit @LOC13_NightMarket",
+      "human_realism_cues": "natural warm night skin sheen, visible pores, playful dodge and authentic laughing mouth movement",
+      "action_1x": "Strolling forward through glowing @LOC13_NightMarket holding @PROP03_BobaCups, @Matharo2024 playfully steals a bite from her snack skewer and dodges her light tap on his arm.",
+      "speaker": "Matharo",
+      "dialogue": "Rule number one: once you say you're full, the last bite legally belongs to me!",
+      "sfx": "distant night-market grill sizzle, playful laugh, footsteps on pavement",
+      "google_flow_prompt": "Vertical 9:16 real-camera footage. Only @Matharo2024 and @Aneya2024Cardigan walk through lantern-lit @LOC13_NightMarket. Lively front handheld tracking two-shot, warm tungsten food-stall lights, shallow depth of field, subtle sensor grain, natural warm night skin sheen, visible pores, playful dodge and authentic laughing mouth movement. Strolling forward through glowing @LOC13_NightMarket holding @PROP03_BobaCups, @Matharo2024 playfully steals a bite from her snack skewer and dodges her light tap on his arm. In a cheerful, teasing young man's voice, @Matharo2024 says: Rule number one: once you say you're full, the last bite legally belongs to me! Sound design: distant night-market grill sizzle, playful laugh, footsteps on pavement. No music. Single continuous shot.",
+      "omni_talk_to_edit_fix": "Keep the characters, voices, dialogue, and blocking identical. Make skin texture raw and unretouched with visible pores, natural blinks, and authentic handheld camera lighting.",
+      "prompt_word_count": 106
+    },
+    {
+      "shot_id": "EP05_SH04",
+      "episode": "EP05",
+      "episode_title": "Three Months of Heaven",
+      "shot_number": 4,
+      "duration_sec": 6,
+      "time_window": "18s - 24s",
+      "primary_model": "Omni 1.2 Flash",
+      "recommended_veo_model": "Omni 1.2 Flash (720p -> 1080p Free)",
+      "credits_omni_360p_draft": 6,
+      "credits_omni_720p": 18,
+      "credits_smart_hybrid": 18,
+      "credits_lite": 6,
+      "credits_fast": 18,
+      "credits_recommended_hybrid": 18,
+      "beat_type": "HANDWRITTEN EXAM SUMMARY SURPRISE",
+      "era": "2024 (Night Market Dates & Golden Riverside Confession)",
+      "ingredients_count": 4,
+      "ingredients": [
+        {
+          "flow_tag": "@Matharo2024",
+          "id": "CHAR_01B",
+          "name": "Matharo (2024 · Age 20 Gamer Hoodie)",
+          "path": "references/characters/CHAR_01B_matharo_2024_hoodie.png"
+        },
+        {
+          "flow_tag": "@Aneya2024",
+          "id": "CHAR_02B",
+          "name": "Aneya (2024 · Age 19 Sky-Blue Campus Dress)",
+          "path": "references/characters/CHAR_02B_aneya_2024_blue_dress.png"
+        },
+        {
+          "flow_tag": "@PROP01_Notebook",
+          "id": "PROP_01",
+          "name": "Sky-Blue Study Book, Kraft Confession Notebook & Pen",
+          "path": "references/props/PROP_01_textbook_and_kraft_notebook.png"
+        },
+        {
+          "flow_tag": "@LOC04_Library",
+          "id": "LOC_04",
+          "name": "Indoor Sunlit University Library Study Hall",
+          "path": "references/locations/LOC_04_university_library_campus.png"
+        }
+      ],
+      "locked_voice_tag": "@Voice_Aneya",
+      "voice_style": "touched, amazed young woman's voice",
+      "camera": "Eye-level candid medium two-shot across the desk, soft daylight window key, subtle operator drift",
+      "subject_count_lock": "Only @Matharo2024 and @Aneya2024 sit at the sunlit wooden study table of @LOC04_Library",
+      "human_realism_cues": "authentic skin texture, tired happy dark circles under Matharo's eyes, Aneya's widened amazed blink",
+      "action_1x": "In @LOC04_Library, @Matharo2024 slides the kraft notebook from @PROP01_Notebook across the wood table; @Aneya2024 flips through the neat handwritten pages with touched disbelief.",
+      "speaker": "Aneya",
+      "dialogue": "Wait—you stayed up all night summarizing three chapters just for my midterm?!",
+      "sfx": "crisp notebook pages turning, quiet sunlit study hall ambience",
+      "google_flow_prompt": "Vertical 9:16 real-camera footage. Only @Matharo2024 and @Aneya2024 sit at the sunlit wooden study table of @LOC04_Library. Eye-level candid medium two-shot across the desk, soft daylight window key, subtle operator drift, subtle sensor grain, authentic skin texture, tired happy dark circles under Matharo's eyes, Aneya's widened amazed blink. In @LOC04_Library, @Matharo2024 slides the kraft notebook from @PROP01_Notebook across the wood table; @Aneya2024 flips through the neat handwritten pages with touched disbelief. In a touched, amazed young woman's voice, @Aneya2024 says: Wait—you stayed up all night summarizing three chapters just for my midterm?! Sound design: crisp notebook pages turning, quiet sunlit study hall ambience. No music. Single continuous shot.",
+      "omni_talk_to_edit_fix": "Keep the characters, voices, dialogue, and blocking identical. Make skin texture raw and unretouched with visible pores, natural blinks, and authentic handheld camera lighting.",
+      "prompt_word_count": 108
+    },
+    {
+      "shot_id": "EP05_SH05",
+      "episode": "EP05",
+      "episode_title": "Three Months of Heaven",
+      "shot_number": 5,
+      "duration_sec": 7,
+      "time_window": "24s - 31s",
+      "primary_model": "Omni 1.2 Flash",
+      "recommended_veo_model": "Omni 1.2 Flash (720p -> 1080p Free)",
+      "credits_omni_360p_draft": 7,
+      "credits_omni_720p": 21,
+      "credits_smart_hybrid": 21,
+      "credits_lite": 7,
+      "credits_fast": 21,
+      "credits_recommended_hybrid": 21,
+      "beat_type": "HEARTFELT SUNSET CONFESSION BY THE RIVER",
+      "era": "2024 (Night Market Dates & Golden Riverside Confession)",
+      "ingredients_count": 3,
+      "ingredients": [
+        {
+          "flow_tag": "@Matharo2024",
+          "id": "CHAR_01B",
+          "name": "Matharo (2024 · Age 20 Gamer Hoodie)",
+          "path": "references/characters/CHAR_01B_matharo_2024_hoodie.png"
+        },
+        {
+          "flow_tag": "@Aneya2024",
+          "id": "CHAR_02B",
+          "name": "Aneya (2024 · Age 19 Sky-Blue Campus Dress)",
+          "path": "references/characters/CHAR_02B_aneya_2024_blue_dress.png"
+        },
+        {
+          "flow_tag": "@LOC16_GoldenRiver",
+          "id": "LOC_16",
+          "name": "Golden-Hour Sunset Mekong Riverside Promenade",
+          "path": "references/locations/LOC_16_golden_mekong_riverside.png"
+        }
+      ],
+      "locked_voice_tag": "@Voice_Matharo",
+      "voice_style": "sincere, tender young man's natural voice",
+      "camera": "Intimate handheld medium close two-shot in deep golden sunset, soft lens flare, shallow depth of field",
+      "subject_count_lock": "Only @Matharo2024 on the left and @Aneya2024 on the right face each other at @LOC16_GoldenRiver",
+      "human_realism_cues": "warm unretouched skin pores, visible swallow in throat, steady sincere gaze with natural blink",
+      "action_1x": "Along @LOC16_GoldenRiver in amber dusk light, @Matharo2024 takes a steady breath, steps half a pace closer, and gently holds @Aneya2024's right hand in both of his.",
+      "speaker": "Matharo",
+      "dialogue": "Aneya, I've liked you since those five PM high school stairs. Be my girlfriend—for real.",
+      "sfx": "gentle Mekong water lap, warm evening breeze, soft breath",
+      "google_flow_prompt": "Vertical 9:16 real-camera footage. Only @Matharo2024 on the left and @Aneya2024 on the right face each other at @LOC16_GoldenRiver. Intimate handheld medium close two-shot in deep golden sunset, soft lens flare, shallow depth of field, subtle sensor grain, warm unretouched skin pores, visible swallow in throat, steady sincere gaze with natural blink. Along @LOC16_GoldenRiver in amber dusk light, @Matharo2024 takes a steady breath, steps half a pace closer, and gently holds @Aneya2024's right hand in both of his. In a sincere, tender young man's natural voice, @Matharo2024 says: Aneya, I've liked you since those five PM high school stairs. Be my girlfriend—for real. Sound design: gentle Mekong water lap, warm evening breeze, soft breath. No music. Single continuous shot.",
+      "omni_talk_to_edit_fix": "Keep the characters, voices, dialogue, and blocking identical. Make skin texture raw and unretouched with visible pores, natural blinks, and authentic handheld camera lighting.",
+      "prompt_word_count": 119
+    },
+    {
+      "shot_id": "EP05_SH06",
+      "episode": "EP05",
+      "episode_title": "Three Months of Heaven",
+      "shot_number": 6,
+      "duration_sec": 6,
+      "time_window": "31s - 37s",
+      "primary_model": "Omni 1.2 Flash",
+      "recommended_veo_model": "Omni 1.2 Flash (720p -> 1080p Free)",
+      "credits_omni_360p_draft": 6,
+      "credits_omni_720p": 18,
+      "credits_smart_hybrid": 18,
+      "credits_lite": 6,
+      "credits_fast": 18,
+      "credits_recommended_hybrid": 18,
+      "beat_type": "EP05 HOOK — HER YES WITH HIDDEN GUILT",
+      "era": "2024 (Night Market Dates & Golden Riverside Confession)",
+      "ingredients_count": 3,
+      "ingredients": [
+        {
+          "flow_tag": "@Matharo2024",
+          "id": "CHAR_01B",
+          "name": "Matharo (2024 · Age 20 Gamer Hoodie)",
+          "path": "references/characters/CHAR_01B_matharo_2024_hoodie.png"
+        },
+        {
+          "flow_tag": "@Aneya2024",
+          "id": "CHAR_02B",
+          "name": "Aneya (2024 · Age 19 Sky-Blue Campus Dress)",
+          "path": "references/characters/CHAR_02B_aneya_2024_blue_dress.png"
+        },
+        {
+          "flow_tag": "@LOC16_GoldenRiver",
+          "id": "LOC_16",
+          "name": "Golden-Hour Sunset Mekong Riverside Promenade",
+          "path": "references/locations/LOC_16_golden_mekong_riverside.png"
+        }
+      ],
+      "locked_voice_tag": "@Voice_Aneya",
+      "voice_style": "emotional, slightly trembling young woman's voice",
+      "camera": "Tight over-the-shoulder close-up onto @Aneya2024's face during the hug, golden backlight, subtle handheld drift",
+      "subject_count_lock": "Only @Matharo2024 in left foreground and @Aneya2024 sharp right embrace on @LOC16_GoldenRiver",
+      "human_realism_cues": "glistening tear line on unsmoothed cheek, genuine emotional nod followed by a troubled blink over his shoulder",
+      "action_1x": "@Aneya2024 squeezes @Matharo2024's hand and steps warmly into his hug—yet past his hoodie shoulder her eyes blink once with lingering secret guilt.",
+      "speaker": "Aneya",
+      "dialogue": "Yes, Matharo. Nobody has ever treated me half as kindly as you do.",
+      "sfx": "warm cotton hoodie embrace rustle, evening river wind",
+      "google_flow_prompt": "Vertical 9:16 real-camera footage. Only @Matharo2024 in left foreground and @Aneya2024 sharp right embrace on @LOC16_GoldenRiver. Tight over-the-shoulder close-up onto @Aneya2024's face during the hug, golden backlight, subtle handheld drift, subtle sensor grain, glistening tear line on unsmoothed cheek, genuine emotional nod followed by a troubled blink over his shoulder. @Aneya2024 squeezes @Matharo2024's hand and steps warmly into his hug—yet past his hoodie shoulder her eyes blink once with lingering secret guilt. In a emotional, slightly trembling young woman's voice, @Aneya2024 says: Yes, Matharo. Nobody has ever treated me half as kindly as you do. Sound design: warm cotton hoodie embrace rustle, evening river wind. No music. Single continuous shot.",
+      "omni_talk_to_edit_fix": "Keep the characters, voices, dialogue, and blocking identical. Make skin texture raw and unretouched with visible pores, natural blinks, and authentic handheld camera lighting.",
+      "prompt_word_count": 110
+    }
+  ]
+}

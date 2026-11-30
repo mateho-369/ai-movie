@@ -1,0 +1,334 @@
+{
+  "episode": "EP07",
+  "slug": "EP07_lies_in_the_rain",
+  "title": "Lies in the Rain",
+  "khmer_title": "ពាក្យកុហកក្រោមតំណក់ភ្លៀង",
+  "era": "2024 (Broken Promises & Caught in 4K)",
+  "hook_summary": "Chariya blasts Aneya for lying to Matharo; while Matharo waits alone by the river with two melting bobas and rides through night rain bringing her warm ginger tea, he catches her laughing inside Piseth's luxury car.",
+  "shot_count": 6,
+  "duration_sec": 36,
+  "credits_omni_360p_draft": 36,
+  "credits_smart_hybrid": 100,
+  "credits_omni_720p": 108,
+  "credits_all_lite": 36,
+  "credits_hybrid_recommended": 100,
+  "credits_all_fast": 108,
+  "lite_shots": 1,
+  "omni_shots": 5,
+  "workflow_mode": "Google Flow -> Omni 1.2 Flash -> Ingredients to Video (up to 10 refs + Voice Lock) -> Portrait 9:16 -> x1 Output",
+  "human_realism_engine": "v3.0 (Unretouched Skin Pores + Natural Blinks + Subtle Handheld Drift + Unquoted Colon Dialogue + 1s Precision)",
+  "shots": [
+    {
+      "shot_id": "EP07_SH01",
+      "episode": "EP07",
+      "episode_title": "Lies in the Rain",
+      "shot_number": 1,
+      "duration_sec": 7,
+      "time_window": "00s - 07s",
+      "primary_model": "Omni 1.2 Flash",
+      "recommended_veo_model": "Omni 1.2 Flash (720p -> 1080p Free)",
+      "credits_omni_360p_draft": 7,
+      "credits_omni_720p": 21,
+      "credits_smart_hybrid": 21,
+      "credits_lite": 7,
+      "credits_fast": 21,
+      "credits_recommended_hybrid": 21,
+      "beat_type": "COLD-OPEN CHARIYA CONFRONTS THE RED ROSES",
+      "era": "2024 (Broken Promises & Caught in 4K)",
+      "ingredients_count": 4,
+      "ingredients": [
+        {
+          "flow_tag": "@Aneya2024Cardigan",
+          "id": "CHAR_02C",
+          "name": "Aneya (2024 · Evening / Rainy Date Cardigan)",
+          "path": "references/characters/CHAR_02C_aneya_2024_date_cardigan.png"
+        },
+        {
+          "flow_tag": "@Chariya",
+          "id": "CHAR_04",
+          "name": "Chariya (Age 21–23 · Aneya's Best Friend)",
+          "path": "references/characters/CHAR_04_chariya_cardigan.png"
+        },
+        {
+          "flow_tag": "@PROP08_RoseBouquet",
+          "id": "PROP_08",
+          "name": "Piseth's Black-Wrapped Red Rose Bouquet",
+          "path": "references/props/PROP_08_red_rose_bouquet.png"
+        },
+        {
+          "flow_tag": "@LOC03_AneyaRoom",
+          "id": "LOC_03",
+          "name": "Aneya's Warm Bedroom & Study Desk",
+          "path": "references/locations/LOC_03_aneya_bedroom.png"
+        }
+      ],
+      "locked_voice_tag": "@Voice_Chariya",
+      "voice_style": "urgent, frustrated best-friend voice",
+      "camera": "Handheld medium two-shot beside the dresser holding @PROP08_RoseBouquet, warm bedroom lamp light",
+      "subject_count_lock": "Only @Aneya2024Cardigan seated and @Chariya standing appear inside @LOC03_AneyaRoom",
+      "human_realism_cues": "sharp expressive hand gesture from Chariya, guilty downward gaze and lip bite from Aneya, natural skin pores",
+      "action_1x": "Inside @LOC03_AneyaRoom, @Chariya points sharply at @PROP08_RoseBouquet on the desk while @Aneya2024Cardigan clutches her knees avoiding eye contact.",
+      "speaker": "Chariya",
+      "dialogue": "Piseth ghosted you for another girl, and the second he snaps his fingers you're lying to Matharo?!",
+      "sfx": "crisp room acoustics, tense rustle of cardigan sleeve",
+      "google_flow_prompt": "Vertical 9:16 real-camera footage. Only @Aneya2024Cardigan seated and @Chariya standing appear inside @LOC03_AneyaRoom. Handheld medium two-shot beside the dresser holding @PROP08_RoseBouquet, warm bedroom lamp light, subtle sensor grain, sharp expressive hand gesture from Chariya, guilty downward gaze and lip bite from Aneya, natural skin pores. Inside @LOC03_AneyaRoom, @Chariya points sharply at @PROP08_RoseBouquet on the desk while @Aneya2024Cardigan clutches her knees avoiding eye contact. In a urgent, frustrated best-friend voice, @Chariya says: Piseth ghosted you for another girl, and the second he snaps his fingers you're lying to Matharo?! Sound design: crisp room acoustics, tense rustle of cardigan sleeve. No music. Single continuous shot.",
+      "omni_talk_to_edit_fix": "Keep the characters, voices, dialogue, and blocking identical. Make skin texture raw and unretouched with visible pores, natural blinks, and authentic handheld camera lighting.",
+      "prompt_word_count": 103
+    },
+    {
+      "shot_id": "EP07_SH02",
+      "episode": "EP07",
+      "episode_title": "Lies in the Rain",
+      "shot_number": 2,
+      "duration_sec": 6,
+      "time_window": "07s - 13s",
+      "primary_model": "Omni 1.2 Flash",
+      "recommended_veo_model": "Omni 1.2 Flash (720p -> 1080p Free)",
+      "credits_omni_360p_draft": 6,
+      "credits_omni_720p": 18,
+      "credits_smart_hybrid": 18,
+      "credits_lite": 6,
+      "credits_fast": 18,
+      "credits_recommended_hybrid": 18,
+      "beat_type": "WAITING ALONE WITH TWO MELTING BOBAS",
+      "era": "2024 (Broken Promises & Caught in 4K)",
+      "ingredients_count": 4,
+      "ingredients": [
+        {
+          "flow_tag": "@Matharo2024",
+          "id": "CHAR_01B",
+          "name": "Matharo (2024 · Age 20 Gamer Hoodie)",
+          "path": "references/characters/CHAR_01B_matharo_2024_hoodie.png"
+        },
+        {
+          "flow_tag": "@PROP03_BobaCups",
+          "id": "PROP_03",
+          "name": "Two Iced Brown-Sugar Boba Milk Tea Cups",
+          "path": "references/props/PROP_03_iced_boba_milk_tea_pair.png"
+        },
+        {
+          "flow_tag": "@PROP04_Smartphone",
+          "id": "PROP_04",
+          "name": "Sleek Matte-Black Smartphone (Glowing Chat UI)",
+          "path": "references/props/PROP_04_black_smartphone.png"
+        },
+        {
+          "flow_tag": "@LOC06_NightPark",
+          "id": "LOC_06",
+          "name": "Evening Riverside Park Bench Promenade",
+          "path": "references/locations/LOC_06_riverside_park_bench.png"
+        }
+      ],
+      "locked_voice_tag": "@Voice_Matharo",
+      "voice_style": "quiet, worried young man's natural voice",
+      "camera": "Candid eye-level medium shot, blue-hour riverside dusk with warm park lamps, subtle handheld breathing",
+      "subject_count_lock": "Only @Matharo2024 sits on the evening promenade bench of @LOC06_NightPark",
+      "human_realism_cues": "authentic skin texture in dusk light, disappointed exhale, natural blink looking down at screen",
+      "action_1x": "Sitting beside @PROP03_BobaCups on @LOC06_NightPark bench, @Matharo2024 reads a new message on @PROP04_Smartphone as ice melts inside both untouched cups.",
+      "speaker": "Matharo",
+      "dialogue": "Stomachache and sleeping early...? That's the third night in a row she canceled.",
+      "sfx": "single notification chime, river breeze, condensation drop on bench",
+      "google_flow_prompt": "Vertical 9:16 real-camera footage. Only @Matharo2024 sits on the evening promenade bench of @LOC06_NightPark. Candid eye-level medium shot, blue-hour riverside dusk with warm park lamps, subtle handheld breathing, subtle sensor grain, authentic skin texture in dusk light, disappointed exhale, natural blink looking down at screen. Sitting beside @PROP03_BobaCups on @LOC06_NightPark bench, @Matharo2024 reads a new message on @PROP04_Smartphone as ice melts inside both untouched cups. In a quiet, worried young man's natural voice, @Matharo2024 says: Stomachache and sleeping early...? That's the third night in a row she canceled. Sound design: single notification chime, river breeze, condensation drop on bench. No music. Single continuous shot.",
+      "omni_talk_to_edit_fix": "Keep the characters, voices, dialogue, and blocking identical. Make skin texture raw and unretouched with visible pores, natural blinks, and authentic handheld camera lighting.",
+      "prompt_word_count": 104
+    },
+    {
+      "shot_id": "EP07_SH03",
+      "episode": "EP07",
+      "episode_title": "Lies in the Rain",
+      "shot_number": 3,
+      "duration_sec": 6,
+      "time_window": "13s - 19s",
+      "primary_model": "Omni 1.2 Flash",
+      "recommended_veo_model": "Omni 1.2 Flash (720p -> 1080p Free)",
+      "credits_omni_360p_draft": 6,
+      "credits_omni_720p": 18,
+      "credits_smart_hybrid": 18,
+      "credits_lite": 6,
+      "credits_fast": 18,
+      "credits_recommended_hybrid": 18,
+      "beat_type": "INSIDE PISETH'S LUXURY CAR IN THE RAIN",
+      "era": "2024 (Broken Promises & Caught in 4K)",
+      "ingredients_count": 3,
+      "ingredients": [
+        {
+          "flow_tag": "@Piseth",
+          "id": "CHAR_03",
+          "name": "Piseth (Age 24 · Wealthy Rival)",
+          "path": "references/characters/CHAR_03_piseth_suit.png"
+        },
+        {
+          "flow_tag": "@Aneya2024Cardigan",
+          "id": "CHAR_02C",
+          "name": "Aneya (2024 · Evening / Rainy Date Cardigan)",
+          "path": "references/characters/CHAR_02C_aneya_2024_date_cardigan.png"
+        },
+        {
+          "flow_tag": "@VEH04_LuxuryCarInterior",
+          "id": "VEH_04",
+          "name": "Rainy Night Luxury Car Leather Cabin Interior",
+          "path": "references/vehicles/VEH_04_luxury_car_rainy_interior.png"
+        }
+      ],
+      "locked_voice_tag": "@Voice_Piseth",
+      "voice_style": "smooth, possessive young baritone",
+      "camera": "Intimate dashboard-angle handheld two-shot through rain-beaded windshield glow, warm streetlamp reflections sweeping leather seats",
+      "subject_count_lock": "Only @Piseth in the driver seat and @Aneya2024Cardigan in the passenger seat sit inside @VEH04_LuxuryCarInterior",
+      "human_realism_cues": "natural skin pores under passing amber streetlights, conflicted smile and nervous blink from Aneya",
+      "action_1x": "Inside rain-kissed @VEH04_LuxuryCarInterior pulling to the curb, @Piseth reaches across the console touching @Aneya2024Cardigan's hand with a practiced grin as her phone buzzes silently in her lap.",
+      "speaker": "Piseth",
+      "dialogue": "Ignore your phone, Aneya. Starting tonight, let that tutor kid go—you belong back with me.",
+      "sfx": "muffled rain on windshield glass, quiet luxury cabin hum, faint phone buzz",
+      "google_flow_prompt": "Vertical 9:16 real-camera footage. Only @Piseth in the driver seat and @Aneya2024Cardigan in the passenger seat sit inside @VEH04_LuxuryCarInterior. Intimate dashboard-angle handheld two-shot through rain-beaded windshield glow, warm streetlamp reflections sweeping leather seats, subtle sensor grain, natural skin pores under passing amber streetlights, conflicted smile and nervous blink from Aneya. Inside rain-kissed @VEH04_LuxuryCarInterior pulling to the curb, @Piseth reaches across the console touching @Aneya2024Cardigan's hand with a practiced grin as her phone buzzes silently in her lap. In a smooth, possessive young baritone, @Piseth says: Ignore your phone, Aneya. Starting tonight, let that tutor kid go—you belong back with me. Sound design: muffled rain on windshield glass, quiet luxury cabin hum, faint phone buzz. No music. Single continuous shot.",
+      "omni_talk_to_edit_fix": "Keep the characters, voices, dialogue, and blocking identical. Make skin texture raw and unretouched with visible pores, natural blinks, and authentic handheld camera lighting.",
+      "prompt_word_count": 119
+    },
+    {
+      "shot_id": "EP07_SH04",
+      "episode": "EP07",
+      "episode_title": "Lies in the Rain",
+      "shot_number": 4,
+      "duration_sec": 6,
+      "time_window": "19s - 25s",
+      "primary_model": "Omni 1.2 Flash",
+      "recommended_veo_model": "Omni 1.2 Flash (or Veo 3.1 - Lite 10cr)",
+      "credits_omni_360p_draft": 6,
+      "credits_omni_720p": 18,
+      "credits_smart_hybrid": 10,
+      "credits_lite": 6,
+      "credits_fast": 18,
+      "credits_recommended_hybrid": 10,
+      "beat_type": "MATHARO WALKS UP IN THE RAIN WITH GINGER TEA",
+      "era": "2024 (Broken Promises & Caught in 4K)",
+      "ingredients_count": 2,
+      "ingredients": [
+        {
+          "flow_tag": "@Matharo2024",
+          "id": "CHAR_01B",
+          "name": "Matharo (2024 · Age 20 Gamer Hoodie)",
+          "path": "references/characters/CHAR_01B_matharo_2024_hoodie.png"
+        },
+        {
+          "flow_tag": "@LOC05_RainyStreet",
+          "id": "LOC_05",
+          "name": "Rain-Slicked Phnom Penh Shophouse Street at Night",
+          "path": "references/locations/LOC_05_phnom_penh_shophouse_street.png"
+        }
+      ],
+      "locked_voice_tag": "@Voice_Matharo",
+      "voice_style": "low, stunned young man's voice",
+      "camera": "Handheld front tracking medium shot moving backward, light rain mist in warm shophouse light",
+      "subject_count_lock": "Only @Matharo2024 walks along damp night-lit @LOC05_RainyStreet",
+      "human_realism_cues": "damp dark fringe, honest worried expression freezing mid-step, visible skin texture",
+      "action_1x": "Walking briskly down @LOC05_RainyStreet carrying a small brown paper bag of hot ginger tea, @Matharo2024 spots a familiar black car ahead and stops dead in his tracks.",
+      "speaker": "Matharo",
+      "dialogue": "Wait... isn't that Piseth's black sedan parked right under her corner streetlight?",
+      "sfx": "wet sneakers halting on asphalt, rising night rain",
+      "google_flow_prompt": "Vertical 9:16 real-camera footage. Only @Matharo2024 walks along damp night-lit @LOC05_RainyStreet. Handheld front tracking medium shot moving backward, light rain mist in warm shophouse light, subtle sensor grain, damp dark fringe, honest worried expression freezing mid-step, visible skin texture. Walking briskly down @LOC05_RainyStreet carrying a small brown paper bag of hot ginger tea, @Matharo2024 spots a familiar black car ahead and stops dead in his tracks. In a low, stunned young man's voice, @Matharo2024 says: Wait... isn't that Piseth's black sedan parked right under her corner streetlight? Sound design: wet sneakers halting on asphalt, rising night rain. No music. Single continuous shot.",
+      "omni_talk_to_edit_fix": "Keep the characters, voices, dialogue, and blocking identical. Make skin texture raw and unretouched with visible pores, natural blinks, and authentic handheld camera lighting.",
+      "prompt_word_count": 102
+    },
+    {
+      "shot_id": "EP07_SH05",
+      "episode": "EP07",
+      "episode_title": "Lies in the Rain",
+      "shot_number": 5,
+      "duration_sec": 6,
+      "time_window": "25s - 31s",
+      "primary_model": "Omni 1.2 Flash",
+      "recommended_veo_model": "Omni 1.2 Flash (720p -> 1080p Free)",
+      "credits_omni_360p_draft": 6,
+      "credits_omni_720p": 18,
+      "credits_smart_hybrid": 18,
+      "credits_lite": 6,
+      "credits_fast": 18,
+      "credits_recommended_hybrid": 18,
+      "beat_type": "STEPPING OUT OF THE SEDAN — CAUGHT RED-HANDED",
+      "era": "2024 (Broken Promises & Caught in 4K)",
+      "ingredients_count": 4,
+      "ingredients": [
+        {
+          "flow_tag": "@Piseth",
+          "id": "CHAR_03",
+          "name": "Piseth (Age 24 · Wealthy Rival)",
+          "path": "references/characters/CHAR_03_piseth_suit.png"
+        },
+        {
+          "flow_tag": "@Aneya2024Cardigan",
+          "id": "CHAR_02C",
+          "name": "Aneya (2024 · Evening / Rainy Date Cardigan)",
+          "path": "references/characters/CHAR_02C_aneya_2024_date_cardigan.png"
+        },
+        {
+          "flow_tag": "@VEH01_PisethSedan",
+          "id": "VEH_01",
+          "name": "Piseth's Jet-Black Executive Luxury Sedan",
+          "path": "references/vehicles/VEH_01_piseth_black_luxury_sedan.png"
+        },
+        {
+          "flow_tag": "@LOC05_RainyStreet",
+          "id": "LOC_05",
+          "name": "Rain-Slicked Phnom Penh Shophouse Street at Night",
+          "path": "references/locations/LOC_05_phnom_penh_shophouse_street.png"
+        }
+      ],
+      "locked_voice_tag": "@Voice_Aneya",
+      "voice_style": "breathless, panicked young woman's gasp",
+      "camera": "Handheld POV-style medium shot down the wet sidewalk, slight reactive camera tremor, shallow depth of field",
+      "subject_count_lock": "Only @Piseth and @Aneya2024Cardigan stand beside @VEH01_PisethSedan on @LOC05_RainyStreet",
+      "human_realism_cues": "blood draining look of shock, wide startled blink, hand freezing on car door",
+      "action_1x": "Under the streetlamp on @LOC05_RainyStreet beside @VEH01_PisethSedan, @Piseth rests a possessive hand on @Aneya2024Cardigan's waist; she turns her head and freezes seeing Matharo.",
+      "speaker": "Aneya",
+      "dialogue": "Matharo—?! Wait, what are you doing out here in the rain?!",
+      "sfx": "luxury car door latch click, sharp gasp over steady rain",
+      "google_flow_prompt": "Vertical 9:16 real-camera footage. Only @Piseth and @Aneya2024Cardigan stand beside @VEH01_PisethSedan on @LOC05_RainyStreet. Handheld POV-style medium shot down the wet sidewalk, slight reactive camera tremor, shallow depth of field, subtle sensor grain, blood draining look of shock, wide startled blink, hand freezing on car door. Under the streetlamp on @LOC05_RainyStreet beside @VEH01_PisethSedan, @Piseth rests a possessive hand on @Aneya2024Cardigan's waist; she turns her head and freezes seeing Matharo. In a breathless, panicked young woman's gasp, @Aneya2024Cardigan says: Matharo—?! Wait, what are you doing out here in the rain?! Sound design: luxury car door latch click, sharp gasp over steady rain. No music. Single continuous shot.",
+      "omni_talk_to_edit_fix": "Keep the characters, voices, dialogue, and blocking identical. Make skin texture raw and unretouched with visible pores, natural blinks, and authentic handheld camera lighting.",
+      "prompt_word_count": 105
+    },
+    {
+      "shot_id": "EP07_SH06",
+      "episode": "EP07",
+      "episode_title": "Lies in the Rain",
+      "shot_number": 6,
+      "duration_sec": 5,
+      "time_window": "31s - 36s",
+      "primary_model": "Omni 1.2 Flash",
+      "recommended_veo_model": "Omni 1.2 Flash (720p -> 1080p Free)",
+      "credits_omni_360p_draft": 5,
+      "credits_omni_720p": 15,
+      "credits_smart_hybrid": 15,
+      "credits_lite": 5,
+      "credits_fast": 15,
+      "credits_recommended_hybrid": 15,
+      "beat_type": "EP07 CLIFFHANGER — GINGER TEA HITS THE PUDDLE",
+      "era": "2024 (Broken Promises & Caught in 4K)",
+      "ingredients_count": 2,
+      "ingredients": [
+        {
+          "flow_tag": "@Matharo2024",
+          "id": "CHAR_01B",
+          "name": "Matharo (2024 · Age 20 Gamer Hoodie)",
+          "path": "references/characters/CHAR_01B_matharo_2024_hoodie.png"
+        },
+        {
+          "flow_tag": "@LOC05_RainyStreet",
+          "id": "LOC_05",
+          "name": "Rain-Slicked Phnom Penh Shophouse Street at Night",
+          "path": "references/locations/LOC_05_phnom_penh_shophouse_street.png"
+        }
+      ],
+      "locked_voice_tag": "@Voice_Matharo",
+      "voice_style": "quiet, devastated young man's voice",
+      "camera": "Tight handheld close-up pushing slightly onto @Matharo2024's stricken face, heavy rain streaks",
+      "subject_count_lock": "Only @Matharo2024 stands drenched on @LOC05_RainyStreet",
+      "human_realism_cues": "raw unretouched wet skin pores, jaw muscle tightening, hurt blink as water drips from eyelashes",
+      "action_1x": "As rain pours harder on @LOC05_RainyStreet, the paper bag of hot ginger tea slips from @Matharo2024's fingers into a puddle while he stares straight at her.",
+      "speaker": "Matharo",
+      "dialogue": "You told me you were sick in bed... so I brought you hot ginger tea.",
+      "sfx": "wet paper bag thudding into puddle, low distant thunder rumble",
+      "google_flow_prompt": "Vertical 9:16 real-camera footage. Only @Matharo2024 stands drenched on @LOC05_RainyStreet. Tight handheld close-up pushing slightly onto @Matharo2024's stricken face, heavy rain streaks, subtle sensor grain, raw unretouched wet skin pores, jaw muscle tightening, hurt blink as water drips from eyelashes. As rain pours harder on @LOC05_RainyStreet, the paper bag of hot ginger tea slips from @Matharo2024's fingers into a puddle while he stares straight at her. In a quiet, devastated young man's voice, @Matharo2024 says: You told me you were sick in bed... so I brought you hot ginger tea. Sound design: wet paper bag thudding into puddle, low distant thunder rumble. No music. Single continuous shot.",
+      "omni_talk_to_edit_fix": "Keep the characters, voices, dialogue, and blocking identical. Make skin texture raw and unretouched with visible pores, natural blinks, and authentic handheld camera lighting.",
+      "prompt_word_count": 107
+    }
+  ]
+}

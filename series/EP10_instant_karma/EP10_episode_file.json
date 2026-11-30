@@ -1,0 +1,346 @@
+{
+  "episode": "EP10",
+  "slug": "EP10_instant_karma",
+  "title": "Instant Karma",
+  "khmer_title": "កម្មផលទាន់ហន់",
+  "era": "2025 (Piseth's True Colors & Rainy Betrayal)",
+  "hook_summary": "Barely one month after stealing Aneya back, Piseth grows cold, snaps at her in a café, and cruelly dumps her in the pouring Phnom Penh night rain without sharing an inch of his umbrella.",
+  "shot_count": 6,
+  "duration_sec": 40,
+  "credits_omni_360p_draft": 40,
+  "credits_smart_hybrid": 120,
+  "credits_omni_720p": 120,
+  "credits_all_lite": 40,
+  "credits_hybrid_recommended": 120,
+  "credits_all_fast": 120,
+  "lite_shots": 0,
+  "omni_shots": 6,
+  "workflow_mode": "Google Flow -> Omni 1.2 Flash -> Ingredients to Video (up to 10 refs + Voice Lock) -> Portrait 9:16 -> x1 Output",
+  "human_realism_engine": "v3.0 (Unretouched Skin Pores + Natural Blinks + Subtle Handheld Drift + Unquoted Colon Dialogue + 1s Precision)",
+  "shots": [
+    {
+      "shot_id": "EP10_SH01",
+      "episode": "EP10",
+      "episode_title": "Instant Karma",
+      "shot_number": 1,
+      "duration_sec": 7,
+      "time_window": "00s - 07s",
+      "primary_model": "Omni 1.2 Flash",
+      "recommended_veo_model": "Omni 1.2 Flash (720p -> 1080p Free)",
+      "credits_omni_360p_draft": 7,
+      "credits_omni_720p": 21,
+      "credits_smart_hybrid": 21,
+      "credits_lite": 7,
+      "credits_fast": 21,
+      "credits_recommended_hybrid": 21,
+      "beat_type": "COLD-OPEN PISETH SNAPS AT ANEYA IN CAFÉ",
+      "era": "2025 (Piseth's True Colors & Rainy Betrayal)",
+      "ingredients_count": 4,
+      "ingredients": [
+        {
+          "flow_tag": "@Piseth",
+          "id": "CHAR_03",
+          "name": "Piseth (Age 24 · Wealthy Rival)",
+          "path": "references/characters/CHAR_03_piseth_suit.png"
+        },
+        {
+          "flow_tag": "@Aneya2024Cardigan",
+          "id": "CHAR_02C",
+          "name": "Aneya (2024 · Evening / Rainy Date Cardigan)",
+          "path": "references/characters/CHAR_02C_aneya_2024_date_cardigan.png"
+        },
+        {
+          "flow_tag": "@PROP04_Smartphone",
+          "id": "PROP_04",
+          "name": "Sleek Matte-Black Smartphone (Glowing Chat UI)",
+          "path": "references/props/PROP_04_black_smartphone.png"
+        },
+        {
+          "flow_tag": "@LOC09_GlassCafe",
+          "id": "LOC_09",
+          "name": "Upscale Phnom Penh Glass-Wall Rainy Café",
+          "path": "references/locations/LOC_09_upscale_2026_cafe.png"
+        }
+      ],
+      "locked_voice_tag": "@Voice_Piseth",
+      "voice_style": "irritated, dismissive upper-class baritone",
+      "camera": "Tense eye-level handheld medium two-shot across the marble table, overcast window daylight, shallow depth of field",
+      "subject_count_lock": "Only @Piseth on the left and @Aneya2024Cardigan on the right sit at a table in @LOC09_GlassCafe",
+      "human_realism_cues": "impatient jaw twitch on Piseth, hurt flinch and rapid blink on Aneya, authentic unsmoothed skin texture",
+      "action_1x": "Inside @LOC09_GlassCafe, @Aneya2024Cardigan reaches timidly toward @Piseth's arm as he smirks at @PROP04_Smartphone, yanks his wrist free, and stands up buttoning his grey suit.",
+      "speaker": "Piseth",
+      "dialogue": "Stop acting so clingy, Aneya! I'm meeting new people tonight—catch a tuk-tuk home yourself.",
+      "sfx": "chair legs scraping floor sharply, quiet café room tone",
+      "google_flow_prompt": "Vertical 9:16 real-camera footage. Only @Piseth on the left and @Aneya2024Cardigan on the right sit at a table in @LOC09_GlassCafe. Tense eye-level handheld medium two-shot across the marble table, overcast window daylight, shallow depth of field, subtle sensor grain, impatient jaw twitch on Piseth, hurt flinch and rapid blink on Aneya, authentic unsmoothed skin texture. Inside @LOC09_GlassCafe, @Aneya2024Cardigan reaches timidly toward @Piseth's arm as he smirks at @PROP04_Smartphone, yanks his wrist free, and stands up buttoning his grey suit. In a irritated, dismissive upper-class baritone, @Piseth says: Stop acting so clingy, Aneya! I'm meeting new people tonight—catch a tuk-tuk home yourself. Sound design: chair legs scraping floor sharply, quiet café room tone. No music. Single continuous shot.",
+      "omni_talk_to_edit_fix": "Keep the characters, voices, dialogue, and blocking identical. Make skin texture raw and unretouched with visible pores, natural blinks, and authentic handheld camera lighting.",
+      "prompt_word_count": 117
+    },
+    {
+      "shot_id": "EP10_SH02",
+      "episode": "EP10",
+      "episode_title": "Instant Karma",
+      "shot_number": 2,
+      "duration_sec": 6,
+      "time_window": "07s - 13s",
+      "primary_model": "Omni 1.2 Flash",
+      "recommended_veo_model": "Omni 1.2 Flash (720p -> 1080p Free)",
+      "credits_omni_360p_draft": 6,
+      "credits_omni_720p": 18,
+      "credits_smart_hybrid": 18,
+      "credits_lite": 6,
+      "credits_fast": 18,
+      "credits_recommended_hybrid": 18,
+      "beat_type": "CAUGHT TEXTING ANOTHER GIRL IN HIS CAR",
+      "era": "2025 (Piseth's True Colors & Rainy Betrayal)",
+      "ingredients_count": 4,
+      "ingredients": [
+        {
+          "flow_tag": "@Piseth",
+          "id": "CHAR_03",
+          "name": "Piseth (Age 24 · Wealthy Rival)",
+          "path": "references/characters/CHAR_03_piseth_suit.png"
+        },
+        {
+          "flow_tag": "@Aneya2024Cardigan",
+          "id": "CHAR_02C",
+          "name": "Aneya (2024 · Evening / Rainy Date Cardigan)",
+          "path": "references/characters/CHAR_02C_aneya_2024_date_cardigan.png"
+        },
+        {
+          "flow_tag": "@PROP04_Smartphone",
+          "id": "PROP_04",
+          "name": "Sleek Matte-Black Smartphone (Glowing Chat UI)",
+          "path": "references/props/PROP_04_black_smartphone.png"
+        },
+        {
+          "flow_tag": "@VEH04_LuxuryCarInterior",
+          "id": "VEH_04",
+          "name": "Rainy Night Luxury Car Leather Cabin Interior",
+          "path": "references/vehicles/VEH_04_luxury_car_rainy_interior.png"
+        }
+      ],
+      "locked_voice_tag": "@Voice_Aneya",
+      "voice_style": "shaken, disbelieving young woman's voice",
+      "camera": "Tight handheld cabin two-shot, cold blue-grey rain light on black leather seats",
+      "subject_count_lock": "Only @Piseth and @Aneya2024Cardigan sit inside rain-streaked @VEH04_LuxuryCarInterior",
+      "human_realism_cues": "cold indifferent eyes on Piseth, trembling fingers and pale shocked skin on Aneya",
+      "action_1x": "Inside parked @VEH04_LuxuryCarInterior, @Aneya2024Cardigan sees flirtatious messages on @Piseth's @PROP04_Smartphone; @Piseth locks the phone without an ounce of guilt and unlocks her door.",
+      "speaker": "Aneya",
+      "dialogue": "You're already seeing someone else?! Piseth, I threw away everything to come back to you!",
+      "sfx": "central door lock clunk, heavy rain pattering windshield",
+      "google_flow_prompt": "Vertical 9:16 real-camera footage. Only @Piseth and @Aneya2024Cardigan sit inside rain-streaked @VEH04_LuxuryCarInterior. Tight handheld cabin two-shot, cold blue-grey rain light on black leather seats, subtle sensor grain, cold indifferent eyes on Piseth, trembling fingers and pale shocked skin on Aneya. Inside parked @VEH04_LuxuryCarInterior, @Aneya2024Cardigan sees flirtatious messages on @Piseth's @PROP04_Smartphone; @Piseth locks the phone without an ounce of guilt and unlocks her door. In a shaken, disbelieving young woman's voice, @Aneya2024Cardigan says: You're already seeing someone else?! Piseth, I threw away everything to come back to you! Sound design: central door lock clunk, heavy rain pattering windshield. No music. Single continuous shot.",
+      "omni_talk_to_edit_fix": "Keep the characters, voices, dialogue, and blocking identical. Make skin texture raw and unretouched with visible pores, natural blinks, and authentic handheld camera lighting.",
+      "prompt_word_count": 102
+    },
+    {
+      "shot_id": "EP10_SH03",
+      "episode": "EP10",
+      "episode_title": "Instant Karma",
+      "shot_number": 3,
+      "duration_sec": 8,
+      "time_window": "13s - 21s",
+      "primary_model": "Omni 1.2 Flash",
+      "recommended_veo_model": "Omni 1.2 Flash (720p -> 1080p Free)",
+      "credits_omni_360p_draft": 8,
+      "credits_omni_720p": 24,
+      "credits_smart_hybrid": 24,
+      "credits_lite": 8,
+      "credits_fast": 24,
+      "credits_recommended_hybrid": 24,
+      "beat_type": "KARMA STRIKES — PISETH DUMPS HER IN POURING RAIN",
+      "era": "2025 (Piseth's True Colors & Rainy Betrayal)",
+      "ingredients_count": 5,
+      "ingredients": [
+        {
+          "flow_tag": "@Piseth",
+          "id": "CHAR_03",
+          "name": "Piseth (Age 24 · Wealthy Rival)",
+          "path": "references/characters/CHAR_03_piseth_suit.png"
+        },
+        {
+          "flow_tag": "@Aneya2024Cardigan",
+          "id": "CHAR_02C",
+          "name": "Aneya (2024 · Evening / Rainy Date Cardigan)",
+          "path": "references/characters/CHAR_02C_aneya_2024_date_cardigan.png"
+        },
+        {
+          "flow_tag": "@PROP02_Umbrella",
+          "id": "PROP_02",
+          "name": "Classic Open Matte-Black Rain Umbrella",
+          "path": "references/props/PROP_02_matte_black_umbrella.png"
+        },
+        {
+          "flow_tag": "@VEH01_PisethSedan",
+          "id": "VEH_01",
+          "name": "Piseth's Jet-Black Executive Luxury Sedan",
+          "path": "references/vehicles/VEH_01_piseth_black_luxury_sedan.png"
+        },
+        {
+          "flow_tag": "@LOC05_RainyStreet",
+          "id": "LOC_05",
+          "name": "Rain-Slicked Phnom Penh Shophouse Street at Night",
+          "path": "references/locations/LOC_05_phnom_penh_shophouse_street.png"
+        }
+      ],
+      "locked_voice_tag": "@Voice_Piseth",
+      "voice_style": "cruel, brutally honest baritone",
+      "camera": "Raw handheld medium two-shot in pouring night rain, operator micro-shake, wet asphalt reflections",
+      "subject_count_lock": "Only @Piseth under @PROP02_Umbrella and drenched @Aneya2024Cardigan stand beside @VEH01_PisethSedan on @LOC05_RainyStreet",
+      "human_realism_cues": "cruel smirk on dry Piseth, rain-matted hair and stunned tearful blinks on Aneya's wet face",
+      "action_1x": "On @LOC05_RainyStreet, @Aneya2024Cardigan clutches @Piseth's suit sleeve in the rain, and @Piseth brushes her fingers off coldly while keeping @PROP02_Umbrella strictly over himself.",
+      "speaker": "Piseth",
+      "dialogue": "We're done, Aneya! Honestly, I only took you back because I hated seeing that broke kid have what was mine.",
+      "sfx": "pouring tropical rain, sharp sleeve pull, thunder roll",
+      "google_flow_prompt": "Vertical 9:16 real-camera footage. Only @Piseth under @PROP02_Umbrella and drenched @Aneya2024Cardigan stand beside @VEH01_PisethSedan on @LOC05_RainyStreet. Raw handheld medium two-shot in pouring night rain, operator micro-shake, wet asphalt reflections, subtle sensor grain, cruel smirk on dry Piseth, rain-matted hair and stunned tearful blinks on Aneya's wet face. On @LOC05_RainyStreet, @Aneya2024Cardigan clutches @Piseth's suit sleeve in the rain, and @Piseth brushes her fingers off coldly while keeping @PROP02_Umbrella strictly over himself. In a cruel, brutally honest baritone, @Piseth says: We're done, Aneya! Honestly, I only took you back because I hated seeing that broke kid have what was mine. Sound design: pouring tropical rain, sharp sleeve pull, thunder roll. No music. Single continuous shot.",
+      "omni_talk_to_edit_fix": "Keep the characters, voices, dialogue, and blocking identical. Make skin texture raw and unretouched with visible pores, natural blinks, and authentic handheld camera lighting.",
+      "prompt_word_count": 113
+    },
+    {
+      "shot_id": "EP10_SH04",
+      "episode": "EP10",
+      "episode_title": "Instant Karma",
+      "shot_number": 4,
+      "duration_sec": 6,
+      "time_window": "21s - 27s",
+      "primary_model": "Omni 1.2 Flash",
+      "recommended_veo_model": "Omni 1.2 Flash (720p -> 1080p Free)",
+      "credits_omni_360p_draft": 6,
+      "credits_omni_720p": 18,
+      "credits_smart_hybrid": 18,
+      "credits_lite": 6,
+      "credits_fast": 18,
+      "credits_recommended_hybrid": 18,
+      "beat_type": "PISETH DRIVES OFF SPLASHING THE CURB",
+      "era": "2025 (Piseth's True Colors & Rainy Betrayal)",
+      "ingredients_count": 3,
+      "ingredients": [
+        {
+          "flow_tag": "@Aneya2024Cardigan",
+          "id": "CHAR_02C",
+          "name": "Aneya (2024 · Evening / Rainy Date Cardigan)",
+          "path": "references/characters/CHAR_02C_aneya_2024_date_cardigan.png"
+        },
+        {
+          "flow_tag": "@VEH01_PisethSedan",
+          "id": "VEH_01",
+          "name": "Piseth's Jet-Black Executive Luxury Sedan",
+          "path": "references/vehicles/VEH_01_piseth_black_luxury_sedan.png"
+        },
+        {
+          "flow_tag": "@LOC05_RainyStreet",
+          "id": "LOC_05",
+          "name": "Rain-Slicked Phnom Penh Shophouse Street at Night",
+          "path": "references/locations/LOC_05_phnom_penh_shophouse_street.png"
+        }
+      ],
+      "locked_voice_tag": "@Voice_Aneya",
+      "voice_style": "small, broken young woman's gasp",
+      "camera": "Handheld medium shot from the wet sidewalk, red taillights flaring across rain mist",
+      "subject_count_lock": "Only drenched @Aneya2024Cardigan stands on the sidewalk as @VEH01_PisethSedan pulls away on @LOC05_RainyStreet",
+      "human_realism_cues": "shivering shoulders, wet cardigan clinging to arms, raw unposed grief",
+      "action_1x": "@VEH01_PisethSedan accelerates cleanly away down @LOC05_RainyStreet, leaving @Aneya2024Cardigan standing completely alone in the downpour.",
+      "speaker": "Aneya",
+      "dialogue": "Wait—Piseth...!",
+      "sfx": "luxury car engine roaring off through puddles, heavy rain",
+      "google_flow_prompt": "Vertical 9:16 real-camera footage. Only drenched @Aneya2024Cardigan stands on the sidewalk as @VEH01_PisethSedan pulls away on @LOC05_RainyStreet. Handheld medium shot from the wet sidewalk, red taillights flaring across rain mist, subtle sensor grain, shivering shoulders, wet cardigan clinging to arms, raw unposed grief. @VEH01_PisethSedan accelerates cleanly away down @LOC05_RainyStreet, leaving @Aneya2024Cardigan standing completely alone in the downpour. In a small, broken young woman's gasp, @Aneya2024Cardigan says: Wait—Piseth...! Sound design: luxury car engine roaring off through puddles, heavy rain. No music. Single continuous shot.",
+      "omni_talk_to_edit_fix": "Keep the characters, voices, dialogue, and blocking identical. Make skin texture raw and unretouched with visible pores, natural blinks, and authentic handheld camera lighting.",
+      "prompt_word_count": 83
+    },
+    {
+      "shot_id": "EP10_SH05",
+      "episode": "EP10",
+      "episode_title": "Instant Karma",
+      "shot_number": 5,
+      "duration_sec": 7,
+      "time_window": "27s - 34s",
+      "primary_model": "Omni 1.2 Flash",
+      "recommended_veo_model": "Omni 1.2 Flash (720p -> 1080p Free)",
+      "credits_omni_360p_draft": 7,
+      "credits_omni_720p": 21,
+      "credits_smart_hybrid": 21,
+      "credits_lite": 7,
+      "credits_fast": 21,
+      "credits_recommended_hybrid": 21,
+      "beat_type": "REMEMBERING MATHARO'S SOAKED RIGHT SHOULDER",
+      "era": "2025 (Piseth's True Colors & Rainy Betrayal)",
+      "ingredients_count": 2,
+      "ingredients": [
+        {
+          "flow_tag": "@Aneya2024Cardigan",
+          "id": "CHAR_02C",
+          "name": "Aneya (2024 · Evening / Rainy Date Cardigan)",
+          "path": "references/characters/CHAR_02C_aneya_2024_date_cardigan.png"
+        },
+        {
+          "flow_tag": "@LOC05_RainyStreet",
+          "id": "LOC_05",
+          "name": "Rain-Slicked Phnom Penh Shophouse Street at Night",
+          "path": "references/locations/LOC_05_phnom_penh_shophouse_street.png"
+        }
+      ],
+      "locked_voice_tag": "@Voice_Aneya",
+      "voice_style": "choked, regret-filled young woman's voice",
+      "camera": "Intimate handheld close-up at eye level, warm shophouse neon catching rain on her cheeks, shallow depth of field",
+      "subject_count_lock": "Only @Aneya2024Cardigan appears in tight close-up on empty rain-drenched @LOC05_RainyStreet",
+      "human_realism_cues": "unretouched wet skin pores, reddened eyes, chin quivering with sudden painful realization",
+      "action_1x": "Feeling cold rain soak her right shoulder on @LOC05_RainyStreet, @Aneya2024Cardigan grips her freezing wet sleeve as the memory of Matharo shielding her hits full force.",
+      "speaker": "Aneya",
+      "dialogue": "Matharo soaked his whole back just so one drop wouldn't hit me... what did I throw away?!",
+      "sfx": "rain splashing concrete, raw ragged sob",
+      "google_flow_prompt": "Vertical 9:16 real-camera footage. Only @Aneya2024Cardigan appears in tight close-up on empty rain-drenched @LOC05_RainyStreet. Intimate handheld close-up at eye level, warm shophouse neon catching rain on her cheeks, shallow depth of field, subtle sensor grain, unretouched wet skin pores, reddened eyes, chin quivering with sudden painful realization. Feeling cold rain soak her right shoulder on @LOC05_RainyStreet, @Aneya2024Cardigan grips her freezing wet sleeve as the memory of Matharo shielding her hits full force. In a choked, regret-filled young woman's voice, @Aneya2024Cardigan says: Matharo soaked his whole back just so one drop wouldn't hit me... what did I throw away?! Sound design: rain splashing concrete, raw ragged sob. No music. Single continuous shot.",
+      "omni_talk_to_edit_fix": "Keep the characters, voices, dialogue, and blocking identical. Make skin texture raw and unretouched with visible pores, natural blinks, and authentic handheld camera lighting.",
+      "prompt_word_count": 111
+    },
+    {
+      "shot_id": "EP10_SH06",
+      "episode": "EP10",
+      "episode_title": "Instant Karma",
+      "shot_number": 6,
+      "duration_sec": 6,
+      "time_window": "34s - 40s",
+      "primary_model": "Omni 1.2 Flash",
+      "recommended_veo_model": "Omni 1.2 Flash (720p -> 1080p Free)",
+      "credits_omni_360p_draft": 6,
+      "credits_omni_720p": 18,
+      "credits_smart_hybrid": 18,
+      "credits_lite": 6,
+      "credits_fast": 18,
+      "credits_recommended_hybrid": 18,
+      "beat_type": "EP10 CLIFFHANGER — FRANTIC CALL IN THE RAIN",
+      "era": "2025 (Piseth's True Colors & Rainy Betrayal)",
+      "ingredients_count": 3,
+      "ingredients": [
+        {
+          "flow_tag": "@Aneya2024Cardigan",
+          "id": "CHAR_02C",
+          "name": "Aneya (2024 · Evening / Rainy Date Cardigan)",
+          "path": "references/characters/CHAR_02C_aneya_2024_date_cardigan.png"
+        },
+        {
+          "flow_tag": "@PROP04_Smartphone",
+          "id": "PROP_04",
+          "name": "Sleek Matte-Black Smartphone (Glowing Chat UI)",
+          "path": "references/props/PROP_04_black_smartphone.png"
+        },
+        {
+          "flow_tag": "@LOC05_RainyStreet",
+          "id": "LOC_05",
+          "name": "Rain-Slicked Phnom Penh Shophouse Street at Night",
+          "path": "references/locations/LOC_05_phnom_penh_shophouse_street.png"
+        }
+      ],
+      "locked_voice_tag": "@Voice_Aneya",
+      "voice_style": "breathless, pleading young woman's voice",
+      "camera": "Tight handheld close-up on her wet hands and panicked face, phone screen lighting rain droplets",
+      "subject_count_lock": "Only @Aneya2024Cardigan holds @PROP04_Smartphone under a dim shophouse awning on @LOC05_RainyStreet",
+      "human_realism_cues": "trembling wet thumb tapping screen, anxious rapid blinks, realistic wet hair strands",
+      "action_1x": "Stepping under an awning on @LOC05_RainyStreet, @Aneya2024Cardigan dials Matharo's number desperately on @PROP04_Smartphone and presses it to her wet ear.",
+      "speaker": "Aneya",
+      "dialogue": "Please pick up, Matharo... just let me hear your voice once!",
+      "sfx": "wet touchscreen taps, automated disconnect tone starting",
+      "google_flow_prompt": "Vertical 9:16 real-camera footage. Only @Aneya2024Cardigan holds @PROP04_Smartphone under a dim shophouse awning on @LOC05_RainyStreet. Tight handheld close-up on her wet hands and panicked face, phone screen lighting rain droplets, subtle sensor grain, trembling wet thumb tapping screen, anxious rapid blinks, realistic wet hair strands. Stepping under an awning on @LOC05_RainyStreet, @Aneya2024Cardigan dials Matharo's number desperately on @PROP04_Smartphone and presses it to her wet ear. In a breathless, pleading young woman's voice, @Aneya2024Cardigan says: Please pick up, Matharo... just let me hear your voice once! Sound design: wet touchscreen taps, automated disconnect tone starting. No music. Single continuous shot.",
+      "omni_talk_to_edit_fix": "Keep the characters, voices, dialogue, and blocking identical. Make skin texture raw and unretouched with visible pores, natural blinks, and authentic handheld camera lighting.",
+      "prompt_word_count": 99
+    }
+  ]
+}
