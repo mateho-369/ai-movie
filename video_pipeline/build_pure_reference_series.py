@@ -115,6 +115,11 @@ def main():
             else:
                 queued_batch_2.append(r)
 
+    poster_ready = (ROOT / OFFICIAL_POSTER_SPEC["path"]).exists()
+    if poster_ready:
+        OFFICIAL_POSTER_SPEC["status"] = "READY"
+        ready_count += 1
+
     catalog_payload = {
         "project": "SECOND CHOICE (ជម្រើសទីពីរ)",
         "architecture": "Pure-Reference Ingredients-to-Video v2.0 (Zero Static Scene Keyframes)",
@@ -126,7 +131,7 @@ def main():
             "official_poster": 1,
             "total_world_assets": len(ALL_REFS) + 1,
             "ready_on_disk_now": ready_count,
-            "queued_next_turns": (len(ALL_REFS) - ready_count) + 1,
+            "queued_next_turns": (len(ALL_REFS) + 1) - ready_count,
         },
         "characters": CHARACTER_REFS,
         "locations": LOCATION_REFS,
@@ -137,12 +142,12 @@ def main():
     (refs_dir / "REFERENCE_CATALOG.json").write_text(
         json.dumps(catalog_payload, indent=2, ensure_ascii=False), encoding="utf-8"
     )
+    remaining_queue = ([] if poster_ready else [OFFICIAL_POSTER_SPEC]) + queued_batch_1 + queued_batch_2
     (refs_dir / "ASSET_GENERATION_QUEUE.json").write_text(
         json.dumps(
             {
-                "note": "Queued clean studio/location plates ready to generate across the next turns (10-image per-turn platform cap).",
-                "turn_plus_1_batch_10": [OFFICIAL_POSTER_SPEC] + queued_batch_1,
-                "turn_plus_2_batch_remaining": queued_batch_2,
+                "note": "Remaining optional auxiliary plates ready to generate in a single next batch if desired.",
+                "remaining_queued_assets": remaining_queue,
             },
             indent=2,
             ensure_ascii=False,
@@ -172,7 +177,29 @@ def main():
 
         for idx, sh in enumerate(ep["shots"], start=1):
             sh["shot"] = idx  # normalize 1..8
-            ings = sh["ingredients"]
+            ings = list(sh["ingredients"])
+            opt_tag = sh.get("optional_swap_ingredient")
+
+            # Auto-upgrade Night Market street scenes when @LOC13_NightMarket is READY
+            if opt_tag == "@LOC13_NightMarket" and TAG_TO_REF["@LOC13_NightMarket"]["status"] == "READY":
+                ings = ["@LOC13_NightMarket" if t == "@LOC05_RainyStreet" else t for t in ings]
+                sh["action"] = sh["action"].replace("@LOC05_RainyStreet", "@LOC13_NightMarket")
+                opt_tag = None
+            elif (
+                ep_num == 10
+                and idx in (1, 2, 3, 4, 7, 8)
+                and TAG_TO_REF["@LOC13_NightMarket"]["status"] == "READY"
+            ):
+                ings = ["@LOC13_NightMarket" if t == "@LOC05_RainyStreet" else t for t in ings]
+                sh["action"] = sh["action"].replace("@LOC05_RainyStreet", "@LOC13_NightMarket")
+
+            # Auto-promote READY Vehicles/Props/Locations into Slot 3 whenever shot has < 3 ingredients!
+            if opt_tag and len(ings) < 3 and TAG_TO_REF[opt_tag]["status"] == "READY":
+                if opt_tag not in ings:
+                    # Insert vehicle/prop right before the location plate so order is [Char, Prop/Veh, Location]
+                    ings.insert(len(ings) - 1, opt_tag)
+                opt_tag = None
+
             assert 1 <= len(ings) <= 3, f"{ep_code}_SH{idx:02d} violates <=3 ingredient limit: {ings}"
 
             resolved_ings = []
@@ -189,7 +216,6 @@ def main():
                     }
                 )
 
-            opt_tag = sh.get("optional_swap_ingredient")
             opt_info = None
             if opt_tag:
                 opt_ref = TAG_TO_REF[opt_tag]
@@ -200,8 +226,8 @@ def main():
                     "path": opt_ref["path"],
                     "status": opt_ref["status"],
                     "swap_rule": (
-                        f"Once {opt_ref['path']} is generated, you may attach {opt_tag} in Slot 3 "
-                        f"(keeping total attached ingredients <= 3)."
+                        f"Optional alternate Slot-3 reference ({opt_ref['status']}): {opt_tag} -> {opt_ref['path']} "
+                        f"(always keep total attached ingredients <= 3)."
                     ),
                 }
 

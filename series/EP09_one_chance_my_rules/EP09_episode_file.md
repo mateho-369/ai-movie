@@ -15,6 +15,7 @@
 | `@Matharo2026` | `references/characters/CHAR_01D_matharo_2026_black_knit.png` | Clean head-to-toe studio / empty 9:16 plate (0 extra people) |
 | `@Aneya2026` | `references/characters/CHAR_02D_aneya_2026_velvet_dress.png` | Clean head-to-toe studio / empty 9:16 plate (0 extra people) |
 | `@LOC09_GlassCafe` | `references/locations/LOC_09_upscale_2026_cafe.png` | Clean head-to-toe studio / empty 9:16 plate (0 extra people) |
+| `@PROP01_Notebook` | `references/props/PROP_01_textbook_and_kraft_notebook.png` | Clean head-to-toe studio / empty 9:16 plate (0 extra people) |
 | `@Vuthy` | `references/characters/CHAR_05_vuthy_flannel.png` | Clean head-to-toe studio / empty 9:16 plate (0 extra people) |
 | `@LOC08_Penthouse` | `references/locations/LOC_08_matharo_2026_penthouse.png` | Clean head-to-toe studio / empty 9:16 plate (0 extra people) |
 | `@Sreymom` | `references/characters/CHAR_06_sreymom_denim.png` | Clean head-to-toe studio / empty 9:16 plate (0 extra people) |
@@ -52,8 +53,7 @@ Vertical 9:16 photorealistic 35mm live-action K-drama cinema set in Phnom Penh (
 ```
 
 ### 🎯 EP09_SH04 — THE SAVED 2018 RECEIPT / NOTEBOOK PROOF (`6s` · `22s - 28s`)
-- **Attach Ingredients (`2/3`):** `@Aneya2026` (`CHAR_02D_aneya_2026_velvet_dress.png`) + `@LOC09_GlassCafe` (`LOC_09_upscale_2026_cafe.png`)
-- **Optional Vehicle/Prop Slot:** `@PROP01_Notebook` (`references/props/PROP_01_textbook_and_kraft_notebook.png`) — *QUEUED_BATCH_2*
+- **Attach Ingredients (`3/3`):** `@Aneya2026` (`CHAR_02D_aneya_2026_velvet_dress.png`) + `@PROP01_Notebook` (`PROP_01_textbook_and_kraft_notebook.png`) + `@LOC09_GlassCafe` (`LOC_09_upscale_2026_cafe.png`)
 - **Recommended Model:** `Veo 3.1 - Fast` (`20` credits) · Set clip duration to **`6s`**
 - **Spoken Line (`1.0x` Normal Speed):** **Aneya:** *"I looked for you at your old house a year before you ever won a trophy. I kept every page you wrote me."*
 

@@ -16,7 +16,7 @@
 | `@Aneya2024` | `references/characters/CHAR_02B_aneya_2024_blue_dress.png` | Clean head-to-toe studio / empty 9:16 plate (0 extra people) |
 | `@LOC06_Riverside` | `references/locations/LOC_06_riverside_park_bench.png` | Clean head-to-toe studio / empty 9:16 plate (0 extra people) |
 | `@Aneya2024Cardigan` | `references/characters/CHAR_02C_aneya_2024_date_cardigan.png` | Clean head-to-toe studio / empty 9:16 plate (0 extra people) |
-| `@LOC05_RainyStreet` | `references/locations/LOC_05_phnom_penh_shophouse_street.png` | Clean head-to-toe studio / empty 9:16 plate (0 extra people) |
+| `@LOC13_NightMarket` | `references/locations/LOC_13_phnom_penh_night_market.png` | Clean head-to-toe studio / empty 9:16 plate (0 extra people) |
 | `@LOC04_Campus` | `references/locations/LOC_04_university_library_campus.png` | Clean head-to-toe studio / empty 9:16 plate (0 extra people) |
 | `@Vuthy` | `references/characters/CHAR_05_vuthy_flannel.png` | Clean head-to-toe studio / empty 9:16 plate (0 extra people) |
 | `@LOC02_GamerRoom` | `references/locations/LOC_02_matharo_gamer_room.png` | Clean head-to-toe studio / empty 9:16 plate (0 extra people) |
@@ -37,8 +37,7 @@ Vertical 9:16 photorealistic 35mm live-action K-drama cinema set in Phnom Penh (
 ```
 
 ### 🎯 EP04_SH02 — NIGHT MARKET STREET-FOOD BANTER (`6s` · `06s - 12s`)
-- **Attach Ingredients (`3/3`):** `@Matharo2024` (`CHAR_01B_matharo_2024_hoodie.png`) + `@Aneya2024Cardigan` (`CHAR_02C_aneya_2024_date_cardigan.png`) + `@LOC05_RainyStreet` (`LOC_05_phnom_penh_shophouse_street.png`)
-- **Optional Vehicle/Prop Slot:** `@LOC13_NightMarket` (`references/locations/LOC_13_phnom_penh_night_market.png`) — *QUEUED_BATCH_1*
+- **Attach Ingredients (`3/3`):** `@Matharo2024` (`CHAR_01B_matharo_2024_hoodie.png`) + `@Aneya2024Cardigan` (`CHAR_02C_aneya_2024_date_cardigan.png`) + `@LOC13_NightMarket` (`LOC_13_phnom_penh_night_market.png`)
 - **Recommended Model:** `Veo 3.1 - Fast` (`20` credits) · Set clip duration to **`6s`**
 - **Spoken Line (`1.0x` Normal Speed):** **Matharo:** *"Rule number one: if you say you're full, the last skewer legally belongs to me!"*
 
@@ -48,7 +47,7 @@ Vertical 9:16 photorealistic 35mm live-action K-drama cinema set in Phnom Penh (
 
 ### 🎯 EP04_SH03 — CAMPUS LIBRARY STUDY NOTES EXCHANGE (`6s` · `12s - 18s`)
 - **Attach Ingredients (`3/3`):** `@Matharo2024` (`CHAR_01B_matharo_2024_hoodie.png`) + `@Aneya2024` (`CHAR_02B_aneya_2024_blue_dress.png`) + `@LOC04_Campus` (`LOC_04_university_library_campus.png`)
-- **Optional Vehicle/Prop Slot:** `@PROP01_Notebook` (`references/props/PROP_01_textbook_and_kraft_notebook.png`) — *QUEUED_BATCH_2*
+- **Optional Vehicle/Prop Slot:** `@PROP01_Notebook` (`references/props/PROP_01_textbook_and_kraft_notebook.png`) — *READY*
 - **Recommended Model:** `Veo 3.1 - Lite` (`10` credits) · Set clip duration to **`6s`**
 - **Spoken Line (`1.0x` Normal Speed):** **Aneya:** *"Wait—you stayed up summarizing all three chapters for my exam?! You're crazy!"*
 
@@ -86,7 +85,7 @@ Vertical 9:16 photorealistic 35mm live-action K-drama cinema set in Phnom Penh (
 
 ### 🎯 EP04_SH07 — CAMPUS EXIT — LUXURY HORN INTERRUPTS (`6s` · `38s - 44s`)
 - **Attach Ingredients (`3/3`):** `@Matharo2024` (`CHAR_01B_matharo_2024_hoodie.png`) + `@Aneya2024` (`CHAR_02B_aneya_2024_blue_dress.png`) + `@LOC04_Campus` (`LOC_04_university_library_campus.png`)
-- **Optional Vehicle/Prop Slot:** `@VEH01_PisethSedan` (`references/vehicles/VEH_01_piseth_black_luxury_sedan.png`) — *QUEUED_BATCH_1*
+- **Optional Vehicle/Prop Slot:** `@VEH01_PisethSedan` (`references/vehicles/VEH_01_piseth_black_luxury_sedan.png`) — *READY*
 - **Recommended Model:** `Veo 3.1 - Lite` (`10` credits) · Set clip duration to **`6s`**
 - **Spoken Line (`1.0x` Normal Speed):** **Matharo:** *"Huh? Who's parked right across the gate honking like that?"*
 

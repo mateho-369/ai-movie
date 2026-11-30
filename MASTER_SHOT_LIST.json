@@ -17,7 +17,7 @@
       "title": "Five PM Stairs",
       "khmer_title": "ជណ្តើរម៉ោងប្រាំល្ងាច",
       "era": "2024 Flash-Forward Hook → 2018 → 2024 Cliffhanger",
-      "hook_summary": "Opens on the rainy 2024 breakup ('You were only my second choice'), whip-cuts 6 years back to 18-year-old Matharo sprinting up the 5:00 PM stairs, catching Aneya's falling book, losing her overnight, and getting her midnight friend request in 2024.",
+      "hook_summary": "Opens on the rainy 2024 breakup ('You were only my second choice'), whip-cuts 6 years back to 18-year-old Matharo rushing out his Phnom Penh family house gate, catching Aneya's falling book on the 5:00 PM stairs, running up with a confession note to an empty hallway, and arriving home on his 2024 student motorbike right before her midnight friend request.",
       "shot_count": 8,
       "duration_sec": 52,
       "credits_all_lite": 80,
@@ -292,8 +292,8 @@
         "id": "VEH_01",
         "name": "Piseth's Jet-Black Executive Luxury Sedan",
         "path": "references/vehicles/VEH_01_piseth_black_luxury_sedan.png",
-        "status": "QUEUED_BATCH_1",
-        "swap_rule": "Once references/vehicles/VEH_01_piseth_black_luxury_sedan.png is generated, you may attach @VEH01_PisethSedan in Slot 3 (keeping total attached ingredients <= 3)."
+        "status": "READY",
+        "swap_rule": "Optional alternate Slot-3 reference (READY): @VEH01_PisethSedan -> references/vehicles/VEH_01_piseth_black_luxury_sedan.png (always keep total attached ingredients <= 3)."
       },
       "camera": "Tight medium two-shot at eye level in the rain (that's where the camera is), handheld 35mm urgency",
       "subject_count_lock": "Strictly TWO people total in frame (@Aneya2024Cardigan on left beside a parked black luxury sedan edge, @Matharo2024 soaked in grey hoodie on right — zero background pedestrians or duplicates)",
@@ -314,9 +314,9 @@
       "credits_lite": 10,
       "credits_fast": 20,
       "credits_recommended_hybrid": 10,
-      "beat_type": "SMASH-CUT TO 2018 STAIRWELL SPRINT",
+      "beat_type": "SMASH-CUT TO 2018 FAMILY HOUSE GATE RUSH",
       "era": "2024 Flash-Forward Hook → 2018 → 2024 Cliffhanger",
-      "ingredients_count": 2,
+      "ingredients_count": 3,
       "ingredients": [
         {
           "flow_tag": "@Matharo2018",
@@ -325,20 +325,26 @@
           "path": "references/characters/CHAR_01A_matharo_2018_uniform.png"
         },
         {
-          "flow_tag": "@LOC01_Stairs",
-          "id": "LOC_01",
-          "name": "5:00 PM Golden-Hour School Stairwell",
-          "path": "references/locations/LOC_01_school_stairwell.png"
+          "flow_tag": "@PROP01_Notebook",
+          "id": "PROP_01",
+          "name": "Sky-Blue Study Book & Kraft Confession Notebook",
+          "path": "references/props/PROP_01_textbook_and_kraft_notebook.png"
+        },
+        {
+          "flow_tag": "@LOC11_MatharoHouse",
+          "id": "LOC_11",
+          "name": "Matharo's Humble Family Shophouse Courtyard & Gate",
+          "path": "references/locations/LOC_11_matharo_family_house_gate.png"
         }
       ],
       "optional_prop_or_vehicle_upgrade": null,
-      "camera": "Dynamic low-angle tracking front shot halfway up the stairs looking down at him (that's where the camera is)",
-      "subject_count_lock": "Strictly ONE person total in frame (@Matharo2018 ONLY — zero other students, zero background extras, zero duplicates)",
-      "action_1x": "Smash-cut to bright 5:00 PM golden sunlight in @LOC01_Stairs: @Matharo2018 in glasses and white uniform shirt jogs briskly UP the concrete steps STRAIGHT TOWARD the camera at 1.0x real-life speed, glancing quickly at his wristwatch at 4:59 PM before looking eagerly up the stairwell.",
+      "camera": "Crisp front tracking medium shot outside the open iron gate looking toward the porch (that's where the camera is)",
+      "subject_count_lock": "Strictly ONE person total in frame (@Matharo2018 ONLY — zero other people or passersby)",
+      "action_1x": "Smash-cut to warm golden afternoon at @LOC11_MatharoHouse: 18-year-old @Matharo2018 in wire glasses and white student shirt hurries briskly out through the open iron gate STRAIGHT TOWARD the camera at 1.0x real-life speed holding his blue study book and kraft notebook (@PROP01_Notebook), glancing quickly at his wristwatch at 4:50 PM.",
       "speaker": "Matharo (VO)",
-      "dialogue": "Six years before she broke me, I sprinted up these stairs every day at five just to see her.",
-      "sfx": "Crisp sneaker footsteps jogging up concrete stairs, school courtyard bell chime",
-      "google_flow_prompt": "Vertical 9:16 photorealistic 35mm live-action K-drama cinema set in Phnom Penh (fictional original character, no celebrities, no prominent people). SUBJECT COUNT LOCK: Strictly ONE person total in frame (@Matharo2018 ONLY — zero other students, zero background extras, zero duplicates). CAMERA & 1.0x REAL-TIME BLOCKING: Dynamic low-angle tracking front shot halfway up the stairs looking down at him (that's where the camera is). Smash-cut to bright 5:00 PM golden sunlight in @LOC01_Stairs: @Matharo2018 in glasses and white uniform shirt jogs briskly UP the concrete steps STRAIGHT TOWARD the camera at 1.0x real-life speed, glancing quickly at his wristwatch at 4:59 PM before looking eagerly up the stairwell. All body movement, footsteps, hand gestures, and head turns happen at crisp 1.0x real-life human speed with natural physics and solid ground contact. AUDIO & SPEECH: Off-screen voiceover by Matharo speaking English at normal lively 1.0x real-life conversational speed (145 WPM, crisp natural cadence, never sluggish) says: Six years before she broke me, I sprinted up these stairs every day at five just to see her.. Ambient sound: Crisp sneaker footsteps jogging up concrete stairs, school courtyard bell chime. Strictly zero burned-in subtitles, zero on-screen text, zero watermarks, zero extra background people."
+      "dialogue": "Six years before she broke me in the rain, my whole day revolved around five PM.",
+      "sfx": "Iron gate latch clink, brisk sneakers on courtyard tiles, warm Phnom Penh afternoon",
+      "google_flow_prompt": "Vertical 9:16 photorealistic 35mm live-action K-drama cinema set in Phnom Penh (fictional original character, no celebrities, no prominent people). SUBJECT COUNT LOCK: Strictly ONE person total in frame (@Matharo2018 ONLY — zero other people or passersby). CAMERA & 1.0x REAL-TIME BLOCKING: Crisp front tracking medium shot outside the open iron gate looking toward the porch (that's where the camera is). Smash-cut to warm golden afternoon at @LOC11_MatharoHouse: 18-year-old @Matharo2018 in wire glasses and white student shirt hurries briskly out through the open iron gate STRAIGHT TOWARD the camera at 1.0x real-life speed holding his blue study book and kraft notebook (@PROP01_Notebook), glancing quickly at his wristwatch at 4:50 PM. All body movement, footsteps, hand gestures, and head turns happen at crisp 1.0x real-life human speed with natural physics and solid ground contact. AUDIO & SPEECH: Off-screen voiceover by Matharo speaking English at normal lively 1.0x real-life conversational speed (145 WPM, crisp natural cadence, never sluggish) says: Six years before she broke me in the rain, my whole day revolved around five PM.. Ambient sound: Iron gate latch clink, brisk sneakers on courtyard tiles, warm Phnom Penh afternoon. Strictly zero burned-in subtitles, zero on-screen text, zero watermarks, zero extra background people."
     },
     {
       "shot_id": "EP01_SH03",
@@ -379,8 +385,8 @@
         "id": "PROP_01",
         "name": "Sky-Blue Study Book & Kraft Confession Notebook",
         "path": "references/props/PROP_01_textbook_and_kraft_notebook.png",
-        "status": "QUEUED_BATCH_2",
-        "swap_rule": "Once references/props/PROP_01_textbook_and_kraft_notebook.png is generated, you may attach @PROP01_Notebook in Slot 3 (keeping total attached ingredients <= 3)."
+        "status": "READY",
+        "swap_rule": "Optional alternate Slot-3 reference (READY): @PROP01_Notebook -> references/props/PROP_01_textbook_and_kraft_notebook.png (always keep total attached ingredients <= 3)."
       },
       "camera": "Medium vertical two-shot on the sunlit stair landing at chest height (that's where the camera is)",
       "subject_count_lock": "Strictly TWO people total in frame (@Aneya2018 walking down on left, @Matharo2018 stepping up on right — zero background students or duplicates)",
@@ -489,7 +495,7 @@
       "credits_recommended_hybrid": 10,
       "beat_type": "THE CONFESSION RUN — EMPTY STAIRWELL TWIST",
       "era": "2024 Flash-Forward Hook → 2018 → 2024 Cliffhanger",
-      "ingredients_count": 2,
+      "ingredients_count": 3,
       "ingredients": [
         {
           "flow_tag": "@Matharo2018",
@@ -498,27 +504,26 @@
           "path": "references/characters/CHAR_01A_matharo_2018_uniform.png"
         },
         {
+          "flow_tag": "@PROP01_Notebook",
+          "id": "PROP_01",
+          "name": "Sky-Blue Study Book & Kraft Confession Notebook",
+          "path": "references/props/PROP_01_textbook_and_kraft_notebook.png"
+        },
+        {
           "flow_tag": "@LOC01_Stairs",
           "id": "LOC_01",
           "name": "5:00 PM Golden-Hour School Stairwell",
           "path": "references/locations/LOC_01_school_stairwell.png"
         }
       ],
-      "optional_prop_or_vehicle_upgrade": {
-        "flow_tag": "@PROP01_Notebook",
-        "id": "PROP_01",
-        "name": "Sky-Blue Study Book & Kraft Confession Notebook",
-        "path": "references/props/PROP_01_textbook_and_kraft_notebook.png",
-        "status": "QUEUED_BATCH_2",
-        "swap_rule": "Once references/props/PROP_01_textbook_and_kraft_notebook.png is generated, you may attach @PROP01_Notebook in Slot 3 (keeping total attached ingredients <= 3)."
-      },
+      "optional_prop_or_vehicle_upgrade": null,
       "camera": "Handheld medium shot from the upper landing looking slightly down as he arrives (that's where the camera is)",
       "subject_count_lock": "Strictly ONE person total in frame (@Matharo2018 ONLY — zero other people anywhere)",
-      "action_1x": "At 1.0x brisk speed, @Matharo2018 charges UP the last three steps of @LOC01_Stairs TOWARD the camera clutching a folded note in his hand, stops abruptly at the top landing, and whips his head left and right across the completely deserted golden hallway.",
+      "action_1x": "At 1.0x brisk speed, @Matharo2018 charges UP the last three steps of @LOC01_Stairs TOWARD the camera clutching his brown kraft notebook and folded confession note (@PROP01_Notebook), stops abruptly at the top landing, and whips his head left and right across the completely deserted golden hallway.",
       "speaker": "Matharo",
       "dialogue": "Five-oh-five... wait, why are all the doors locked? Where did her class go?!",
       "sfx": "Fast footsteps stopping abruptly on concrete, hollow echo in empty corridor",
-      "google_flow_prompt": "Vertical 9:16 photorealistic 35mm live-action K-drama cinema set in Phnom Penh (fictional original character, no celebrities, no prominent people). SUBJECT COUNT LOCK: Strictly ONE person total in frame (@Matharo2018 ONLY — zero other people anywhere). CAMERA & 1.0x REAL-TIME BLOCKING: Handheld medium shot from the upper landing looking slightly down as he arrives (that's where the camera is). At 1.0x brisk speed, @Matharo2018 charges UP the last three steps of @LOC01_Stairs TOWARD the camera clutching a folded note in his hand, stops abruptly at the top landing, and whips his head left and right across the completely deserted golden hallway. All body movement, footsteps, hand gestures, and head turns happen at crisp 1.0x real-life human speed with natural physics and solid ground contact. AUDIO & SPEECH: Live on-camera dialogue with accurate lip-sync — Matharo speaks English at normal brisk 1.0x real-life conversational speed (145 WPM, natural human emotion and lively pacing, never speaking at reduced tempo) and says: Five-oh-five... wait, why are all the doors locked? Where did her class go?!. Ambient sound: Fast footsteps stopping abruptly on concrete, hollow echo in empty corridor. Strictly zero burned-in subtitles, zero on-screen text, zero watermarks, zero extra background people."
+      "google_flow_prompt": "Vertical 9:16 photorealistic 35mm live-action K-drama cinema set in Phnom Penh (fictional original character, no celebrities, no prominent people). SUBJECT COUNT LOCK: Strictly ONE person total in frame (@Matharo2018 ONLY — zero other people anywhere). CAMERA & 1.0x REAL-TIME BLOCKING: Handheld medium shot from the upper landing looking slightly down as he arrives (that's where the camera is). At 1.0x brisk speed, @Matharo2018 charges UP the last three steps of @LOC01_Stairs TOWARD the camera clutching his brown kraft notebook and folded confession note (@PROP01_Notebook), stops abruptly at the top landing, and whips his head left and right across the completely deserted golden hallway. All body movement, footsteps, hand gestures, and head turns happen at crisp 1.0x real-life human speed with natural physics and solid ground contact. AUDIO & SPEECH: Live on-camera dialogue with accurate lip-sync — Matharo speaks English at normal brisk 1.0x real-life conversational speed (145 WPM, natural human emotion and lively pacing, never speaking at reduced tempo) and says: Five-oh-five... wait, why are all the doors locked? Where did her class go?!. Ambient sound: Fast footsteps stopping abruptly on concrete, hollow echo in empty corridor. Strictly zero burned-in subtitles, zero on-screen text, zero watermarks, zero extra background people."
     },
     {
       "shot_id": "EP01_SH07",
@@ -531,9 +536,9 @@
       "credits_lite": 10,
       "credits_fast": 20,
       "credits_recommended_hybrid": 20,
-      "beat_type": "SIX-YEAR SMASH CUT TO 2024 GAMER ROOM",
+      "beat_type": "SIX-YEAR MATCH-CUT — 2024 MOTORBIKE ARRIVAL HOME",
       "era": "2024 Flash-Forward Hook → 2018 → 2024 Cliffhanger",
-      "ingredients_count": 2,
+      "ingredients_count": 3,
       "ingredients": [
         {
           "flow_tag": "@Matharo2024",
@@ -542,27 +547,26 @@
           "path": "references/characters/CHAR_01B_matharo_2024_hoodie.png"
         },
         {
-          "flow_tag": "@LOC02_GamerRoom",
-          "id": "LOC_02",
-          "name": "Matharo's 2024 Modest RGB Gamer Bedroom",
-          "path": "references/locations/LOC_02_matharo_gamer_room.png"
+          "flow_tag": "@VEH02_StudentMoto",
+          "id": "VEH_02",
+          "name": "Matharo's 2024 Matte-Navy Student Commuter Motorbike",
+          "path": "references/vehicles/VEH_02_matharo_2024_student_motorbike.png"
+        },
+        {
+          "flow_tag": "@LOC11_MatharoHouse",
+          "id": "LOC_11",
+          "name": "Matharo's Humble Family Shophouse Courtyard & Gate",
+          "path": "references/locations/LOC_11_matharo_family_house_gate.png"
         }
       ],
-      "optional_prop_or_vehicle_upgrade": {
-        "flow_tag": "@PROP05_GamingGear",
-        "id": "PROP_05",
-        "name": "Pro Wireless Headset & RGB Mechanical Keyboard",
-        "path": "references/props/PROP_05_pro_gaming_gear.png",
-        "status": "QUEUED_BATCH_2",
-        "swap_rule": "Once references/props/PROP_05_pro_gaming_gear.png is generated, you may attach @PROP05_GamingGear in Slot 3 (keeping total attached ingredients <= 3)."
-      },
-      "camera": "Crisp medium shot angled three-quarters from beside the RGB desk (that's where the camera is)",
-      "subject_count_lock": "Strictly ONE person total in frame (@Matharo2024 ONLY — zero extra figures or reflections)",
-      "action_1x": "Match-cut at 1.0x real-time speed to night in @LOC02_GamerRoom: 20-year-old @Matharo2024 slides his black gaming headset down onto his neck after finishing a match, reaches for water, then freezes as his black smartphone buzzes and lights up brightly on the desk.",
+      "optional_prop_or_vehicle_upgrade": null,
+      "camera": "Crisp medium shot inside @LOC11_MatharoHouse dusk courtyard facing him beside his parked motorbike (that's where the camera is)",
+      "subject_count_lock": "Strictly ONE person total in frame (@Matharo2024 ONLY — zero extra figures or passersby)",
+      "action_1x": "Match-cut six years later at 1.0x real-time speed to evening dusk at @LOC11_MatharoHouse: 20-year-old @Matharo2024 (no glasses, grey hoodie, headset on neck) clicks @VEH02_StudentMoto onto its kickstand, pulls off his matte-black commuter helmet, and strides briskly TOWARD his house door.",
       "speaker": "Matharo (VO)",
       "dialogue": "She transferred schools that exact week. Six years of silence—until midnight tonight.",
-      "sfx": "Mechanical keyboard click stopping, sharp smartphone double-buzz vibration on wood desk",
-      "google_flow_prompt": "Vertical 9:16 photorealistic 35mm live-action K-drama cinema set in Phnom Penh (fictional original character, no celebrities, no prominent people). SUBJECT COUNT LOCK: Strictly ONE person total in frame (@Matharo2024 ONLY — zero extra figures or reflections). CAMERA & 1.0x REAL-TIME BLOCKING: Crisp medium shot angled three-quarters from beside the RGB desk (that's where the camera is). Match-cut at 1.0x real-time speed to night in @LOC02_GamerRoom: 20-year-old @Matharo2024 slides his black gaming headset down onto his neck after finishing a match, reaches for water, then freezes as his black smartphone buzzes and lights up brightly on the desk. All body movement, footsteps, hand gestures, and head turns happen at crisp 1.0x real-life human speed with natural physics and solid ground contact. AUDIO & SPEECH: Off-screen voiceover by Matharo speaking English at normal lively 1.0x real-life conversational speed (145 WPM, crisp natural cadence, never sluggish) says: She transferred schools that exact week. Six years of silence—until midnight tonight.. Ambient sound: Mechanical keyboard click stopping, sharp smartphone double-buzz vibration on wood desk. Strictly zero burned-in subtitles, zero on-screen text, zero watermarks, zero extra background people."
+      "sfx": "Motorbike engine click off, kickstand snap on porch tiles, helmet strap unclip",
+      "google_flow_prompt": "Vertical 9:16 photorealistic 35mm live-action K-drama cinema set in Phnom Penh (fictional original character, no celebrities, no prominent people). SUBJECT COUNT LOCK: Strictly ONE person total in frame (@Matharo2024 ONLY — zero extra figures or passersby). CAMERA & 1.0x REAL-TIME BLOCKING: Crisp medium shot inside @LOC11_MatharoHouse dusk courtyard facing him beside his parked motorbike (that's where the camera is). Match-cut six years later at 1.0x real-time speed to evening dusk at @LOC11_MatharoHouse: 20-year-old @Matharo2024 (no glasses, grey hoodie, headset on neck) clicks @VEH02_StudentMoto onto its kickstand, pulls off his matte-black commuter helmet, and strides briskly TOWARD his house door. All body movement, footsteps, hand gestures, and head turns happen at crisp 1.0x real-life human speed with natural physics and solid ground contact. AUDIO & SPEECH: Off-screen voiceover by Matharo speaking English at normal lively 1.0x real-life conversational speed (145 WPM, crisp natural cadence, never sluggish) says: She transferred schools that exact week. Six years of silence—until midnight tonight.. Ambient sound: Motorbike engine click off, kickstand snap on porch tiles, helmet strap unclip. Strictly zero burned-in subtitles, zero on-screen text, zero watermarks, zero extra background people."
     },
     {
       "shot_id": "EP01_SH08",
@@ -598,7 +602,7 @@
         "name": "Sleek Matte-Black Smartphone (Glowing Chat UI)",
         "path": "references/props/PROP_04_black_smartphone.png",
         "status": "QUEUED_BATCH_2",
-        "swap_rule": "Once references/props/PROP_04_black_smartphone.png is generated, you may attach @PROP04_Smartphone in Slot 3 (keeping total attached ingredients <= 3)."
+        "swap_rule": "Optional alternate Slot-3 reference (QUEUED_BATCH_2): @PROP04_Smartphone -> references/props/PROP_04_black_smartphone.png (always keep total attached ingredients <= 3)."
       },
       "camera": "Tight chest-up close-up facing @Matharo2024 directly at desk level (that's where the camera is)",
       "subject_count_lock": "Strictly ONE person total in frame (@Matharo2024 ONLY — zero background people)",
@@ -642,7 +646,7 @@
         "name": "Sleek Matte-Black Smartphone (Glowing Chat UI)",
         "path": "references/props/PROP_04_black_smartphone.png",
         "status": "QUEUED_BATCH_2",
-        "swap_rule": "Once references/props/PROP_04_black_smartphone.png is generated, you may attach @PROP04_Smartphone in Slot 3 (keeping total attached ingredients <= 3)."
+        "swap_rule": "Optional alternate Slot-3 reference (QUEUED_BATCH_2): @PROP04_Smartphone -> references/props/PROP_04_black_smartphone.png (always keep total attached ingredients <= 3)."
       },
       "camera": "Tight medium close-up facing @Matharo2024 standing beside his RGB desk (that's where the camera is)",
       "subject_count_lock": "Strictly ONE person total in frame (@Matharo2024 ONLY — zero extra people)",
@@ -686,7 +690,7 @@
         "name": "Sleek Matte-Black Smartphone (Glowing Chat UI)",
         "path": "references/props/PROP_04_black_smartphone.png",
         "status": "QUEUED_BATCH_2",
-        "swap_rule": "Once references/props/PROP_04_black_smartphone.png is generated, you may attach @PROP04_Smartphone in Slot 3 (keeping total attached ingredients <= 3)."
+        "swap_rule": "Optional alternate Slot-3 reference (QUEUED_BATCH_2): @PROP04_Smartphone -> references/props/PROP_04_black_smartphone.png (always keep total attached ingredients <= 3)."
       },
       "camera": "Warm eye-level medium close-up facing @Aneya2024 at her study desk (that's where the camera is)",
       "subject_count_lock": "Strictly ONE person total in frame (@Aneya2024 ONLY — zero other people)",
@@ -809,8 +813,8 @@
         "id": "VEH_02",
         "name": "Matharo's 2024 Matte-Navy Student Commuter Motorbike",
         "path": "references/vehicles/VEH_02_matharo_2024_student_motorbike.png",
-        "status": "QUEUED_BATCH_1",
-        "swap_rule": "Once references/vehicles/VEH_02_matharo_2024_student_motorbike.png is generated, you may attach @VEH02_StudentMoto in Slot 3 (keeping total attached ingredients <= 3)."
+        "status": "READY",
+        "swap_rule": "Optional alternate Slot-3 reference (READY): @VEH02_StudentMoto -> references/vehicles/VEH_02_matharo_2024_student_motorbike.png (always keep total attached ingredients <= 3)."
       },
       "camera": "Medium two-shot on the sunny campus courtyard (that's where the camera is)",
       "subject_count_lock": "Strictly TWO people total in frame (@Matharo2024 and @Vuthy ONLY — zero background pedestrians)",
@@ -833,7 +837,7 @@
       "credits_recommended_hybrid": 10,
       "beat_type": "ANEYA WAVES & WALKS OVER",
       "era": "2024 (Midnight Reconnection & First Campus Coffee)",
-      "ingredients_count": 2,
+      "ingredients_count": 3,
       "ingredients": [
         {
           "flow_tag": "@Aneya2024",
@@ -842,20 +846,19 @@
           "path": "references/characters/CHAR_02B_aneya_2024_blue_dress.png"
         },
         {
+          "flow_tag": "@PROP03_BobaCups",
+          "id": "PROP_03",
+          "name": "Two Iced Brown-Sugar Boba Milk Tea Cups",
+          "path": "references/props/PROP_03_iced_boba_milk_tea_pair.png"
+        },
+        {
           "flow_tag": "@LOC04_Campus",
           "id": "LOC_04",
           "name": "Phnom Penh University Courtyard & Walkway",
           "path": "references/locations/LOC_04_university_library_campus.png"
         }
       ],
-      "optional_prop_or_vehicle_upgrade": {
-        "flow_tag": "@PROP03_BobaCups",
-        "id": "PROP_03",
-        "name": "Two Iced Brown-Sugar Boba Milk Tea Cups",
-        "path": "references/props/PROP_03_iced_boba_milk_tea_pair.png",
-        "status": "QUEUED_BATCH_2",
-        "swap_rule": "Once references/props/PROP_03_iced_boba_milk_tea_pair.png is generated, you may attach @PROP03_BobaCups in Slot 3 (keeping total attached ingredients <= 3)."
-      },
+      "optional_prop_or_vehicle_upgrade": null,
       "camera": "Medium tracking shot facing @Aneya2024 as she approaches camera (that's where the camera is)",
       "subject_count_lock": "Strictly ONE person total in frame (@Aneya2024 ONLY — zero background students or duplicates)",
       "action_1x": "At 1.0x real-life speed in golden afternoon sun on @LOC04_Campus, @Aneya2024 in her sky-blue dress spots Matharo, waves her right hand high with a radiant smile, and walks briskly STRAIGHT TOWARD the camera.",
@@ -903,8 +906,8 @@
         "id": "PROP_03",
         "name": "Two Iced Brown-Sugar Boba Milk Tea Cups",
         "path": "references/props/PROP_03_iced_boba_milk_tea_pair.png",
-        "status": "QUEUED_BATCH_2",
-        "swap_rule": "Once references/props/PROP_03_iced_boba_milk_tea_pair.png is generated, you may attach @PROP03_BobaCups in Slot 3 (keeping total attached ingredients <= 3)."
+        "status": "READY",
+        "swap_rule": "Optional alternate Slot-3 reference (READY): @PROP03_BobaCups -> references/props/PROP_03_iced_boba_milk_tea_pair.png (always keep total attached ingredients <= 3)."
       },
       "camera": "Eye-level medium two-shot framing both from waist up (that's where the camera is)",
       "subject_count_lock": "Strictly TWO people total in frame (@Matharo2024 left, @Aneya2024 right — zero background extras)",
@@ -954,7 +957,7 @@
         "name": "Sleek Matte-Black Smartphone (Glowing Chat UI)",
         "path": "references/props/PROP_04_black_smartphone.png",
         "status": "QUEUED_BATCH_2",
-        "swap_rule": "Once references/props/PROP_04_black_smartphone.png is generated, you may attach @PROP04_Smartphone in Slot 3 (keeping total attached ingredients <= 3)."
+        "swap_rule": "Optional alternate Slot-3 reference (QUEUED_BATCH_2): @PROP04_Smartphone -> references/props/PROP_04_black_smartphone.png (always keep total attached ingredients <= 3)."
       },
       "camera": "Tight medium two-shot as @Chariya walks up beside @Aneya2024 (that's where the camera is)",
       "subject_count_lock": "Strictly TWO people total in frame (@Aneya2024 left, @Chariya right — zero background extras)",
@@ -1003,8 +1006,8 @@
         "id": "PROP_02",
         "name": "Classic Full-Size Matte-Black Rain Umbrella",
         "path": "references/props/PROP_02_matte_black_umbrella.png",
-        "status": "QUEUED_BATCH_1",
-        "swap_rule": "Once references/props/PROP_02_matte_black_umbrella.png is generated, you may attach @PROP02_Umbrella in Slot 3 (keeping total attached ingredients <= 3)."
+        "status": "READY",
+        "swap_rule": "Optional alternate Slot-3 reference (READY): @PROP02_Umbrella -> references/props/PROP_02_matte_black_umbrella.png (always keep total attached ingredients <= 3)."
       },
       "camera": "Energetic eye-level medium two-shot on the rain-swept sidewalk (that's where the camera is)",
       "subject_count_lock": "Strictly TWO people total in frame (@Matharo2024 and @Aneya2024Cardigan ONLY — zero background pedestrians)",
@@ -1053,8 +1056,8 @@
         "id": "PROP_02",
         "name": "Classic Full-Size Matte-Black Rain Umbrella",
         "path": "references/props/PROP_02_matte_black_umbrella.png",
-        "status": "QUEUED_BATCH_1",
-        "swap_rule": "Once references/props/PROP_02_matte_black_umbrella.png is generated, you may attach @PROP02_Umbrella in Slot 3 (keeping total attached ingredients <= 3)."
+        "status": "READY",
+        "swap_rule": "Optional alternate Slot-3 reference (READY): @PROP02_Umbrella -> references/props/PROP_02_matte_black_umbrella.png (always keep total attached ingredients <= 3)."
       },
       "camera": "Dynamic handheld medium two-shot tracking backward ahead of them (that's where the camera is)",
       "subject_count_lock": "Strictly TWO people total in frame (@Matharo2024 left, @Aneya2024Cardigan right — zero background pedestrians)",
@@ -1103,8 +1106,8 @@
         "id": "PROP_02",
         "name": "Classic Full-Size Matte-Black Rain Umbrella",
         "path": "references/props/PROP_02_matte_black_umbrella.png",
-        "status": "QUEUED_BATCH_1",
-        "swap_rule": "Once references/props/PROP_02_matte_black_umbrella.png is generated, you may attach @PROP02_Umbrella in Slot 3 (keeping total attached ingredients <= 3)."
+        "status": "READY",
+        "swap_rule": "Optional alternate Slot-3 reference (READY): @PROP02_Umbrella -> references/props/PROP_02_matte_black_umbrella.png (always keep total attached ingredients <= 3)."
       },
       "camera": "Tight chest-up two-shot under the black umbrella rim (that's where the camera is)",
       "subject_count_lock": "Strictly TWO people total in frame (@Matharo2024 and @Aneya2024Cardigan ONLY — zero extras)",
@@ -1196,8 +1199,8 @@
         "id": "VEH_02",
         "name": "Matharo's 2024 Matte-Navy Student Commuter Motorbike",
         "path": "references/vehicles/VEH_02_matharo_2024_student_motorbike.png",
-        "status": "QUEUED_BATCH_1",
-        "swap_rule": "Once references/vehicles/VEH_02_matharo_2024_student_motorbike.png is generated, you may attach @VEH02_StudentMoto in Slot 3 (keeping total attached ingredients <= 3)."
+        "status": "READY",
+        "swap_rule": "Optional alternate Slot-3 reference (READY): @VEH02_StudentMoto -> references/vehicles/VEH_02_matharo_2024_student_motorbike.png (always keep total attached ingredients <= 3)."
       },
       "camera": "Medium shot beside the shophouse awning as the rain eases (that's where the camera is)",
       "subject_count_lock": "Strictly TWO people total in frame (@Matharo2024 and @Aneya2024Cardigan ONLY — zero extras)",
@@ -1247,7 +1250,7 @@
         "name": "Aneya's Upscale Phnom Penh Villa Gate & Driveway",
         "path": "references/locations/LOC_12_aneya_villa_house_driveway.png",
         "status": "QUEUED_BATCH_1",
-        "swap_rule": "Once references/locations/LOC_12_aneya_villa_house_driveway.png is generated, you may attach @LOC12_AneyaVilla in Slot 3 (keeping total attached ingredients <= 3)."
+        "swap_rule": "Optional alternate Slot-3 reference (QUEUED_BATCH_1): @LOC12_AneyaVilla -> references/locations/LOC_12_aneya_villa_house_driveway.png (always keep total attached ingredients <= 3)."
       },
       "camera": "Eye-level medium close two-shot under warm gate light (that's where the camera is)",
       "subject_count_lock": "Strictly TWO people total in frame (@Matharo2024 and @Aneya2024Cardigan ONLY — zero extras)",
@@ -1328,7 +1331,7 @@
         "name": "Sleek Matte-Black Smartphone (Glowing Chat UI)",
         "path": "references/props/PROP_04_black_smartphone.png",
         "status": "QUEUED_BATCH_2",
-        "swap_rule": "Once references/props/PROP_04_black_smartphone.png is generated, you may attach @PROP04_Smartphone in Slot 3 (keeping total attached ingredients <= 3)."
+        "swap_rule": "Optional alternate Slot-3 reference (QUEUED_BATCH_2): @PROP04_Smartphone -> references/props/PROP_04_black_smartphone.png (always keep total attached ingredients <= 3)."
       },
       "camera": "Tight medium close-up on @Aneya2024Cardigan sitting on her bed edge (that's where the camera is)",
       "subject_count_lock": "Strictly ONE person total in frame (@Aneya2024Cardigan ONLY — zero extras)",
@@ -1378,7 +1381,7 @@
         "name": "Sleek Matte-Black Smartphone (Glowing Chat UI)",
         "path": "references/props/PROP_04_black_smartphone.png",
         "status": "QUEUED_BATCH_2",
-        "swap_rule": "Once references/props/PROP_04_black_smartphone.png is generated, you may attach @PROP04_Smartphone in Slot 3 (keeping total attached ingredients <= 3)."
+        "swap_rule": "Optional alternate Slot-3 reference (QUEUED_BATCH_2): @PROP04_Smartphone -> references/props/PROP_04_black_smartphone.png (always keep total attached ingredients <= 3)."
       },
       "camera": "Vibrant eye-level close two-shot facing both at the river railing (that's where the camera is)",
       "subject_count_lock": "Strictly TWO people total in frame (@Matharo2024 left, @Aneya2024 right — zero background pedestrians)",
@@ -1416,20 +1419,13 @@
           "path": "references/characters/CHAR_02C_aneya_2024_date_cardigan.png"
         },
         {
-          "flow_tag": "@LOC05_RainyStreet",
-          "id": "LOC_05",
-          "name": "Rainy Phnom Penh Shophouse Street at Night",
-          "path": "references/locations/LOC_05_phnom_penh_shophouse_street.png"
+          "flow_tag": "@LOC13_NightMarket",
+          "id": "LOC_13",
+          "name": "Phnom Penh Glowing Night Market & Boba Street",
+          "path": "references/locations/LOC_13_phnom_penh_night_market.png"
         }
       ],
-      "optional_prop_or_vehicle_upgrade": {
-        "flow_tag": "@LOC13_NightMarket",
-        "id": "LOC_13",
-        "name": "Phnom Penh Glowing Night Market & Boba Street",
-        "path": "references/locations/LOC_13_phnom_penh_night_market.png",
-        "status": "QUEUED_BATCH_1",
-        "swap_rule": "Once references/locations/LOC_13_phnom_penh_night_market.png is generated, you may attach @LOC13_NightMarket in Slot 3 (keeping total attached ingredients <= 3)."
-      },
+      "optional_prop_or_vehicle_upgrade": null,
       "camera": "Lively tracking medium two-shot walking forward toward camera (that's where the camera is)",
       "subject_count_lock": "Strictly TWO people total in frame (@Matharo2024 and @Aneya2024Cardigan ONLY — zero background pedestrians)",
       "action_1x": "At 1.0x brisk walking speed under warm evening street lights, both walk TOWARD camera holding iced boba cups; @Matharo2024 playfully steals a bite from a skewer she holds out and dodges her light tap on his arm.",
@@ -1477,8 +1473,8 @@
         "id": "PROP_01",
         "name": "Sky-Blue Study Book & Kraft Confession Notebook",
         "path": "references/props/PROP_01_textbook_and_kraft_notebook.png",
-        "status": "QUEUED_BATCH_2",
-        "swap_rule": "Once references/props/PROP_01_textbook_and_kraft_notebook.png is generated, you may attach @PROP01_Notebook in Slot 3 (keeping total attached ingredients <= 3)."
+        "status": "READY",
+        "swap_rule": "Optional alternate Slot-3 reference (READY): @PROP01_Notebook -> references/props/PROP_01_textbook_and_kraft_notebook.png (always keep total attached ingredients <= 3)."
       },
       "camera": "Crisp medium two-shot across an outdoor stone study bench (that's where the camera is)",
       "subject_count_lock": "Strictly TWO people total in frame (@Matharo2024 and @Aneya2024 ONLY — zero background extras)",
@@ -1528,7 +1524,7 @@
         "name": "Walnut Desk Frame with Sunset Silhouette Photo",
         "path": "references/props/PROP_07_wooden_sunset_photo_frame.png",
         "status": "QUEUED_BATCH_2",
-        "swap_rule": "Once references/props/PROP_07_wooden_sunset_photo_frame.png is generated, you may attach @PROP07_SunsetFrame in Slot 3 (keeping total attached ingredients <= 3)."
+        "swap_rule": "Optional alternate Slot-3 reference (QUEUED_BATCH_2): @PROP07_SunsetFrame -> references/props/PROP_07_wooden_sunset_photo_frame.png (always keep total attached ingredients <= 3)."
       },
       "camera": "Medium two-shot inside @LOC02_GamerRoom beside the desk (that's where the camera is)",
       "subject_count_lock": "Strictly TWO people total in frame (@Matharo2024 seated, @Vuthy standing beside desk — zero extras)",
@@ -1663,8 +1659,8 @@
         "id": "VEH_01",
         "name": "Piseth's Jet-Black Executive Luxury Sedan",
         "path": "references/vehicles/VEH_01_piseth_black_luxury_sedan.png",
-        "status": "QUEUED_BATCH_1",
-        "swap_rule": "Once references/vehicles/VEH_01_piseth_black_luxury_sedan.png is generated, you may attach @VEH01_PisethSedan in Slot 3 (keeping total attached ingredients <= 3)."
+        "status": "READY",
+        "swap_rule": "Optional alternate Slot-3 reference (READY): @VEH01_PisethSedan -> references/vehicles/VEH_01_piseth_black_luxury_sedan.png (always keep total attached ingredients <= 3)."
       },
       "camera": "Medium two-shot at the campus walkway edge looking toward the street (that's where the camera is)",
       "subject_count_lock": "Strictly TWO people total in frame (@Matharo2024 and @Aneya2024 ONLY — zero background extras)",
@@ -1708,7 +1704,7 @@
         "name": "Piseth's Luxury Black-Wrapped Red Rose Bouquet",
         "path": "references/props/PROP_08_red_rose_bouquet.png",
         "status": "QUEUED_BATCH_2",
-        "swap_rule": "Once references/props/PROP_08_red_rose_bouquet.png is generated, you may attach @PROP08_RoseBouquet in Slot 3 (keeping total attached ingredients <= 3)."
+        "swap_rule": "Optional alternate Slot-3 reference (QUEUED_BATCH_2): @PROP08_RoseBouquet -> references/props/PROP_08_red_rose_bouquet.png (always keep total attached ingredients <= 3)."
       },
       "camera": "Low-angle medium power shot facing @Piseth stepping onto the curb (that's where the camera is)",
       "subject_count_lock": "Strictly ONE person total in frame (@Piseth ONLY — zero background pedestrians)",
@@ -1844,7 +1840,7 @@
         "name": "Piseth's Luxury Black-Wrapped Red Rose Bouquet",
         "path": "references/props/PROP_08_red_rose_bouquet.png",
         "status": "QUEUED_BATCH_2",
-        "swap_rule": "Once references/props/PROP_08_red_rose_bouquet.png is generated, you may attach @PROP08_RoseBouquet in Slot 3 (keeping total attached ingredients <= 3)."
+        "swap_rule": "Optional alternate Slot-3 reference (QUEUED_BATCH_2): @PROP08_RoseBouquet -> references/props/PROP_08_red_rose_bouquet.png (always keep total attached ingredients <= 3)."
       },
       "camera": "Tight medium two-shot past @Piseth's blazer shoulder onto @Aneya2024 (that's where the camera is)",
       "subject_count_lock": "Strictly TWO people total in frame (@Piseth and @Aneya2024 ONLY — zero extras)",
@@ -1910,7 +1906,7 @@
       "credits_recommended_hybrid": 20,
       "beat_type": "MATHARO WAITING ALONE AT RIVERSIDE",
       "era": "2024 (Class Humiliation & Divided Heart)",
-      "ingredients_count": 2,
+      "ingredients_count": 3,
       "ingredients": [
         {
           "flow_tag": "@Matharo2024",
@@ -1919,20 +1915,19 @@
           "path": "references/characters/CHAR_01B_matharo_2024_hoodie.png"
         },
         {
+          "flow_tag": "@PROP03_BobaCups",
+          "id": "PROP_03",
+          "name": "Two Iced Brown-Sugar Boba Milk Tea Cups",
+          "path": "references/props/PROP_03_iced_boba_milk_tea_pair.png"
+        },
+        {
           "flow_tag": "@LOC06_Riverside",
           "id": "LOC_06",
           "name": "Mekong / Tonle Sap Sunset Riverside Promenade",
           "path": "references/locations/LOC_06_riverside_park_bench.png"
         }
       ],
-      "optional_prop_or_vehicle_upgrade": {
-        "flow_tag": "@PROP03_BobaCups",
-        "id": "PROP_03",
-        "name": "Two Iced Brown-Sugar Boba Milk Tea Cups",
-        "path": "references/props/PROP_03_iced_boba_milk_tea_pair.png",
-        "status": "QUEUED_BATCH_2",
-        "swap_rule": "Once references/props/PROP_03_iced_boba_milk_tea_pair.png is generated, you may attach @PROP03_BobaCups in Slot 3 (keeping total attached ingredients <= 3)."
-      },
+      "optional_prop_or_vehicle_upgrade": null,
       "camera": "Medium eye-level shot facing @Matharo2024 on the dusk promenade bench (that's where the camera is)",
       "subject_count_lock": "Strictly ONE person total in frame (@Matharo2024 ONLY — zero background pedestrians)",
       "action_1x": "At 1.0x real-time speed as dusk settles over @LOC06_Riverside, @Matharo2024 sits beside two melting iced boba cups, checks his glowing phone screen quickly, and frowns as her 'Sorry, family dinner' text pops up.",
@@ -1954,7 +1949,7 @@
       "credits_recommended_hybrid": 10,
       "beat_type": "MATHARO DRIVES OVER WITH MEDICINE & TEA",
       "era": "2024 (Class Humiliation & Divided Heart)",
-      "ingredients_count": 2,
+      "ingredients_count": 3,
       "ingredients": [
         {
           "flow_tag": "@Matharo2024",
@@ -1963,20 +1958,19 @@
           "path": "references/characters/CHAR_01B_matharo_2024_hoodie.png"
         },
         {
+          "flow_tag": "@VEH02_StudentMoto",
+          "id": "VEH_02",
+          "name": "Matharo's 2024 Matte-Navy Student Commuter Motorbike",
+          "path": "references/vehicles/VEH_02_matharo_2024_student_motorbike.png"
+        },
+        {
           "flow_tag": "@LOC05_RainyStreet",
           "id": "LOC_05",
           "name": "Rainy Phnom Penh Shophouse Street at Night",
           "path": "references/locations/LOC_05_phnom_penh_shophouse_street.png"
         }
       ],
-      "optional_prop_or_vehicle_upgrade": {
-        "flow_tag": "@VEH02_StudentMoto",
-        "id": "VEH_02",
-        "name": "Matharo's 2024 Matte-Navy Student Commuter Motorbike",
-        "path": "references/vehicles/VEH_02_matharo_2024_student_motorbike.png",
-        "status": "QUEUED_BATCH_1",
-        "swap_rule": "Once references/vehicles/VEH_02_matharo_2024_student_motorbike.png is generated, you may attach @VEH02_StudentMoto in Slot 3 (keeping total attached ingredients <= 3)."
-      },
+      "optional_prop_or_vehicle_upgrade": null,
       "camera": "Handheld medium tracking shot following @Matharo2024 walking briskly toward camera (that's where the camera is)",
       "subject_count_lock": "Strictly ONE person total in frame (@Matharo2024 ONLY — zero background pedestrians)",
       "action_1x": "At 1.0x brisk walking speed as light night rain begins on @LOC05_RainyStreet, @Matharo2024 walks fast TOWARD camera carrying a small paper bag of warm ginger tea, looking ahead toward the shophouse corner—then stops dead in his tracks.",
@@ -2024,8 +2018,8 @@
         "id": "VEH_01",
         "name": "Piseth's Jet-Black Executive Luxury Sedan",
         "path": "references/vehicles/VEH_01_piseth_black_luxury_sedan.png",
-        "status": "QUEUED_BATCH_1",
-        "swap_rule": "Once references/vehicles/VEH_01_piseth_black_luxury_sedan.png is generated, you may attach @VEH01_PisethSedan in Slot 3 (keeping total attached ingredients <= 3)."
+        "status": "READY",
+        "swap_rule": "Optional alternate Slot-3 reference (READY): @VEH01_PisethSedan -> references/vehicles/VEH_01_piseth_black_luxury_sedan.png (always keep total attached ingredients <= 3)."
       },
       "camera": "Medium shot framed from Matharo's POV down the wet street (that's where the camera is)",
       "subject_count_lock": "Strictly TWO people total in frame (@Piseth holding umbrella/door on left, @Aneya2024Cardigan stepping out smiling on right — zero background extras)",
@@ -2197,8 +2191,8 @@
         "id": "VEH_01",
         "name": "Piseth's Jet-Black Executive Luxury Sedan",
         "path": "references/vehicles/VEH_01_piseth_black_luxury_sedan.png",
-        "status": "QUEUED_BATCH_1",
-        "swap_rule": "Once references/vehicles/VEH_01_piseth_black_luxury_sedan.png is generated, you may attach @VEH01_PisethSedan in Slot 3 (keeping total attached ingredients <= 3)."
+        "status": "READY",
+        "swap_rule": "Optional alternate Slot-3 reference (READY): @VEH01_PisethSedan -> references/vehicles/VEH_01_piseth_black_luxury_sedan.png (always keep total attached ingredients <= 3)."
       },
       "camera": "Medium shot beside the gleaming black car curb (that's where the camera is)",
       "subject_count_lock": "Strictly TWO people total in frame (@Piseth and @Aneya2024Cardigan ONLY — zero extras)",
@@ -2221,7 +2215,7 @@
       "credits_recommended_hybrid": 20,
       "beat_type": "MATHARO DROPS THE UMBRELLA — ZERO BEGGING",
       "era": "2024 (Act I Climax — The Rain Breakup & Awakening)",
-      "ingredients_count": 2,
+      "ingredients_count": 3,
       "ingredients": [
         {
           "flow_tag": "@Matharo2024",
@@ -2230,20 +2224,19 @@
           "path": "references/characters/CHAR_01B_matharo_2024_hoodie.png"
         },
         {
+          "flow_tag": "@PROP02_Umbrella",
+          "id": "PROP_02",
+          "name": "Classic Full-Size Matte-Black Rain Umbrella",
+          "path": "references/props/PROP_02_matte_black_umbrella.png"
+        },
+        {
           "flow_tag": "@LOC05_RainyStreet",
           "id": "LOC_05",
           "name": "Rainy Phnom Penh Shophouse Street at Night",
           "path": "references/locations/LOC_05_phnom_penh_shophouse_street.png"
         }
       ],
-      "optional_prop_or_vehicle_upgrade": {
-        "flow_tag": "@PROP02_Umbrella",
-        "id": "PROP_02",
-        "name": "Classic Full-Size Matte-Black Rain Umbrella",
-        "path": "references/props/PROP_02_matte_black_umbrella.png",
-        "status": "QUEUED_BATCH_1",
-        "swap_rule": "Once references/props/PROP_02_matte_black_umbrella.png is generated, you may attach @PROP02_Umbrella in Slot 3 (keeping total attached ingredients <= 3)."
-      },
+      "optional_prop_or_vehicle_upgrade": null,
       "camera": "Tight chest-up front shot on @Matharo2024 as red taillights reflect across his wet face (that's where the camera is)",
       "subject_count_lock": "Strictly ONE person total in frame (@Matharo2024 ONLY — zero background pedestrians)",
       "action_1x": "At 1.0x real-time speed as red taillight glow washes across @LOC05_RainyStreet and speeds away, @Matharo2024 doesn't chase or cry out—he lets out one bitter laugh, wipes the rain cleanly off his face with one hand, and turns AWAY.",
@@ -2323,7 +2316,7 @@
         "name": "Walnut Desk Frame with Sunset Silhouette Photo",
         "path": "references/props/PROP_07_wooden_sunset_photo_frame.png",
         "status": "QUEUED_BATCH_2",
-        "swap_rule": "Once references/props/PROP_07_wooden_sunset_photo_frame.png is generated, you may attach @PROP07_SunsetFrame in Slot 3 (keeping total attached ingredients <= 3)."
+        "swap_rule": "Optional alternate Slot-3 reference (QUEUED_BATCH_2): @PROP07_SunsetFrame -> references/props/PROP_07_wooden_sunset_photo_frame.png (always keep total attached ingredients <= 3)."
       },
       "camera": "Crisp medium shot beside the RGB desk in @LOC02_GamerRoom (that's where the camera is)",
       "subject_count_lock": "Strictly ONE person total in frame (@Matharo2024 ONLY — zero extras)",
@@ -2410,7 +2403,7 @@
         "name": "Pro Wireless Headset & RGB Mechanical Keyboard",
         "path": "references/props/PROP_05_pro_gaming_gear.png",
         "status": "QUEUED_BATCH_2",
-        "swap_rule": "Once references/props/PROP_05_pro_gaming_gear.png is generated, you may attach @PROP05_GamingGear in Slot 3 (keeping total attached ingredients <= 3)."
+        "swap_rule": "Optional alternate Slot-3 reference (QUEUED_BATCH_2): @PROP05_GamingGear -> references/props/PROP_05_pro_gaming_gear.png (always keep total attached ingredients <= 3)."
       },
       "camera": "Tight medium close-up facing @Matharo2024 locking into his gaming rig (that's where the camera is)",
       "subject_count_lock": "Strictly ONE person total in frame (@Matharo2024 ONLY — zero extras)",
@@ -2540,7 +2533,7 @@
         "name": "Pro Esports Team Training Room",
         "path": "references/locations/LOC_15_pro_esports_training_house.png",
         "status": "QUEUED_BATCH_2",
-        "swap_rule": "Once references/locations/LOC_15_pro_esports_training_house.png is generated, you may attach @LOC15_TeamHouse in Slot 3 (keeping total attached ingredients <= 3)."
+        "swap_rule": "Optional alternate Slot-3 reference (QUEUED_BATCH_2): @LOC15_TeamHouse -> references/locations/LOC_15_pro_esports_training_house.png (always keep total attached ingredients <= 3)."
       },
       "camera": "Crisp eye-level medium two-shot inside the pro arena corridor/stage (that's where the camera is)",
       "subject_count_lock": "Strictly TWO people total in frame (@Matharo2025 left, @Sreymom right — zero background extras)",
@@ -2589,8 +2582,8 @@
         "id": "VEH_01",
         "name": "Piseth's Jet-Black Executive Luxury Sedan",
         "path": "references/vehicles/VEH_01_piseth_black_luxury_sedan.png",
-        "status": "QUEUED_BATCH_1",
-        "swap_rule": "Once references/vehicles/VEH_01_piseth_black_luxury_sedan.png is generated, you may attach @VEH01_PisethSedan in Slot 3 (keeping total attached ingredients <= 3)."
+        "status": "READY",
+        "swap_rule": "Optional alternate Slot-3 reference (READY): @VEH01_PisethSedan -> references/vehicles/VEH_01_piseth_black_luxury_sedan.png (always keep total attached ingredients <= 3)."
       },
       "camera": "Dramatic handheld medium two-shot in pouring night rain (that's where the camera is)",
       "subject_count_lock": "Strictly TWO people total in frame (@Piseth under his umbrella left, @Aneya2024Cardigan drenched right — zero background pedestrians)",
@@ -2677,7 +2670,7 @@
         "name": "Sleek Matte-Black Smartphone (Glowing Chat UI)",
         "path": "references/props/PROP_04_black_smartphone.png",
         "status": "QUEUED_BATCH_2",
-        "swap_rule": "Once references/props/PROP_04_black_smartphone.png is generated, you may attach @PROP04_Smartphone in Slot 3 (keeping total attached ingredients <= 3)."
+        "swap_rule": "Optional alternate Slot-3 reference (QUEUED_BATCH_2): @PROP04_Smartphone -> references/props/PROP_04_black_smartphone.png (always keep total attached ingredients <= 3)."
       },
       "camera": "Medium two-shot on the bed edge in @LOC03_AneyaRoom (that's where the camera is)",
       "subject_count_lock": "Strictly TWO people total in frame (@Aneya2024Cardigan holding phone, @Chariya draping towel over her — zero extras)",
@@ -2764,7 +2757,7 @@
         "name": "2026 Gold & Crystal Esports Championship Trophy",
         "path": "references/props/PROP_06_gold_esports_trophy.png",
         "status": "QUEUED_BATCH_2",
-        "swap_rule": "Once references/props/PROP_06_gold_esports_trophy.png is generated, you may attach @PROP06_GoldTrophy in Slot 3 (keeping total attached ingredients <= 3)."
+        "swap_rule": "Optional alternate Slot-3 reference (QUEUED_BATCH_2): @PROP06_GoldTrophy -> references/props/PROP_06_gold_esports_trophy.png (always keep total attached ingredients <= 3)."
       },
       "camera": "Heroic low-angle medium close-up pushing toward @Matharo2026Jersey under golden stage beams (that's where the camera is)",
       "subject_count_lock": "Strictly ONE person total in frame (@Matharo2026Jersey ONLY — zero extras)",
@@ -2814,7 +2807,7 @@
         "name": "2026 Gold & Crystal Esports Championship Trophy",
         "path": "references/props/PROP_06_gold_esports_trophy.png",
         "status": "QUEUED_BATCH_2",
-        "swap_rule": "Once references/props/PROP_06_gold_esports_trophy.png is generated, you may attach @PROP06_GoldTrophy in Slot 3 (keeping total attached ingredients <= 3)."
+        "swap_rule": "Optional alternate Slot-3 reference (QUEUED_BATCH_2): @PROP06_GoldTrophy -> references/props/PROP_06_gold_esports_trophy.png (always keep total attached ingredients <= 3)."
       },
       "camera": "Dynamic low-angle medium two-shot on the lit championship stage (that's where the camera is)",
       "subject_count_lock": "Strictly TWO people total in frame (@Matharo2026Jersey center-left, @Sreymom applauding right — zero background extras)",
@@ -2954,7 +2947,7 @@
       "credits_recommended_hybrid": 20,
       "beat_type": "THE HERO ENTRANCE — MATHARO STEPS IN FROM THE RAIN",
       "era": "2026 (Mid-Season Climax — Championship, Penthouse & Shocking Reunion)",
-      "ingredients_count": 2,
+      "ingredients_count": 3,
       "ingredients": [
         {
           "flow_tag": "@Matharo2026",
@@ -2963,20 +2956,19 @@
           "path": "references/characters/CHAR_01D_matharo_2026_black_knit.png"
         },
         {
+          "flow_tag": "@PROP02_Umbrella",
+          "id": "PROP_02",
+          "name": "Classic Full-Size Matte-Black Rain Umbrella",
+          "path": "references/props/PROP_02_matte_black_umbrella.png"
+        },
+        {
           "flow_tag": "@LOC09_GlassCafe",
           "id": "LOC_09",
           "name": "Upscale Phnom Penh Glass-Wall Rainy Café",
           "path": "references/locations/LOC_09_upscale_2026_cafe.png"
         }
       ],
-      "optional_prop_or_vehicle_upgrade": {
-        "flow_tag": "@PROP02_Umbrella",
-        "id": "PROP_02",
-        "name": "Classic Full-Size Matte-Black Rain Umbrella",
-        "path": "references/props/PROP_02_matte_black_umbrella.png",
-        "status": "QUEUED_BATCH_1",
-        "swap_rule": "Once references/props/PROP_02_matte_black_umbrella.png is generated, you may attach @PROP02_Umbrella in Slot 3 (keeping total attached ingredients <= 3)."
-      },
+      "optional_prop_or_vehicle_upgrade": null,
       "camera": "Low-angle medium shot facing @Matharo2026 entering @LOC09_GlassCafe (that's where the camera is)",
       "subject_count_lock": "Strictly ONE person total in frame (@Matharo2026 ONLY — zero background patrons or duplicates)",
       "action_1x": "At 1.0x crisp real-life speed inside @LOC09_GlassCafe, @Matharo2026 folds a sleek matte-black umbrella cleanly with one sharp flick of his wrist, steps forward TOWARD camera in his black knit sweater, and locks eyes straight across the room.",
@@ -3110,8 +3102,8 @@
         "id": "VEH_03",
         "name": "Matharo's 2026 Matte-Black Champion Sport Coupe",
         "path": "references/vehicles/VEH_03_matharo_2026_matte_black_coupe.png",
-        "status": "QUEUED_BATCH_1",
-        "swap_rule": "Once references/vehicles/VEH_03_matharo_2026_matte_black_coupe.png is generated, you may attach @VEH03_MatharoCoupe in Slot 3 (keeping total attached ingredients <= 3)."
+        "status": "READY",
+        "swap_rule": "Optional alternate Slot-3 reference (READY): @VEH03_MatharoCoupe -> references/vehicles/VEH_03_matharo_2026_matte_black_coupe.png (always keep total attached ingredients <= 3)."
       },
       "camera": "Urgent handheld medium two-shot just outside the rain-kissed glass café entrance (that's where the camera is)",
       "subject_count_lock": "Strictly TWO people total in frame (@Aneya2026 catching up on left, @Matharo2026 stopping half-turned on right — zero background pedestrians)",
@@ -3263,7 +3255,7 @@
       "credits_recommended_hybrid": 20,
       "beat_type": "THE SAVED 2018 RECEIPT / NOTEBOOK PROOF",
       "era": "2026 (Power Reversal & The Boundary Deal)",
-      "ingredients_count": 2,
+      "ingredients_count": 3,
       "ingredients": [
         {
           "flow_tag": "@Aneya2026",
@@ -3272,20 +3264,19 @@
           "path": "references/characters/CHAR_02D_aneya_2026_velvet_dress.png"
         },
         {
+          "flow_tag": "@PROP01_Notebook",
+          "id": "PROP_01",
+          "name": "Sky-Blue Study Book & Kraft Confession Notebook",
+          "path": "references/props/PROP_01_textbook_and_kraft_notebook.png"
+        },
+        {
           "flow_tag": "@LOC09_GlassCafe",
           "id": "LOC_09",
           "name": "Upscale Phnom Penh Glass-Wall Rainy Café",
           "path": "references/locations/LOC_09_upscale_2026_cafe.png"
         }
       ],
-      "optional_prop_or_vehicle_upgrade": {
-        "flow_tag": "@PROP01_Notebook",
-        "id": "PROP_01",
-        "name": "Sky-Blue Study Book & Kraft Confession Notebook",
-        "path": "references/props/PROP_01_textbook_and_kraft_notebook.png",
-        "status": "QUEUED_BATCH_2",
-        "swap_rule": "Once references/props/PROP_01_textbook_and_kraft_notebook.png is generated, you may attach @PROP01_Notebook in Slot 3 (keeping total attached ingredients <= 3)."
-      },
+      "optional_prop_or_vehicle_upgrade": null,
       "camera": "Tight medium close-up on @Aneya2026 opening her handbag on the table (that's where the camera is)",
       "subject_count_lock": "Strictly ONE person total in frame (@Aneya2026 ONLY — zero background patrons)",
       "action_1x": "At 1.0x brisk speed in @LOC09_GlassCafe, @Aneya2026 pulls out the worn kraft study notebook he wrote for her in 2024—edges taped carefully—and slides it across the table toward him.",
@@ -3414,7 +3405,7 @@
         "name": "Sleek Matte-Black Smartphone (Glowing Chat UI)",
         "path": "references/props/PROP_04_black_smartphone.png",
         "status": "QUEUED_BATCH_2",
-        "swap_rule": "Once references/props/PROP_04_black_smartphone.png is generated, you may attach @PROP04_Smartphone in Slot 3 (keeping total attached ingredients <= 3)."
+        "swap_rule": "Optional alternate Slot-3 reference (QUEUED_BATCH_2): @PROP04_Smartphone -> references/props/PROP_04_black_smartphone.png (always keep total attached ingredients <= 3)."
       },
       "camera": "Medium close-up on @Matharo2026 typing briskly on his phone by the skyline window (that's where the camera is)",
       "subject_count_lock": "Strictly ONE person total in frame (@Matharo2026 ONLY — zero extras)",
@@ -3495,10 +3486,10 @@
           "path": "references/characters/CHAR_02D_aneya_2026_velvet_dress.png"
         },
         {
-          "flow_tag": "@LOC05_RainyStreet",
-          "id": "LOC_05",
-          "name": "Rainy Phnom Penh Shophouse Street at Night",
-          "path": "references/locations/LOC_05_phnom_penh_shophouse_street.png"
+          "flow_tag": "@LOC13_NightMarket",
+          "id": "LOC_13",
+          "name": "Phnom Penh Glowing Night Market & Boba Street",
+          "path": "references/locations/LOC_13_phnom_penh_night_market.png"
         }
       ],
       "optional_prop_or_vehicle_upgrade": {
@@ -3506,16 +3497,16 @@
         "id": "VEH_03",
         "name": "Matharo's 2026 Matte-Black Champion Sport Coupe",
         "path": "references/vehicles/VEH_03_matharo_2026_matte_black_coupe.png",
-        "status": "QUEUED_BATCH_1",
-        "swap_rule": "Once references/vehicles/VEH_03_matharo_2026_matte_black_coupe.png is generated, you may attach @VEH03_MatharoCoupe in Slot 3 (keeping total attached ingredients <= 3)."
+        "status": "READY",
+        "swap_rule": "Optional alternate Slot-3 reference (READY): @VEH03_MatharoCoupe -> references/vehicles/VEH_03_matharo_2026_matte_black_coupe.png (always keep total attached ingredients <= 3)."
       },
       "camera": "Eye-level medium two-shot on the evening street curb (that's where the camera is)",
       "subject_count_lock": "Strictly TWO people total in frame (@Matharo2026 and @Aneya2026 ONLY — zero background pedestrians)",
-      "action_1x": "At 1.0x brisk speed on @LOC05_RainyStreet under warm evening lights, @Matharo2026 skips past an upscale restaurant entrance and gestures playfully toward a humble plastic-stool milk-tea stall.",
+      "action_1x": "At 1.0x brisk speed on @LOC13_NightMarket under warm evening lights, @Matharo2026 skips past an upscale restaurant entrance and gestures playfully toward a humble plastic-stool milk-tea stall.",
       "speaker": "Matharo",
       "dialogue": "No five-star rooftop tonight. Two-dollar street milk tea in velvet heels—problem?",
       "sfx": "Warm Phnom Penh evening street ambience, crisp car lock chirp",
-      "google_flow_prompt": "Vertical 9:16 photorealistic 35mm live-action K-drama cinema set in Phnom Penh (fictional original character, no celebrities, no prominent people). SUBJECT COUNT LOCK: Strictly TWO people total in frame (@Matharo2026 and @Aneya2026 ONLY — zero background pedestrians). CAMERA & 1.0x REAL-TIME BLOCKING: Eye-level medium two-shot on the evening street curb (that's where the camera is). At 1.0x brisk speed on @LOC05_RainyStreet under warm evening lights, @Matharo2026 skips past an upscale restaurant entrance and gestures playfully toward a humble plastic-stool milk-tea stall. All body movement, footsteps, hand gestures, and head turns happen at crisp 1.0x real-life human speed with natural physics and solid ground contact. AUDIO & SPEECH: Live on-camera dialogue with accurate lip-sync — Matharo speaks English at normal brisk 1.0x real-life conversational speed (145 WPM, natural human emotion and lively pacing, never speaking at reduced tempo) and says: No five-star rooftop tonight. Two-dollar street milk tea in velvet heels—problem?. Ambient sound: Warm Phnom Penh evening street ambience, crisp car lock chirp. Strictly zero burned-in subtitles, zero on-screen text, zero watermarks, zero extra background people."
+      "google_flow_prompt": "Vertical 9:16 photorealistic 35mm live-action K-drama cinema set in Phnom Penh (fictional original character, no celebrities, no prominent people). SUBJECT COUNT LOCK: Strictly TWO people total in frame (@Matharo2026 and @Aneya2026 ONLY — zero background pedestrians). CAMERA & 1.0x REAL-TIME BLOCKING: Eye-level medium two-shot on the evening street curb (that's where the camera is). At 1.0x brisk speed on @LOC13_NightMarket under warm evening lights, @Matharo2026 skips past an upscale restaurant entrance and gestures playfully toward a humble plastic-stool milk-tea stall. All body movement, footsteps, hand gestures, and head turns happen at crisp 1.0x real-life human speed with natural physics and solid ground contact. AUDIO & SPEECH: Live on-camera dialogue with accurate lip-sync — Matharo speaks English at normal brisk 1.0x real-life conversational speed (145 WPM, natural human emotion and lively pacing, never speaking at reduced tempo) and says: No five-star rooftop tonight. Two-dollar street milk tea in velvet heels—problem?. Ambient sound: Warm Phnom Penh evening street ambience, crisp car lock chirp. Strictly zero burned-in subtitles, zero on-screen text, zero watermarks, zero extra background people."
     },
     {
       "shot_id": "EP10_SH02",
@@ -3545,10 +3536,10 @@
           "path": "references/characters/CHAR_01D_matharo_2026_black_knit.png"
         },
         {
-          "flow_tag": "@LOC05_RainyStreet",
-          "id": "LOC_05",
-          "name": "Rainy Phnom Penh Shophouse Street at Night",
-          "path": "references/locations/LOC_05_phnom_penh_shophouse_street.png"
+          "flow_tag": "@LOC13_NightMarket",
+          "id": "LOC_13",
+          "name": "Phnom Penh Glowing Night Market & Boba Street",
+          "path": "references/locations/LOC_13_phnom_penh_night_market.png"
         }
       ],
       "optional_prop_or_vehicle_upgrade": {
@@ -3556,8 +3547,8 @@
         "id": "PROP_03",
         "name": "Two Iced Brown-Sugar Boba Milk Tea Cups",
         "path": "references/props/PROP_03_iced_boba_milk_tea_pair.png",
-        "status": "QUEUED_BATCH_2",
-        "swap_rule": "Once references/props/PROP_03_iced_boba_milk_tea_pair.png is generated, you may attach @PROP03_BobaCups in Slot 3 (keeping total attached ingredients <= 3)."
+        "status": "READY",
+        "swap_rule": "Optional alternate Slot-3 reference (READY): @PROP03_BobaCups -> references/props/PROP_03_iced_boba_milk_tea_pair.png (always keep total attached ingredients <= 3)."
       },
       "camera": "Warm medium two-shot as she sits cheerfully at the street table (that's where the camera is)",
       "subject_count_lock": "Strictly TWO people total in frame (@Aneya2026 seated left, @Matharo2026 standing right — zero background extras)",
@@ -3595,20 +3586,20 @@
           "path": "references/characters/CHAR_02D_aneya_2026_velvet_dress.png"
         },
         {
-          "flow_tag": "@LOC05_RainyStreet",
-          "id": "LOC_05",
-          "name": "Rainy Phnom Penh Shophouse Street at Night",
-          "path": "references/locations/LOC_05_phnom_penh_shophouse_street.png"
+          "flow_tag": "@LOC13_NightMarket",
+          "id": "LOC_13",
+          "name": "Phnom Penh Glowing Night Market & Boba Street",
+          "path": "references/locations/LOC_13_phnom_penh_night_market.png"
         }
       ],
       "optional_prop_or_vehicle_upgrade": null,
       "camera": "Tense medium two-shot as @Piseth steps abruptly into frame beside the table (that's where the camera is)",
       "subject_count_lock": "Strictly TWO people total in frame (@Piseth standing left in navy suit, @Aneya2026 rising right — zero background extras)",
-      "action_1x": "At 1.0x real-time speed on @LOC05_RainyStreet, @Piseth strolls up smugly, glancing down at their plastic boba cups before reaching to grab @Aneya2026's wrist.",
+      "action_1x": "At 1.0x real-time speed on @LOC13_NightMarket, @Piseth strolls up smugly, glancing down at their plastic boba cups before reaching to grab @Aneya2026's wrist.",
       "speaker": "Piseth",
       "dialogue": "Seriously, Aneya? Back to cheap street drinks with the gamer kid? Come to my VIP lounge.",
       "sfx": "Abrupt footsteps, arrogant laugh",
-      "google_flow_prompt": "Vertical 9:16 photorealistic 35mm live-action K-drama cinema set in Phnom Penh (fictional original character, no celebrities, no prominent people). SUBJECT COUNT LOCK: Strictly TWO people total in frame (@Piseth standing left in navy suit, @Aneya2026 rising right — zero background extras). CAMERA & 1.0x REAL-TIME BLOCKING: Tense medium two-shot as @Piseth steps abruptly into frame beside the table (that's where the camera is). At 1.0x real-time speed on @LOC05_RainyStreet, @Piseth strolls up smugly, glancing down at their plastic boba cups before reaching to grab @Aneya2026's wrist. All body movement, footsteps, hand gestures, and head turns happen at crisp 1.0x real-life human speed with natural physics and solid ground contact. AUDIO & SPEECH: Live on-camera dialogue with accurate lip-sync — Piseth speaks English at normal brisk 1.0x real-life conversational speed (145 WPM, natural human emotion and lively pacing, never speaking at reduced tempo) and says: Seriously, Aneya? Back to cheap street drinks with the gamer kid? Come to my VIP lounge.. Ambient sound: Abrupt footsteps, arrogant laugh. Strictly zero burned-in subtitles, zero on-screen text, zero watermarks, zero extra background people."
+      "google_flow_prompt": "Vertical 9:16 photorealistic 35mm live-action K-drama cinema set in Phnom Penh (fictional original character, no celebrities, no prominent people). SUBJECT COUNT LOCK: Strictly TWO people total in frame (@Piseth standing left in navy suit, @Aneya2026 rising right — zero background extras). CAMERA & 1.0x REAL-TIME BLOCKING: Tense medium two-shot as @Piseth steps abruptly into frame beside the table (that's where the camera is). At 1.0x real-time speed on @LOC13_NightMarket, @Piseth strolls up smugly, glancing down at their plastic boba cups before reaching to grab @Aneya2026's wrist. All body movement, footsteps, hand gestures, and head turns happen at crisp 1.0x real-life human speed with natural physics and solid ground contact. AUDIO & SPEECH: Live on-camera dialogue with accurate lip-sync — Piseth speaks English at normal brisk 1.0x real-life conversational speed (145 WPM, natural human emotion and lively pacing, never speaking at reduced tempo) and says: Seriously, Aneya? Back to cheap street drinks with the gamer kid? Come to my VIP lounge.. Ambient sound: Abrupt footsteps, arrogant laugh. Strictly zero burned-in subtitles, zero on-screen text, zero watermarks, zero extra background people."
     },
     {
       "shot_id": "EP10_SH04",
@@ -3638,10 +3629,10 @@
           "path": "references/characters/CHAR_03_piseth_suit.png"
         },
         {
-          "flow_tag": "@LOC05_RainyStreet",
-          "id": "LOC_05",
-          "name": "Rainy Phnom Penh Shophouse Street at Night",
-          "path": "references/locations/LOC_05_phnom_penh_shophouse_street.png"
+          "flow_tag": "@LOC13_NightMarket",
+          "id": "LOC_13",
+          "name": "Phnom Penh Glowing Night Market & Boba Street",
+          "path": "references/locations/LOC_13_phnom_penh_night_market.png"
         }
       ],
       "optional_prop_or_vehicle_upgrade": null,
@@ -3692,8 +3683,8 @@
         "id": "VEH_03",
         "name": "Matharo's 2026 Matte-Black Champion Sport Coupe",
         "path": "references/vehicles/VEH_03_matharo_2026_matte_black_coupe.png",
-        "status": "QUEUED_BATCH_1",
-        "swap_rule": "Once references/vehicles/VEH_03_matharo_2026_matte_black_coupe.png is generated, you may attach @VEH03_MatharoCoupe in Slot 3 (keeping total attached ingredients <= 3)."
+        "status": "READY",
+        "swap_rule": "Optional alternate Slot-3 reference (READY): @VEH03_MatharoCoupe -> references/vehicles/VEH_03_matharo_2026_matte_black_coupe.png (always keep total attached ingredients <= 3)."
       },
       "camera": "Low-angle power two-shot facing @Matharo2026 stepping calmly between Aneya and @Piseth (that's where the camera is)",
       "subject_count_lock": "Strictly TWO people total in frame (@Matharo2026 left towering calm, @Piseth right paling — zero extras)",
@@ -3768,10 +3759,10 @@
           "path": "references/characters/CHAR_02D_aneya_2026_velvet_dress.png"
         },
         {
-          "flow_tag": "@LOC05_RainyStreet",
-          "id": "LOC_05",
-          "name": "Rainy Phnom Penh Shophouse Street at Night",
-          "path": "references/locations/LOC_05_phnom_penh_shophouse_street.png"
+          "flow_tag": "@LOC13_NightMarket",
+          "id": "LOC_13",
+          "name": "Phnom Penh Glowing Night Market & Boba Street",
+          "path": "references/locations/LOC_13_phnom_penh_night_market.png"
         }
       ],
       "optional_prop_or_vehicle_upgrade": {
@@ -3779,16 +3770,16 @@
         "id": "PROP_03",
         "name": "Two Iced Brown-Sugar Boba Milk Tea Cups",
         "path": "references/props/PROP_03_iced_boba_milk_tea_pair.png",
-        "status": "QUEUED_BATCH_2",
-        "swap_rule": "Once references/props/PROP_03_iced_boba_milk_tea_pair.png is generated, you may attach @PROP03_BobaCups in Slot 3 (keeping total attached ingredients <= 3)."
+        "status": "READY",
+        "swap_rule": "Optional alternate Slot-3 reference (READY): @PROP03_BobaCups -> references/props/PROP_03_iced_boba_milk_tea_pair.png (always keep total attached ingredients <= 3)."
       },
       "camera": "Warm close two-shot under golden shophouse lights (that's where the camera is)",
       "subject_count_lock": "Strictly TWO people total in frame (@Matharo2026 left, @Aneya2026 right — zero background extras)",
-      "action_1x": "At 1.0x natural speed on @LOC05_RainyStreet, @Matharo2026's cool guard softens half a degree as he hands @Aneya2026 her boba cup back with the faintest genuine smile.",
+      "action_1x": "At 1.0x natural speed on @LOC13_NightMarket, @Matharo2026's cool guard softens half a degree as he hands @Aneya2026 her boba cup back with the faintest genuine smile.",
       "speaker": "Matharo",
       "dialogue": "Not bad. Two years ago you froze—tonight you didn't hesitate for a second.",
       "sfx": "Cup handoff, soft exhale of relief from Aneya",
-      "google_flow_prompt": "Vertical 9:16 photorealistic 35mm live-action K-drama cinema set in Phnom Penh (fictional original character, no celebrities, no prominent people). SUBJECT COUNT LOCK: Strictly TWO people total in frame (@Matharo2026 left, @Aneya2026 right — zero background extras). CAMERA & 1.0x REAL-TIME BLOCKING: Warm close two-shot under golden shophouse lights (that's where the camera is). At 1.0x natural speed on @LOC05_RainyStreet, @Matharo2026's cool guard softens half a degree as he hands @Aneya2026 her boba cup back with the faintest genuine smile. All body movement, footsteps, hand gestures, and head turns happen at crisp 1.0x real-life human speed with natural physics and solid ground contact. AUDIO & SPEECH: Live on-camera dialogue with accurate lip-sync — Matharo speaks English at normal brisk 1.0x real-life conversational speed (145 WPM, natural human emotion and lively pacing, never speaking at reduced tempo) and says: Not bad. Two years ago you froze—tonight you didn't hesitate for a second.. Ambient sound: Cup handoff, soft exhale of relief from Aneya. Strictly zero burned-in subtitles, zero on-screen text, zero watermarks, zero extra background people."
+      "google_flow_prompt": "Vertical 9:16 photorealistic 35mm live-action K-drama cinema set in Phnom Penh (fictional original character, no celebrities, no prominent people). SUBJECT COUNT LOCK: Strictly TWO people total in frame (@Matharo2026 left, @Aneya2026 right — zero background extras). CAMERA & 1.0x REAL-TIME BLOCKING: Warm close two-shot under golden shophouse lights (that's where the camera is). At 1.0x natural speed on @LOC13_NightMarket, @Matharo2026's cool guard softens half a degree as he hands @Aneya2026 her boba cup back with the faintest genuine smile. All body movement, footsteps, hand gestures, and head turns happen at crisp 1.0x real-life human speed with natural physics and solid ground contact. AUDIO & SPEECH: Live on-camera dialogue with accurate lip-sync — Matharo speaks English at normal brisk 1.0x real-life conversational speed (145 WPM, natural human emotion and lively pacing, never speaking at reduced tempo) and says: Not bad. Two years ago you froze—tonight you didn't hesitate for a second.. Ambient sound: Cup handoff, soft exhale of relief from Aneya. Strictly zero burned-in subtitles, zero on-screen text, zero watermarks, zero extra background people."
     },
     {
       "shot_id": "EP10_SH08",
@@ -3818,10 +3809,10 @@
           "path": "references/characters/CHAR_01D_matharo_2026_black_knit.png"
         },
         {
-          "flow_tag": "@LOC05_RainyStreet",
-          "id": "LOC_05",
-          "name": "Rainy Phnom Penh Shophouse Street at Night",
-          "path": "references/locations/LOC_05_phnom_penh_shophouse_street.png"
+          "flow_tag": "@LOC13_NightMarket",
+          "id": "LOC_13",
+          "name": "Phnom Penh Glowing Night Market & Boba Street",
+          "path": "references/locations/LOC_13_phnom_penh_night_market.png"
         }
       ],
       "optional_prop_or_vehicle_upgrade": null,
@@ -3959,7 +3950,7 @@
         "name": "Pro Wireless Headset & RGB Mechanical Keyboard",
         "path": "references/props/PROP_05_pro_gaming_gear.png",
         "status": "QUEUED_BATCH_2",
-        "swap_rule": "Once references/props/PROP_05_pro_gaming_gear.png is generated, you may attach @PROP05_GamingGear in Slot 3 (keeping total attached ingredients <= 3)."
+        "swap_rule": "Optional alternate Slot-3 reference (QUEUED_BATCH_2): @PROP05_GamingGear -> references/props/PROP_05_pro_gaming_gear.png (always keep total attached ingredients <= 3)."
       },
       "camera": "Medium two-shot at the stage desk inside @LOC07_EsportsArena (that's where the camera is)",
       "subject_count_lock": "Strictly TWO people total in frame (@Matharo2026Jersey seated at rig, @Sreymom leaning close pointing at screen — zero extras)",
@@ -4224,7 +4215,7 @@
         "name": "Pro Wireless Headset & RGB Mechanical Keyboard",
         "path": "references/props/PROP_05_pro_gaming_gear.png",
         "status": "QUEUED_BATCH_2",
-        "swap_rule": "Once references/props/PROP_05_pro_gaming_gear.png is generated, you may attach @PROP05_GamingGear in Slot 3 (keeping total attached ingredients <= 3)."
+        "swap_rule": "Optional alternate Slot-3 reference (QUEUED_BATCH_2): @PROP05_GamingGear -> references/props/PROP_05_pro_gaming_gear.png (always keep total attached ingredients <= 3)."
       },
       "camera": "Urgent medium two-shot inside @LOC08_Penthouse evening setup (that's where the camera is)",
       "subject_count_lock": "Strictly TWO people total in frame (@Matharo2026 gripping right wrist, @Vuthy standing concerned — zero extras)",
@@ -4489,7 +4480,7 @@
         "name": "Sleek Matte-Black Smartphone (Glowing Chat UI)",
         "path": "references/props/PROP_04_black_smartphone.png",
         "status": "QUEUED_BATCH_2",
-        "swap_rule": "Once references/props/PROP_04_black_smartphone.png is generated, you may attach @PROP04_Smartphone in Slot 3 (keeping total attached ingredients <= 3)."
+        "swap_rule": "Optional alternate Slot-3 reference (QUEUED_BATCH_2): @PROP04_Smartphone -> references/props/PROP_04_black_smartphone.png (always keep total attached ingredients <= 3)."
       },
       "camera": "Close two-shot facing both against the blazing orange sky on @LOC10_SunsetRoof (that's where the camera is)",
       "subject_count_lock": "Strictly TWO people total in frame (@Matharo2026 and @Aneya2026 ONLY — zero extras)",
@@ -4533,7 +4524,7 @@
         "name": "Sleek Matte-Black Smartphone (Glowing Chat UI)",
         "path": "references/props/PROP_04_black_smartphone.png",
         "status": "QUEUED_BATCH_2",
-        "swap_rule": "Once references/props/PROP_04_black_smartphone.png is generated, you may attach @PROP04_Smartphone in Slot 3 (keeping total attached ingredients <= 3)."
+        "swap_rule": "Optional alternate Slot-3 reference (QUEUED_BATCH_2): @PROP04_Smartphone -> references/props/PROP_04_black_smartphone.png (always keep total attached ingredients <= 3)."
       },
       "camera": "Tight low-key medium close-up on @Piseth glaring at his phone screen (that's where the camera is)",
       "subject_count_lock": "Strictly ONE person total in frame (@Piseth ONLY — zero background patrons)",
@@ -4582,8 +4573,8 @@
         "id": "PROP_02",
         "name": "Classic Full-Size Matte-Black Rain Umbrella",
         "path": "references/props/PROP_02_matte_black_umbrella.png",
-        "status": "QUEUED_BATCH_1",
-        "swap_rule": "Once references/props/PROP_02_matte_black_umbrella.png is generated, you may attach @PROP02_Umbrella in Slot 3 (keeping total attached ingredients <= 3)."
+        "status": "READY",
+        "swap_rule": "Optional alternate Slot-3 reference (READY): @PROP02_Umbrella -> references/props/PROP_02_matte_black_umbrella.png (always keep total attached ingredients <= 3)."
       },
       "camera": "Dynamic eye-level medium two-shot outside in pouring afternoon rain (that's where the camera is)",
       "subject_count_lock": "Strictly TWO people total in frame (@Aneya2026 holding matte-black umbrella left, @Matharo2026 stepping out right — zero background pedestrians)",
@@ -4632,8 +4623,8 @@
         "id": "PROP_02",
         "name": "Classic Full-Size Matte-Black Rain Umbrella",
         "path": "references/props/PROP_02_matte_black_umbrella.png",
-        "status": "QUEUED_BATCH_1",
-        "swap_rule": "Once references/props/PROP_02_matte_black_umbrella.png is generated, you may attach @PROP02_Umbrella in Slot 3 (keeping total attached ingredients <= 3)."
+        "status": "READY",
+        "swap_rule": "Optional alternate Slot-3 reference (READY): @PROP02_Umbrella -> references/props/PROP_02_matte_black_umbrella.png (always keep total attached ingredients <= 3)."
       },
       "camera": "Tight chest-up two-shot under the black umbrella canopy (that's where the camera is)",
       "subject_count_lock": "Strictly TWO people total in frame (@Matharo2026 and @Aneya2026 ONLY — zero background extras)",
@@ -4682,8 +4673,8 @@
         "id": "VEH_03",
         "name": "Matharo's 2026 Matte-Black Champion Sport Coupe",
         "path": "references/vehicles/VEH_03_matharo_2026_matte_black_coupe.png",
-        "status": "QUEUED_BATCH_1",
-        "swap_rule": "Once references/vehicles/VEH_03_matharo_2026_matte_black_coupe.png is generated, you may attach @VEH03_MatharoCoupe in Slot 3 (keeping total attached ingredients <= 3)."
+        "status": "READY",
+        "swap_rule": "Optional alternate Slot-3 reference (READY): @VEH03_MatharoCoupe -> references/vehicles/VEH_03_matharo_2026_matte_black_coupe.png (always keep total attached ingredients <= 3)."
       },
       "camera": "Front tracking medium two-shot moving briskly backward ahead of them (that's where the camera is)",
       "subject_count_lock": "Strictly TWO people total in frame (@Matharo2026 arm around @Aneya2026 under umbrella — zero background pedestrians)",
@@ -4733,7 +4724,7 @@
         "name": "Sleek Matte-Black Smartphone (Glowing Chat UI)",
         "path": "references/props/PROP_04_black_smartphone.png",
         "status": "QUEUED_BATCH_2",
-        "swap_rule": "Once references/props/PROP_04_black_smartphone.png is generated, you may attach @PROP04_Smartphone in Slot 3 (keeping total attached ingredients <= 3)."
+        "swap_rule": "Optional alternate Slot-3 reference (QUEUED_BATCH_2): @PROP04_Smartphone -> references/props/PROP_04_black_smartphone.png (always keep total attached ingredients <= 3)."
       },
       "camera": "Urgent medium two-shot inside @LOC03_AneyaRoom that night (that's where the camera is)",
       "subject_count_lock": "Strictly TWO people total in frame (@Aneya2026 and @Chariya ONLY — zero extras)",
@@ -4783,7 +4774,7 @@
         "name": "Sleek Matte-Black Smartphone (Glowing Chat UI)",
         "path": "references/props/PROP_04_black_smartphone.png",
         "status": "QUEUED_BATCH_2",
-        "swap_rule": "Once references/props/PROP_04_black_smartphone.png is generated, you may attach @PROP04_Smartphone in Slot 3 (keeping total attached ingredients <= 3)."
+        "swap_rule": "Optional alternate Slot-3 reference (QUEUED_BATCH_2): @PROP04_Smartphone -> references/props/PROP_04_black_smartphone.png (always keep total attached ingredients <= 3)."
       },
       "camera": "Tense medium two-shot in @LOC08_Penthouse by the city window (that's where the camera is)",
       "subject_count_lock": "Strictly TWO people total in frame (@Matharo2026 left, @Sreymom right holding phone — zero extras)",
@@ -4870,7 +4861,7 @@
         "name": "Sleek Matte-Black Smartphone (Glowing Chat UI)",
         "path": "references/props/PROP_04_black_smartphone.png",
         "status": "QUEUED_BATCH_2",
-        "swap_rule": "Once references/props/PROP_04_black_smartphone.png is generated, you may attach @PROP04_Smartphone in Slot 3 (keeping total attached ingredients <= 3)."
+        "swap_rule": "Optional alternate Slot-3 reference (QUEUED_BATCH_2): @PROP04_Smartphone -> references/props/PROP_04_black_smartphone.png (always keep total attached ingredients <= 3)."
       },
       "camera": "Tight medium close-up on @Aneya2026 answering her ringing phone furiously (that's where the camera is)",
       "subject_count_lock": "Strictly ONE person total in frame (@Aneya2026 ONLY — zero extras)",
@@ -4920,7 +4911,7 @@
         "name": "Sleek Matte-Black Smartphone (Glowing Chat UI)",
         "path": "references/props/PROP_04_black_smartphone.png",
         "status": "QUEUED_BATCH_2",
-        "swap_rule": "Once references/props/PROP_04_black_smartphone.png is generated, you may attach @PROP04_Smartphone in Slot 3 (keeping total attached ingredients <= 3)."
+        "swap_rule": "Optional alternate Slot-3 reference (QUEUED_BATCH_2): @PROP04_Smartphone -> references/props/PROP_04_black_smartphone.png (always keep total attached ingredients <= 3)."
       },
       "camera": "Tight two-shot as @Aneya2026 taps voice-recorder ready with @Chariya nodding (that's where the camera is)",
       "subject_count_lock": "Strictly TWO people total in frame (@Aneya2026 and @Chariya ONLY — zero extras)",
@@ -5013,7 +5004,7 @@
         "name": "Sleek Matte-Black Smartphone (Glowing Chat UI)",
         "path": "references/props/PROP_04_black_smartphone.png",
         "status": "QUEUED_BATCH_2",
-        "swap_rule": "Once references/props/PROP_04_black_smartphone.png is generated, you may attach @PROP04_Smartphone in Slot 3 (keeping total attached ingredients <= 3)."
+        "swap_rule": "Optional alternate Slot-3 reference (QUEUED_BATCH_2): @PROP04_Smartphone -> references/props/PROP_04_black_smartphone.png (always keep total attached ingredients <= 3)."
       },
       "camera": "Sharp close-up twist as @Aneya2026 lifts the recording phone straight into @Piseth's face (that's where the camera is)",
       "subject_count_lock": "Strictly TWO people total in frame (@Piseth paling left, @Aneya2026 triumphant right — zero extras)",
@@ -5106,7 +5097,7 @@
         "name": "Sleek Matte-Black Smartphone (Glowing Chat UI)",
         "path": "references/props/PROP_04_black_smartphone.png",
         "status": "QUEUED_BATCH_2",
-        "swap_rule": "Once references/props/PROP_04_black_smartphone.png is generated, you may attach @PROP04_Smartphone in Slot 3 (keeping total attached ingredients <= 3)."
+        "swap_rule": "Optional alternate Slot-3 reference (QUEUED_BATCH_2): @PROP04_Smartphone -> references/props/PROP_04_black_smartphone.png (always keep total attached ingredients <= 3)."
       },
       "camera": "Energetic medium two-shot right behind the lit stage of @LOC07_EsportsArena (that's where the camera is)",
       "subject_count_lock": "Strictly TWO people total in frame (@Matharo2026Jersey and @Sreymom ONLY — zero background extras)",
@@ -5193,7 +5184,7 @@
         "name": "Pro Wireless Headset & RGB Mechanical Keyboard",
         "path": "references/props/PROP_05_pro_gaming_gear.png",
         "status": "QUEUED_BATCH_2",
-        "swap_rule": "Once references/props/PROP_05_pro_gaming_gear.png is generated, you may attach @PROP05_GamingGear in Slot 3 (keeping total attached ingredients <= 3)."
+        "swap_rule": "Optional alternate Slot-3 reference (QUEUED_BATCH_2): @PROP05_GamingGear -> references/props/PROP_05_pro_gaming_gear.png (always keep total attached ingredients <= 3)."
       },
       "camera": "Tight medium two-shot inside the lit stage booth of @LOC07_EsportsArena (that's where the camera is)",
       "subject_count_lock": "Strictly TWO people total in frame (@Matharo2026Jersey and @Vuthy ONLY — zero extras)",
@@ -5237,7 +5228,7 @@
         "name": "Pro Wireless Headset & RGB Mechanical Keyboard",
         "path": "references/props/PROP_05_pro_gaming_gear.png",
         "status": "QUEUED_BATCH_2",
-        "swap_rule": "Once references/props/PROP_05_pro_gaming_gear.png is generated, you may attach @PROP05_GamingGear in Slot 3 (keeping total attached ingredients <= 3)."
+        "swap_rule": "Optional alternate Slot-3 reference (QUEUED_BATCH_2): @PROP05_GamingGear -> references/props/PROP_05_pro_gaming_gear.png (always keep total attached ingredients <= 3)."
       },
       "camera": "High-adrenaline close-up on @Matharo2026Jersey's hands and fierce focused eyes under RGB stage beams (that's where the camera is)",
       "subject_count_lock": "Strictly ONE person total in frame (@Matharo2026Jersey ONLY — zero extras)",
@@ -5281,7 +5272,7 @@
         "name": "2026 Gold & Crystal Esports Championship Trophy",
         "path": "references/props/PROP_06_gold_esports_trophy.png",
         "status": "QUEUED_BATCH_2",
-        "swap_rule": "Once references/props/PROP_06_gold_esports_trophy.png is generated, you may attach @PROP06_GoldTrophy in Slot 3 (keeping total attached ingredients <= 3)."
+        "swap_rule": "Optional alternate Slot-3 reference (QUEUED_BATCH_2): @PROP06_GoldTrophy -> references/props/PROP_06_gold_esports_trophy.png (always keep total attached ingredients <= 3)."
       },
       "camera": "Heroic low-angle medium close-up on @Matharo2026Jersey holding the trophy and stage mic (that's where the camera is)",
       "subject_count_lock": "Strictly ONE person total in frame (@Matharo2026Jersey ONLY — zero extras)",
@@ -5416,8 +5407,8 @@
         "id": "PROP_01",
         "name": "Sky-Blue Study Book & Kraft Confession Notebook",
         "path": "references/props/PROP_01_textbook_and_kraft_notebook.png",
-        "status": "QUEUED_BATCH_2",
-        "swap_rule": "Once references/props/PROP_01_textbook_and_kraft_notebook.png is generated, you may attach @PROP01_Notebook in Slot 3 (keeping total attached ingredients <= 3)."
+        "status": "READY",
+        "swap_rule": "Optional alternate Slot-3 reference (READY): @PROP01_Notebook -> references/props/PROP_01_textbook_and_kraft_notebook.png (always keep total attached ingredients <= 3)."
       },
       "camera": "Tight chest-up two-shot on the golden stair landing (that's where the camera is)",
       "subject_count_lock": "Strictly TWO people total in frame (@Matharo2026 and @Aneya2026 ONLY — zero extras)",
@@ -5681,8 +5672,8 @@
         "id": "PROP_03",
         "name": "Two Iced Brown-Sugar Boba Milk Tea Cups",
         "path": "references/props/PROP_03_iced_boba_milk_tea_pair.png",
-        "status": "QUEUED_BATCH_2",
-        "swap_rule": "Once references/props/PROP_03_iced_boba_milk_tea_pair.png is generated, you may attach @PROP03_BobaCups in Slot 3 (keeping total attached ingredients <= 3)."
+        "status": "READY",
+        "swap_rule": "Optional alternate Slot-3 reference (READY): @PROP03_BobaCups -> references/props/PROP_03_iced_boba_milk_tea_pair.png (always keep total attached ingredients <= 3)."
       },
       "camera": "Festive eye-level medium two-shot on @LOC10_SunsetRoof at golden hour (that's where the camera is)",
       "subject_count_lock": "Strictly TWO people total in frame (@Vuthy left raising cup, @Chariya right laughing — zero background extras)",
@@ -5990,7 +5981,7 @@
         "name": "Walnut Desk Frame with Sunset Silhouette Photo",
         "path": "references/props/PROP_07_wooden_sunset_photo_frame.png",
         "status": "QUEUED_BATCH_2",
-        "swap_rule": "Once references/props/PROP_07_wooden_sunset_photo_frame.png is generated, you may attach @PROP07_SunsetFrame in Slot 3 (keeping total attached ingredients <= 3)."
+        "swap_rule": "Optional alternate Slot-3 reference (QUEUED_BATCH_2): @PROP07_SunsetFrame -> references/props/PROP_07_wooden_sunset_photo_frame.png (always keep total attached ingredients <= 3)."
       },
       "camera": "Warm medium two-shot beside the skyline window desk in @LOC08_Penthouse at twilight (that's where the camera is)",
       "subject_count_lock": "Strictly TWO people total in frame (@Matharo2026 arm around @Aneya2026 — zero extras)",

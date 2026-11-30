@@ -26,7 +26,7 @@
 
 ### 🎯 EP13_SH01 — COLD-OPEN 5:00 PM RAINY UMBRELLA REVERSAL HOOK (`6s` · `00s - 06s`)
 - **Attach Ingredients (`3/3`):** `@Aneya2026` (`CHAR_02D_aneya_2026_velvet_dress.png`) + `@Matharo2026` (`CHAR_01D_matharo_2026_black_knit.png`) + `@LOC05_RainyStreet` (`LOC_05_phnom_penh_shophouse_street.png`)
-- **Optional Vehicle/Prop Slot:** `@PROP02_Umbrella` (`references/props/PROP_02_matte_black_umbrella.png`) — *QUEUED_BATCH_1*
+- **Optional Vehicle/Prop Slot:** `@PROP02_Umbrella` (`references/props/PROP_02_matte_black_umbrella.png`) — *READY*
 - **Recommended Model:** `Veo 3.1 - Fast` (`20` credits) · Set clip duration to **`6s`**
 - **Spoken Line (`1.0x` Normal Speed):** **Aneya:** *"Five PM sharp! Get under here—the champion's right arm isn't getting chilled before tomorrow's finals!"*
 
@@ -36,7 +36,7 @@ Vertical 9:16 photorealistic 35mm live-action K-drama cinema set in Phnom Penh (
 
 ### 🎯 EP13_SH02 — MATHARO SEES HER WET SHOULDER — DEEP EMOTIONAL CALLBACK (`8s` · `06s - 14s`)
 - **Attach Ingredients (`3/3`):** `@Matharo2026` (`CHAR_01D_matharo_2026_black_knit.png`) + `@Aneya2026` (`CHAR_02D_aneya_2026_velvet_dress.png`) + `@LOC05_RainyStreet` (`LOC_05_phnom_penh_shophouse_street.png`)
-- **Optional Vehicle/Prop Slot:** `@PROP02_Umbrella` (`references/props/PROP_02_matte_black_umbrella.png`) — *QUEUED_BATCH_1*
+- **Optional Vehicle/Prop Slot:** `@PROP02_Umbrella` (`references/props/PROP_02_matte_black_umbrella.png`) — *READY*
 - **Recommended Model:** `Veo 3.1 - Fast` (`20` credits) · Set clip duration to **`8s`**
 - **Spoken Line (`1.0x` Normal Speed):** **Matharo:** *"You remembered... Come here, this umbrella's big enough for both of us if you stop standing ten inches away."*
 
@@ -46,7 +46,7 @@ Vertical 9:16 photorealistic 35mm live-action K-drama cinema set in Phnom Penh (
 
 ### 🎯 EP13_SH03 — WALKING TOGETHER TO HIS MATTE-BLACK COUPE (`6s` · `14s - 20s`)
 - **Attach Ingredients (`3/3`):** `@Matharo2026` (`CHAR_01D_matharo_2026_black_knit.png`) + `@Aneya2026` (`CHAR_02D_aneya_2026_velvet_dress.png`) + `@LOC05_RainyStreet` (`LOC_05_phnom_penh_shophouse_street.png`)
-- **Optional Vehicle/Prop Slot:** `@VEH03_MatharoCoupe` (`references/vehicles/VEH_03_matharo_2026_matte_black_coupe.png`) — *QUEUED_BATCH_1*
+- **Optional Vehicle/Prop Slot:** `@VEH03_MatharoCoupe` (`references/vehicles/VEH_03_matharo_2026_matte_black_coupe.png`) — *READY*
 - **Recommended Model:** `Veo 3.1 - Lite` (`10` credits) · Set clip duration to **`6s`**
 - **Spoken Line (`1.0x` Normal Speed):** **Aneya:** *"Eight years it took us to figure out how to hold one umbrella down the middle!"*
 

@@ -31,13 +31,13 @@
 - **Chariya:** "Piseth ghosted you for another girl, and the minute he snaps his fingers you're lying to Matharo?!"
 
 ### EP05_SH05 (28s - 34s · 6s) — MATHARO WAITING ALONE AT RIVERSIDE
-- **Refs:** @Matharo2024, @LOC06_Riverside
+- **Refs:** @Matharo2024, @PROP03_BobaCups, @LOC06_Riverside
 - **Camera:** Medium eye-level shot facing @Matharo2024 on the dusk promenade bench (that's where the camera is)
 - **Action (1.0x):** At 1.0x real-time speed as dusk settles over @LOC06_Riverside, @Matharo2024 sits beside two melting iced boba cups, checks his glowing phone screen quickly, and frowns as her 'Sorry, family dinner' text pops up.
 - **Matharo:** "Family dinner again...? That's the third night in a row she canceled last minute."
 
 ### EP05_SH06 (34s - 40s · 6s) — MATHARO DRIVES OVER WITH MEDICINE & TEA
-- **Refs:** @Matharo2024, @LOC05_RainyStreet
+- **Refs:** @Matharo2024, @VEH02_StudentMoto, @LOC05_RainyStreet
 - **Camera:** Handheld medium tracking shot following @Matharo2024 walking briskly toward camera (that's where the camera is)
 - **Action (1.0x):** At 1.0x brisk walking speed as light night rain begins on @LOC05_RainyStreet, @Matharo2024 walks fast TOWARD camera carrying a small paper bag of warm ginger tea, looking ahead toward the shophouse corner—then stops dead in his tracks.
 - **Matharo:** "Wait... isn't that Piseth's black car parked right under the streetlight?"

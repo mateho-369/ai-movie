@@ -140,8 +140,8 @@
         "id": "PROP_01",
         "name": "Sky-Blue Study Book & Kraft Confession Notebook",
         "path": "references/props/PROP_01_textbook_and_kraft_notebook.png",
-        "status": "QUEUED_BATCH_2",
-        "swap_rule": "Once references/props/PROP_01_textbook_and_kraft_notebook.png is generated, you may attach @PROP01_Notebook in Slot 3 (keeping total attached ingredients <= 3)."
+        "status": "READY",
+        "swap_rule": "Optional alternate Slot-3 reference (READY): @PROP01_Notebook -> references/props/PROP_01_textbook_and_kraft_notebook.png (always keep total attached ingredients <= 3)."
       },
       "camera": "Tight chest-up two-shot on the golden stair landing (that's where the camera is)",
       "subject_count_lock": "Strictly TWO people total in frame (@Matharo2026 and @Aneya2026 ONLY — zero extras)",

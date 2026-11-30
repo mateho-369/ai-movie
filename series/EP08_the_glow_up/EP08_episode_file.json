@@ -55,7 +55,7 @@
         "name": "2026 Gold & Crystal Esports Championship Trophy",
         "path": "references/props/PROP_06_gold_esports_trophy.png",
         "status": "QUEUED_BATCH_2",
-        "swap_rule": "Once references/props/PROP_06_gold_esports_trophy.png is generated, you may attach @PROP06_GoldTrophy in Slot 3 (keeping total attached ingredients <= 3)."
+        "swap_rule": "Optional alternate Slot-3 reference (QUEUED_BATCH_2): @PROP06_GoldTrophy -> references/props/PROP_06_gold_esports_trophy.png (always keep total attached ingredients <= 3)."
       },
       "camera": "Dynamic low-angle medium two-shot on the lit championship stage (that's where the camera is)",
       "subject_count_lock": "Strictly TWO people total in frame (@Matharo2026Jersey center-left, @Sreymom applauding right — zero background extras)",
@@ -195,7 +195,7 @@
       "credits_recommended_hybrid": 20,
       "beat_type": "THE HERO ENTRANCE — MATHARO STEPS IN FROM THE RAIN",
       "era": "2026 (Mid-Season Climax — Championship, Penthouse & Shocking Reunion)",
-      "ingredients_count": 2,
+      "ingredients_count": 3,
       "ingredients": [
         {
           "flow_tag": "@Matharo2026",
@@ -204,20 +204,19 @@
           "path": "references/characters/CHAR_01D_matharo_2026_black_knit.png"
         },
         {
+          "flow_tag": "@PROP02_Umbrella",
+          "id": "PROP_02",
+          "name": "Classic Full-Size Matte-Black Rain Umbrella",
+          "path": "references/props/PROP_02_matte_black_umbrella.png"
+        },
+        {
           "flow_tag": "@LOC09_GlassCafe",
           "id": "LOC_09",
           "name": "Upscale Phnom Penh Glass-Wall Rainy Café",
           "path": "references/locations/LOC_09_upscale_2026_cafe.png"
         }
       ],
-      "optional_prop_or_vehicle_upgrade": {
-        "flow_tag": "@PROP02_Umbrella",
-        "id": "PROP_02",
-        "name": "Classic Full-Size Matte-Black Rain Umbrella",
-        "path": "references/props/PROP_02_matte_black_umbrella.png",
-        "status": "QUEUED_BATCH_1",
-        "swap_rule": "Once references/props/PROP_02_matte_black_umbrella.png is generated, you may attach @PROP02_Umbrella in Slot 3 (keeping total attached ingredients <= 3)."
-      },
+      "optional_prop_or_vehicle_upgrade": null,
       "camera": "Low-angle medium shot facing @Matharo2026 entering @LOC09_GlassCafe (that's where the camera is)",
       "subject_count_lock": "Strictly ONE person total in frame (@Matharo2026 ONLY — zero background patrons or duplicates)",
       "action_1x": "At 1.0x crisp real-life speed inside @LOC09_GlassCafe, @Matharo2026 folds a sleek matte-black umbrella cleanly with one sharp flick of his wrist, steps forward TOWARD camera in his black knit sweater, and locks eyes straight across the room.",
@@ -351,8 +350,8 @@
         "id": "VEH_03",
         "name": "Matharo's 2026 Matte-Black Champion Sport Coupe",
         "path": "references/vehicles/VEH_03_matharo_2026_matte_black_coupe.png",
-        "status": "QUEUED_BATCH_1",
-        "swap_rule": "Once references/vehicles/VEH_03_matharo_2026_matte_black_coupe.png is generated, you may attach @VEH03_MatharoCoupe in Slot 3 (keeping total attached ingredients <= 3)."
+        "status": "READY",
+        "swap_rule": "Optional alternate Slot-3 reference (READY): @VEH03_MatharoCoupe -> references/vehicles/VEH_03_matharo_2026_matte_black_coupe.png (always keep total attached ingredients <= 3)."
       },
       "camera": "Urgent handheld medium two-shot just outside the rain-kissed glass café entrance (that's where the camera is)",
       "subject_count_lock": "Strictly TWO people total in frame (@Aneya2026 catching up on left, @Matharo2026 stopping half-turned on right — zero background pedestrians)",

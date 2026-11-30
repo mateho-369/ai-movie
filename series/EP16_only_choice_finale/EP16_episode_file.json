@@ -54,8 +54,8 @@
         "id": "PROP_03",
         "name": "Two Iced Brown-Sugar Boba Milk Tea Cups",
         "path": "references/props/PROP_03_iced_boba_milk_tea_pair.png",
-        "status": "QUEUED_BATCH_2",
-        "swap_rule": "Once references/props/PROP_03_iced_boba_milk_tea_pair.png is generated, you may attach @PROP03_BobaCups in Slot 3 (keeping total attached ingredients <= 3)."
+        "status": "READY",
+        "swap_rule": "Optional alternate Slot-3 reference (READY): @PROP03_BobaCups -> references/props/PROP_03_iced_boba_milk_tea_pair.png (always keep total attached ingredients <= 3)."
       },
       "camera": "Festive eye-level medium two-shot on @LOC10_SunsetRoof at golden hour (that's where the camera is)",
       "subject_count_lock": "Strictly TWO people total in frame (@Vuthy left raising cup, @Chariya right laughing — zero background extras)",
@@ -363,7 +363,7 @@
         "name": "Walnut Desk Frame with Sunset Silhouette Photo",
         "path": "references/props/PROP_07_wooden_sunset_photo_frame.png",
         "status": "QUEUED_BATCH_2",
-        "swap_rule": "Once references/props/PROP_07_wooden_sunset_photo_frame.png is generated, you may attach @PROP07_SunsetFrame in Slot 3 (keeping total attached ingredients <= 3)."
+        "swap_rule": "Optional alternate Slot-3 reference (QUEUED_BATCH_2): @PROP07_SunsetFrame -> references/props/PROP_07_wooden_sunset_photo_frame.png (always keep total attached ingredients <= 3)."
       },
       "camera": "Warm medium two-shot beside the skyline window desk in @LOC08_Penthouse at twilight (that's where the camera is)",
       "subject_count_lock": "Strictly TWO people total in frame (@Matharo2026 arm around @Aneya2026 — zero extras)",

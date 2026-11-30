@@ -20,6 +20,7 @@
 | `@Aneya2026` | `references/characters/CHAR_02D_aneya_2026_velvet_dress.png` | Clean head-to-toe studio / empty 9:16 plate (0 extra people) |
 | `@Chariya` | `references/characters/CHAR_04_chariya_cardigan.png` | Clean head-to-toe studio / empty 9:16 plate (0 extra people) |
 | `@LOC09_GlassCafe` | `references/locations/LOC_09_upscale_2026_cafe.png` | Clean head-to-toe studio / empty 9:16 plate (0 extra people) |
+| `@PROP02_Umbrella` | `references/props/PROP_02_matte_black_umbrella.png` | Clean head-to-toe studio / empty 9:16 plate (0 extra people) |
 
 ---
 
@@ -63,8 +64,7 @@ Vertical 9:16 photorealistic 35mm live-action K-drama cinema set in Phnom Penh (
 ```
 
 ### 🎯 EP08_SH05 — THE HERO ENTRANCE — MATHARO STEPS IN FROM THE RAIN (`6s` · `24s - 30s`)
-- **Attach Ingredients (`2/3`):** `@Matharo2026` (`CHAR_01D_matharo_2026_black_knit.png`) + `@LOC09_GlassCafe` (`LOC_09_upscale_2026_cafe.png`)
-- **Optional Vehicle/Prop Slot:** `@PROP02_Umbrella` (`references/props/PROP_02_matte_black_umbrella.png`) — *QUEUED_BATCH_1*
+- **Attach Ingredients (`3/3`):** `@Matharo2026` (`CHAR_01D_matharo_2026_black_knit.png`) + `@PROP02_Umbrella` (`PROP_02_matte_black_umbrella.png`) + `@LOC09_GlassCafe` (`LOC_09_upscale_2026_cafe.png`)
 - **Recommended Model:** `Veo 3.1 - Fast` (`20` credits) · Set clip duration to **`6s`**
 - **Spoken Line (`1.0x` Normal Speed):** **Matharo:** *"One hot Americano to go, please."*
 
@@ -92,7 +92,7 @@ Vertical 9:16 photorealistic 35mm live-action K-drama cinema set in Phnom Penh (
 
 ### 🎯 EP08_SH08 — MID-SEASON CLIFFHANGER — SHE RUNS AFTER HIM OUTSIDE (`8s` · `42s - 50s`)
 - **Attach Ingredients (`3/3`):** `@Aneya2026` (`CHAR_02D_aneya_2026_velvet_dress.png`) + `@Matharo2026` (`CHAR_01D_matharo_2026_black_knit.png`) + `@LOC09_GlassCafe` (`LOC_09_upscale_2026_cafe.png`)
-- **Optional Vehicle/Prop Slot:** `@VEH03_MatharoCoupe` (`references/vehicles/VEH_03_matharo_2026_matte_black_coupe.png`) — *QUEUED_BATCH_1*
+- **Optional Vehicle/Prop Slot:** `@VEH03_MatharoCoupe` (`references/vehicles/VEH_03_matharo_2026_matte_black_coupe.png`) — *READY*
 - **Recommended Model:** `Veo 3.1 - Fast` (`20` credits) · Set clip duration to **`8s`**
 - **Spoken Line (`1.0x` Normal Speed):** **Aneya:** *"Wait—don't walk away yet! Give me five minutes to apologize for that night, please!"*
 

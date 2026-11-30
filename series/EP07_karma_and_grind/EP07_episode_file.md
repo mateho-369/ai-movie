@@ -59,7 +59,7 @@ Vertical 9:16 photorealistic 35mm live-action K-drama cinema set in Phnom Penh (
 
 ### 🎯 EP07_SH04 — KARMA STRIKES — ANEYA CATCHES PISETH'S TRUE COLORS (`8s` · `20s - 28s`)
 - **Attach Ingredients (`3/3`):** `@Piseth` (`CHAR_03_piseth_suit.png`) + `@Aneya2024Cardigan` (`CHAR_02C_aneya_2024_date_cardigan.png`) + `@LOC05_RainyStreet` (`LOC_05_phnom_penh_shophouse_street.png`)
-- **Optional Vehicle/Prop Slot:** `@VEH01_PisethSedan` (`references/vehicles/VEH_01_piseth_black_luxury_sedan.png`) — *QUEUED_BATCH_1*
+- **Optional Vehicle/Prop Slot:** `@VEH01_PisethSedan` (`references/vehicles/VEH_01_piseth_black_luxury_sedan.png`) — *READY*
 - **Recommended Model:** `Veo 3.1 - Fast` (`20` credits) · Set clip duration to **`8s`**
 - **Spoken Line (`1.0x` Normal Speed):** **Piseth:** *"We're done, Aneya! Honestly, I only came back last year because I hated seeing another guy have you."*
 

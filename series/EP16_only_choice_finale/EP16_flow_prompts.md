@@ -27,7 +27,7 @@
 
 ### 🎯 EP16_SH01 — COLD-OPEN FRIENDS CELEBRATION HOOK (`6s` · `00s - 06s`)
 - **Attach Ingredients (`3/3`):** `@Vuthy` (`CHAR_05_vuthy_flannel.png`) + `@Chariya` (`CHAR_04_chariya_cardigan.png`) + `@LOC10_SunsetRoof` (`LOC_10_campus_sunset_rooftop.png`)
-- **Optional Vehicle/Prop Slot:** `@PROP03_BobaCups` (`references/props/PROP_03_iced_boba_milk_tea_pair.png`) — *QUEUED_BATCH_2*
+- **Optional Vehicle/Prop Slot:** `@PROP03_BobaCups` (`references/props/PROP_03_iced_boba_milk_tea_pair.png`) — *READY*
 - **Recommended Model:** `Veo 3.1 - Fast` (`20` credits) · Set clip duration to **`6s`**
 - **Spoken Line (`1.0x` Normal Speed):** **Vuthy:** *"Look who finally walked down those five PM stairs together after eight whole years!"*
 

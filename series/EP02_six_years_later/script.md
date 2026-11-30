@@ -37,7 +37,7 @@
 - **Vuthy:** "No glasses, clean haircut—you look sharp! Go talk to her like a normal human, bro!"
 
 ### EP02_SH06 (32s - 38s · 6s) — ANEYA WAVES & WALKS OVER
-- **Refs:** @Aneya2024, @LOC04_Campus
+- **Refs:** @Aneya2024, @PROP03_BobaCups, @LOC04_Campus
 - **Camera:** Medium tracking shot facing @Aneya2024 as she approaches camera (that's where the camera is)
 - **Action (1.0x):** At 1.0x real-life speed in golden afternoon sun on @LOC04_Campus, @Aneya2024 in her sky-blue dress spots Matharo, waves her right hand high with a radiant smile, and walks briskly STRAIGHT TOWARD the camera.
 - **Aneya:** "Matharo! Over here—wow, you ditched the glasses!"

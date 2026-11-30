@@ -1,7 +1,13 @@
 # 🎬 SECOND CHOICE (ជម្រើសទីពីរ)
 ### **16-Episode Vertical (`9:16`) K-Drama Microdrama · Pure-Reference `Veo 3.1` Architecture v2.0**
 
-> **"Never beg to be someone's second choice — build yourself until true love meets you eye to eye."**
+<p align="center">
+  <img src="POSTER_SECOND_CHOICE_OFFICIAL.png" alt="SECOND CHOICE Official Series Poster" width="380" />
+</p>
+
+> **"Never be someone's backup twice — build yourself until true love meets you eye to eye."**
+
+👉 **Shooting Tomorrow Morning?** Open **[`TOMORROW_EP01_READY_GUIDE.md`](TOMORROW_EP01_READY_GUIDE.md)** (or launch the Live Pure-Reference Studio Web App) for your complete **12-asset upload table + 8 copy-paste `EP01` prompts**!
 
 **SECOND CHOICE (`ជម្រើសទីពីរ`)** is a complete **16-episode (`128`-cut, `~13.7`-minute)** photorealistic `35mm` live-action vertical drama set in **Phnom Penh, Cambodia (`2018` → `2024` → `2026`)**, engineered from the ground up for **Google Flow (`Veo 3.1` — `Ingredients to Video`)** with **ZERO static scene pictures**, **ZERO duplicate-character (`"person 2"`) glitches**, **`1.0x` real-life human movement speed**, and **normal `145 WPM` conversational lip-sync dialogue**.
 

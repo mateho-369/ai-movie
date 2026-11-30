@@ -141,7 +141,7 @@
         "name": "Pro Wireless Headset & RGB Mechanical Keyboard",
         "path": "references/props/PROP_05_pro_gaming_gear.png",
         "status": "QUEUED_BATCH_2",
-        "swap_rule": "Once references/props/PROP_05_pro_gaming_gear.png is generated, you may attach @PROP05_GamingGear in Slot 3 (keeping total attached ingredients <= 3)."
+        "swap_rule": "Optional alternate Slot-3 reference (QUEUED_BATCH_2): @PROP05_GamingGear -> references/props/PROP_05_pro_gaming_gear.png (always keep total attached ingredients <= 3)."
       },
       "camera": "Medium two-shot at the stage desk inside @LOC07_EsportsArena (that's where the camera is)",
       "subject_count_lock": "Strictly TWO people total in frame (@Matharo2026Jersey seated at rig, @Sreymom leaning close pointing at screen — zero extras)",

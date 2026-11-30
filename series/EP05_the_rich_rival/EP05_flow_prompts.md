@@ -19,7 +19,9 @@
 | `@Aneya2024Cardigan` | `references/characters/CHAR_02C_aneya_2024_date_cardigan.png` | Clean head-to-toe studio / empty 9:16 plate (0 extra people) |
 | `@Chariya` | `references/characters/CHAR_04_chariya_cardigan.png` | Clean head-to-toe studio / empty 9:16 plate (0 extra people) |
 | `@LOC03_AneyaRoom` | `references/locations/LOC_03_aneya_bedroom.png` | Clean head-to-toe studio / empty 9:16 plate (0 extra people) |
+| `@PROP03_BobaCups` | `references/props/PROP_03_iced_boba_milk_tea_pair.png` | Clean head-to-toe studio / empty 9:16 plate (0 extra people) |
 | `@LOC06_Riverside` | `references/locations/LOC_06_riverside_park_bench.png` | Clean head-to-toe studio / empty 9:16 plate (0 extra people) |
+| `@VEH02_StudentMoto` | `references/vehicles/VEH_02_matharo_2024_student_motorbike.png` | Clean head-to-toe studio / empty 9:16 plate (0 extra people) |
 | `@LOC05_RainyStreet` | `references/locations/LOC_05_phnom_penh_shophouse_street.png` | Clean head-to-toe studio / empty 9:16 plate (0 extra people) |
 
 ---
@@ -64,8 +66,7 @@ Vertical 9:16 photorealistic 35mm live-action K-drama cinema set in Phnom Penh (
 ```
 
 ### 🎯 EP05_SH05 — MATHARO WAITING ALONE AT RIVERSIDE (`6s` · `28s - 34s`)
-- **Attach Ingredients (`2/3`):** `@Matharo2024` (`CHAR_01B_matharo_2024_hoodie.png`) + `@LOC06_Riverside` (`LOC_06_riverside_park_bench.png`)
-- **Optional Vehicle/Prop Slot:** `@PROP03_BobaCups` (`references/props/PROP_03_iced_boba_milk_tea_pair.png`) — *QUEUED_BATCH_2*
+- **Attach Ingredients (`3/3`):** `@Matharo2024` (`CHAR_01B_matharo_2024_hoodie.png`) + `@PROP03_BobaCups` (`PROP_03_iced_boba_milk_tea_pair.png`) + `@LOC06_Riverside` (`LOC_06_riverside_park_bench.png`)
 - **Recommended Model:** `Veo 3.1 - Fast` (`20` credits) · Set clip duration to **`6s`**
 - **Spoken Line (`1.0x` Normal Speed):** **Matharo:** *"Family dinner again...? That's the third night in a row she canceled last minute."*
 
@@ -74,8 +75,7 @@ Vertical 9:16 photorealistic 35mm live-action K-drama cinema set in Phnom Penh (
 ```
 
 ### 🎯 EP05_SH06 — MATHARO DRIVES OVER WITH MEDICINE & TEA (`6s` · `34s - 40s`)
-- **Attach Ingredients (`2/3`):** `@Matharo2024` (`CHAR_01B_matharo_2024_hoodie.png`) + `@LOC05_RainyStreet` (`LOC_05_phnom_penh_shophouse_street.png`)
-- **Optional Vehicle/Prop Slot:** `@VEH02_StudentMoto` (`references/vehicles/VEH_02_matharo_2024_student_motorbike.png`) — *QUEUED_BATCH_1*
+- **Attach Ingredients (`3/3`):** `@Matharo2024` (`CHAR_01B_matharo_2024_hoodie.png`) + `@VEH02_StudentMoto` (`VEH_02_matharo_2024_student_motorbike.png`) + `@LOC05_RainyStreet` (`LOC_05_phnom_penh_shophouse_street.png`)
 - **Recommended Model:** `Veo 3.1 - Lite` (`10` credits) · Set clip duration to **`6s`**
 - **Spoken Line (`1.0x` Normal Speed):** **Matharo:** *"Wait... isn't that Piseth's black car parked right under the streetlight?"*
 
@@ -85,7 +85,7 @@ Vertical 9:16 photorealistic 35mm live-action K-drama cinema set in Phnom Penh (
 
 ### 🎯 EP05_SH07 — THE CAUGHT-IN-4K REVEAL (`6s` · `40s - 46s`)
 - **Attach Ingredients (`3/3`):** `@Piseth` (`CHAR_03_piseth_suit.png`) + `@Aneya2024Cardigan` (`CHAR_02C_aneya_2024_date_cardigan.png`) + `@LOC05_RainyStreet` (`LOC_05_phnom_penh_shophouse_street.png`)
-- **Optional Vehicle/Prop Slot:** `@VEH01_PisethSedan` (`references/vehicles/VEH_01_piseth_black_luxury_sedan.png`) — *QUEUED_BATCH_1*
+- **Optional Vehicle/Prop Slot:** `@VEH01_PisethSedan` (`references/vehicles/VEH_01_piseth_black_luxury_sedan.png`) — *READY*
 - **Recommended Model:** `Veo 3.1 - Fast` (`20` credits) · Set clip duration to **`6s`**
 - **Spoken Line (`1.0x` Normal Speed):** **Aneya:** *"Matharo—?! Wait, what are you doing out here?!"*
 

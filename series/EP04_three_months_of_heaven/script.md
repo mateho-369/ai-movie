@@ -13,7 +13,7 @@
 - **Aneya:** "Hey! Look at the camera, not at me—we're taking an actual good photo!"
 
 ### EP04_SH02 (06s - 12s · 6s) — NIGHT MARKET STREET-FOOD BANTER
-- **Refs:** @Matharo2024, @Aneya2024Cardigan, @LOC05_RainyStreet
+- **Refs:** @Matharo2024, @Aneya2024Cardigan, @LOC13_NightMarket
 - **Camera:** Lively tracking medium two-shot walking forward toward camera (that's where the camera is)
 - **Action (1.0x):** At 1.0x brisk walking speed under warm evening street lights, both walk TOWARD camera holding iced boba cups; @Matharo2024 playfully steals a bite from a skewer she holds out and dodges her light tap on his arm.
 - **Matharo:** "Rule number one: if you say you're full, the last skewer legally belongs to me!"

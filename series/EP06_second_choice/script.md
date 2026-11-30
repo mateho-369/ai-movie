@@ -25,7 +25,7 @@
 - **Piseth:** "Get inside before you ruin your clothes, Aneya. Stop wasting your breath out here."
 
 ### EP06_SH04 (22s - 28s · 6s) — MATHARO DROPS THE UMBRELLA — ZERO BEGGING
-- **Refs:** @Matharo2024, @LOC05_RainyStreet
+- **Refs:** @Matharo2024, @PROP02_Umbrella, @LOC05_RainyStreet
 - **Camera:** Tight chest-up front shot on @Matharo2024 as red taillights reflect across his wet face (that's where the camera is)
 - **Action (1.0x):** At 1.0x real-time speed as red taillight glow washes across @LOC05_RainyStreet and speeds away, @Matharo2024 doesn't chase or cry out—he lets out one bitter laugh, wipes the rain cleanly off his face with one hand, and turns AWAY.
 - **Matharo:** "Second choice... got it. Remember what you threw away tonight."

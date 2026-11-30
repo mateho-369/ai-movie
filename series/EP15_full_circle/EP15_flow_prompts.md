@@ -40,7 +40,7 @@ Vertical 9:16 photorealistic 35mm live-action K-drama cinema set in Phnom Penh (
 
 ### 🎯 EP15_SH03 — THE UNSENT 2018 CONFESSION REVEAL (`8s` · `12s - 20s`)
 - **Attach Ingredients (`3/3`):** `@Matharo2026` (`CHAR_01D_matharo_2026_black_knit.png`) + `@Aneya2026` (`CHAR_02D_aneya_2026_velvet_dress.png`) + `@LOC01_Stairs` (`LOC_01_school_stairwell.png`)
-- **Optional Vehicle/Prop Slot:** `@PROP01_Notebook` (`references/props/PROP_01_textbook_and_kraft_notebook.png`) — *QUEUED_BATCH_2*
+- **Optional Vehicle/Prop Slot:** `@PROP01_Notebook` (`references/props/PROP_01_textbook_and_kraft_notebook.png`) — *READY*
 - **Recommended Model:** `Veo 3.1 - Fast` (`20` credits) · Set clip duration to **`8s`**
 - **Spoken Line (`1.0x` Normal Speed):** **Matharo:** *"Eight years ago I sprinted up here with this note to ask for your number—and found an empty hallway."*
 

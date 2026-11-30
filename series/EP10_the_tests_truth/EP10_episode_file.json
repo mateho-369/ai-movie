@@ -43,10 +43,10 @@
           "path": "references/characters/CHAR_02D_aneya_2026_velvet_dress.png"
         },
         {
-          "flow_tag": "@LOC05_RainyStreet",
-          "id": "LOC_05",
-          "name": "Rainy Phnom Penh Shophouse Street at Night",
-          "path": "references/locations/LOC_05_phnom_penh_shophouse_street.png"
+          "flow_tag": "@LOC13_NightMarket",
+          "id": "LOC_13",
+          "name": "Phnom Penh Glowing Night Market & Boba Street",
+          "path": "references/locations/LOC_13_phnom_penh_night_market.png"
         }
       ],
       "optional_prop_or_vehicle_upgrade": {
@@ -54,16 +54,16 @@
         "id": "VEH_03",
         "name": "Matharo's 2026 Matte-Black Champion Sport Coupe",
         "path": "references/vehicles/VEH_03_matharo_2026_matte_black_coupe.png",
-        "status": "QUEUED_BATCH_1",
-        "swap_rule": "Once references/vehicles/VEH_03_matharo_2026_matte_black_coupe.png is generated, you may attach @VEH03_MatharoCoupe in Slot 3 (keeping total attached ingredients <= 3)."
+        "status": "READY",
+        "swap_rule": "Optional alternate Slot-3 reference (READY): @VEH03_MatharoCoupe -> references/vehicles/VEH_03_matharo_2026_matte_black_coupe.png (always keep total attached ingredients <= 3)."
       },
       "camera": "Eye-level medium two-shot on the evening street curb (that's where the camera is)",
       "subject_count_lock": "Strictly TWO people total in frame (@Matharo2026 and @Aneya2026 ONLY — zero background pedestrians)",
-      "action_1x": "At 1.0x brisk speed on @LOC05_RainyStreet under warm evening lights, @Matharo2026 skips past an upscale restaurant entrance and gestures playfully toward a humble plastic-stool milk-tea stall.",
+      "action_1x": "At 1.0x brisk speed on @LOC13_NightMarket under warm evening lights, @Matharo2026 skips past an upscale restaurant entrance and gestures playfully toward a humble plastic-stool milk-tea stall.",
       "speaker": "Matharo",
       "dialogue": "No five-star rooftop tonight. Two-dollar street milk tea in velvet heels—problem?",
       "sfx": "Warm Phnom Penh evening street ambience, crisp car lock chirp",
-      "google_flow_prompt": "Vertical 9:16 photorealistic 35mm live-action K-drama cinema set in Phnom Penh (fictional original character, no celebrities, no prominent people). SUBJECT COUNT LOCK: Strictly TWO people total in frame (@Matharo2026 and @Aneya2026 ONLY — zero background pedestrians). CAMERA & 1.0x REAL-TIME BLOCKING: Eye-level medium two-shot on the evening street curb (that's where the camera is). At 1.0x brisk speed on @LOC05_RainyStreet under warm evening lights, @Matharo2026 skips past an upscale restaurant entrance and gestures playfully toward a humble plastic-stool milk-tea stall. All body movement, footsteps, hand gestures, and head turns happen at crisp 1.0x real-life human speed with natural physics and solid ground contact. AUDIO & SPEECH: Live on-camera dialogue with accurate lip-sync — Matharo speaks English at normal brisk 1.0x real-life conversational speed (145 WPM, natural human emotion and lively pacing, never speaking at reduced tempo) and says: No five-star rooftop tonight. Two-dollar street milk tea in velvet heels—problem?. Ambient sound: Warm Phnom Penh evening street ambience, crisp car lock chirp. Strictly zero burned-in subtitles, zero on-screen text, zero watermarks, zero extra background people."
+      "google_flow_prompt": "Vertical 9:16 photorealistic 35mm live-action K-drama cinema set in Phnom Penh (fictional original character, no celebrities, no prominent people). SUBJECT COUNT LOCK: Strictly TWO people total in frame (@Matharo2026 and @Aneya2026 ONLY — zero background pedestrians). CAMERA & 1.0x REAL-TIME BLOCKING: Eye-level medium two-shot on the evening street curb (that's where the camera is). At 1.0x brisk speed on @LOC13_NightMarket under warm evening lights, @Matharo2026 skips past an upscale restaurant entrance and gestures playfully toward a humble plastic-stool milk-tea stall. All body movement, footsteps, hand gestures, and head turns happen at crisp 1.0x real-life human speed with natural physics and solid ground contact. AUDIO & SPEECH: Live on-camera dialogue with accurate lip-sync — Matharo speaks English at normal brisk 1.0x real-life conversational speed (145 WPM, natural human emotion and lively pacing, never speaking at reduced tempo) and says: No five-star rooftop tonight. Two-dollar street milk tea in velvet heels—problem?. Ambient sound: Warm Phnom Penh evening street ambience, crisp car lock chirp. Strictly zero burned-in subtitles, zero on-screen text, zero watermarks, zero extra background people."
     },
     {
       "shot_id": "EP10_SH02",
@@ -93,10 +93,10 @@
           "path": "references/characters/CHAR_01D_matharo_2026_black_knit.png"
         },
         {
-          "flow_tag": "@LOC05_RainyStreet",
-          "id": "LOC_05",
-          "name": "Rainy Phnom Penh Shophouse Street at Night",
-          "path": "references/locations/LOC_05_phnom_penh_shophouse_street.png"
+          "flow_tag": "@LOC13_NightMarket",
+          "id": "LOC_13",
+          "name": "Phnom Penh Glowing Night Market & Boba Street",
+          "path": "references/locations/LOC_13_phnom_penh_night_market.png"
         }
       ],
       "optional_prop_or_vehicle_upgrade": {
@@ -104,8 +104,8 @@
         "id": "PROP_03",
         "name": "Two Iced Brown-Sugar Boba Milk Tea Cups",
         "path": "references/props/PROP_03_iced_boba_milk_tea_pair.png",
-        "status": "QUEUED_BATCH_2",
-        "swap_rule": "Once references/props/PROP_03_iced_boba_milk_tea_pair.png is generated, you may attach @PROP03_BobaCups in Slot 3 (keeping total attached ingredients <= 3)."
+        "status": "READY",
+        "swap_rule": "Optional alternate Slot-3 reference (READY): @PROP03_BobaCups -> references/props/PROP_03_iced_boba_milk_tea_pair.png (always keep total attached ingredients <= 3)."
       },
       "camera": "Warm medium two-shot as she sits cheerfully at the street table (that's where the camera is)",
       "subject_count_lock": "Strictly TWO people total in frame (@Aneya2026 seated left, @Matharo2026 standing right — zero background extras)",
@@ -143,20 +143,20 @@
           "path": "references/characters/CHAR_02D_aneya_2026_velvet_dress.png"
         },
         {
-          "flow_tag": "@LOC05_RainyStreet",
-          "id": "LOC_05",
-          "name": "Rainy Phnom Penh Shophouse Street at Night",
-          "path": "references/locations/LOC_05_phnom_penh_shophouse_street.png"
+          "flow_tag": "@LOC13_NightMarket",
+          "id": "LOC_13",
+          "name": "Phnom Penh Glowing Night Market & Boba Street",
+          "path": "references/locations/LOC_13_phnom_penh_night_market.png"
         }
       ],
       "optional_prop_or_vehicle_upgrade": null,
       "camera": "Tense medium two-shot as @Piseth steps abruptly into frame beside the table (that's where the camera is)",
       "subject_count_lock": "Strictly TWO people total in frame (@Piseth standing left in navy suit, @Aneya2026 rising right — zero background extras)",
-      "action_1x": "At 1.0x real-time speed on @LOC05_RainyStreet, @Piseth strolls up smugly, glancing down at their plastic boba cups before reaching to grab @Aneya2026's wrist.",
+      "action_1x": "At 1.0x real-time speed on @LOC13_NightMarket, @Piseth strolls up smugly, glancing down at their plastic boba cups before reaching to grab @Aneya2026's wrist.",
       "speaker": "Piseth",
       "dialogue": "Seriously, Aneya? Back to cheap street drinks with the gamer kid? Come to my VIP lounge.",
       "sfx": "Abrupt footsteps, arrogant laugh",
-      "google_flow_prompt": "Vertical 9:16 photorealistic 35mm live-action K-drama cinema set in Phnom Penh (fictional original character, no celebrities, no prominent people). SUBJECT COUNT LOCK: Strictly TWO people total in frame (@Piseth standing left in navy suit, @Aneya2026 rising right — zero background extras). CAMERA & 1.0x REAL-TIME BLOCKING: Tense medium two-shot as @Piseth steps abruptly into frame beside the table (that's where the camera is). At 1.0x real-time speed on @LOC05_RainyStreet, @Piseth strolls up smugly, glancing down at their plastic boba cups before reaching to grab @Aneya2026's wrist. All body movement, footsteps, hand gestures, and head turns happen at crisp 1.0x real-life human speed with natural physics and solid ground contact. AUDIO & SPEECH: Live on-camera dialogue with accurate lip-sync — Piseth speaks English at normal brisk 1.0x real-life conversational speed (145 WPM, natural human emotion and lively pacing, never speaking at reduced tempo) and says: Seriously, Aneya? Back to cheap street drinks with the gamer kid? Come to my VIP lounge.. Ambient sound: Abrupt footsteps, arrogant laugh. Strictly zero burned-in subtitles, zero on-screen text, zero watermarks, zero extra background people."
+      "google_flow_prompt": "Vertical 9:16 photorealistic 35mm live-action K-drama cinema set in Phnom Penh (fictional original character, no celebrities, no prominent people). SUBJECT COUNT LOCK: Strictly TWO people total in frame (@Piseth standing left in navy suit, @Aneya2026 rising right — zero background extras). CAMERA & 1.0x REAL-TIME BLOCKING: Tense medium two-shot as @Piseth steps abruptly into frame beside the table (that's where the camera is). At 1.0x real-time speed on @LOC13_NightMarket, @Piseth strolls up smugly, glancing down at their plastic boba cups before reaching to grab @Aneya2026's wrist. All body movement, footsteps, hand gestures, and head turns happen at crisp 1.0x real-life human speed with natural physics and solid ground contact. AUDIO & SPEECH: Live on-camera dialogue with accurate lip-sync — Piseth speaks English at normal brisk 1.0x real-life conversational speed (145 WPM, natural human emotion and lively pacing, never speaking at reduced tempo) and says: Seriously, Aneya? Back to cheap street drinks with the gamer kid? Come to my VIP lounge.. Ambient sound: Abrupt footsteps, arrogant laugh. Strictly zero burned-in subtitles, zero on-screen text, zero watermarks, zero extra background people."
     },
     {
       "shot_id": "EP10_SH04",
@@ -186,10 +186,10 @@
           "path": "references/characters/CHAR_03_piseth_suit.png"
         },
         {
-          "flow_tag": "@LOC05_RainyStreet",
-          "id": "LOC_05",
-          "name": "Rainy Phnom Penh Shophouse Street at Night",
-          "path": "references/locations/LOC_05_phnom_penh_shophouse_street.png"
+          "flow_tag": "@LOC13_NightMarket",
+          "id": "LOC_13",
+          "name": "Phnom Penh Glowing Night Market & Boba Street",
+          "path": "references/locations/LOC_13_phnom_penh_night_market.png"
         }
       ],
       "optional_prop_or_vehicle_upgrade": null,
@@ -240,8 +240,8 @@
         "id": "VEH_03",
         "name": "Matharo's 2026 Matte-Black Champion Sport Coupe",
         "path": "references/vehicles/VEH_03_matharo_2026_matte_black_coupe.png",
-        "status": "QUEUED_BATCH_1",
-        "swap_rule": "Once references/vehicles/VEH_03_matharo_2026_matte_black_coupe.png is generated, you may attach @VEH03_MatharoCoupe in Slot 3 (keeping total attached ingredients <= 3)."
+        "status": "READY",
+        "swap_rule": "Optional alternate Slot-3 reference (READY): @VEH03_MatharoCoupe -> references/vehicles/VEH_03_matharo_2026_matte_black_coupe.png (always keep total attached ingredients <= 3)."
       },
       "camera": "Low-angle power two-shot facing @Matharo2026 stepping calmly between Aneya and @Piseth (that's where the camera is)",
       "subject_count_lock": "Strictly TWO people total in frame (@Matharo2026 left towering calm, @Piseth right paling — zero extras)",
@@ -316,10 +316,10 @@
           "path": "references/characters/CHAR_02D_aneya_2026_velvet_dress.png"
         },
         {
-          "flow_tag": "@LOC05_RainyStreet",
-          "id": "LOC_05",
-          "name": "Rainy Phnom Penh Shophouse Street at Night",
-          "path": "references/locations/LOC_05_phnom_penh_shophouse_street.png"
+          "flow_tag": "@LOC13_NightMarket",
+          "id": "LOC_13",
+          "name": "Phnom Penh Glowing Night Market & Boba Street",
+          "path": "references/locations/LOC_13_phnom_penh_night_market.png"
         }
       ],
       "optional_prop_or_vehicle_upgrade": {
@@ -327,16 +327,16 @@
         "id": "PROP_03",
         "name": "Two Iced Brown-Sugar Boba Milk Tea Cups",
         "path": "references/props/PROP_03_iced_boba_milk_tea_pair.png",
-        "status": "QUEUED_BATCH_2",
-        "swap_rule": "Once references/props/PROP_03_iced_boba_milk_tea_pair.png is generated, you may attach @PROP03_BobaCups in Slot 3 (keeping total attached ingredients <= 3)."
+        "status": "READY",
+        "swap_rule": "Optional alternate Slot-3 reference (READY): @PROP03_BobaCups -> references/props/PROP_03_iced_boba_milk_tea_pair.png (always keep total attached ingredients <= 3)."
       },
       "camera": "Warm close two-shot under golden shophouse lights (that's where the camera is)",
       "subject_count_lock": "Strictly TWO people total in frame (@Matharo2026 left, @Aneya2026 right — zero background extras)",
-      "action_1x": "At 1.0x natural speed on @LOC05_RainyStreet, @Matharo2026's cool guard softens half a degree as he hands @Aneya2026 her boba cup back with the faintest genuine smile.",
+      "action_1x": "At 1.0x natural speed on @LOC13_NightMarket, @Matharo2026's cool guard softens half a degree as he hands @Aneya2026 her boba cup back with the faintest genuine smile.",
       "speaker": "Matharo",
       "dialogue": "Not bad. Two years ago you froze—tonight you didn't hesitate for a second.",
       "sfx": "Cup handoff, soft exhale of relief from Aneya",
-      "google_flow_prompt": "Vertical 9:16 photorealistic 35mm live-action K-drama cinema set in Phnom Penh (fictional original character, no celebrities, no prominent people). SUBJECT COUNT LOCK: Strictly TWO people total in frame (@Matharo2026 left, @Aneya2026 right — zero background extras). CAMERA & 1.0x REAL-TIME BLOCKING: Warm close two-shot under golden shophouse lights (that's where the camera is). At 1.0x natural speed on @LOC05_RainyStreet, @Matharo2026's cool guard softens half a degree as he hands @Aneya2026 her boba cup back with the faintest genuine smile. All body movement, footsteps, hand gestures, and head turns happen at crisp 1.0x real-life human speed with natural physics and solid ground contact. AUDIO & SPEECH: Live on-camera dialogue with accurate lip-sync — Matharo speaks English at normal brisk 1.0x real-life conversational speed (145 WPM, natural human emotion and lively pacing, never speaking at reduced tempo) and says: Not bad. Two years ago you froze—tonight you didn't hesitate for a second.. Ambient sound: Cup handoff, soft exhale of relief from Aneya. Strictly zero burned-in subtitles, zero on-screen text, zero watermarks, zero extra background people."
+      "google_flow_prompt": "Vertical 9:16 photorealistic 35mm live-action K-drama cinema set in Phnom Penh (fictional original character, no celebrities, no prominent people). SUBJECT COUNT LOCK: Strictly TWO people total in frame (@Matharo2026 left, @Aneya2026 right — zero background extras). CAMERA & 1.0x REAL-TIME BLOCKING: Warm close two-shot under golden shophouse lights (that's where the camera is). At 1.0x natural speed on @LOC13_NightMarket, @Matharo2026's cool guard softens half a degree as he hands @Aneya2026 her boba cup back with the faintest genuine smile. All body movement, footsteps, hand gestures, and head turns happen at crisp 1.0x real-life human speed with natural physics and solid ground contact. AUDIO & SPEECH: Live on-camera dialogue with accurate lip-sync — Matharo speaks English at normal brisk 1.0x real-life conversational speed (145 WPM, natural human emotion and lively pacing, never speaking at reduced tempo) and says: Not bad. Two years ago you froze—tonight you didn't hesitate for a second.. Ambient sound: Cup handoff, soft exhale of relief from Aneya. Strictly zero burned-in subtitles, zero on-screen text, zero watermarks, zero extra background people."
     },
     {
       "shot_id": "EP10_SH08",
@@ -366,10 +366,10 @@
           "path": "references/characters/CHAR_01D_matharo_2026_black_knit.png"
         },
         {
-          "flow_tag": "@LOC05_RainyStreet",
-          "id": "LOC_05",
-          "name": "Rainy Phnom Penh Shophouse Street at Night",
-          "path": "references/locations/LOC_05_phnom_penh_shophouse_street.png"
+          "flow_tag": "@LOC13_NightMarket",
+          "id": "LOC_13",
+          "name": "Phnom Penh Glowing Night Market & Boba Street",
+          "path": "references/locations/LOC_13_phnom_penh_night_market.png"
         }
       ],
       "optional_prop_or_vehicle_upgrade": null,

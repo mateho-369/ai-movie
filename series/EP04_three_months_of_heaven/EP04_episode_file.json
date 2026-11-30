@@ -55,7 +55,7 @@
         "name": "Sleek Matte-Black Smartphone (Glowing Chat UI)",
         "path": "references/props/PROP_04_black_smartphone.png",
         "status": "QUEUED_BATCH_2",
-        "swap_rule": "Once references/props/PROP_04_black_smartphone.png is generated, you may attach @PROP04_Smartphone in Slot 3 (keeping total attached ingredients <= 3)."
+        "swap_rule": "Optional alternate Slot-3 reference (QUEUED_BATCH_2): @PROP04_Smartphone -> references/props/PROP_04_black_smartphone.png (always keep total attached ingredients <= 3)."
       },
       "camera": "Vibrant eye-level close two-shot facing both at the river railing (that's where the camera is)",
       "subject_count_lock": "Strictly TWO people total in frame (@Matharo2024 left, @Aneya2024 right — zero background pedestrians)",
@@ -93,20 +93,13 @@
           "path": "references/characters/CHAR_02C_aneya_2024_date_cardigan.png"
         },
         {
-          "flow_tag": "@LOC05_RainyStreet",
-          "id": "LOC_05",
-          "name": "Rainy Phnom Penh Shophouse Street at Night",
-          "path": "references/locations/LOC_05_phnom_penh_shophouse_street.png"
+          "flow_tag": "@LOC13_NightMarket",
+          "id": "LOC_13",
+          "name": "Phnom Penh Glowing Night Market & Boba Street",
+          "path": "references/locations/LOC_13_phnom_penh_night_market.png"
         }
       ],
-      "optional_prop_or_vehicle_upgrade": {
-        "flow_tag": "@LOC13_NightMarket",
-        "id": "LOC_13",
-        "name": "Phnom Penh Glowing Night Market & Boba Street",
-        "path": "references/locations/LOC_13_phnom_penh_night_market.png",
-        "status": "QUEUED_BATCH_1",
-        "swap_rule": "Once references/locations/LOC_13_phnom_penh_night_market.png is generated, you may attach @LOC13_NightMarket in Slot 3 (keeping total attached ingredients <= 3)."
-      },
+      "optional_prop_or_vehicle_upgrade": null,
       "camera": "Lively tracking medium two-shot walking forward toward camera (that's where the camera is)",
       "subject_count_lock": "Strictly TWO people total in frame (@Matharo2024 and @Aneya2024Cardigan ONLY — zero background pedestrians)",
       "action_1x": "At 1.0x brisk walking speed under warm evening street lights, both walk TOWARD camera holding iced boba cups; @Matharo2024 playfully steals a bite from a skewer she holds out and dodges her light tap on his arm.",
@@ -154,8 +147,8 @@
         "id": "PROP_01",
         "name": "Sky-Blue Study Book & Kraft Confession Notebook",
         "path": "references/props/PROP_01_textbook_and_kraft_notebook.png",
-        "status": "QUEUED_BATCH_2",
-        "swap_rule": "Once references/props/PROP_01_textbook_and_kraft_notebook.png is generated, you may attach @PROP01_Notebook in Slot 3 (keeping total attached ingredients <= 3)."
+        "status": "READY",
+        "swap_rule": "Optional alternate Slot-3 reference (READY): @PROP01_Notebook -> references/props/PROP_01_textbook_and_kraft_notebook.png (always keep total attached ingredients <= 3)."
       },
       "camera": "Crisp medium two-shot across an outdoor stone study bench (that's where the camera is)",
       "subject_count_lock": "Strictly TWO people total in frame (@Matharo2024 and @Aneya2024 ONLY — zero background extras)",
@@ -205,7 +198,7 @@
         "name": "Walnut Desk Frame with Sunset Silhouette Photo",
         "path": "references/props/PROP_07_wooden_sunset_photo_frame.png",
         "status": "QUEUED_BATCH_2",
-        "swap_rule": "Once references/props/PROP_07_wooden_sunset_photo_frame.png is generated, you may attach @PROP07_SunsetFrame in Slot 3 (keeping total attached ingredients <= 3)."
+        "swap_rule": "Optional alternate Slot-3 reference (QUEUED_BATCH_2): @PROP07_SunsetFrame -> references/props/PROP_07_wooden_sunset_photo_frame.png (always keep total attached ingredients <= 3)."
       },
       "camera": "Medium two-shot inside @LOC02_GamerRoom beside the desk (that's where the camera is)",
       "subject_count_lock": "Strictly TWO people total in frame (@Matharo2024 seated, @Vuthy standing beside desk — zero extras)",
@@ -340,8 +333,8 @@
         "id": "VEH_01",
         "name": "Piseth's Jet-Black Executive Luxury Sedan",
         "path": "references/vehicles/VEH_01_piseth_black_luxury_sedan.png",
-        "status": "QUEUED_BATCH_1",
-        "swap_rule": "Once references/vehicles/VEH_01_piseth_black_luxury_sedan.png is generated, you may attach @VEH01_PisethSedan in Slot 3 (keeping total attached ingredients <= 3)."
+        "status": "READY",
+        "swap_rule": "Optional alternate Slot-3 reference (READY): @VEH01_PisethSedan -> references/vehicles/VEH_01_piseth_black_luxury_sedan.png (always keep total attached ingredients <= 3)."
       },
       "camera": "Medium two-shot at the campus walkway edge looking toward the street (that's where the camera is)",
       "subject_count_lock": "Strictly TWO people total in frame (@Matharo2024 and @Aneya2024 ONLY — zero background extras)",
@@ -385,7 +378,7 @@
         "name": "Piseth's Luxury Black-Wrapped Red Rose Bouquet",
         "path": "references/props/PROP_08_red_rose_bouquet.png",
         "status": "QUEUED_BATCH_2",
-        "swap_rule": "Once references/props/PROP_08_red_rose_bouquet.png is generated, you may attach @PROP08_RoseBouquet in Slot 3 (keeping total attached ingredients <= 3)."
+        "swap_rule": "Optional alternate Slot-3 reference (QUEUED_BATCH_2): @PROP08_RoseBouquet -> references/props/PROP_08_red_rose_bouquet.png (always keep total attached ingredients <= 3)."
       },
       "camera": "Low-angle medium power shot facing @Piseth stepping onto the curb (that's where the camera is)",
       "subject_count_lock": "Strictly ONE person total in frame (@Piseth ONLY — zero background pedestrians)",

@@ -31,7 +31,7 @@
 - **Aneya:** "He deserves every bit of it. Even if I never see him again, I'm glad he won—wait..."
 
 ### EP08_SH05 (24s - 30s · 6s) — THE HERO ENTRANCE — MATHARO STEPS IN FROM THE RAIN
-- **Refs:** @Matharo2026, @LOC09_GlassCafe
+- **Refs:** @Matharo2026, @PROP02_Umbrella, @LOC09_GlassCafe
 - **Camera:** Low-angle medium shot facing @Matharo2026 entering @LOC09_GlassCafe (that's where the camera is)
 - **Action (1.0x):** At 1.0x crisp real-life speed inside @LOC09_GlassCafe, @Matharo2026 folds a sleek matte-black umbrella cleanly with one sharp flick of his wrist, steps forward TOWARD camera in his black knit sweater, and locks eyes straight across the room.
 - **Matharo:** "One hot Americano to go, please."

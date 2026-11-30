@@ -8,8 +8,8 @@
     "props_total": 8,
     "official_poster": 1,
     "total_world_assets": 43,
-    "ready_on_disk_now": 23,
-    "queued_next_turns": 20
+    "ready_on_disk_now": 32,
+    "queued_next_turns": 11
   },
   "characters": [
     {
@@ -232,7 +232,7 @@
       "name": "Matharo's Humble Family Shophouse Courtyard & Gate",
       "path": "references/locations/LOC_11_matharo_family_house_gate.png",
       "fallback_ready_path": "references/locations/LOC_05_phnom_penh_shophouse_street.png",
-      "status": "QUEUED_BATCH_1",
+      "status": "READY",
       "generation_prompt": "Empty unpopulated architectural location reference plate (vertical 9:16), photorealistic 35mm K-drama cinema set in Phnom Penh at golden dusk. Exterior front courtyard and open iron gate of a modest Cambodian two-story family shophouse home with tiled porch, potted bougainvillea, warm porch light, zero people, zero vehicles, zero text."
     },
     {
@@ -250,7 +250,7 @@
       "name": "Phnom Penh Glowing Night Market & Boba Street",
       "path": "references/locations/LOC_13_phnom_penh_night_market.png",
       "fallback_ready_path": "references/locations/LOC_05_phnom_penh_shophouse_street.png",
-      "status": "QUEUED_BATCH_1",
+      "status": "READY",
       "generation_prompt": "Empty unpopulated architectural location reference plate (vertical 9:16), photorealistic 35mm K-drama cinema set in Phnom Penh at night. Atmospheric evening street-food and milk-tea market walkway lit by warm golden string bulbs, stainless drink stalls, colorful canopies, wet asphalt reflections, zero people, zero readable text."
     },
     {
@@ -287,7 +287,7 @@
       "flow_tag": "@VEH01_PisethSedan",
       "name": "Piseth's Jet-Black Executive Luxury Sedan",
       "path": "references/vehicles/VEH_01_piseth_black_luxury_sedan.png",
-      "status": "QUEUED_BATCH_1",
+      "status": "READY",
       "generation_prompt": "Clean studio vehicle reference plate (vertical 9:16), photorealistic 35mm photography. Sleek jet-black modern executive luxury sedan (unbadged S-class silhouette, zero logos, blank dark plate) angled three-quarters on a clean dark charcoal studio floor, wet gloss finish, warm headlights on, zero people, zero text."
     },
     {
@@ -295,7 +295,7 @@
       "flow_tag": "@VEH02_StudentMoto",
       "name": "Matharo's 2024 Matte-Navy Student Commuter Motorbike",
       "path": "references/vehicles/VEH_02_matharo_2024_student_motorbike.png",
-      "status": "QUEUED_BATCH_1",
+      "status": "READY",
       "generation_prompt": "Clean studio vehicle reference plate (vertical 9:16), photorealistic 35mm photography. Everyday matte-navy 125cc Southeast Asian urban commuter scooter motorbike parked cleanly on its kickstand on a plain neutral dark-grey studio floor, with two clean matte-black open-face helmets resting on the seat/mirror, zero brand stickers, zero people, zero text."
     },
     {
@@ -303,7 +303,7 @@
       "flow_tag": "@VEH03_MatharoCoupe",
       "name": "Matharo's 2026 Matte-Black Champion Sport Coupe",
       "path": "references/vehicles/VEH_03_matharo_2026_matte_black_coupe.png",
-      "status": "QUEUED_BATCH_1",
+      "status": "READY",
       "generation_prompt": "Clean studio vehicle reference plate (vertical 9:16), photorealistic 35mm photography. Sleek 2026 matte-black luxury two-door grand-tourer sport coupe with sharp LED daytime running lights, unbadged clean grille, parked three-quarter angle on plain dark charcoal studio floor, zero people, zero text."
     },
     {
@@ -321,7 +321,7 @@
       "flow_tag": "@PROP01_Notebook",
       "name": "Sky-Blue Study Book & Kraft Confession Notebook",
       "path": "references/props/PROP_01_textbook_and_kraft_notebook.png",
-      "status": "QUEUED_BATCH_2",
+      "status": "READY",
       "generation_prompt": "Clean isolated studio prop reference plate (vertical 9:16), photorealistic 35mm macro studio shot on plain neutral grey surface: a clean sky-blue hardcover study book stacked neatly with a warm brown kraft-paper notebook and black pen, zero text or letters on covers."
     },
     {
@@ -329,7 +329,7 @@
       "flow_tag": "@PROP02_Umbrella",
       "name": "Classic Full-Size Matte-Black Rain Umbrella",
       "path": "references/props/PROP_02_matte_black_umbrella.png",
-      "status": "QUEUED_BATCH_1",
+      "status": "READY",
       "generation_prompt": "Clean isolated studio prop reference plate (vertical 9:16), photorealistic 35mm studio shot on plain neutral grey backdrop: an open classic full-size matte-black rain umbrella with fine water droplets on the canopy and a dark curved handle, zero logos or text."
     },
     {
@@ -337,7 +337,7 @@
       "flow_tag": "@PROP03_BobaCups",
       "name": "Two Iced Brown-Sugar Boba Milk Tea Cups",
       "path": "references/props/PROP_03_iced_boba_milk_tea_pair.png",
-      "status": "QUEUED_BATCH_2",
+      "status": "READY",
       "generation_prompt": "Clean isolated studio prop reference plate (vertical 9:16), photorealistic 35mm studio shot on clean wooden counter against plain dark backdrop: two clear cups of iced brown-sugar boba milk tea with dark tapioca pearls, ice cubes, cold condensation droplets, and black wide straws, zero brand logos or text."
     },
     {
@@ -384,7 +384,7 @@
   "official_poster": {
     "id": "POSTER_01",
     "path": "POSTER_SECOND_CHOICE_OFFICIAL.png",
-    "status": "QUEUED_BATCH_1_OFFER_OPTIONS_TRUE",
+    "status": "READY",
     "offer_options": true,
     "reference_images": [
       "references/characters/CHAR_01D_matharo_2026_black_knit.png",

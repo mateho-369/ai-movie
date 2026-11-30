@@ -25,7 +25,7 @@
 - **Matharo:** "Be honest—would you still be apologizing today if I were still broke on that secondhand scooter?"
 
 ### EP09_SH04 (22s - 28s · 6s) — THE SAVED 2018 RECEIPT / NOTEBOOK PROOF
-- **Refs:** @Aneya2026, @LOC09_GlassCafe
+- **Refs:** @Aneya2026, @PROP01_Notebook, @LOC09_GlassCafe
 - **Camera:** Tight medium close-up on @Aneya2026 opening her handbag on the table (that's where the camera is)
 - **Action (1.0x):** At 1.0x brisk speed in @LOC09_GlassCafe, @Aneya2026 pulls out the worn kraft study notebook he wrote for her in 2024—edges taped carefully—and slides it across the table toward him.
 - **Aneya:** "I looked for you at your old house a year before you ever won a trophy. I kept every page you wrote me."

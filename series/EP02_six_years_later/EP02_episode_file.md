@@ -18,6 +18,7 @@
 | `@LOC03_AneyaRoom` | `references/locations/LOC_03_aneya_bedroom.png` | Clean head-to-toe studio / empty 9:16 plate (0 extra people) |
 | `@Vuthy` | `references/characters/CHAR_05_vuthy_flannel.png` | Clean head-to-toe studio / empty 9:16 plate (0 extra people) |
 | `@LOC04_Campus` | `references/locations/LOC_04_university_library_campus.png` | Clean head-to-toe studio / empty 9:16 plate (0 extra people) |
+| `@PROP03_BobaCups` | `references/props/PROP_03_iced_boba_milk_tea_pair.png` | Clean head-to-toe studio / empty 9:16 plate (0 extra people) |
 | `@Chariya` | `references/characters/CHAR_04_chariya_cardigan.png` | Clean head-to-toe studio / empty 9:16 plate (0 extra people) |
 
 ---
@@ -64,7 +65,7 @@ Vertical 9:16 photorealistic 35mm live-action K-drama cinema set in Phnom Penh (
 
 ### 🎯 EP02_SH05 — VUTHY HYPES HIM UP AT CAMPUS (`6s` · `26s - 32s`)
 - **Attach Ingredients (`3/3`):** `@Matharo2024` (`CHAR_01B_matharo_2024_hoodie.png`) + `@Vuthy` (`CHAR_05_vuthy_flannel.png`) + `@LOC04_Campus` (`LOC_04_university_library_campus.png`)
-- **Optional Vehicle/Prop Slot:** `@VEH02_StudentMoto` (`references/vehicles/VEH_02_matharo_2024_student_motorbike.png`) — *QUEUED_BATCH_1*
+- **Optional Vehicle/Prop Slot:** `@VEH02_StudentMoto` (`references/vehicles/VEH_02_matharo_2024_student_motorbike.png`) — *READY*
 - **Recommended Model:** `Veo 3.1 - Fast` (`20` credits) · Set clip duration to **`6s`**
 - **Spoken Line (`1.0x` Normal Speed):** **Vuthy:** *"No glasses, clean haircut—you look sharp! Go talk to her like a normal human, bro!"*
 
@@ -73,8 +74,7 @@ Vertical 9:16 photorealistic 35mm live-action K-drama cinema set in Phnom Penh (
 ```
 
 ### 🎯 EP02_SH06 — ANEYA WAVES & WALKS OVER (`6s` · `32s - 38s`)
-- **Attach Ingredients (`2/3`):** `@Aneya2024` (`CHAR_02B_aneya_2024_blue_dress.png`) + `@LOC04_Campus` (`LOC_04_university_library_campus.png`)
-- **Optional Vehicle/Prop Slot:** `@PROP03_BobaCups` (`references/props/PROP_03_iced_boba_milk_tea_pair.png`) — *QUEUED_BATCH_2*
+- **Attach Ingredients (`3/3`):** `@Aneya2024` (`CHAR_02B_aneya_2024_blue_dress.png`) + `@PROP03_BobaCups` (`PROP_03_iced_boba_milk_tea_pair.png`) + `@LOC04_Campus` (`LOC_04_university_library_campus.png`)
 - **Recommended Model:** `Veo 3.1 - Lite` (`10` credits) · Set clip duration to **`6s`**
 - **Spoken Line (`1.0x` Normal Speed):** **Aneya:** *"Matharo! Over here—wow, you ditched the glasses!"*
 
@@ -84,7 +84,7 @@ Vertical 9:16 photorealistic 35mm live-action K-drama cinema set in Phnom Penh (
 
 ### 🎯 EP02_SH07 — FACE-TO-FACE CHEMISTRY & BOBA HANDOFF (`8s` · `38s - 46s`)
 - **Attach Ingredients (`3/3`):** `@Matharo2024` (`CHAR_01B_matharo_2024_hoodie.png`) + `@Aneya2024` (`CHAR_02B_aneya_2024_blue_dress.png`) + `@LOC04_Campus` (`LOC_04_university_library_campus.png`)
-- **Optional Vehicle/Prop Slot:** `@PROP03_BobaCups` (`references/props/PROP_03_iced_boba_milk_tea_pair.png`) — *QUEUED_BATCH_2*
+- **Optional Vehicle/Prop Slot:** `@PROP03_BobaCups` (`references/props/PROP_03_iced_boba_milk_tea_pair.png`) — *READY*
 - **Recommended Model:** `Veo 3.1 - Fast` (`20` credits) · Set clip duration to **`8s`**
 - **Spoken Line (`1.0x` Normal Speed):** **Matharo:** *"Less sugar, extra pearls—I guessed your order on the way here. Did I nail it?"*
 

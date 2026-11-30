@@ -24,7 +24,7 @@
 
 ### 🎯 EP03_SH01 — COLD-OPEN MONSOON CLOUD-BURST HOOK (`6s` · `00s - 06s`)
 - **Attach Ingredients (`3/3`):** `@Matharo2024` (`CHAR_01B_matharo_2024_hoodie.png`) + `@Aneya2024Cardigan` (`CHAR_02C_aneya_2024_date_cardigan.png`) + `@LOC05_RainyStreet` (`LOC_05_phnom_penh_shophouse_street.png`)
-- **Optional Vehicle/Prop Slot:** `@PROP02_Umbrella` (`references/props/PROP_02_matte_black_umbrella.png`) — *QUEUED_BATCH_1*
+- **Optional Vehicle/Prop Slot:** `@PROP02_Umbrella` (`references/props/PROP_02_matte_black_umbrella.png`) — *READY*
 - **Recommended Model:** `Veo 3.1 - Fast` (`20` credits) · Set clip duration to **`6s`**
 - **Spoken Line (`1.0x` Normal Speed):** **Matharo:** *"Whoa—get in close! Phnom Penh rain doesn't give a two-second warning!"*
 
@@ -34,7 +34,7 @@ Vertical 9:16 photorealistic 35mm live-action K-drama cinema set in Phnom Penh (
 
 ### 🎯 EP03_SH02 — SPLASH SHIELD ACTION — PULLING HER CLOSE (`8s` · `06s - 14s`)
 - **Attach Ingredients (`3/3`):** `@Matharo2024` (`CHAR_01B_matharo_2024_hoodie.png`) + `@Aneya2024Cardigan` (`CHAR_02C_aneya_2024_date_cardigan.png`) + `@LOC05_RainyStreet` (`LOC_05_phnom_penh_shophouse_street.png`)
-- **Optional Vehicle/Prop Slot:** `@PROP02_Umbrella` (`references/props/PROP_02_matte_black_umbrella.png`) — *QUEUED_BATCH_1*
+- **Optional Vehicle/Prop Slot:** `@PROP02_Umbrella` (`references/props/PROP_02_matte_black_umbrella.png`) — *READY*
 - **Recommended Model:** `Veo 3.1 - Fast` (`20` credits) · Set clip duration to **`8s`**
 - **Spoken Line (`1.0x` Normal Speed):** **Aneya:** *"Ah—careful! Wait, Matharo, you took that whole splash on your back!"*
 
@@ -44,7 +44,7 @@ Vertical 9:16 photorealistic 35mm live-action K-drama cinema set in Phnom Penh (
 
 ### 🎯 EP03_SH03 — THE SOAKED RIGHT SHOULDER REVEAL (`6s` · `14s - 20s`)
 - **Attach Ingredients (`3/3`):** `@Matharo2024` (`CHAR_01B_matharo_2024_hoodie.png`) + `@Aneya2024Cardigan` (`CHAR_02C_aneya_2024_date_cardigan.png`) + `@LOC05_RainyStreet` (`LOC_05_phnom_penh_shophouse_street.png`)
-- **Optional Vehicle/Prop Slot:** `@PROP02_Umbrella` (`references/props/PROP_02_matte_black_umbrella.png`) — *QUEUED_BATCH_1*
+- **Optional Vehicle/Prop Slot:** `@PROP02_Umbrella` (`references/props/PROP_02_matte_black_umbrella.png`) — *READY*
 - **Recommended Model:** `Veo 3.1 - Fast` (`20` credits) · Set clip duration to **`6s`**
 - **Spoken Line (`1.0x` Normal Speed):** **Matharo:** *"It's a hoodie, it dries in an hour. If you catch a fever before midterms, you'll blame me."*
 
@@ -63,7 +63,7 @@ Vertical 9:16 photorealistic 35mm live-action K-drama cinema set in Phnom Penh (
 
 ### 🎯 EP03_SH05 — MOTORBIKE HELMET WIPE AT CURB (`6s` · `26s - 32s`)
 - **Attach Ingredients (`3/3`):** `@Matharo2024` (`CHAR_01B_matharo_2024_hoodie.png`) + `@Aneya2024Cardigan` (`CHAR_02C_aneya_2024_date_cardigan.png`) + `@LOC05_RainyStreet` (`LOC_05_phnom_penh_shophouse_street.png`)
-- **Optional Vehicle/Prop Slot:** `@VEH02_StudentMoto` (`references/vehicles/VEH_02_matharo_2024_student_motorbike.png`) — *QUEUED_BATCH_1*
+- **Optional Vehicle/Prop Slot:** `@VEH02_StudentMoto` (`references/vehicles/VEH_02_matharo_2024_student_motorbike.png`) — *READY*
 - **Recommended Model:** `Veo 3.1 - Fast` (`20` credits) · Set clip duration to **`6s`**
 - **Spoken Line (`1.0x` Normal Speed):** **Matharo:** *"Rain stopped—hop on, I'll have you at your front gate in ten minutes flat."*
 

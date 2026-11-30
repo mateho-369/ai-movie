@@ -4,7 +4,7 @@
 - **Total Cuts:** `8` high-dopamine shots (`52s` crisp TikTok microdrama runtime)
 - **Google Flow Settings:** `Video` · `Ingredients to Video` · `Portrait (9:16)` · `x1` Output
 - **Credit Cost (`EP01`):** All `Lite` = **`80` credits** | Recommended `Hybrid` = **`140` credits** | All `Fast` = **`160` credits**
-- **Story Hook:** Opens on the rainy 2024 breakup ('You were only my second choice'), whip-cuts 6 years back to 18-year-old Matharo sprinting up the 5:00 PM stairs, catching Aneya's falling book, losing her overnight, and getting her midnight friend request in 2024.
+- **Story Hook:** Opens on the rainy 2024 breakup ('You were only my second choice'), whip-cuts 6 years back to 18-year-old Matharo rushing out his Phnom Penh family house gate, catching Aneya's falling book on the 5:00 PM stairs, running up with a confession note to an empty hallway, and arriving home on his 2024 student motorbike right before her midnight friend request.
 
 ---
 
@@ -16,10 +16,13 @@
 | `@Aneya2024Cardigan` | `references/characters/CHAR_02C_aneya_2024_date_cardigan.png` | Clean head-to-toe studio / empty 9:16 plate (0 extra people) |
 | `@LOC05_RainyStreet` | `references/locations/LOC_05_phnom_penh_shophouse_street.png` | Clean head-to-toe studio / empty 9:16 plate (0 extra people) |
 | `@Matharo2018` | `references/characters/CHAR_01A_matharo_2018_uniform.png` | Clean head-to-toe studio / empty 9:16 plate (0 extra people) |
-| `@LOC01_Stairs` | `references/locations/LOC_01_school_stairwell.png` | Clean head-to-toe studio / empty 9:16 plate (0 extra people) |
+| `@PROP01_Notebook` | `references/props/PROP_01_textbook_and_kraft_notebook.png` | Clean head-to-toe studio / empty 9:16 plate (0 extra people) |
+| `@LOC11_MatharoHouse` | `references/locations/LOC_11_matharo_family_house_gate.png` | Clean head-to-toe studio / empty 9:16 plate (0 extra people) |
 | `@Aneya2018` | `references/characters/CHAR_02A_aneya_2018_uniform.png` | Clean head-to-toe studio / empty 9:16 plate (0 extra people) |
+| `@LOC01_Stairs` | `references/locations/LOC_01_school_stairwell.png` | Clean head-to-toe studio / empty 9:16 plate (0 extra people) |
 | `@Vuthy` | `references/characters/CHAR_05_vuthy_flannel.png` | Clean head-to-toe studio / empty 9:16 plate (0 extra people) |
 | `@LOC04_Campus` | `references/locations/LOC_04_university_library_campus.png` | Clean head-to-toe studio / empty 9:16 plate (0 extra people) |
+| `@VEH02_StudentMoto` | `references/vehicles/VEH_02_matharo_2024_student_motorbike.png` | Clean head-to-toe studio / empty 9:16 plate (0 extra people) |
 | `@LOC02_GamerRoom` | `references/locations/LOC_02_matharo_gamer_room.png` | Clean head-to-toe studio / empty 9:16 plate (0 extra people) |
 
 ---
@@ -28,7 +31,7 @@
 
 ### 🎯 EP01_SH01 — COLD-OPEN BETRAYAL HOOK (2024) (`6s` · `00s - 06s`)
 - **Attach Ingredients (`3/3`):** `@Matharo2024` (`CHAR_01B_matharo_2024_hoodie.png`) + `@Aneya2024Cardigan` (`CHAR_02C_aneya_2024_date_cardigan.png`) + `@LOC05_RainyStreet` (`LOC_05_phnom_penh_shophouse_street.png`)
-- **Optional Vehicle/Prop Slot:** `@VEH01_PisethSedan` (`references/vehicles/VEH_01_piseth_black_luxury_sedan.png`) — *QUEUED_BATCH_1*
+- **Optional Vehicle/Prop Slot:** `@VEH01_PisethSedan` (`references/vehicles/VEH_01_piseth_black_luxury_sedan.png`) — *READY*
 - **Recommended Model:** `Veo 3.1 - Fast` (`20` credits) · Set clip duration to **`6s`**
 - **Spoken Line (`1.0x` Normal Speed):** **Aneya:** *"I'm sorry Matharo, you were good to me, but you were only my second choice."*
 
@@ -36,18 +39,18 @@
 Vertical 9:16 photorealistic 35mm live-action K-drama cinema set in Phnom Penh (fictional original character, no celebrities, no prominent people). SUBJECT COUNT LOCK: Strictly TWO people total in frame (@Aneya2024Cardigan on left beside a parked black luxury sedan edge, @Matharo2024 soaked in grey hoodie on right — zero background pedestrians or duplicates). CAMERA & 1.0x REAL-TIME BLOCKING: Tight medium two-shot at eye level in the rain (that's where the camera is), handheld 35mm urgency. At 1.0x real-time natural speed in pouring night rain on @LOC05_RainyStreet, @Aneya2024Cardigan steps back from @Matharo2024's outstretched hand, clutching her cardigan tight with guilty eyes as rain splashes off his shoulders. All body movement, footsteps, hand gestures, and head turns happen at crisp 1.0x real-life human speed with natural physics and solid ground contact. AUDIO & SPEECH: Live on-camera dialogue with accurate lip-sync — Aneya speaks English at normal brisk 1.0x real-life conversational speed (145 WPM, natural human emotion and lively pacing, never speaking at reduced tempo) and says: I'm sorry Matharo, you were good to me, but you were only my second choice.. Ambient sound: Heavy tropical rain hitting wet asphalt, distant low thunder rumble, crisp emotional live dialogue. Strictly zero burned-in subtitles, zero on-screen text, zero watermarks, zero extra background people.
 ```
 
-### 🎯 EP01_SH02 — SMASH-CUT TO 2018 STAIRWELL SPRINT (`6s` · `06s - 12s`)
-- **Attach Ingredients (`2/3`):** `@Matharo2018` (`CHAR_01A_matharo_2018_uniform.png`) + `@LOC01_Stairs` (`LOC_01_school_stairwell.png`)
+### 🎯 EP01_SH02 — SMASH-CUT TO 2018 FAMILY HOUSE GATE RUSH (`6s` · `06s - 12s`)
+- **Attach Ingredients (`3/3`):** `@Matharo2018` (`CHAR_01A_matharo_2018_uniform.png`) + `@PROP01_Notebook` (`PROP_01_textbook_and_kraft_notebook.png`) + `@LOC11_MatharoHouse` (`LOC_11_matharo_family_house_gate.png`)
 - **Recommended Model:** `Veo 3.1 - Lite` (`10` credits) · Set clip duration to **`6s`**
-- **Spoken Line (`1.0x` Normal Speed):** **Matharo (VO):** *"Six years before she broke me, I sprinted up these stairs every day at five just to see her."*
+- **Spoken Line (`1.0x` Normal Speed):** **Matharo (VO):** *"Six years before she broke me in the rain, my whole day revolved around five PM."*
 
 ```text
-Vertical 9:16 photorealistic 35mm live-action K-drama cinema set in Phnom Penh (fictional original character, no celebrities, no prominent people). SUBJECT COUNT LOCK: Strictly ONE person total in frame (@Matharo2018 ONLY — zero other students, zero background extras, zero duplicates). CAMERA & 1.0x REAL-TIME BLOCKING: Dynamic low-angle tracking front shot halfway up the stairs looking down at him (that's where the camera is). Smash-cut to bright 5:00 PM golden sunlight in @LOC01_Stairs: @Matharo2018 in glasses and white uniform shirt jogs briskly UP the concrete steps STRAIGHT TOWARD the camera at 1.0x real-life speed, glancing quickly at his wristwatch at 4:59 PM before looking eagerly up the stairwell. All body movement, footsteps, hand gestures, and head turns happen at crisp 1.0x real-life human speed with natural physics and solid ground contact. AUDIO & SPEECH: Off-screen voiceover by Matharo speaking English at normal lively 1.0x real-life conversational speed (145 WPM, crisp natural cadence, never sluggish) says: Six years before she broke me, I sprinted up these stairs every day at five just to see her.. Ambient sound: Crisp sneaker footsteps jogging up concrete stairs, school courtyard bell chime. Strictly zero burned-in subtitles, zero on-screen text, zero watermarks, zero extra background people.
+Vertical 9:16 photorealistic 35mm live-action K-drama cinema set in Phnom Penh (fictional original character, no celebrities, no prominent people). SUBJECT COUNT LOCK: Strictly ONE person total in frame (@Matharo2018 ONLY — zero other people or passersby). CAMERA & 1.0x REAL-TIME BLOCKING: Crisp front tracking medium shot outside the open iron gate looking toward the porch (that's where the camera is). Smash-cut to warm golden afternoon at @LOC11_MatharoHouse: 18-year-old @Matharo2018 in wire glasses and white student shirt hurries briskly out through the open iron gate STRAIGHT TOWARD the camera at 1.0x real-life speed holding his blue study book and kraft notebook (@PROP01_Notebook), glancing quickly at his wristwatch at 4:50 PM. All body movement, footsteps, hand gestures, and head turns happen at crisp 1.0x real-life human speed with natural physics and solid ground contact. AUDIO & SPEECH: Off-screen voiceover by Matharo speaking English at normal lively 1.0x real-life conversational speed (145 WPM, crisp natural cadence, never sluggish) says: Six years before she broke me in the rain, my whole day revolved around five PM.. Ambient sound: Iron gate latch clink, brisk sneakers on courtyard tiles, warm Phnom Penh afternoon. Strictly zero burned-in subtitles, zero on-screen text, zero watermarks, zero extra background people.
 ```
 
 ### 🎯 EP01_SH03 — THE BOOK-CATCH SPARK ON THE STAIRS (`8s` · `12s - 20s`)
 - **Attach Ingredients (`3/3`):** `@Matharo2018` (`CHAR_01A_matharo_2018_uniform.png`) + `@Aneya2018` (`CHAR_02A_aneya_2018_uniform.png`) + `@LOC01_Stairs` (`LOC_01_school_stairwell.png`)
-- **Optional Vehicle/Prop Slot:** `@PROP01_Notebook` (`references/props/PROP_01_textbook_and_kraft_notebook.png`) — *QUEUED_BATCH_2*
+- **Optional Vehicle/Prop Slot:** `@PROP01_Notebook` (`references/props/PROP_01_textbook_and_kraft_notebook.png`) — *READY*
 - **Recommended Model:** `Veo 3.1 - Fast` (`20` credits) · Set clip duration to **`8s`**
 - **Spoken Line (`1.0x` Normal Speed):** **Aneya:** *"Oh! You caught it—thank you! You're always on these stairs right at five, aren't you?"*
 
@@ -74,23 +77,21 @@ Vertical 9:16 photorealistic 35mm live-action K-drama cinema set in Phnom Penh (
 ```
 
 ### 🎯 EP01_SH06 — THE CONFESSION RUN — EMPTY STAIRWELL TWIST (`6s` · `32s - 38s`)
-- **Attach Ingredients (`2/3`):** `@Matharo2018` (`CHAR_01A_matharo_2018_uniform.png`) + `@LOC01_Stairs` (`LOC_01_school_stairwell.png`)
-- **Optional Vehicle/Prop Slot:** `@PROP01_Notebook` (`references/props/PROP_01_textbook_and_kraft_notebook.png`) — *QUEUED_BATCH_2*
+- **Attach Ingredients (`3/3`):** `@Matharo2018` (`CHAR_01A_matharo_2018_uniform.png`) + `@PROP01_Notebook` (`PROP_01_textbook_and_kraft_notebook.png`) + `@LOC01_Stairs` (`LOC_01_school_stairwell.png`)
 - **Recommended Model:** `Veo 3.1 - Lite` (`10` credits) · Set clip duration to **`6s`**
 - **Spoken Line (`1.0x` Normal Speed):** **Matharo:** *"Five-oh-five... wait, why are all the doors locked? Where did her class go?!"*
 
 ```text
-Vertical 9:16 photorealistic 35mm live-action K-drama cinema set in Phnom Penh (fictional original character, no celebrities, no prominent people). SUBJECT COUNT LOCK: Strictly ONE person total in frame (@Matharo2018 ONLY — zero other people anywhere). CAMERA & 1.0x REAL-TIME BLOCKING: Handheld medium shot from the upper landing looking slightly down as he arrives (that's where the camera is). At 1.0x brisk speed, @Matharo2018 charges UP the last three steps of @LOC01_Stairs TOWARD the camera clutching a folded note in his hand, stops abruptly at the top landing, and whips his head left and right across the completely deserted golden hallway. All body movement, footsteps, hand gestures, and head turns happen at crisp 1.0x real-life human speed with natural physics and solid ground contact. AUDIO & SPEECH: Live on-camera dialogue with accurate lip-sync — Matharo speaks English at normal brisk 1.0x real-life conversational speed (145 WPM, natural human emotion and lively pacing, never speaking at reduced tempo) and says: Five-oh-five... wait, why are all the doors locked? Where did her class go?!. Ambient sound: Fast footsteps stopping abruptly on concrete, hollow echo in empty corridor. Strictly zero burned-in subtitles, zero on-screen text, zero watermarks, zero extra background people.
+Vertical 9:16 photorealistic 35mm live-action K-drama cinema set in Phnom Penh (fictional original character, no celebrities, no prominent people). SUBJECT COUNT LOCK: Strictly ONE person total in frame (@Matharo2018 ONLY — zero other people anywhere). CAMERA & 1.0x REAL-TIME BLOCKING: Handheld medium shot from the upper landing looking slightly down as he arrives (that's where the camera is). At 1.0x brisk speed, @Matharo2018 charges UP the last three steps of @LOC01_Stairs TOWARD the camera clutching his brown kraft notebook and folded confession note (@PROP01_Notebook), stops abruptly at the top landing, and whips his head left and right across the completely deserted golden hallway. All body movement, footsteps, hand gestures, and head turns happen at crisp 1.0x real-life human speed with natural physics and solid ground contact. AUDIO & SPEECH: Live on-camera dialogue with accurate lip-sync — Matharo speaks English at normal brisk 1.0x real-life conversational speed (145 WPM, natural human emotion and lively pacing, never speaking at reduced tempo) and says: Five-oh-five... wait, why are all the doors locked? Where did her class go?!. Ambient sound: Fast footsteps stopping abruptly on concrete, hollow echo in empty corridor. Strictly zero burned-in subtitles, zero on-screen text, zero watermarks, zero extra background people.
 ```
 
-### 🎯 EP01_SH07 — SIX-YEAR SMASH CUT TO 2024 GAMER ROOM (`6s` · `38s - 44s`)
-- **Attach Ingredients (`2/3`):** `@Matharo2024` (`CHAR_01B_matharo_2024_hoodie.png`) + `@LOC02_GamerRoom` (`LOC_02_matharo_gamer_room.png`)
-- **Optional Vehicle/Prop Slot:** `@PROP05_GamingGear` (`references/props/PROP_05_pro_gaming_gear.png`) — *QUEUED_BATCH_2*
+### 🎯 EP01_SH07 — SIX-YEAR MATCH-CUT — 2024 MOTORBIKE ARRIVAL HOME (`6s` · `38s - 44s`)
+- **Attach Ingredients (`3/3`):** `@Matharo2024` (`CHAR_01B_matharo_2024_hoodie.png`) + `@VEH02_StudentMoto` (`VEH_02_matharo_2024_student_motorbike.png`) + `@LOC11_MatharoHouse` (`LOC_11_matharo_family_house_gate.png`)
 - **Recommended Model:** `Veo 3.1 - Fast` (`20` credits) · Set clip duration to **`6s`**
 - **Spoken Line (`1.0x` Normal Speed):** **Matharo (VO):** *"She transferred schools that exact week. Six years of silence—until midnight tonight."*
 
 ```text
-Vertical 9:16 photorealistic 35mm live-action K-drama cinema set in Phnom Penh (fictional original character, no celebrities, no prominent people). SUBJECT COUNT LOCK: Strictly ONE person total in frame (@Matharo2024 ONLY — zero extra figures or reflections). CAMERA & 1.0x REAL-TIME BLOCKING: Crisp medium shot angled three-quarters from beside the RGB desk (that's where the camera is). Match-cut at 1.0x real-time speed to night in @LOC02_GamerRoom: 20-year-old @Matharo2024 slides his black gaming headset down onto his neck after finishing a match, reaches for water, then freezes as his black smartphone buzzes and lights up brightly on the desk. All body movement, footsteps, hand gestures, and head turns happen at crisp 1.0x real-life human speed with natural physics and solid ground contact. AUDIO & SPEECH: Off-screen voiceover by Matharo speaking English at normal lively 1.0x real-life conversational speed (145 WPM, crisp natural cadence, never sluggish) says: She transferred schools that exact week. Six years of silence—until midnight tonight.. Ambient sound: Mechanical keyboard click stopping, sharp smartphone double-buzz vibration on wood desk. Strictly zero burned-in subtitles, zero on-screen text, zero watermarks, zero extra background people.
+Vertical 9:16 photorealistic 35mm live-action K-drama cinema set in Phnom Penh (fictional original character, no celebrities, no prominent people). SUBJECT COUNT LOCK: Strictly ONE person total in frame (@Matharo2024 ONLY — zero extra figures or passersby). CAMERA & 1.0x REAL-TIME BLOCKING: Crisp medium shot inside @LOC11_MatharoHouse dusk courtyard facing him beside his parked motorbike (that's where the camera is). Match-cut six years later at 1.0x real-time speed to evening dusk at @LOC11_MatharoHouse: 20-year-old @Matharo2024 (no glasses, grey hoodie, headset on neck) clicks @VEH02_StudentMoto onto its kickstand, pulls off his matte-black commuter helmet, and strides briskly TOWARD his house door. All body movement, footsteps, hand gestures, and head turns happen at crisp 1.0x real-life human speed with natural physics and solid ground contact. AUDIO & SPEECH: Off-screen voiceover by Matharo speaking English at normal lively 1.0x real-life conversational speed (145 WPM, crisp natural cadence, never sluggish) says: She transferred schools that exact week. Six years of silence—until midnight tonight.. Ambient sound: Motorbike engine click off, kickstand snap on porch tiles, helmet strap unclip. Strictly zero burned-in subtitles, zero on-screen text, zero watermarks, zero extra background people.
 ```
 
 ### 🎯 EP01_SH08 — EPISODE 1 CLIFFHANGER (`8s` · `44s - 52s`)
