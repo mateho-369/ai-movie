@@ -1,62 +1,37 @@
 #!/usr/bin/env python3
 """
-Zero-dependency HTTP server for the SECOND CHOICE 9:16 Vertical Cinema Screening Player.
-Binds to 0.0.0.0:8080, serves /cinema_player/index.html at /, and serves repo assets (/MASTER_SHOT_LIST.json,
-/series/..., /locations/..., /characters/...) with permissive CORS and iframe-friendly headers.
+Live Studio Preview Server for SECOND CHOICE — Pure-Reference Veo 3.1 Production Deck.
+Binds to 0.0.0.0 and serves root repository assets + /cinema_player/ UI cleanly.
 """
 import http.server
-import mimetypes
 import os
 import socketserver
-from urllib.parse import unquote, urlparse
+from pathlib import Path
 
+ROOT = Path(__file__).resolve().parent.parent
 PORT = int(os.environ.get("PORT", "8080"))
-REPO_ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 
 
-class CinemaHandler(http.server.SimpleHTTPRequestHandler):
+class StudioHandler(http.server.SimpleHTTPRequestHandler):
     def __init__(self, *args, **kwargs):
-        super().__init__(*args, directory=REPO_ROOT, **kwargs)
-
-    def _rewrite_root(self):
-        parsed = urlparse(self.path)
-        clean_path = unquote(parsed.path)
-        if clean_path in ("/", "/index.html"):
-            self.path = "/cinema_player/index.html"
-        return clean_path
-
-    def do_HEAD(self):
-        if self._rewrite_root() == "/healthz":
-            self.send_response(200)
-            self.send_header("Content-Type", "application/json")
-            self.end_headers()
-            return
-        return super().do_HEAD()
+        super().__init__(*args, directory=str(ROOT), **kwargs)
 
     def do_GET(self):
-        if self._rewrite_root() == "/healthz":
-            self.send_response(200)
-            self.send_header("Content-Type", "application/json")
-            self.end_headers()
-            self.wfile.write(b'{"status":"ok"}')
-            return
+        if self.path in ("/", "/index.html"):
+            self.path = "/cinema_player/index.html"
         return super().do_GET()
 
     def end_headers(self):
         self.send_header("Access-Control-Allow-Origin", "*")
-        self.send_header("Cache-Control", "public, max-age=300")
+        self.send_header("Cache-Control", "no-store")
         super().end_headers()
 
-    def log_message(self, fmt, *args):
-        print(f"[cinema-player] {self.address_string()} - {fmt % args}", flush=True)
 
-
-class ThreadedTCPServer(socketserver.ThreadingMixIn, socketserver.TCPServer):
+class ReusableTCPServer(socketserver.ThreadingTCPServer):
     allow_reuse_address = True
 
 
 if __name__ == "__main__":
-    mimetypes.add_type("application/json", ".json")
-    with ThreadedTCPServer(("0.0.0.0", PORT), CinemaHandler) as httpd:
-        print(f"SECOND CHOICE 9:16 Cinema Player listening on http://0.0.0.0:{PORT}", flush=True)
+    with ReusableTCPServer(("0.0.0.0", PORT), StudioHandler) as httpd:
+        print(f"SECOND CHOICE Pure-Reference Studio running on http://0.0.0.0:{PORT}", flush=True)
         httpd.serve_forever()

@@ -1,138 +1,100 @@
-# EP12 EPISODE FILE — Two Hearts at Sunset (បេះដូងពីរពេលថ្ងៃលិច)
-- **Era:** `2026` · **Approved Shots:** `9/9` (`12/12 PASS`)
-- **Storyboard:** `series/EP12_two_hearts_at_sunset/EP12_STORYBOARD.png`
+# 🎬 EP12 — Two Hearts at Sunset (បេះដូងពីរពេលថ្ងៃលិច)
 
-## [SHOT ID] `EP12_SC01_SH01`
-- **[Location]:** `LOC_10` (`locations/LOC_10_campus_sunset_rooftop.png`)
-- **[Characters]:** `CHAR_04`
-- **[Time & Light]:** Era `2026` · Mood `sunset_confession_2026`
-- **[Camera]:** `CU` · Speaking Close-Up — Chariya's Pure Heart · Move: *Golden wind in hair tendrils* (`5.0s`)
-- **[Action & Emotion]:** Tight golden-hour close-up on Chariya's sincere, trembling smile and bright eyes.
-- **[Spoken Dialogue — KM]:** **CHARIYA:** «ខ្ញុំស្រលាញ់បង ម៉ាថារ៉ូ។ ខ្ញុំស្រលាញ់បងតាំងពីថ្ងៃដែលបងអង្គុយស្ងៀមស្ងាត់ក្នុងបណ្ណាល័យ មិនមែនទើបតែពេលបងល្បីនោះទេ។ សម្រាប់ខ្ញុំ បងគឺជាជម្រើសទីមួយជានិច្ច។»
-- **[Spoken Dialogue — EN]:** **CHARIYA:** 'I love you, Matharo. I loved you when you were quiet and broken in the library—not because you're a champion now. To me, you were always first.'
-- **[IMAGE PROMPT]:** CU (Speaking Close-Up — Chariya's Pure Heart) in LOC_10 (2026). Tight golden-hour close-up on Chariya's sincere, trembling smile and bright eyes. Vertical 9:16 photorealistic 35mm cinema film frame, romantic Korean drama poster aesthetic set in modern Phnom Penh, Cambodia, natural skin texture, shallow depth of field, cinematic color grading, subtle 35mm film grain, zero camera stare, zero unwanted text or watermarks.
-- **[NEGATIVE PROMPT]:** anime, cartoon, CGI, 3D render, illustration, looking at camera, extra fingers, deformed hands, duplicate umbrella, wrong outfit, gibberish text, Hangul, watermarks, subtitles, collage, split-screen
-- **[References used]:** `locations/LOC_10_campus_sunset_rooftop.png`, `characters/chariya_master.png`
-- **[Video motion note]:** Golden wind in hair tendrils (5.0s). Maintain strict face, hair, and prop lock.
-- **[Continuity notes]:** Mirrors the title theme: Chariya offers 'first choice' love without pain.
-- **[12-Point QC Gate]:** `12/12 PASS` (All 12 checks verified)
+- **Era:** 2026 (Penthouse Care, Wrist Injury Scare & Rooftop Sunset)
+- **Total Cuts:** `8` high-dopamine shots (`50s` crisp TikTok microdrama runtime)
+- **Google Flow Settings:** `Video` · `Ingredients to Video` · `Portrait (9:16)` · `x1` Output
+- **Credit Cost (`EP12`):** All `Lite` = **`80` credits** | Recommended `Hybrid` = **`150` credits** | All `Fast` = **`160` credits**
+- **Story Hook:** When intense pre-finals practice strains Matharo's right wrist, Aneya rushes over in the rain to ice and wrap his hand at his penthouse—breaking through his final emotional armor on the golden sunset rooftop.
 
-## [SHOT ID] `EP12_SC01_SH02`
-- **[Location]:** `LOC_10` (`locations/LOC_10_campus_sunset_rooftop.png`)
-- **[Characters]:** `CHAR_01C`
-- **[Time & Light]:** Era `2026` · Mood `sunset_confession_2026`
-- **[Camera]:** `CU` · Reaction Close-Up — Matharo Moved · Move: *Quiet breath in sunset light* (`4.0s`)
-- **[Action & Emotion]:** Close-up on Matharo's profile silhouetted by warm sunset clouds, eyes heavy with respect and inner conflict.
-- **[Spoken Dialogue — KM]:** **MATHARO (THOUGHT):** «ចរិយា មិនដែលធ្វើឱ្យបងឈឺចាប់សូម្បីម្តង។ បើបងជ្រើសរើសនាង ជីវិតបងនឹងគ្មានព្យុះភ្លៀងទៀតទេ...»
-- **[Spoken Dialogue — EN]:** **MATHARO (THOUGHT):** 'Chariya never hurt me once. Choosing her would be safe, peaceful, painless...'
-- **[IMAGE PROMPT]:** CU (Reaction Close-Up — Matharo Moved) in LOC_10 (2026). Close-up on Matharo's profile silhouetted by warm sunset clouds, eyes heavy with respect and inner conflict. Vertical 9:16 photorealistic 35mm cinema film frame, romantic Korean drama poster aesthetic set in modern Phnom Penh, Cambodia, natural skin texture, shallow depth of field, cinematic color grading, subtle 35mm film grain, zero camera stare, zero unwanted text or watermarks.
-- **[NEGATIVE PROMPT]:** anime, cartoon, CGI, 3D render, illustration, looking at camera, extra fingers, deformed hands, duplicate umbrella, wrong outfit, gibberish text, Hangul, watermarks, subtitles, collage, split-screen
-- **[References used]:** `locations/LOC_10_campus_sunset_rooftop.png`, `characters/matharo_2026_master.png`
-- **[Video motion note]:** Quiet breath in sunset light (4.0s). Maintain strict face, hair, and prop lock.
-- **[Continuity notes]:** Now Matharo faces the exact mirror of Aneya's 2024 choice: safe comfort vs true love.
-- **[12-Point QC Gate]:** `12/12 PASS` (All 12 checks verified)
+---
 
-## [SHOT ID] `EP12_SC01_SH03`
-- **[Location]:** `LOC_10` (`locations/LOC_10_campus_sunset_rooftop.png`)
-- **[Characters]:** `CHAR_02C`
-- **[Time & Light]:** Era `2026` · Mood `sunset_confession_2026`
-- **[Camera]:** `MS` · Framed Steel-Doorway Reveal · Move: *Abrupt freeze at half-open door* (`4.5s`)
-- **[Action & Emotion]:** Aneya stands motionless in the shadowed steel doorway wearing the gaming headset on her neck and holding one iced pearl milk tea cup.
-- **[Spoken Dialogue — KM]:** **SFX / HEARTBEAT:** (នៅមាត់ទ្វារដែកលើដំបូល អានីយ៉ាឈរកាន់តែគុជ ឮគ្រប់ពាក្យសម្តីទាំងអស់)
-- **[Spoken Dialogue — EN]:** **SFX / HEARTBEAT:** (Half-hidden inside the steel stairwell doorway, Aneya freezes holding a pearl milk tea—hearing every word)
-- **[IMAGE PROMPT]:** MS (Framed Steel-Doorway Reveal) in LOC_10 (2026). Aneya stands motionless in the shadowed steel doorway wearing the gaming headset on her neck and holding one iced pearl milk tea cup. Vertical 9:16 photorealistic 35mm cinema film frame, romantic Korean drama poster aesthetic set in modern Phnom Penh, Cambodia, natural skin texture, shallow depth of field, cinematic color grading, subtle 35mm film grain, zero camera stare, zero unwanted text or watermarks.
-- **[NEGATIVE PROMPT]:** anime, cartoon, CGI, 3D render, illustration, looking at camera, extra fingers, deformed hands, duplicate umbrella, wrong outfit, gibberish text, Hangul, watermarks, subtitles, collage, split-screen
-- **[References used]:** `locations/LOC_10_campus_sunset_rooftop.png`, `characters/aneya_2026_master.png`
-- **[Video motion note]:** Abrupt freeze at half-open door (4.5s). Maintain strict face, hair, and prop lock.
-- **[Continuity notes]:** PROP_06 milk tea + gaming headset from Trial 3 carried straight up from LOC_07!
-- **[12-Point QC Gate]:** `12/12 PASS` (All 12 checks verified)
+## 📦 Step 0 — Upload Only These Clean Studio/Location References Into Your Flow Project
 
-## [SHOT ID] `EP12_SC01_SH04`
-- **[Location]:** `LOC_10` (`locations/LOC_10_campus_sunset_rooftop.png`)
-- **[Characters]:** `CHAR_02C`
-- **[Time & Light]:** Era `2026` · Mood `sunset_confession_2026`
-- **[Camera]:** `CU` · Tight Heartbreak Close-Up — Aneya · Move: *Slow pull-focus into shadowed doorway* (`4.5s`)
-- **[Action & Emotion]:** Close-up on Aneya's glistening eyes and parted lips framed by cold grey steel doorjambs, stepping back silently without interrupting.
-- **[Spoken Dialogue — KM]:** **ANEYA (THOUGHT):** «នាងស្រលាញ់គាត់តាំងពីគាត់នៅលំបាក... ចំណែកអូនវិញ ធ្លាប់បោះបង់គាត់ចោល។ អូនមានសិទ្ធិអ្វីទៅដណ្តើមគាត់?»
-- **[Spoken Dialogue — EN]:** **ANEYA (THOUGHT):** 'She stood by him when I broke him... What right do I have to ask him to choose me over her?'
-- **[IMAGE PROMPT]:** CU (Tight Heartbreak Close-Up — Aneya) in LOC_10 (2026). Close-up on Aneya's glistening eyes and parted lips framed by cold grey steel doorjambs, stepping back silently without interrupting. Vertical 9:16 photorealistic 35mm cinema film frame, romantic Korean drama poster aesthetic set in modern Phnom Penh, Cambodia, natural skin texture, shallow depth of field, cinematic color grading, subtle 35mm film grain, zero camera stare, zero unwanted text or watermarks.
-- **[NEGATIVE PROMPT]:** anime, cartoon, CGI, 3D render, illustration, looking at camera, extra fingers, deformed hands, duplicate umbrella, wrong outfit, gibberish text, Hangul, watermarks, subtitles, collage, split-screen
-- **[References used]:** `locations/LOC_10_campus_sunset_rooftop.png`, `characters/aneya_2026_master.png`
-- **[Video motion note]:** Slow pull-focus into shadowed doorway (4.5s). Maintain strict face, hair, and prop lock.
-- **[Continuity notes]:** Selfless restraint — instead of making a scene, she steps back silently.
-- **[12-Point QC Gate]:** `12/12 PASS` (All 12 checks verified)
+| Flow Tag | Reference File (Upload to Flow) | Why It Never Glitches |
+| :--- | :--- | :--- |
+| `@Matharo2026` | `references/characters/CHAR_01D_matharo_2026_black_knit.png` | Clean head-to-toe studio / empty 9:16 plate (0 extra people) |
+| `@Vuthy` | `references/characters/CHAR_05_vuthy_flannel.png` | Clean head-to-toe studio / empty 9:16 plate (0 extra people) |
+| `@LOC08_Penthouse` | `references/locations/LOC_08_matharo_2026_penthouse.png` | Clean head-to-toe studio / empty 9:16 plate (0 extra people) |
+| `@Aneya2026` | `references/characters/CHAR_02D_aneya_2026_velvet_dress.png` | Clean head-to-toe studio / empty 9:16 plate (0 extra people) |
+| `@LOC10_SunsetRoof` | `references/locations/LOC_10_campus_sunset_rooftop.png` | Clean head-to-toe studio / empty 9:16 plate (0 extra people) |
+| `@Piseth` | `references/characters/CHAR_03_piseth_suit.png` | Clean head-to-toe studio / empty 9:16 plate (0 extra people) |
+| `@LOC09_GlassCafe` | `references/locations/LOC_09_upscale_2026_cafe.png` | Clean head-to-toe studio / empty 9:16 plate (0 extra people) |
 
-## [SHOT ID] `EP12_SC01_SH05`
-- **[Location]:** `LOC_10` (`locations/LOC_10_campus_sunset_rooftop.png`)
-- **[Characters]:** `CHAR_01C, CHAR_04`
-- **[Time & Light]:** Era `2026` · Mood `sunset_confession_2026`
-- **[Camera]:** `MS` · Foreground/Background Torn-Heart Split · Move: *Slow push-in on Matharo's troubled eyes* (`4.5s`)
-- **[Action & Emotion]:** Matharo stands in sharp foreground facing away from Chariya behind him at the railing, torn between safety and truth.
-- **[Spoken Dialogue — KM]:** **MATHARO (VO):** ល្ងាចនោះ បងសុំពេលគិតមួយយប់។ ព្រោះបងមិនចង់ធ្វើដាក់ចរិយា ដូចអ្វីដែលអានីយ៉ាធ្លាប់ធ្វើដាក់បងឡើយ។
-- **[Spoken Dialogue — EN]:** **MATHARO (VO):** That evening I asked Chariya for one night to answer honestly—refusing to ever make a good heart my second choice.
-- **[IMAGE PROMPT]:** MS (Foreground/Background Torn-Heart Split) in LOC_10 (2026). Matharo stands in sharp foreground facing away from Chariya behind him at the railing, torn between safety and truth. Vertical 9:16 photorealistic 35mm cinema film frame, romantic Korean drama poster aesthetic set in modern Phnom Penh, Cambodia, natural skin texture, shallow depth of field, cinematic color grading, subtle 35mm film grain, zero camera stare, zero unwanted text or watermarks.
-- **[NEGATIVE PROMPT]:** anime, cartoon, CGI, 3D render, illustration, looking at camera, extra fingers, deformed hands, duplicate umbrella, wrong outfit, gibberish text, Hangul, watermarks, subtitles, collage, split-screen
-- **[References used]:** `locations/LOC_10_campus_sunset_rooftop.png`, `characters/matharo_2026_master.png`, `characters/chariya_master.png`
-- **[Video motion note]:** Slow push-in on Matharo's troubled eyes (4.5s). Maintain strict face, hair, and prop lock.
-- **[Continuity notes]:** Moral core of the protagonist: he refuses to use Chariya as a backup.
-- **[12-Point QC Gate]:** `12/12 PASS` (All 12 checks verified)
+---
 
-## [SHOT ID] `EP12_SC02_SH06`
-- **[Location]:** `LOC_02` (`locations/LOC_02_matharo_gamer_room.png`)
-- **[Characters]:** `CHAR_01C`
-- **[Time & Light]:** Era `2026` · Mood `sunset_confession_2026`
-- **[Camera]:** `MS` · Midnight Amber Desk-Lamp Side Shot · Move: *Hands slowly lift wooden frame upright* (`4.5s`)
-- **[Action & Emotion]:** At his wooden desk in LOC_02 under warm amber lamp glow, 2026 Matharo holds PROP_08 upright with both hands, gazing quietly at their old photo.
-- **[Spoken Dialogue — KM]:** **MATHARO (VO):** ម៉ោង១២យប់។ បងលើករូបថតចាស់ដែលផ្កាប់ទុកពីរឆ្នាំ មកដាក់បញ្ឈរឡើងវិញ។ ពេលនោះបងយល់គ្រប់យ៉ាង។
-- **[Spoken Dialogue — EN]:** **MATHARO (VO):** Midnight. Lifting the wooden photo frame I'd kept face-down for two years, the truth finally hit me.
-- **[IMAGE PROMPT]:** MS (Midnight Amber Desk-Lamp Side Shot) in LOC_02 (2026). At his wooden desk in LOC_02 under warm amber lamp glow, 2026 Matharo holds PROP_08 upright with both hands, gazing quietly at their old photo. Vertical 9:16 photorealistic 35mm cinema film frame, romantic Korean drama poster aesthetic set in modern Phnom Penh, Cambodia, natural skin texture, shallow depth of field, cinematic color grading, subtle 35mm film grain, zero camera stare, zero unwanted text or watermarks.
-- **[NEGATIVE PROMPT]:** anime, cartoon, CGI, 3D render, illustration, looking at camera, extra fingers, deformed hands, duplicate umbrella, wrong outfit, gibberish text, Hangul, watermarks, subtitles, collage, split-screen
-- **[References used]:** `locations/LOC_02_matharo_gamer_room.png`, `characters/matharo_2026_master.png`
-- **[Video motion note]:** Hands slowly lift wooden frame upright (4.5s). Maintain strict face, hair, and prop lock.
-- **[Continuity notes]:** PROP_08 state #3: turned FACE-UP at last!
-- **[12-Point QC Gate]:** `12/12 PASS` (All 12 checks verified)
+## 🚀 Step-by-Step One-by-One Shot Prompts (Copy & Paste Into Google Flow)
 
-## [SHOT ID] `EP12_SC02_SH07`
-- **[Location]:** `LOC_02` (`locations/LOC_02_matharo_gamer_room.png`)
-- **[Characters]:** `CHAR_01C`
-- **[Time & Light]:** Era `2026` · Mood `sunset_confession_2026`
-- **[Camera]:** `MACRO` · Macro Hands & Upright Frame Insert · Move: *Thumb brushes wooden frame edge* (`4.0s`)
-- **[Action & Emotion]:** Macro close-up on Matharo's hands and silver link bracelet holding the upright wooden photo frame under warm golden desk light.
-- **[Spoken Dialogue — KM]:** **MATHARO (VO):** ប្រសិនបើបងពិតជាឈប់ស្រលាញ់អានីយ៉ាមែន បងមិនបាច់បង្កើតវិញ្ញាសាទាំងបីនោះទេ។ បងគ្រាន់តែដើរចេញបាត់ទៅហើយ។
-- **[Spoken Dialogue — EN]:** **MATHARO (VO):** If I didn't still love Aneya with everything in me, I never would have tested her—I would have just walked away.
-- **[IMAGE PROMPT]:** MACRO (Macro Hands & Upright Frame Insert) in LOC_02 (2026). Macro close-up on Matharo's hands and silver link bracelet holding the upright wooden photo frame under warm golden desk light. Vertical 9:16 photorealistic 35mm cinema film frame, romantic Korean drama poster aesthetic set in modern Phnom Penh, Cambodia, natural skin texture, shallow depth of field, cinematic color grading, subtle 35mm film grain, zero camera stare, zero unwanted text or watermarks.
-- **[NEGATIVE PROMPT]:** anime, cartoon, CGI, 3D render, illustration, looking at camera, extra fingers, deformed hands, duplicate umbrella, wrong outfit, gibberish text, Hangul, watermarks, subtitles, collage, split-screen
-- **[References used]:** `locations/LOC_02_matharo_gamer_room.png`, `characters/matharo_2026_master.png`
-- **[Video motion note]:** Thumb brushes wooden frame edge (4.0s). Maintain strict face, hair, and prop lock.
-- **[Continuity notes]:** Self-awareness breakthrough.
-- **[12-Point QC Gate]:** `12/12 PASS` (All 12 checks verified)
+### 🎯 EP12_SH01 — COLD-OPEN WRIST SPASM SCARE IN SCRIMS (`6s` · `00s - 06s`)
+- **Attach Ingredients (`3/3`):** `@Matharo2026` (`CHAR_01D_matharo_2026_black_knit.png`) + `@Vuthy` (`CHAR_05_vuthy_flannel.png`) + `@LOC08_Penthouse` (`LOC_08_matharo_2026_penthouse.png`)
+- **Optional Vehicle/Prop Slot:** `@PROP05_GamingGear` (`references/props/PROP_05_pro_gaming_gear.png`) — *QUEUED_BATCH_2*
+- **Recommended Model:** `Veo 3.1 - Fast` (`20` credits) · Set clip duration to **`6s`**
+- **Spoken Line (`1.0x` Normal Speed):** **Vuthy:** *"Twelve hours straight—stop, bro! Ice that wrist tonight or you won't lift a mouse in finals!"*
 
-## [SHOT ID] `EP12_SC03_SH08`
-- **[Location]:** `LOC_10` (`locations/LOC_10_campus_sunset_rooftop.png`)
-- **[Characters]:** `CHAR_04, CHAR_01C`
-- **[Time & Light]:** Era `2026` · Mood `sunset_confession_2026`
-- **[Camera]:** `MFS` · Golden Rooftop Two-Shot — Honest Closure · Move: *Warm respectful stillness* (`4.5s`)
-- **[Action & Emotion]:** Back on LOC_10 sunset rooftop, Matharo speaks gently and honestly to Chariya with warm respect.
-- **[Spoken Dialogue — KM]:** **MATHARO:** «ចរិយា... ឯងសមនឹងទទួលបានមនុស្សប្រុសដែលមើលឃើញឯងមុនគេតាំងពីថ្ងៃដំបូង។ បងមិនអាចយកឯងធ្វើជាជម្រើសទីពីរ ព្រោះបេះដូងបងនៅតែជារបស់នាង។»
-- **[Spoken Dialogue — EN]:** **MATHARO:** 'Chariya... you deserve a man whose heart starts with you on page one. I will never make you my second choice—because my heart still belongs to her.'
-- **[IMAGE PROMPT]:** MFS (Golden Rooftop Two-Shot — Honest Closure) in LOC_10 (2026). Back on LOC_10 sunset rooftop, Matharo speaks gently and honestly to Chariya with warm respect. Vertical 9:16 photorealistic 35mm cinema film frame, romantic Korean drama poster aesthetic set in modern Phnom Penh, Cambodia, natural skin texture, shallow depth of field, cinematic color grading, subtle 35mm film grain, zero camera stare, zero unwanted text or watermarks.
-- **[NEGATIVE PROMPT]:** anime, cartoon, CGI, 3D render, illustration, looking at camera, extra fingers, deformed hands, duplicate umbrella, wrong outfit, gibberish text, Hangul, watermarks, subtitles, collage, split-screen
-- **[References used]:** `locations/LOC_10_campus_sunset_rooftop.png`, `characters/chariya_master.png`, `characters/matharo_2026_master.png`
-- **[Video motion note]:** Warm respectful stillness (4.5s). Maintain strict face, hair, and prop lock.
-- **[Continuity notes]:** Cycle of 'second choice' broken through honesty.
-- **[12-Point QC Gate]:** `12/12 PASS` (All 12 checks verified)
+```text
+Vertical 9:16 photorealistic 35mm live-action K-drama cinema set in Phnom Penh (fictional original character, no celebrities, no prominent people). SUBJECT COUNT LOCK: Strictly TWO people total in frame (@Matharo2026 gripping right wrist, @Vuthy standing concerned — zero extras). CAMERA & 1.0x REAL-TIME BLOCKING: Urgent medium two-shot inside @LOC08_Penthouse evening setup (that's where the camera is). At 1.0x real-time speed in @LOC08_Penthouse, @Matharo2026 winces sharply mid-practice and flexes his strained right wrist while @Vuthy pulls the mouse away from him. All body movement, footsteps, hand gestures, and head turns happen at crisp 1.0x real-life human speed with natural physics and solid ground contact. AUDIO & SPEECH: Live on-camera dialogue with accurate lip-sync — Vuthy speaks English at normal brisk 1.0x real-life conversational speed (145 WPM, natural human emotion and lively pacing, never speaking at reduced tempo) and says: Twelve hours straight—stop, bro! Ice that wrist tonight or you won't lift a mouse in finals!. Ambient sound: Sharp intake of breath, chair roll. Strictly zero burned-in subtitles, zero on-screen text, zero watermarks, zero extra background people.
+```
 
-## [SHOT ID] `EP12_SC03_SH09`
-- **[Location]:** `LOC_10` (`locations/LOC_10_campus_sunset_rooftop.png`)
-- **[Characters]:** `CHAR_04`
-- **[Time & Light]:** Era `2026` · Mood `sunset_confession_2026`
-- **[Camera]:** `MCU` · Close-Up — Chariya's Graceful Release · Move: *Warm sunset flare as she nods* (`4.5s`)
-- **[Action & Emotion]:** Close-up on Chariya smiling bravely with misty eyes, letting him go with pure kindness.
-- **[Spoken Dialogue — KM]:** **CHARIYA:** «អរគុណដែលប្រាប់ការពិត ម៉ាថារ៉ូ។ អ៊ីចឹង... ឆាប់ទៅរកនាងទៅ មុនពេលនាងគិតថាបងលែងត្រូវការនាងហើយ!»
-- **[Spoken Dialogue — EN]:** **CHARIYA:** 'Thank you for never lying to me, Matharo. Now hurry—go find her before she gives up for good!'
-- **[IMAGE PROMPT]:** MCU (Close-Up — Chariya's Graceful Release) in LOC_10 (2026). Close-up on Chariya smiling bravely with misty eyes, letting him go with pure kindness. Vertical 9:16 photorealistic 35mm cinema film frame, romantic Korean drama poster aesthetic set in modern Phnom Penh, Cambodia, natural skin texture, shallow depth of field, cinematic color grading, subtle 35mm film grain, zero camera stare, zero unwanted text or watermarks.
-- **[NEGATIVE PROMPT]:** anime, cartoon, CGI, 3D render, illustration, looking at camera, extra fingers, deformed hands, duplicate umbrella, wrong outfit, gibberish text, Hangul, watermarks, subtitles, collage, split-screen
-- **[References used]:** `locations/LOC_10_campus_sunset_rooftop.png`, `characters/chariya_master.png`
-- **[Video motion note]:** Warm sunset flare as she nods (4.5s). Maintain strict face, hair, and prop lock.
-- **[Continuity notes]:** Sets up Vuthy's secret reveal in EP13.
-- **[12-Point QC Gate]:** `12/12 PASS` (All 12 checks verified)
+### 🎯 EP12_SH02 — ANEYA SHOWS UP AT PENTHOUSE WITH PHARMACY BAG (`6s` · `06s - 12s`)
+- **Attach Ingredients (`3/3`):** `@Aneya2026` (`CHAR_02D_aneya_2026_velvet_dress.png`) + `@Matharo2026` (`CHAR_01D_matharo_2026_black_knit.png`) + `@LOC08_Penthouse` (`LOC_08_matharo_2026_penthouse.png`)
+- **Recommended Model:** `Veo 3.1 - Fast` (`20` credits) · Set clip duration to **`6s`**
+- **Spoken Line (`1.0x` Normal Speed):** **Aneya:** *"Vuthy texted me you refused to rest! Sit down right now and give me your right hand."*
+
+```text
+Vertical 9:16 photorealistic 35mm live-action K-drama cinema set in Phnom Penh (fictional original character, no celebrities, no prominent people). SUBJECT COUNT LOCK: Strictly TWO people total in frame (@Aneya2026 arriving breathless left, @Matharo2026 opening door right — zero extras). CAMERA & 1.0x REAL-TIME BLOCKING: Medium two-shot inside @LOC08_Penthouse entrance foyer (that's where the camera is). At 1.0x brisk real-time speed in @LOC08_Penthouse, @Matharo2026 opens the door to find @Aneya2026 slightly out of breath holding a pharmacy cooling wrap and warm soup. All body movement, footsteps, hand gestures, and head turns happen at crisp 1.0x real-life human speed with natural physics and solid ground contact. AUDIO & SPEECH: Live on-camera dialogue with accurate lip-sync — Aneya speaks English at normal brisk 1.0x real-life conversational speed (145 WPM, natural human emotion and lively pacing, never speaking at reduced tempo) and says: Vuthy texted me you refused to rest! Sit down right now and give me your right hand.. Ambient sound: Door latch click, crisp pharmacy bag rustle, caring urgency. Strictly zero burned-in subtitles, zero on-screen text, zero watermarks, zero extra background people.
+```
+
+### 🎯 EP12_SH03 — INTIMATE WRIST WRAP ON PENTHOUSE SOFA (`8s` · `12s - 20s`)
+- **Attach Ingredients (`3/3`):** `@Matharo2026` (`CHAR_01D_matharo_2026_black_knit.png`) + `@Aneya2026` (`CHAR_02D_aneya_2026_velvet_dress.png`) + `@LOC08_Penthouse` (`LOC_08_matharo_2026_penthouse.png`)
+- **Recommended Model:** `Veo 3.1 - Fast` (`20` credits) · Set clip duration to **`8s`**
+- **Spoken Line (`1.0x` Normal Speed):** **Matharo:** *"When did you learn how to tape a tendon strain properly?"*
+
+```text
+Vertical 9:16 photorealistic 35mm live-action K-drama cinema set in Phnom Penh (fictional original character, no celebrities, no prominent people). SUBJECT COUNT LOCK: Strictly TWO people total in frame (@Matharo2026 left, @Aneya2026 right wrapping his wrist — zero extras). CAMERA & 1.0x REAL-TIME BLOCKING: Tight intimate medium two-shot on @LOC08_Penthouse sofa bathed in warm lamp glow (that's where the camera is). At 1.0x real-time speed on the sofa in @LOC08_Penthouse, @Aneya2026 carefully wraps an elastic support bandage around @Matharo2026's right wrist with focused tenderness while he watches her face inches away. All body movement, footsteps, hand gestures, and head turns happen at crisp 1.0x real-life human speed with natural physics and solid ground contact. AUDIO & SPEECH: Live on-camera dialogue with accurate lip-sync — Matharo speaks English at normal brisk 1.0x real-life conversational speed (145 WPM, natural human emotion and lively pacing, never speaking at reduced tempo) and says: When did you learn how to tape a tendon strain properly?. Ambient sound: Soft elastic bandage velcro press, warm intimate room tone. Strictly zero burned-in subtitles, zero on-screen text, zero watermarks, zero extra background people.
+```
+
+### 🎯 EP12_SH04 — SHE STUDIED HIS WHOLE CAREER IN SECRET (`6s` · `20s - 26s`)
+- **Attach Ingredients (`3/3`):** `@Aneya2026` (`CHAR_02D_aneya_2026_velvet_dress.png`) + `@Matharo2026` (`CHAR_01D_matharo_2026_black_knit.png`) + `@LOC08_Penthouse` (`LOC_08_matharo_2026_penthouse.png`)
+- **Recommended Model:** `Veo 3.1 - Fast` (`20` credits) · Set clip duration to **`6s`**
+- **Spoken Line (`1.0x` Normal Speed):** **Aneya:** *"I watched every single match interview you gave for two years. You always rub your right wrist after Game Three."*
+
+```text
+Vertical 9:16 photorealistic 35mm live-action K-drama cinema set in Phnom Penh (fictional original character, no celebrities, no prominent people). SUBJECT COUNT LOCK: Strictly TWO people total in frame (@Matharo2026 left, @Aneya2026 sharp right — zero extras). CAMERA & 1.0x REAL-TIME BLOCKING: Close-up favoring @Aneya2026 looking up softly from his hand (that's where the camera is). At 1.0x natural speed, @Aneya2026 fastens the clip cleanly and blushes slightly as she admits the truth. All body movement, footsteps, hand gestures, and head turns happen at crisp 1.0x real-life human speed with natural physics and solid ground contact. AUDIO & SPEECH: Live on-camera dialogue with accurate lip-sync — Aneya speaks English at normal brisk 1.0x real-life conversational speed (145 WPM, natural human emotion and lively pacing, never speaking at reduced tempo) and says: I watched every single match interview you gave for two years. You always rub your right wrist after Game Three.. Ambient sound: Gentle breath catch, city night hum outside glass. Strictly zero burned-in subtitles, zero on-screen text, zero watermarks, zero extra background people.
+```
+
+### 🎯 EP12_SH05 — NEAR-KISS HEARTBEAT TENSION (`6s` · `26s - 32s`)
+- **Attach Ingredients (`3/3`):** `@Matharo2026` (`CHAR_01D_matharo_2026_black_knit.png`) + `@Aneya2026` (`CHAR_02D_aneya_2026_velvet_dress.png`) + `@LOC08_Penthouse` (`LOC_08_matharo_2026_penthouse.png`)
+- **Recommended Model:** `Veo 3.1 - Fast` (`20` credits) · Set clip duration to **`6s`**
+- **Spoken Line (`1.0x` Normal Speed):** **Matharo:** *"Careful, Aneya. Keep acting like this and I might start believing you."*
+
+```text
+Vertical 9:16 photorealistic 35mm live-action K-drama cinema set in Phnom Penh (fictional original character, no celebrities, no prominent people). SUBJECT COUNT LOCK: Strictly TWO people total in frame (@Matharo2026 and @Aneya2026 ONLY — zero extras). CAMERA & 1.0x REAL-TIME BLOCKING: Tight chest-up two-shot framing both inches apart on the sofa (that's where the camera is). At 1.0x real-time speed, @Matharo2026 uses his left hand to gently tuck a loose tendril of hair behind @Aneya2026's pearl earring, his guard visibly melting. All body movement, footsteps, hand gestures, and head turns happen at crisp 1.0x real-life human speed with natural physics and solid ground contact. AUDIO & SPEECH: Live on-camera dialogue with accurate lip-sync — Matharo speaks English at normal brisk 1.0x real-life conversational speed (145 WPM, natural human emotion and lively pacing, never speaking at reduced tempo) and says: Careful, Aneya. Keep acting like this and I might start believing you.. Ambient sound: Soft fabric rustle, electric quiet closeness. Strictly zero burned-in subtitles, zero on-screen text, zero watermarks, zero extra background people.
+```
+
+### 🎯 EP12_SH06 — GOLDEN SUNSET ROOFTOP BREATHER NEXT DAY (`6s` · `32s - 38s`)
+- **Attach Ingredients (`3/3`):** `@Matharo2026` (`CHAR_01D_matharo_2026_black_knit.png`) + `@Aneya2026` (`CHAR_02D_aneya_2026_velvet_dress.png`) + `@LOC10_SunsetRoof` (`LOC_10_campus_sunset_rooftop.png`)
+- **Recommended Model:** `Veo 3.1 - Lite` (`10` credits) · Set clip duration to **`6s`**
+- **Spoken Line (`1.0x` Normal Speed):** **Matharo:** *"Zero pain today. Guess my personal team doctor knows what she's doing."*
+
+```text
+Vertical 9:16 photorealistic 35mm live-action K-drama cinema set in Phnom Penh (fictional original character, no celebrities, no prominent people). SUBJECT COUNT LOCK: Strictly TWO people total in frame (@Matharo2026 left, @Aneya2026 right — zero background extras). CAMERA & 1.0x REAL-TIME BLOCKING: Wide-medium golden-hour shot tracking briskly toward both at the rooftop railing (that's where the camera is). At 1.0x real-time speed in warm 5:00 PM sunlight on @LOC10_SunsetRoof overlooking Phnom Penh, @Matharo2026 flexes his rested wrist pain-free and clinks a cold coffee can lightly against @Aneya2026's. All body movement, footsteps, hand gestures, and head turns happen at crisp 1.0x real-life human speed with natural physics and solid ground contact. AUDIO & SPEECH: Live on-camera dialogue with accurate lip-sync — Matharo speaks English at normal brisk 1.0x real-life conversational speed (145 WPM, natural human emotion and lively pacing, never speaking at reduced tempo) and says: Zero pain today. Guess my personal team doctor knows what she's doing.. Ambient sound: Crisp aluminum can clink, warm golden rooftop breeze. Strictly zero burned-in subtitles, zero on-screen text, zero watermarks, zero extra background people.
+```
+
+### 🎯 EP12_SH07 — TAKING A NEW SUNSET PHOTO — REPLACING THE PAST (`6s` · `38s - 44s`)
+- **Attach Ingredients (`3/3`):** `@Matharo2026` (`CHAR_01D_matharo_2026_black_knit.png`) + `@Aneya2026` (`CHAR_02D_aneya_2026_velvet_dress.png`) + `@LOC10_SunsetRoof` (`LOC_10_campus_sunset_rooftop.png`)
+- **Optional Vehicle/Prop Slot:** `@PROP04_Smartphone` (`references/props/PROP_04_black_smartphone.png`) — *QUEUED_BATCH_2*
+- **Recommended Model:** `Veo 3.1 - Fast` (`20` credits) · Set clip duration to **`6s`**
+- **Spoken Line (`1.0x` Normal Speed):** **Aneya:** *"Wait—you threw away our old sunset photo, didn't you? Don't you dare delete this one!"*
+
+```text
+Vertical 9:16 photorealistic 35mm live-action K-drama cinema set in Phnom Penh (fictional original character, no celebrities, no prominent people). SUBJECT COUNT LOCK: Strictly TWO people total in frame (@Matharo2026 and @Aneya2026 ONLY — zero extras). CAMERA & 1.0x REAL-TIME BLOCKING: Close two-shot facing both against the blazing orange sky on @LOC10_SunsetRoof (that's where the camera is). At 1.0x natural speed on @LOC10_SunsetRoof, @Matharo2026 raises his own phone this time and pulls @Aneya2026 smoothly against his shoulder as the camera shutter clicks. All body movement, footsteps, hand gestures, and head turns happen at crisp 1.0x real-life human speed with natural physics and solid ground contact. AUDIO & SPEECH: Live on-camera dialogue with accurate lip-sync — Aneya speaks English at normal brisk 1.0x real-life conversational speed (145 WPM, natural human emotion and lively pacing, never speaking at reduced tempo) and says: Wait—you threw away our old sunset photo, didn't you? Don't you dare delete this one!. Ambient sound: Crisp phone shutter click, warm joyful laugh. Strictly zero burned-in subtitles, zero on-screen text, zero watermarks, zero extra background people.
+```
+
+### 🎯 EP12_SH08 — EPISODE 12 CLIFFHANGER — PISETH PLANS SABOTAGE (`6s` · `44s - 50s`)
+- **Attach Ingredients (`2/3`):** `@Piseth` (`CHAR_03_piseth_suit.png`) + `@LOC09_GlassCafe` (`LOC_09_upscale_2026_cafe.png`)
+- **Optional Vehicle/Prop Slot:** `@PROP04_Smartphone` (`references/props/PROP_04_black_smartphone.png`) — *QUEUED_BATCH_2*
+- **Recommended Model:** `Veo 3.1 - Fast` (`20` credits) · Set clip duration to **`6s`**
+- **Spoken Line (`1.0x` Normal Speed):** **Piseth:** *"Think you can embarrass me and ride off happy? Let's see how Aneya handles a front-page scandal before his finals."*
+
+```text
+Vertical 9:16 photorealistic 35mm live-action K-drama cinema set in Phnom Penh (fictional original character, no celebrities, no prominent people). SUBJECT COUNT LOCK: Strictly ONE person total in frame (@Piseth ONLY — zero background patrons). CAMERA & 1.0x REAL-TIME BLOCKING: Tight low-key medium close-up on @Piseth glaring at his phone screen (that's where the camera is). Smash-cut to @Piseth alone at a dim corner table in @LOC09_GlassCafe staring bitterly at a viral fan photo of Matharo and Aneya together, tapping a contact to leak a fake scandal before finals. All body movement, footsteps, hand gestures, and head turns happen at crisp 1.0x real-life human speed with natural physics and solid ground contact. AUDIO & SPEECH: Live on-camera dialogue with accurate lip-sync — Piseth speaks English at normal brisk 1.0x real-life conversational speed (145 WPM, natural human emotion and lively pacing, never speaking at reduced tempo) and says: Think you can embarrass me and ride off happy? Let's see how Aneya handles a front-page scandal before his finals.. Ambient sound: Sharp phone tap, low ominous thriller pulse. Strictly zero burned-in subtitles, zero on-screen text, zero watermarks, zero extra background people.
+```

@@ -1,138 +1,96 @@
-# EP11 EPISODE FILE — Trial 3: Entering His World (វិញ្ញាសាទី៣៖ ចូលក្នុងពិភពរបស់គាត់)
-- **Era:** `2026` · **Approved Shots:** `9/9` (`12/12 PASS`)
-- **Storyboard:** `series/EP11_his_world/EP11_STORYBOARD.png`
+# 🎬 EP11 — His World (ពិភពលោករបស់គាត់)
 
-## [SHOT ID] `EP11_SC01_SH01`
-- **[Location]:** `LOC_07` (`locations/LOC_07_esports_practice_arena.png`)
-- **[Characters]:** `None (Architectural Establishing)`
-- **[Time & Light]:** Era `2026` · Mood `esports_cyan_2026`
-- **[Camera]:** `EWS` · Symmetrical Arena Establishing · Move: *Push down row of glowing RGB monitors* (`3.5s`)
-- **[Action & Emotion]:** Dark pro esports training room lined with matte-black desks, 240Hz monitors, and geometric cyan-and-purple LED light tubes.
-- **[Spoken Dialogue — KM]:** **MATHARO (VO):** វិញ្ញាសាទីបី៖ ចូលមកក្នុងពិភពរបស់បង។ ពិភពហ្គេមដែលពិសិដ្ឋធ្លាប់មើលងាយថាគ្មានអនាគត។
-- **[Spoken Dialogue — EN]:** **MATHARO (VO):** Trial 3: Step into my world—the exact gaming world Piseth once mocked as beneath her.
-- **[IMAGE PROMPT]:** EWS (Symmetrical Arena Establishing) in LOC_07 (2026). Dark pro esports training room lined with matte-black desks, 240Hz monitors, and geometric cyan-and-purple LED light tubes. Vertical 9:16 photorealistic 35mm cinema film frame, romantic Korean drama poster aesthetic set in modern Phnom Penh, Cambodia, natural skin texture, shallow depth of field, cinematic color grading, subtle 35mm film grain, zero camera stare, zero unwanted text or watermarks.
-- **[NEGATIVE PROMPT]:** anime, cartoon, CGI, 3D render, illustration, looking at camera, extra fingers, deformed hands, duplicate umbrella, wrong outfit, gibberish text, Hangul, watermarks, subtitles, collage, split-screen
-- **[References used]:** `locations/LOC_07_esports_practice_arena.png`
-- **[Video motion note]:** Push down row of glowing RGB monitors (3.5s). Maintain strict face, hair, and prop lock.
-- **[Continuity notes]:** LOC_07 architectural lock established.
-- **[12-Point QC Gate]:** `12/12 PASS` (All 12 checks verified)
+- **Era:** 2026 (Inside the Esports Arena & Jealousy Spark)
+- **Total Cuts:** `8` high-dopamine shots (`50s` crisp TikTok microdrama runtime)
+- **Google Flow Settings:** `Video` · `Ingredients to Video` · `Portrait (9:16)` · `x1` Output
+- **Credit Cost (`EP11`):** All `Lite` = **`80` credits** | Recommended `Hybrid` = **`160` credits** | All `Fast` = **`160` credits**
+- **Story Hook:** Aneya steps into Matharo's high-pressure pro-esports world for the first time, faces protective skepticism from Vuthy and sharp-tongued manager Sreymom, and proves her quiet devotion behind the scenes.
 
-## [SHOT ID] `EP11_SC01_SH02`
-- **[Location]:** `LOC_07` (`locations/LOC_07_esports_practice_arena.png`)
-- **[Characters]:** `CHAR_02C, CHAR_05, CHAR_01C`
-- **[Time & Light]:** Era `2026` · Mood `esports_cyan_2026`
-- **[Camera]:** `MFS` · Three-Quarter PC Station Three-Shot · Move: *Comedic push-in* (`4.5s`)
-- **[Action & Emotion]:** Aneya sits stiffly in her black velvet dress & pro headset staring intensely at the monitor while Vuthy facepalms and Matharo folds his arms.
-- **[Spoken Dialogue — KM]:** **ANEYA & MATHARO:** អានីយ៉ា៖ «ប៊ូតុងមួយណាជាស្គីលការពារ?!» · ម៉ាថារ៉ូ៖ «ស្លាប់បាត់ទៀតហើយ។ លើកទីប្រាំបី។»
-- **[Spoken Dialogue — EN]:** **ANEYA & MATHARO:** ANEYA: 'Wait—which key is shield again?!' · MATHARO: 'Dead again. That's eight times in ten minutes.'
-- **[IMAGE PROMPT]:** MFS (Three-Quarter PC Station Three-Shot) in LOC_07 (2026). Aneya sits stiffly in her black velvet dress & pro headset staring intensely at the monitor while Vuthy facepalms and Matharo folds his arms. Vertical 9:16 photorealistic 35mm cinema film frame, romantic Korean drama poster aesthetic set in modern Phnom Penh, Cambodia, natural skin texture, shallow depth of field, cinematic color grading, subtle 35mm film grain, zero camera stare, zero unwanted text or watermarks.
-- **[NEGATIVE PROMPT]:** anime, cartoon, CGI, 3D render, illustration, looking at camera, extra fingers, deformed hands, duplicate umbrella, wrong outfit, gibberish text, Hangul, watermarks, subtitles, collage, split-screen
-- **[References used]:** `locations/LOC_07_esports_practice_arena.png`, `characters/aneya_2026_master.png`, `characters/vuthy_master.png`, `characters/matharo_2026_master.png`
-- **[Video motion note]:** Comedic push-in (4.5s). Maintain strict face, hair, and prop lock.
-- **[Continuity notes]:** Fish-out-of-water comedy with strict CHAR_02C / CHAR_05 / CHAR_01C continuity.
-- **[12-Point QC Gate]:** `12/12 PASS` (All 12 checks verified)
+---
 
-## [SHOT ID] `EP11_SC01_SH03`
-- **[Location]:** `LOC_07` (`locations/LOC_07_esports_practice_arena.png`)
-- **[Characters]:** `CHAR_05`
-- **[Time & Light]:** Era `2026` · Mood `esports_cyan_2026`
-- **[Camera]:** `CU` · Reaction Close-Up — Vuthy's Disbelief · Move: *Head-shake groan* (`4.0s`)
-- **[Action & Emotion]:** Close-up on Vuthy rubbing his forehead in comedic agony under cyan LED glow.
-- **[Spoken Dialogue — KM]:** **VUTHY:** «ម៉ាថារ៉ូ អើយ! នាងសូម្បីតែដើរក្នុងផែនទីក៏វង្វេងដែរ! ឯងច្បាស់ទេថាឱ្យនាងហាត់ជាមួយក្រុមយើង?»
-- **[Spoken Dialogue — EN]:** **VUTHY:** 'Bro, she just walked straight into a wall! Are you sure she isn't sabotaging our rank on purpose?!'
-- **[IMAGE PROMPT]:** CU (Reaction Close-Up — Vuthy's Disbelief) in LOC_07 (2026). Close-up on Vuthy rubbing his forehead in comedic agony under cyan LED glow. Vertical 9:16 photorealistic 35mm cinema film frame, romantic Korean drama poster aesthetic set in modern Phnom Penh, Cambodia, natural skin texture, shallow depth of field, cinematic color grading, subtle 35mm film grain, zero camera stare, zero unwanted text or watermarks.
-- **[NEGATIVE PROMPT]:** anime, cartoon, CGI, 3D render, illustration, looking at camera, extra fingers, deformed hands, duplicate umbrella, wrong outfit, gibberish text, Hangul, watermarks, subtitles, collage, split-screen
-- **[References used]:** `locations/LOC_07_esports_practice_arena.png`, `characters/vuthy_master.png`
-- **[Video motion note]:** Head-shake groan (4.0s). Maintain strict face, hair, and prop lock.
-- **[Continuity notes]:** Establishes Vuthy's skepticism so his conversion in SH06 lands big.
-- **[12-Point QC Gate]:** `12/12 PASS` (All 12 checks verified)
+## 📦 Step 0 — Upload Only These Clean Studio/Location References Into Your Flow Project
 
-## [SHOT ID] `EP11_SC02_SH04`
-- **[Location]:** `LOC_07` (`locations/LOC_07_esports_practice_arena.png`)
-- **[Characters]:** `CHAR_02C`
-- **[Time & Light]:** Era `2026` · Mood `esports_cyan_2026`
-- **[Camera]:** `MS` · Late-Night Solo Desk Shot · Move: *Quiet respectful drift* (`4.5s`)
-- **[Action & Emotion]:** Alone under dim cyan LEDs, Aneya writes strategy notes into a kraft spiral notebook beside her glowing mechanical keyboard.
-- **[Spoken Dialogue — KM]:** **MATHARO (VO):** គ្រប់គ្នាគិតថានាងនឹងរត់ចោលត្រឹមថ្ងៃទីពីរ។ តែរាល់យប់ក្រោយគេទៅផ្ទះអស់ នាងនៅអង្គុយកត់ត្រាម្នាក់ឯងដល់ម៉ោង១២យប់។
-- **[Spoken Dialogue — EN]:** **MATHARO (VO):** Everyone bet she'd quit by day two. Instead, long after midnight, she stayed behind studying every map timer by hand.
-- **[IMAGE PROMPT]:** MS (Late-Night Solo Desk Shot) in LOC_07 (2026). Alone under dim cyan LEDs, Aneya writes strategy notes into a kraft spiral notebook beside her glowing mechanical keyboard. Vertical 9:16 photorealistic 35mm cinema film frame, romantic Korean drama poster aesthetic set in modern Phnom Penh, Cambodia, natural skin texture, shallow depth of field, cinematic color grading, subtle 35mm film grain, zero camera stare, zero unwanted text or watermarks.
-- **[NEGATIVE PROMPT]:** anime, cartoon, CGI, 3D render, illustration, looking at camera, extra fingers, deformed hands, duplicate umbrella, wrong outfit, gibberish text, Hangul, watermarks, subtitles, collage, split-screen
-- **[References used]:** `locations/LOC_07_esports_practice_arena.png`, `characters/aneya_2026_master.png`
-- **[Video motion note]:** Quiet respectful drift (4.5s). Maintain strict face, hair, and prop lock.
-- **[Continuity notes]:** PROP_02 spiral notebook callback — echoing Matharo's 2018 notebook!
-- **[12-Point QC Gate]:** `12/12 PASS` (All 12 checks verified)
+| Flow Tag | Reference File (Upload to Flow) | Why It Never Glitches |
+| :--- | :--- | :--- |
+| `@Aneya2026` | `references/characters/CHAR_02D_aneya_2026_velvet_dress.png` | Clean head-to-toe studio / empty 9:16 plate (0 extra people) |
+| `@Vuthy` | `references/characters/CHAR_05_vuthy_flannel.png` | Clean head-to-toe studio / empty 9:16 plate (0 extra people) |
+| `@LOC07_EsportsArena` | `references/locations/LOC_07_esports_practice_arena.png` | Clean head-to-toe studio / empty 9:16 plate (0 extra people) |
+| `@Matharo2026Jersey` | `references/characters/CHAR_01E_matharo_2026_esports_jersey.png` | Clean head-to-toe studio / empty 9:16 plate (0 extra people) |
+| `@Sreymom` | `references/characters/CHAR_06_sreymom_denim.png` | Clean head-to-toe studio / empty 9:16 plate (0 extra people) |
 
-## [SHOT ID] `EP11_SC02_SH05`
-- **[Location]:** `LOC_07` (`locations/LOC_07_esports_practice_arena.png`)
-- **[Characters]:** `CHAR_02C`
-- **[Time & Light]:** Era `2026` · Mood `esports_cyan_2026`
-- **[Camera]:** `MACRO` · Close-Up on Pen, Notes & Eyes · Move: *Rack focus from notebook page to determined eyes* (`4.0s`)
-- **[Action & Emotion]:** Close-up on Aneya gripping her pen over handwritten diagrams while checking the monitor replay with fierce concentration.
-- **[Spoken Dialogue — KM]:** **ANEYA (WHISPER):** «នាទីទី៣ ត្រូវទៅជួយផ្លូវកណ្តាលរបស់ម៉ាថារ៉ូ... អូនត្រូវតែចាំឱ្យអស់។»
-- **[Spoken Dialogue — EN]:** **ANEYA (WHISPER):** '3:00 minute rotation to guard Matharo's mid-lane... I have to get the timing right.'
-- **[IMAGE PROMPT]:** MACRO (Close-Up on Pen, Notes & Eyes) in LOC_07 (2026). Close-up on Aneya gripping her pen over handwritten diagrams while checking the monitor replay with fierce concentration. Vertical 9:16 photorealistic 35mm cinema film frame, romantic Korean drama poster aesthetic set in modern Phnom Penh, Cambodia, natural skin texture, shallow depth of field, cinematic color grading, subtle 35mm film grain, zero camera stare, zero unwanted text or watermarks.
-- **[NEGATIVE PROMPT]:** anime, cartoon, CGI, 3D render, illustration, looking at camera, extra fingers, deformed hands, duplicate umbrella, wrong outfit, gibberish text, Hangul, watermarks, subtitles, collage, split-screen
-- **[References used]:** `locations/LOC_07_esports_practice_arena.png`, `characters/aneya_2026_master.png`
-- **[Video motion note]:** Rack focus from notebook page to determined eyes (4.0s). Maintain strict face, hair, and prop lock.
-- **[Continuity notes]:** Shows she is learning HIS support role to protect him in-game.
-- **[12-Point QC Gate]:** `12/12 PASS` (All 12 checks verified)
+---
 
-## [SHOT ID] `EP11_SC03_SH06`
-- **[Location]:** `LOC_07` (`locations/LOC_07_esports_practice_arena.png`)
-- **[Characters]:** `CHAR_05, CHAR_02C, CHAR_01C`
-- **[Time & Light]:** Era `2026` · Mood `esports_cyan_2026`
-- **[Camera]:** `MFS` · Victory Celebration Three-Shot · Move: *Burst of triumphant energy* (`4.5s`)
-- **[Action & Emotion]:** Monitor flashes 'VICTORY'! Vuthy throws both fists up cheering behind thrilled Aneya while Matharo stands right beside her.
-- **[Spoken Dialogue — KM]:** **VUTHY:** «អូហូយ!! ជួយទាន់ពេលល្អណាស់ អានីយ៉ា!! យើងឈ្នះហើយវើយ!! ខ្ញុំសុំដកពាក្យមើលងាយវិញទាំងអស់!»
-- **[Spoken Dialogue — EN]:** **VUTHY:** 'NO WAY!! CLUTCH SAVE, ANEYA!! VICTORY!! Okay, I take back everything—she's officially one of us!'
-- **[IMAGE PROMPT]:** MFS (Victory Celebration Three-Shot) in LOC_07 (2026). Monitor flashes 'VICTORY'! Vuthy throws both fists up cheering behind thrilled Aneya while Matharo stands right beside her. Vertical 9:16 photorealistic 35mm cinema film frame, romantic Korean drama poster aesthetic set in modern Phnom Penh, Cambodia, natural skin texture, shallow depth of field, cinematic color grading, subtle 35mm film grain, zero camera stare, zero unwanted text or watermarks.
-- **[NEGATIVE PROMPT]:** anime, cartoon, CGI, 3D render, illustration, looking at camera, extra fingers, deformed hands, duplicate umbrella, wrong outfit, gibberish text, Hangul, watermarks, subtitles, collage, split-screen
-- **[References used]:** `locations/LOC_07_esports_practice_arena.png`, `characters/vuthy_master.png`, `characters/aneya_2026_master.png`, `characters/matharo_2026_master.png`
-- **[Video motion note]:** Burst of triumphant energy (4.5s). Maintain strict face, hair, and prop lock.
-- **[Continuity notes]:** Monitor cleanly displays 'VICTORY'; Vuthy officially won over.
-- **[12-Point QC Gate]:** `12/12 PASS` (All 12 checks verified)
+## 🚀 Step-by-Step One-by-One Shot Prompts (Copy & Paste Into Google Flow)
 
-## [SHOT ID] `EP11_SC03_SH07`
-- **[Location]:** `LOC_07` (`locations/LOC_07_esports_practice_arena.png`)
-- **[Characters]:** `CHAR_02C, CHAR_01C`
-- **[Time & Light]:** Era `2026` · Mood `esports_cyan_2026`
-- **[Camera]:** `MCU` · Two-Shot — His Hidden Micro-Smile · Move: *Slow push-in on Matharo's softened mouth* (`4.0s`)
-- **[Action & Emotion]:** Close framing on Aneya gasping in joy with headset around her neck while Matharo looks down at her with a faint, genuine smile.
-- **[Spoken Dialogue — KM]:** **MATHARO (VO):** ជាលើកដំបូងក្នុងរយៈពេលពីរឆ្នាំ... បងភ្លេចខ្លួនញញឹម ពេលឃើញនាងសប្បាយចិត្ត។
-- **[Spoken Dialogue — EN]:** **MATHARO (VO):** For the first time in two years... a real smile slipped past my guard watching her celebrate.
-- **[IMAGE PROMPT]:** MCU (Two-Shot — His Hidden Micro-Smile) in LOC_07 (2026). Close framing on Aneya gasping in joy with headset around her neck while Matharo looks down at her with a faint, genuine smile. Vertical 9:16 photorealistic 35mm cinema film frame, romantic Korean drama poster aesthetic set in modern Phnom Penh, Cambodia, natural skin texture, shallow depth of field, cinematic color grading, subtle 35mm film grain, zero camera stare, zero unwanted text or watermarks.
-- **[NEGATIVE PROMPT]:** anime, cartoon, CGI, 3D render, illustration, looking at camera, extra fingers, deformed hands, duplicate umbrella, wrong outfit, gibberish text, Hangul, watermarks, subtitles, collage, split-screen
-- **[References used]:** `locations/LOC_07_esports_practice_arena.png`, `characters/aneya_2026_master.png`, `characters/matharo_2026_master.png`
-- **[Video motion note]:** Slow push-in on Matharo's softened mouth (4.0s). Maintain strict face, hair, and prop lock.
-- **[Continuity notes]:** First crack in Matharo's 2026 ice armor.
-- **[12-Point QC Gate]:** `12/12 PASS` (All 12 checks verified)
+### 🎯 EP11_SH01 — COLD-OPEN BACKSTAGE ARRIVAL HOOK (`6s` · `00s - 06s`)
+- **Attach Ingredients (`3/3`):** `@Aneya2026` (`CHAR_02D_aneya_2026_velvet_dress.png`) + `@Vuthy` (`CHAR_05_vuthy_flannel.png`) + `@LOC07_EsportsArena` (`LOC_07_esports_practice_arena.png`)
+- **Recommended Model:** `Veo 3.1 - Fast` (`20` credits) · Set clip duration to **`6s`**
+- **Spoken Line (`1.0x` Normal Speed):** **Vuthy:** *"Whoa—Aneya?! Hold up, Captain's got playoffs this week. You're not here to mess with his head again, right?"*
 
-## [SHOT ID] `EP11_SC04_SH08`
-- **[Location]:** `LOC_10` (`locations/LOC_10_campus_sunset_rooftop.png`)
-- **[Characters]:** `None (Architectural Establishing)`
-- **[Time & Light]:** Era `2026` · Mood `esports_cyan_2026`
-- **[Camera]:** `EWS` · Sunset Rooftop Establishing · Move: *Wide golden horizon pan* (`3.5s`)
-- **[Action & Emotion]:** Weathered concrete rooftop with iron railing, steel stairwell access door, and panoramic orange sunset sky over Phnom Penh.
-- **[Spoken Dialogue — KM]:** **SFX / TRANSITION:** (ល្ងាចថ្ងៃដដែល នៅលើដំបូលអគារសាកលវិទ្យាល័យ ក្រោមមេឃពណ៌មាសទឹកក្រូច)
-- **[Spoken Dialogue — EN]:** **SFX / TRANSITION:** (That same evening at 5:30 PM — warm golden wind sweeps across the concrete campus rooftop)
-- **[IMAGE PROMPT]:** EWS (Sunset Rooftop Establishing) in LOC_10 (2026). Weathered concrete rooftop with iron railing, steel stairwell access door, and panoramic orange sunset sky over Phnom Penh. Vertical 9:16 photorealistic 35mm cinema film frame, romantic Korean drama poster aesthetic set in modern Phnom Penh, Cambodia, natural skin texture, shallow depth of field, cinematic color grading, subtle 35mm film grain, zero camera stare, zero unwanted text or watermarks.
-- **[NEGATIVE PROMPT]:** anime, cartoon, CGI, 3D render, illustration, looking at camera, extra fingers, deformed hands, duplicate umbrella, wrong outfit, gibberish text, Hangul, watermarks, subtitles, collage, split-screen
-- **[References used]:** `locations/LOC_10_campus_sunset_rooftop.png`
-- **[Video motion note]:** Wide golden horizon pan (3.5s). Maintain strict face, hair, and prop lock.
-- **[Continuity notes]:** LOC_10 architectural lock established — steel door right, railing left.
-- **[12-Point QC Gate]:** `12/12 PASS` (All 12 checks verified)
+```text
+Vertical 9:16 photorealistic 35mm live-action K-drama cinema set in Phnom Penh (fictional original character, no celebrities, no prominent people). SUBJECT COUNT LOCK: Strictly TWO people total in frame (@Aneya2026 holding warm lunch bag left, @Vuthy folding arms right — zero background extras). CAMERA & 1.0x REAL-TIME BLOCKING: Crisp medium two-shot in the lit backstage walkway of @LOC07_EsportsArena (that's where the camera is). At 1.0x real-time speed in @LOC07_EsportsArena, @Aneya2026 arrives carrying homemade ginger tea and lunch boxes right into @Vuthy, who blocks the doorway with a protective squint. All body movement, footsteps, hand gestures, and head turns happen at crisp 1.0x real-life human speed with natural physics and solid ground contact. AUDIO & SPEECH: Live on-camera dialogue with accurate lip-sync — Vuthy speaks English at normal brisk 1.0x real-life conversational speed (145 WPM, natural human emotion and lively pacing, never speaking at reduced tempo) and says: Whoa—Aneya?! Hold up, Captain's got playoffs this week. You're not here to mess with his head again, right?. Ambient sound: Arena bass hum through walls, brisk protective banter. Strictly zero burned-in subtitles, zero on-screen text, zero watermarks, zero extra background people.
+```
 
-## [SHOT ID] `EP11_SC04_SH09`
-- **[Location]:** `LOC_10` (`locations/LOC_10_campus_sunset_rooftop.png`)
-- **[Characters]:** `CHAR_04, CHAR_01C`
-- **[Time & Light]:** Era `2026` · Mood `esports_cyan_2026`
-- **[Camera]:** `MFS` · Golden-Backlit Rooftop Two-Shot · Move: *Slow dramatic push-in* (`4.5s`)
-- **[Action & Emotion]:** Beside the sunset iron railing, Chariya clutches her canvas tote strap with both hands, looking bravely up at tall Matharo.
-- **[Spoken Dialogue — KM]:** **CHARIYA:** «ម៉ាថារ៉ូ... ខ្ញុំឃើញបងចាប់ផ្តើមញញឹមម្តងទៀតហើយ។ មុនពេលយឺតពេល ខ្ញុំមានរឿងមួយក្នុងចិត្តរយៈពេលពីរឆ្នាំ ចង់ប្រាប់បង...»
-- **[Spoken Dialogue — EN]:** **CHARIYA:** 'Matharo... I can see your walls starting to come down for her. Before it's too late, there's something I've held inside for two years...'
-- **[IMAGE PROMPT]:** MFS (Golden-Backlit Rooftop Two-Shot) in LOC_10 (2026). Beside the sunset iron railing, Chariya clutches her canvas tote strap with both hands, looking bravely up at tall Matharo. Vertical 9:16 photorealistic 35mm cinema film frame, romantic Korean drama poster aesthetic set in modern Phnom Penh, Cambodia, natural skin texture, shallow depth of field, cinematic color grading, subtle 35mm film grain, zero camera stare, zero unwanted text or watermarks.
-- **[NEGATIVE PROMPT]:** anime, cartoon, CGI, 3D render, illustration, looking at camera, extra fingers, deformed hands, duplicate umbrella, wrong outfit, gibberish text, Hangul, watermarks, subtitles, collage, split-screen
-- **[References used]:** `locations/LOC_10_campus_sunset_rooftop.png`, `characters/chariya_master.png`, `characters/matharo_2026_master.png`
-- **[Video motion note]:** Slow dramatic push-in (4.5s). Maintain strict face, hair, and prop lock.
-- **[Continuity notes]:** Height lock 160cm Chariya vs 180cm Matharo; sets up EP12 confession.
-- **[12-Point QC Gate]:** `12/12 PASS` (All 12 checks verified)
+### 🎯 EP11_SH02 — ANEYA WINS VUTHY'S RESPECT WITH HONESTY (`6s` · `06s - 12s`)
+- **Attach Ingredients (`3/3`):** `@Aneya2026` (`CHAR_02D_aneya_2026_velvet_dress.png`) + `@Vuthy` (`CHAR_05_vuthy_flannel.png`) + `@LOC07_EsportsArena` (`LOC_07_esports_practice_arena.png`)
+- **Recommended Model:** `Veo 3.1 - Fast` (`20` credits) · Set clip duration to **`6s`**
+- **Spoken Line (`1.0x` Normal Speed):** **Aneya:** *"You kept him standing when I hurt him, Vuthy—thank you. I made an extra portion for you too."*
+
+```text
+Vertical 9:16 photorealistic 35mm live-action K-drama cinema set in Phnom Penh (fictional original character, no celebrities, no prominent people). SUBJECT COUNT LOCK: Strictly TWO people total in frame (@Aneya2026 and @Vuthy ONLY — zero extras). CAMERA & 1.0x REAL-TIME BLOCKING: Eye-level close two-shot favoring @Aneya2026 handing @Vuthy an extra box (that's where the camera is). At 1.0x natural speed, @Aneya2026 bows her head respectfully and hands @Vuthy his own labeled meal box too, catching him totally off guard. All body movement, footsteps, hand gestures, and head turns happen at crisp 1.0x real-life human speed with natural physics and solid ground contact. AUDIO & SPEECH: Live on-camera dialogue with accurate lip-sync — Aneya speaks English at normal brisk 1.0x real-life conversational speed (145 WPM, natural human emotion and lively pacing, never speaking at reduced tempo) and says: You kept him standing when I hurt him, Vuthy—thank you. I made an extra portion for you too.. Ambient sound: Paper bag rustle, Vuthy's surprised softened laugh. Strictly zero burned-in subtitles, zero on-screen text, zero watermarks, zero extra background people.
+```
+
+### 🎯 EP11_SH03 — SPARK OF JEALOUSY — SREYMOM & MATHARO STRATEGY TALK (`8s` · `12s - 20s`)
+- **Attach Ingredients (`3/3`):** `@Matharo2026Jersey` (`CHAR_01E_matharo_2026_esports_jersey.png`) + `@Sreymom` (`CHAR_06_sreymom_denim.png`) + `@LOC07_EsportsArena` (`LOC_07_esports_practice_arena.png`)
+- **Optional Vehicle/Prop Slot:** `@PROP05_GamingGear` (`references/props/PROP_05_pro_gaming_gear.png`) — *QUEUED_BATCH_2*
+- **Recommended Model:** `Veo 3.1 - Fast` (`20` credits) · Set clip duration to **`8s`**
+- **Spoken Line (`1.0x` Normal Speed):** **Sreymom:** *"Run that aggressive flank in Game Two and their captain won't breathe for ten minutes!"*
+
+```text
+Vertical 9:16 photorealistic 35mm live-action K-drama cinema set in Phnom Penh (fictional original character, no celebrities, no prominent people). SUBJECT COUNT LOCK: Strictly TWO people total in frame (@Matharo2026Jersey seated at rig, @Sreymom leaning close pointing at screen — zero extras). CAMERA & 1.0x REAL-TIME BLOCKING: Medium two-shot at the stage desk inside @LOC07_EsportsArena (that's where the camera is). At 1.0x real-time speed in @LOC07_EsportsArena, @Sreymom leans right beside @Matharo2026Jersey's shoulder pointing rapidly at draft replays on his monitor while both laugh over an inside team joke. All body movement, footsteps, hand gestures, and head turns happen at crisp 1.0x real-life human speed with natural physics and solid ground contact. AUDIO & SPEECH: Live on-camera dialogue with accurate lip-sync — Sreymom speaks English at normal brisk 1.0x real-life conversational speed (145 WPM, natural human emotion and lively pacing, never speaking at reduced tempo) and says: Run that aggressive flank in Game Two and their captain won't breathe for ten minutes!. Ambient sound: Fast mouse clicks, crisp team chemistry. Strictly zero burned-in subtitles, zero on-screen text, zero watermarks, zero extra background people.
+```
+
+### 🎯 EP11_SH04 — SREYMOM TESTS ANEYA FACE TO FACE (`6s` · `20s - 26s`)
+- **Attach Ingredients (`3/3`):** `@Aneya2026` (`CHAR_02D_aneya_2026_velvet_dress.png`) + `@Sreymom` (`CHAR_06_sreymom_denim.png`) + `@LOC07_EsportsArena` (`LOC_07_esports_practice_arena.png`)
+- **Recommended Model:** `Veo 3.1 - Fast` (`20` credits) · Set clip duration to **`6s`**
+- **Spoken Line (`1.0x` Normal Speed):** **Sreymom:** *"So you're the famous five PM girl. Matharo trained with a fever last year to get here—don't become his weakness."*
+
+```text
+Vertical 9:16 photorealistic 35mm live-action K-drama cinema set in Phnom Penh (fictional original character, no celebrities, no prominent people). SUBJECT COUNT LOCK: Strictly TWO people total in frame (@Aneya2026 left, @Sreymom right — zero background extras). CAMERA & 1.0x REAL-TIME BLOCKING: Sharp eye-level medium two-shot facing both women in @LOC07_EsportsArena (that's where the camera is). At 1.0x brisk pace, @Sreymom steps up to @Aneya2026 with cool manager authority, sizing her up from pearl earrings to heels. All body movement, footsteps, hand gestures, and head turns happen at crisp 1.0x real-life human speed with natural physics and solid ground contact. AUDIO & SPEECH: Live on-camera dialogue with accurate lip-sync — Sreymom speaks English at normal brisk 1.0x real-life conversational speed (145 WPM, natural human emotion and lively pacing, never speaking at reduced tempo) and says: So you're the famous five PM girl. Matharo trained with a fever last year to get here—don't become his weakness.. Ambient sound: Sharp arena corridor acoustics, tense beat. Strictly zero burned-in subtitles, zero on-screen text, zero watermarks, zero extra background people.
+```
+
+### 🎯 EP11_SH05 — ANEYA STANDS GRACEFUL & STEADY (`6s` · `26s - 32s`)
+- **Attach Ingredients (`3/3`):** `@Aneya2026` (`CHAR_02D_aneya_2026_velvet_dress.png`) + `@Sreymom` (`CHAR_06_sreymom_denim.png`) + `@LOC07_EsportsArena` (`LOC_07_esports_practice_arena.png`)
+- **Recommended Model:** `Veo 3.1 - Fast` (`20` credits) · Set clip duration to **`6s`**
+- **Spoken Line (`1.0x` Normal Speed):** **Aneya:** *"I'm not here to distract him before finals. Just tell him the ginger tea is hot for his wrist break."*
+
+```text
+Vertical 9:16 photorealistic 35mm live-action K-drama cinema set in Phnom Penh (fictional original character, no celebrities, no prominent people). SUBJECT COUNT LOCK: Strictly TWO people total in frame (@Sreymom shoulder right, @Aneya2026 sharp left — zero extras). CAMERA & 1.0x REAL-TIME BLOCKING: Tight close-up favoring @Aneya2026's composed warm gaze (that's where the camera is). At 1.0x real-time speed, @Aneya2026 doesn't get petty or defensive—she holds @Sreymom's gaze calmly and sets the warm ginger thermos neatly on the table. All body movement, footsteps, hand gestures, and head turns happen at crisp 1.0x real-life human speed with natural physics and solid ground contact. AUDIO & SPEECH: Live on-camera dialogue with accurate lip-sync — Aneya speaks English at normal brisk 1.0x real-life conversational speed (145 WPM, natural human emotion and lively pacing, never speaking at reduced tempo) and says: I'm not here to distract him before finals. Just tell him the ginger tea is hot for his wrist break.. Ambient sound: Thermos set cleanly on table, quiet earned respect on Sreymom's face. Strictly zero burned-in subtitles, zero on-screen text, zero watermarks, zero extra background people.
+```
+
+### 🎯 EP11_SH06 — MATHARO CATCHES UP TO HER IN THE HALLWAY (`6s` · `32s - 38s`)
+- **Attach Ingredients (`3/3`):** `@Matharo2026Jersey` (`CHAR_01E_matharo_2026_esports_jersey.png`) + `@Aneya2026` (`CHAR_02D_aneya_2026_velvet_dress.png`) + `@LOC07_EsportsArena` (`LOC_07_esports_practice_arena.png`)
+- **Recommended Model:** `Veo 3.1 - Fast` (`20` credits) · Set clip duration to **`6s`**
+- **Spoken Line (`1.0x` Normal Speed):** **Matharo:** *"Dropping food and sneaking out without saying hi? Since when are you scared of my manager?"*
+
+```text
+Vertical 9:16 photorealistic 35mm live-action K-drama cinema set in Phnom Penh (fictional original character, no celebrities, no prominent people). SUBJECT COUNT LOCK: Strictly TWO people total in frame (@Matharo2026Jersey and @Aneya2026 ONLY — zero extras). CAMERA & 1.0x REAL-TIME BLOCKING: Dynamic tracking medium two-shot as @Matharo2026Jersey jogs briskly up behind her (that's where the camera is). At 1.0x brisk speed in @LOC07_EsportsArena, @Matharo2026Jersey jogs three quick steps forward holding the ginger thermos and gently catches @Aneya2026's hand to turn her around. All body movement, footsteps, hand gestures, and head turns happen at crisp 1.0x real-life human speed with natural physics and solid ground contact. AUDIO & SPEECH: Live on-camera dialogue with accurate lip-sync — Matharo speaks English at normal brisk 1.0x real-life conversational speed (145 WPM, natural human emotion and lively pacing, never speaking at reduced tempo) and says: Dropping food and sneaking out without saying hi? Since when are you scared of my manager?. Ambient sound: Brisk sneaker steps, warm teasing baritone. Strictly zero burned-in subtitles, zero on-screen text, zero watermarks, zero extra background people.
+```
+
+### 🎯 EP11_SH07 — PLAYFUL JEALOUSY ADMISSION (`6s` · `38s - 44s`)
+- **Attach Ingredients (`3/3`):** `@Aneya2026` (`CHAR_02D_aneya_2026_velvet_dress.png`) + `@Matharo2026Jersey` (`CHAR_01E_matharo_2026_esports_jersey.png`) + `@LOC07_EsportsArena` (`LOC_07_esports_practice_arena.png`)
+- **Recommended Model:** `Veo 3.1 - Fast` (`20` credits) · Set clip duration to **`6s`**
+- **Spoken Line (`1.0x` Normal Speed):** **Aneya:** *"Okay fine—watching how smart and cool she looked next to your monitor made me a tiny bit jealous!"*
+
+```text
+Vertical 9:16 photorealistic 35mm live-action K-drama cinema set in Phnom Penh (fictional original character, no celebrities, no prominent people). SUBJECT COUNT LOCK: Strictly TWO people total in frame (@Matharo2026Jersey left, @Aneya2026 right — zero extras). CAMERA & 1.0x REAL-TIME BLOCKING: Warm close two-shot framing both smiling (that's where the camera is). At 1.0x natural speed, @Aneya2026 glances sideways with a tiny honest pout before laughing at herself as @Matharo2026Jersey grins. All body movement, footsteps, hand gestures, and head turns happen at crisp 1.0x real-life human speed with natural physics and solid ground contact. AUDIO & SPEECH: Live on-camera dialogue with accurate lip-sync — Aneya speaks English at normal brisk 1.0x real-life conversational speed (145 WPM, natural human emotion and lively pacing, never speaking at reduced tempo) and says: Okay fine—watching how smart and cool she looked next to your monitor made me a tiny bit jealous!. Ambient sound: Light genuine laugh from both. Strictly zero burned-in subtitles, zero on-screen text, zero watermarks, zero extra background people.
+```
+
+### 🎯 EP11_SH08 — EPISODE 11 HOOK — FRONT-ROW VIP TICKET (`6s` · `44s - 50s`)
+- **Attach Ingredients (`3/3`):** `@Matharo2026Jersey` (`CHAR_01E_matharo_2026_esports_jersey.png`) + `@Aneya2026` (`CHAR_02D_aneya_2026_velvet_dress.png`) + `@LOC07_EsportsArena` (`LOC_07_esports_practice_arena.png`)
+- **Recommended Model:** `Veo 3.1 - Fast` (`20` credits) · Set clip duration to **`6s`**
+- **Spoken Line (`1.0x` Normal Speed):** **Matharo:** *"Sreymom's like my sister. Sit front row Friday night—I want you watching when I defend that title."*
+
+```text
+Vertical 9:16 photorealistic 35mm live-action K-drama cinema set in Phnom Penh (fictional original character, no celebrities, no prominent people). SUBJECT COUNT LOCK: Strictly TWO people total in frame (@Matharo2026Jersey and @Aneya2026 ONLY — zero extras). CAMERA & 1.0x REAL-TIME BLOCKING: Tight chest-up two-shot as @Matharo2026Jersey slips a gold lanyard pass into her hand (that's where the camera is). At 1.0x real-time speed, @Matharo2026Jersey places a VIP player-family pass firmly into @Aneya2026's palm and taps it once. All body movement, footsteps, hand gestures, and head turns happen at crisp 1.0x real-life human speed with natural physics and solid ground contact. AUDIO & SPEECH: Live on-camera dialogue with accurate lip-sync — Matharo speaks English at normal brisk 1.0x real-life conversational speed (145 WPM, natural human emotion and lively pacing, never speaking at reduced tempo) and says: Sreymom's like my sister. Sit front row Friday night—I want you watching when I defend that title.. Ambient sound: Lanyard clasp clink, rising romantic pulse. Strictly zero burned-in subtitles, zero on-screen text, zero watermarks, zero extra background people.
+```

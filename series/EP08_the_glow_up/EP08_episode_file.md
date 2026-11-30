@@ -1,138 +1,101 @@
-# EP08 EPISODE FILE — The Glow-Up: 2026 (ការផ្លាស់ប្តូរឆ្នាំ២០២៦)
-- **Era:** `2025–2026` · **Approved Shots:** `9/9` (`12/12 PASS`)
-- **Storyboard:** `series/EP08_the_glow_up/EP08_STORYBOARD.png`
+# 🎬 EP08 — The Glow-Up (ការផ្លាស់ប្តូរដ៏អស្ចារ្យ)
 
-## [SHOT ID] `EP08_SC01_SH01`
-- **[Location]:** `LOC_07` (`locations/LOC_07_esports_practice_arena.png`)
-- **[Characters]:** `CHAR_01C, CHAR_05`
-- **[Time & Light]:** Era `2025–2026` · Mood `champion_teal_2026`
-- **[Camera]:** `MS` · Low-Angle Championship Hero Shot · Move: *Slow-motion golden confetti fall* (`5.0s`)
-- **[Action & Emotion]:** Under teal-and-gold arena spotlights and falling gold confetti, Matharo in his black ribbed sweater calmly lifts his headset off one ear while Vuthy roars behind.
-- **[Spoken Dialogue — KM]:** **MATHARO (VO):** ពីរឆ្នាំនៃការលត់ដំ។ ទីបំផុត ឈ្មោះរបស់បងបានឈរនៅលើកំពូលឆាកប្រកួតថ្នាក់ជាតិ។
-- **[Spoken Dialogue — EN]:** **MATHARO (VO):** Two years of iron discipline. Finally, our team stood at the top of the national championship stage.
-- **[IMAGE PROMPT]:** MS (Low-Angle Championship Hero Shot) in LOC_07 (2025–2026). Under teal-and-gold arena spotlights and falling gold confetti, Matharo in his black ribbed sweater calmly lifts his headset off one ear while Vuthy roars behind. Vertical 9:16 photorealistic 35mm cinema film frame, romantic Korean drama poster aesthetic set in modern Phnom Penh, Cambodia, natural skin texture, shallow depth of field, cinematic color grading, subtle 35mm film grain, zero camera stare, zero unwanted text or watermarks.
-- **[NEGATIVE PROMPT]:** anime, cartoon, CGI, 3D render, illustration, looking at camera, extra fingers, deformed hands, duplicate umbrella, wrong outfit, gibberish text, Hangul, watermarks, subtitles, collage, split-screen
-- **[References used]:** `locations/LOC_07_esports_practice_arena.png`, `characters/matharo_2026_master.png`, `characters/vuthy_master.png`
-- **[Video motion note]:** Slow-motion golden confetti fall (5.0s). Maintain strict face, hair, and prop lock.
-- **[Continuity notes]:** 100% continuity-fixed CHAR_01C black ribbed sweater matching viral phone photo!
-- **[12-Point QC Gate]:** `12/12 PASS` (All 12 checks verified)
+- **Era:** 2026 (Mid-Season Climax — Championship, Penthouse & Shocking Reunion)
+- **Total Cuts:** `8` high-dopamine shots (`50s` crisp TikTok microdrama runtime)
+- **Google Flow Settings:** `Video` · `Ingredients to Video` · `Portrait (9:16)` · `x1` Output
+- **Credit Cost (`EP08`):** All `Lite` = **`80` credits** | Recommended `Hybrid` = **`150` credits** | All `Fast` = **`160` credits**
+- **Story Hook:** Now 24, wealthy, composed, and a national esports champion living in a Phnom Penh skyline penthouse, Matharo steps into an upscale café during afternoon rain—and comes face-to-face with a stunned 23-year-old Aneya.
 
-## [SHOT ID] `EP08_SC01_SH02`
-- **[Location]:** `LOC_07` (`locations/LOC_07_esports_practice_arena.png`)
-- **[Characters]:** `CHAR_01C`
-- **[Time & Light]:** Era `2025–2026` · Mood `champion_teal_2026`
-- **[Camera]:** `CU` · 85mm Hero Close-Up — Ice Poise · Move: *Slow push-in through gold bokeh* (`4.0s`)
-- **[Action & Emotion]:** Tight hero close-up on 2026 Matharo: sharp jawline, dark curtain wolf-cut fringe, silver chain, unshakeable gaze.
-- **[Spoken Dialogue — KM]:** **MATHARO (VO):** មនុស្សគ្រប់គ្នាហ៊ោកញ្ជ្រៀវ។ ប៉ុន្តែក្នុងចិត្តបង ស្ងប់ស្ងាត់ដូចទឹកកក។
-- **[Spoken Dialogue — EN]:** **MATHARO (VO):** Ten thousand voices roared around us—yet inside my chest, everything was calm as ice.
-- **[IMAGE PROMPT]:** CU (85mm Hero Close-Up — Ice Poise) in LOC_07 (2025–2026). Tight hero close-up on 2026 Matharo: sharp jawline, dark curtain wolf-cut fringe, silver chain, unshakeable gaze. Vertical 9:16 photorealistic 35mm cinema film frame, romantic Korean drama poster aesthetic set in modern Phnom Penh, Cambodia, natural skin texture, shallow depth of field, cinematic color grading, subtle 35mm film grain, zero camera stare, zero unwanted text or watermarks.
-- **[NEGATIVE PROMPT]:** anime, cartoon, CGI, 3D render, illustration, looking at camera, extra fingers, deformed hands, duplicate umbrella, wrong outfit, gibberish text, Hangul, watermarks, subtitles, collage, split-screen
-- **[References used]:** `locations/LOC_07_esports_practice_arena.png`, `characters/matharo_2026_master.png`
-- **[Video motion note]:** Slow push-in through gold bokeh (4.0s). Maintain strict face, hair, and prop lock.
-- **[Continuity notes]:** Full CHAR_01C transformation complete.
-- **[12-Point QC Gate]:** `12/12 PASS` (All 12 checks verified)
+---
 
-## [SHOT ID] `EP08_SC01_SH03`
-- **[Location]:** `LOC_07` (`locations/LOC_07_esports_practice_arena.png`)
-- **[Characters]:** `CHAR_05`
-- **[Time & Light]:** Era `2025–2026` · Mood `champion_teal_2026`
-- **[Camera]:** `CU` · Reaction Close-Up — Vuthy's Joy · Move: *Energetic stadium shake* (`3.5s`)
-- **[Action & Emotion]:** Close-up on Vuthy pumping both fists in pure euphoria amid golden confetti.
-- **[Spoken Dialogue — KM]:** **VUTHY:** «យើងឈ្នះហើយវើយ ម៉ាថារ៉ូ!! ជើងឯកជារបស់ពួកយើងហើយ!!»
-- **[Spoken Dialogue — EN]:** **VUTHY:** 'WE DID IT, MATHARO!! THE TROPHY IS OURS!!'
-- **[IMAGE PROMPT]:** CU (Reaction Close-Up — Vuthy's Joy) in LOC_07 (2025–2026). Close-up on Vuthy pumping both fists in pure euphoria amid golden confetti. Vertical 9:16 photorealistic 35mm cinema film frame, romantic Korean drama poster aesthetic set in modern Phnom Penh, Cambodia, natural skin texture, shallow depth of field, cinematic color grading, subtle 35mm film grain, zero camera stare, zero unwanted text or watermarks.
-- **[NEGATIVE PROMPT]:** anime, cartoon, CGI, 3D render, illustration, looking at camera, extra fingers, deformed hands, duplicate umbrella, wrong outfit, gibberish text, Hangul, watermarks, subtitles, collage, split-screen
-- **[References used]:** `locations/LOC_07_esports_practice_arena.png`, `characters/vuthy_master.png`
-- **[Video motion note]:** Energetic stadium shake (3.5s). Maintain strict face, hair, and prop lock.
-- **[Continuity notes]:** Heartfelt payoff for Vuthy pushing him since dawn runs.
-- **[12-Point QC Gate]:** `12/12 PASS` (All 12 checks verified)
+## 📦 Step 0 — Upload Only These Clean Studio/Location References Into Your Flow Project
 
-## [SHOT ID] `EP08_SC02_SH04`
-- **[Location]:** `LOC_08` (`locations/LOC_08_matharo_2026_penthouse.png`)
-- **[Characters]:** `None (Architectural Establishing)`
-- **[Time & Light]:** Era `2025–2026` · Mood `champion_teal_2026`
-- **[Camera]:** `EWS` · High-Rise Night Skyline Establishing · Move: *Sleek crane glide toward window* (`3.5s`)
-- **[Action & Emotion]:** Minimalist high-rise glass apartment overlooking glittering blue-and-gold Phnom Penh city towers at night.
-- **[Spoken Dialogue — KM]:** **ON-SCREEN CARD / VO:** ឆ្នាំ២០២៦ — ទីក្រុងភ្នំពេញ។ បុរសថ្មី ជីវិតថ្មី។
-- **[Spoken Dialogue — EN]:** **ON-SCREEN CARD / VO:** 2026 — Phnom Penh. A new skyline, and a man who no longer begs to be chosen.
-- **[IMAGE PROMPT]:** EWS (High-Rise Night Skyline Establishing) in LOC_08 (2025–2026). Minimalist high-rise glass apartment overlooking glittering blue-and-gold Phnom Penh city towers at night. Vertical 9:16 photorealistic 35mm cinema film frame, romantic Korean drama poster aesthetic set in modern Phnom Penh, Cambodia, natural skin texture, shallow depth of field, cinematic color grading, subtle 35mm film grain, zero camera stare, zero unwanted text or watermarks.
-- **[NEGATIVE PROMPT]:** anime, cartoon, CGI, 3D render, illustration, looking at camera, extra fingers, deformed hands, duplicate umbrella, wrong outfit, gibberish text, Hangul, watermarks, subtitles, collage, split-screen
-- **[References used]:** `locations/LOC_08_matharo_2026_penthouse.png`
-- **[Video motion note]:** Sleek crane glide toward window (3.5s). Maintain strict face, hair, and prop lock.
-- **[Continuity notes]:** LOC_08 architectural lock: cold black-and-teal 2026 palette.
-- **[12-Point QC Gate]:** `12/12 PASS` (All 12 checks verified)
+| Flow Tag | Reference File (Upload to Flow) | Why It Never Glitches |
+| :--- | :--- | :--- |
+| `@Matharo2026Jersey` | `references/characters/CHAR_01E_matharo_2026_esports_jersey.png` | Clean head-to-toe studio / empty 9:16 plate (0 extra people) |
+| `@Sreymom` | `references/characters/CHAR_06_sreymom_denim.png` | Clean head-to-toe studio / empty 9:16 plate (0 extra people) |
+| `@LOC07_EsportsArena` | `references/locations/LOC_07_esports_practice_arena.png` | Clean head-to-toe studio / empty 9:16 plate (0 extra people) |
+| `@Matharo2026` | `references/characters/CHAR_01D_matharo_2026_black_knit.png` | Clean head-to-toe studio / empty 9:16 plate (0 extra people) |
+| `@LOC08_Penthouse` | `references/locations/LOC_08_matharo_2026_penthouse.png` | Clean head-to-toe studio / empty 9:16 plate (0 extra people) |
+| `@Aneya2026` | `references/characters/CHAR_02D_aneya_2026_velvet_dress.png` | Clean head-to-toe studio / empty 9:16 plate (0 extra people) |
+| `@Chariya` | `references/characters/CHAR_04_chariya_cardigan.png` | Clean head-to-toe studio / empty 9:16 plate (0 extra people) |
+| `@LOC09_GlassCafe` | `references/locations/LOC_09_upscale_2026_cafe.png` | Clean head-to-toe studio / empty 9:16 plate (0 extra people) |
 
-## [SHOT ID] `EP08_SC02_SH05`
-- **[Location]:** `LOC_08` (`locations/LOC_08_matharo_2026_penthouse.png`)
-- **[Characters]:** `CHAR_01C`
-- **[Time & Light]:** Era `2025–2026` · Mood `champion_teal_2026`
-- **[Camera]:** `MFS` · Three-Quarter Window Silhouette · Move: *Slow orbit around Matharo* (`4.5s`)
-- **[Action & Emotion]:** Matharo stands tall (180cm) in fitted black ribbed sweater and tailored trousers beside the glass skyline reflection, one hand in pocket.
-- **[Spoken Dialogue — KM]:** **MATHARO (VO):** ឆ្នាំ២០២៦ បងលែងជាក្មេងប្រុសដែលឈរចាំមនុស្សស្រីនៅលើជណ្តើរ ឬឈរហាលភ្លៀងទៀតហើយ។
-- **[Spoken Dialogue — EN]:** **MATHARO (VO):** By 2026, the boy who stood soaked in the rain holding an unwanted gift no longer existed.
-- **[IMAGE PROMPT]:** MFS (Three-Quarter Window Silhouette) in LOC_08 (2025–2026). Matharo stands tall (180cm) in fitted black ribbed sweater and tailored trousers beside the glass skyline reflection, one hand in pocket. Vertical 9:16 photorealistic 35mm cinema film frame, romantic Korean drama poster aesthetic set in modern Phnom Penh, Cambodia, natural skin texture, shallow depth of field, cinematic color grading, subtle 35mm film grain, zero camera stare, zero unwanted text or watermarks.
-- **[NEGATIVE PROMPT]:** anime, cartoon, CGI, 3D render, illustration, looking at camera, extra fingers, deformed hands, duplicate umbrella, wrong outfit, gibberish text, Hangul, watermarks, subtitles, collage, split-screen
-- **[References used]:** `locations/LOC_08_matharo_2026_penthouse.png`, `characters/matharo_2026_master.png`
-- **[Video motion note]:** Slow orbit around Matharo (4.5s). Maintain strict face, hair, and prop lock.
-- **[Continuity notes]:** Quiet authority, silver necklace catching subtle teal rim light.
-- **[12-Point QC Gate]:** `12/12 PASS` (All 12 checks verified)
+---
 
-## [SHOT ID] `EP08_SC02_SH06`
-- **[Location]:** `LOC_08` (`locations/LOC_08_matharo_2026_penthouse.png`)
-- **[Characters]:** `CHAR_01C`
-- **[Time & Light]:** Era `2025–2026` · Mood `champion_teal_2026`
-- **[Camera]:** `MACRO` · Over-Wrist Smartphone Insert · Move: *Notification slides up -> hold* (`4.5s`)
-- **[Action & Emotion]:** Macro close-up on his hand (silver link bracelet) holding his dark phone: 25K likes on his black-sweater stage photo, and comment 'Aneya: hi 🙂'.
-- **[Spoken Dialogue — KM]:** **MATHARO (VO):** រូបថតលើឆាករបស់បងល្បីពេញបណ្តាញសង្គម។ ហើយនៅខាងក្រោមនោះ មានខមិនដ៏ខ្លីមួយលោតឡើង...
-- **[Spoken Dialogue — EN]:** **MATHARO (VO):** My stage photo went viral overnight—and right at the bottom, one tiny familiar comment appeared...
-- **[IMAGE PROMPT]:** MACRO (Over-Wrist Smartphone Insert) in LOC_08 (2025–2026). Macro close-up on his hand (silver link bracelet) holding his dark phone: 25K likes on his black-sweater stage photo, and comment 'Aneya: hi 🙂'. Vertical 9:16 photorealistic 35mm cinema film frame, romantic Korean drama poster aesthetic set in modern Phnom Penh, Cambodia, natural skin texture, shallow depth of field, cinematic color grading, subtle 35mm film grain, zero camera stare, zero unwanted text or watermarks.
-- **[NEGATIVE PROMPT]:** anime, cartoon, CGI, 3D render, illustration, looking at camera, extra fingers, deformed hands, duplicate umbrella, wrong outfit, gibberish text, Hangul, watermarks, subtitles, collage, split-screen
-- **[References used]:** `locations/LOC_08_matharo_2026_penthouse.png`, `characters/matharo_2026_master.png`
-- **[Video motion note]:** Notification slides up -> hold (4.5s). Maintain strict face, hair, and prop lock.
-- **[Continuity notes]:** Exact wardrobe match between SH01 stage photo and SH06 phone screen!
-- **[12-Point QC Gate]:** `12/12 PASS` (All 12 checks verified)
+## 🚀 Step-by-Step One-by-One Shot Prompts (Copy & Paste Into Google Flow)
 
-## [SHOT ID] `EP08_SC03_SH07`
-- **[Location]:** `LOC_09` (`locations/LOC_09_upscale_2026_cafe.png`)
-- **[Characters]:** `None (Architectural Establishing)`
-- **[Time & Light]:** Era `2025–2026` · Mood `champion_teal_2026`
-- **[Camera]:** `EWS` · Glass-Café Dusk Establishing · Move: *Push through glass facade* (`3.5s`)
-- **[Action & Emotion]:** Upscale modern Phnom Penh café with black marble tables, taupe chairs, and warm amber globe pendants against cool dusk glass.
-- **[Spoken Dialogue — KM]:** **SFX / AMBIENCE:** (ល្ងាចថ្ងៃបន្ទាប់ នៅហាងកាហ្វេទំនើបមួយកណ្តាលក្រុង)
-- **[Spoken Dialogue — EN]:** **SFX / AMBIENCE:** (The following evening — soft jazz and espresso steam inside a glass-walled city café)
-- **[IMAGE PROMPT]:** EWS (Glass-Café Dusk Establishing) in LOC_09 (2025–2026). Upscale modern Phnom Penh café with black marble tables, taupe chairs, and warm amber globe pendants against cool dusk glass. Vertical 9:16 photorealistic 35mm cinema film frame, romantic Korean drama poster aesthetic set in modern Phnom Penh, Cambodia, natural skin texture, shallow depth of field, cinematic color grading, subtle 35mm film grain, zero camera stare, zero unwanted text or watermarks.
-- **[NEGATIVE PROMPT]:** anime, cartoon, CGI, 3D render, illustration, looking at camera, extra fingers, deformed hands, duplicate umbrella, wrong outfit, gibberish text, Hangul, watermarks, subtitles, collage, split-screen
-- **[References used]:** `locations/LOC_09_upscale_2026_cafe.png`
-- **[Video motion note]:** Push through glass facade (3.5s). Maintain strict face, hair, and prop lock.
-- **[Continuity notes]:** LOC_09 established for their first face-to-face reunion in two years.
-- **[12-Point QC Gate]:** `12/12 PASS` (All 12 checks verified)
+### 🎯 EP08_SH01 — COLD-OPEN CHAMPION TROPHY LIFT (`6s` · `00s - 06s`)
+- **Attach Ingredients (`3/3`):** `@Matharo2026Jersey` (`CHAR_01E_matharo_2026_esports_jersey.png`) + `@Sreymom` (`CHAR_06_sreymom_denim.png`) + `@LOC07_EsportsArena` (`LOC_07_esports_practice_arena.png`)
+- **Optional Vehicle/Prop Slot:** `@PROP06_GoldTrophy` (`references/props/PROP_06_gold_esports_trophy.png`) — *QUEUED_BATCH_2*
+- **Recommended Model:** `Veo 3.1 - Fast` (`20` credits) · Set clip duration to **`6s`**
+- **Spoken Line (`1.0x` Normal Speed):** **Sreymom:** *"National MVP and half-a-million sponsorship signed—take a bow, Matharo!"*
 
-## [SHOT ID] `EP08_SC03_SH08`
-- **[Location]:** `LOC_09` (`locations/LOC_09_upscale_2026_cafe.png`)
-- **[Characters]:** `CHAR_01C, CHAR_05, CHAR_02C`
-- **[Time & Light]:** Era `2025–2026` · Mood `champion_teal_2026`
-- **[Camera]:** `WS` · Deep-Focus Entrance Reveal · Move: *Door chime rings — Aneya turns* (`4.5s`)
-- **[Action & Emotion]:** Matharo and Vuthy step casually through the glass café entrance in the background as 2026 Aneya (black velvet dress, low bun) turns around in foreground.
-- **[Spoken Dialogue — KM]:** **VUTHY:** «ហេ ម៉ាថារ៉ូ... មើលតុខាងមុខនោះមើល៍ នោះជាអានីយ៉ាមែនទេ?»
-- **[Spoken Dialogue — EN]:** **VUTHY:** 'Whoa, Matharo... check the front marble table. Isn't that Aneya?'
-- **[IMAGE PROMPT]:** WS (Deep-Focus Entrance Reveal) in LOC_09 (2025–2026). Matharo and Vuthy step casually through the glass café entrance in the background as 2026 Aneya (black velvet dress, low bun) turns around in foreground. Vertical 9:16 photorealistic 35mm cinema film frame, romantic Korean drama poster aesthetic set in modern Phnom Penh, Cambodia, natural skin texture, shallow depth of field, cinematic color grading, subtle 35mm film grain, zero camera stare, zero unwanted text or watermarks.
-- **[NEGATIVE PROMPT]:** anime, cartoon, CGI, 3D render, illustration, looking at camera, extra fingers, deformed hands, duplicate umbrella, wrong outfit, gibberish text, Hangul, watermarks, subtitles, collage, split-screen
-- **[References used]:** `locations/LOC_09_upscale_2026_cafe.png`, `characters/matharo_2026_master.png`, `characters/vuthy_master.png`, `characters/aneya_2026_master.png`
-- **[Video motion note]:** Door chime rings — Aneya turns (4.5s). Maintain strict face, hair, and prop lock.
-- **[Continuity notes]:** CHAR_02C 2026 look introduced: sweetheart black velvet midi dress, pearl drop earrings, low bun.
-- **[12-Point QC Gate]:** `12/12 PASS` (All 12 checks verified)
+```text
+Vertical 9:16 photorealistic 35mm live-action K-drama cinema set in Phnom Penh (fictional original character, no celebrities, no prominent people). SUBJECT COUNT LOCK: Strictly TWO people total in frame (@Matharo2026Jersey center-left, @Sreymom applauding right — zero background extras). CAMERA & 1.0x REAL-TIME BLOCKING: Dynamic low-angle medium two-shot on the lit championship stage (that's where the camera is). At 1.0x real-time speed under golden stage lights in @LOC07_EsportsArena, @Matharo2026Jersey hoists a gleaming gold championship cup high with one arm while @Sreymom claps proudly beside him as golden confetti falls. All body movement, footsteps, hand gestures, and head turns happen at crisp 1.0x real-life human speed with natural physics and solid ground contact. AUDIO & SPEECH: Live on-camera dialogue with accurate lip-sync — Sreymom speaks English at normal brisk 1.0x real-life conversational speed (145 WPM, natural human emotion and lively pacing, never speaking at reduced tempo) and says: National MVP and half-a-million sponsorship signed—take a bow, Matharo!. Ambient sound: Confetti cannon pop, roaring arena celebration. Strictly zero burned-in subtitles, zero on-screen text, zero watermarks, zero extra background people.
+```
 
-## [SHOT ID] `EP08_SC03_SH09`
-- **[Location]:** `LOC_09` (`locations/LOC_09_upscale_2026_cafe.png`)
-- **[Characters]:** `CHAR_02C`
-- **[Time & Light]:** Era `2025–2026` · Mood `champion_teal_2026`
-- **[Camera]:** `CU` · Tight Stunned Close-Up — Aneya · Move: *Slow push-in on breathless shock* (`4.5s`)
-- **[Action & Emotion]:** Tight close-up on Aneya's parted lips, pearl drop earring, and wide, shaken eyes under warm pendant bokeh.
-- **[Spoken Dialogue — KM]:** **MATHARO (VO):** ពេលភ្នែកយើងប៉ះគ្នា បងឃើញយ៉ាងច្បាស់ក្នុងកែវភ្នែកនាង—នាងដឹងភ្លាម ថាក្មេងប្រុសឆ្នាំ២០២៤ បានស្លាប់បាត់ទៅហើយ។
-- **[Spoken Dialogue — EN]:** **MATHARO (VO):** The instant our eyes met, I saw it hit her—the boy who used to melt at her smile was completely gone.
-- **[IMAGE PROMPT]:** CU (Tight Stunned Close-Up — Aneya) in LOC_09 (2025–2026). Tight close-up on Aneya's parted lips, pearl drop earring, and wide, shaken eyes under warm pendant bokeh. Vertical 9:16 photorealistic 35mm cinema film frame, romantic Korean drama poster aesthetic set in modern Phnom Penh, Cambodia, natural skin texture, shallow depth of field, cinematic color grading, subtle 35mm film grain, zero camera stare, zero unwanted text or watermarks.
-- **[NEGATIVE PROMPT]:** anime, cartoon, CGI, 3D render, illustration, looking at camera, extra fingers, deformed hands, duplicate umbrella, wrong outfit, gibberish text, Hangul, watermarks, subtitles, collage, split-screen
-- **[References used]:** `locations/LOC_09_upscale_2026_cafe.png`, `characters/aneya_2026_master.png`
-- **[Video motion note]:** Slow push-in on breathless shock (4.5s). Maintain strict face, hair, and prop lock.
-- **[Continuity notes]:** End of EP08 cliffhanger.
-- **[12-Point QC Gate]:** `12/12 PASS` (All 12 checks verified)
+### 🎯 EP08_SH02 — 2026 SKYLINE PENTHOUSE MORNING (`6s` · `06s - 12s`)
+- **Attach Ingredients (`2/3`):** `@Matharo2026` (`CHAR_01D_matharo_2026_black_knit.png`) + `@LOC08_Penthouse` (`LOC_08_matharo_2026_penthouse.png`)
+- **Recommended Model:** `Veo 3.1 - Lite` (`10` credits) · Set clip duration to **`6s`**
+- **Spoken Line (`1.0x` Normal Speed):** **Matharo (VO):** *"New home, new life, and one unbreakable rule: I never chase anyone who walked away."*
+
+```text
+Vertical 9:16 photorealistic 35mm live-action K-drama cinema set in Phnom Penh (fictional original character, no celebrities, no prominent people). SUBJECT COUNT LOCK: Strictly ONE person total in frame (@Matharo2026 ONLY — zero extras). CAMERA & 1.0x REAL-TIME BLOCKING: Sleek medium tracking shot inside @LOC08_Penthouse facing @Matharo2026 (that's where the camera is). At 1.0x real-time speed in @LOC08_Penthouse overlooking the Phnom Penh skyline, 24-year-old @Matharo2026 in his fitted black ribbed knit sweater fastens his silver wrist bracelet cleanly, picks up his matte-black car key fob, and walks briskly TOWARD camera. All body movement, footsteps, hand gestures, and head turns happen at crisp 1.0x real-life human speed with natural physics and solid ground contact. AUDIO & SPEECH: Off-screen voiceover by Matharo speaking English at normal lively 1.0x real-life conversational speed (145 WPM, crisp natural cadence, never sluggish) says: New home, new life, and one unbreakable rule: I never chase anyone who walked away.. Ambient sound: Clean metallic key fob pickup, upscale minimalist room tone. Strictly zero burned-in subtitles, zero on-screen text, zero watermarks, zero extra background people.
+```
+
+### 🎯 EP08_SH03 — ANEYA IN 2026 — MATURE, QUIET, STILL CARRYING REGRET (`6s` · `12s - 18s`)
+- **Attach Ingredients (`3/3`):** `@Aneya2026` (`CHAR_02D_aneya_2026_velvet_dress.png`) + `@Chariya` (`CHAR_04_chariya_cardigan.png`) + `@LOC09_GlassCafe` (`LOC_09_upscale_2026_cafe.png`)
+- **Recommended Model:** `Veo 3.1 - Fast` (`20` credits) · Set clip duration to **`6s`**
+- **Spoken Line (`1.0x` Normal Speed):** **Chariya:** *"Aneya, look—Matharo's everywhere on Phnom Penh news today. You still haven't dated anyone in two years."*
+
+```text
+Vertical 9:16 photorealistic 35mm live-action K-drama cinema set in Phnom Penh (fictional original character, no celebrities, no prominent people). SUBJECT COUNT LOCK: Strictly TWO people total in frame (@Aneya2026 left in black velvet midi dress, @Chariya right — zero background patrons). CAMERA & 1.0x REAL-TIME BLOCKING: Refined eye-level medium two-shot by the rain-streaked glass window of @LOC09_GlassCafe (that's where the camera is). At 1.0x real-time speed inside @LOC09_GlassCafe, 23-year-old @Aneya2026 stirs her espresso quietly when @Chariya turns her smartphone screen toward her showing a trending clip of Matharo's championship win. All body movement, footsteps, hand gestures, and head turns happen at crisp 1.0x real-life human speed with natural physics and solid ground contact. AUDIO & SPEECH: Live on-camera dialogue with accurate lip-sync — Chariya speaks English at normal brisk 1.0x real-life conversational speed (145 WPM, natural human emotion and lively pacing, never speaking at reduced tempo) and says: Aneya, look—Matharo's everywhere on Phnom Penh news today. You still haven't dated anyone in two years.. Ambient sound: Soft porcelain spoon clink, gentle afternoon rain on glass. Strictly zero burned-in subtitles, zero on-screen text, zero watermarks, zero extra background people.
+```
+
+### 🎯 EP08_SH04 — ANEYA'S HONEST ADMISSION (`6s` · `18s - 24s`)
+- **Attach Ingredients (`2/3`):** `@Aneya2026` (`CHAR_02D_aneya_2026_velvet_dress.png`) + `@LOC09_GlassCafe` (`LOC_09_upscale_2026_cafe.png`)
+- **Recommended Model:** `Veo 3.1 - Fast` (`20` credits) · Set clip duration to **`6s`**
+- **Spoken Line (`1.0x` Normal Speed):** **Aneya:** *"He deserves every bit of it. Even if I never see him again, I'm glad he won—wait..."*
+
+```text
+Vertical 9:16 photorealistic 35mm live-action K-drama cinema set in Phnom Penh (fictional original character, no celebrities, no prominent people). SUBJECT COUNT LOCK: Strictly ONE person total in frame (@Aneya2026 ONLY — zero background extras). CAMERA & 1.0x REAL-TIME BLOCKING: Tight close-up on @Aneya2026 looking gently at the rain on the café glass (that's where the camera is). At 1.0x real-time speed, @Aneya2026 touches her pearl earring lightly with a bittersweet smile—then the café entrance bell chimes sharply behind camera and her eyes widen as she looks up. All body movement, footsteps, hand gestures, and head turns happen at crisp 1.0x real-life human speed with natural physics and solid ground contact. AUDIO & SPEECH: Live on-camera dialogue with accurate lip-sync — Aneya speaks English at normal brisk 1.0x real-life conversational speed (145 WPM, natural human emotion and lively pacing, never speaking at reduced tempo) and says: He deserves every bit of it. Even if I never see him again, I'm glad he won—wait.... Ambient sound: Crisp brass café door chime, sudden breathless pause. Strictly zero burned-in subtitles, zero on-screen text, zero watermarks, zero extra background people.
+```
+
+### 🎯 EP08_SH05 — THE HERO ENTRANCE — MATHARO STEPS IN FROM THE RAIN (`6s` · `24s - 30s`)
+- **Attach Ingredients (`2/3`):** `@Matharo2026` (`CHAR_01D_matharo_2026_black_knit.png`) + `@LOC09_GlassCafe` (`LOC_09_upscale_2026_cafe.png`)
+- **Optional Vehicle/Prop Slot:** `@PROP02_Umbrella` (`references/props/PROP_02_matte_black_umbrella.png`) — *QUEUED_BATCH_1*
+- **Recommended Model:** `Veo 3.1 - Fast` (`20` credits) · Set clip duration to **`6s`**
+- **Spoken Line (`1.0x` Normal Speed):** **Matharo:** *"One hot Americano to go, please."*
+
+```text
+Vertical 9:16 photorealistic 35mm live-action K-drama cinema set in Phnom Penh (fictional original character, no celebrities, no prominent people). SUBJECT COUNT LOCK: Strictly ONE person total in frame (@Matharo2026 ONLY — zero background patrons or duplicates). CAMERA & 1.0x REAL-TIME BLOCKING: Low-angle medium shot facing @Matharo2026 entering @LOC09_GlassCafe (that's where the camera is). At 1.0x crisp real-life speed inside @LOC09_GlassCafe, @Matharo2026 folds a sleek matte-black umbrella cleanly with one sharp flick of his wrist, steps forward TOWARD camera in his black knit sweater, and locks eyes straight across the room. All body movement, footsteps, hand gestures, and head turns happen at crisp 1.0x real-life human speed with natural physics and solid ground contact. AUDIO & SPEECH: Live on-camera dialogue with accurate lip-sync — Matharo speaks English at normal brisk 1.0x real-life conversational speed (145 WPM, natural human emotion and lively pacing, never speaking at reduced tempo) and says: One hot Americano to go, please.. Ambient sound: Sharp umbrella shake-and-strap snap, calm resonant baritone voice. Strictly zero burned-in subtitles, zero on-screen text, zero watermarks, zero extra background people.
+```
+
+### 🎯 EP08_SH06 — ANEYA STANDS UP STUNNED (`6s` · `30s - 36s`)
+- **Attach Ingredients (`3/3`):** `@Aneya2026` (`CHAR_02D_aneya_2026_velvet_dress.png`) + `@Matharo2026` (`CHAR_01D_matharo_2026_black_knit.png`) + `@LOC09_GlassCafe` (`LOC_09_upscale_2026_cafe.png`)
+- **Recommended Model:** `Veo 3.1 - Fast` (`20` credits) · Set clip duration to **`6s`**
+- **Spoken Line (`1.0x` Normal Speed):** **Aneya:** *"Matharo...? It really is you."*
+
+```text
+Vertical 9:16 photorealistic 35mm live-action K-drama cinema set in Phnom Penh (fictional original character, no celebrities, no prominent people). SUBJECT COUNT LOCK: Strictly TWO people total in frame (@Aneya2026 rising on left, @Matharo2026 standing calm on right — zero background extras). CAMERA & 1.0x REAL-TIME BLOCKING: Dramatic medium two-shot across the café aisle framing both at eye level (that's where the camera is). At 1.0x real-time speed inside @LOC09_GlassCafe, @Aneya2026 rises abruptly from her chair, fingers gripping the table edge in shock, while @Matharo2026 regards her with cool, unreadable composure. All body movement, footsteps, hand gestures, and head turns happen at crisp 1.0x real-life human speed with natural physics and solid ground contact. AUDIO & SPEECH: Live on-camera dialogue with accurate lip-sync — Aneya speaks English at normal brisk 1.0x real-life conversational speed (145 WPM, natural human emotion and lively pacing, never speaking at reduced tempo) and says: Matharo...? It really is you.. Ambient sound: Wooden café chair sliding back sharply, tense silence. Strictly zero burned-in subtitles, zero on-screen text, zero watermarks, zero extra background people.
+```
+
+### 🎯 EP08_SH07 — ICE-COLD POLITE DISTANCE (`6s` · `36s - 42s`)
+- **Attach Ingredients (`3/3`):** `@Matharo2026` (`CHAR_01D_matharo_2026_black_knit.png`) + `@Aneya2026` (`CHAR_02D_aneya_2026_velvet_dress.png`) + `@LOC09_GlassCafe` (`LOC_09_upscale_2026_cafe.png`)
+- **Recommended Model:** `Veo 3.1 - Fast` (`20` credits) · Set clip duration to **`6s`**
+- **Spoken Line (`1.0x` Normal Speed):** **Matharo:** *"Long time no see, Aneya. Take care of yourself."*
+
+```text
+Vertical 9:16 photorealistic 35mm live-action K-drama cinema set in Phnom Penh (fictional original character, no celebrities, no prominent people). SUBJECT COUNT LOCK: Strictly TWO people total in frame (@Aneya2026 shoulder left, @Matharo2026 sharp right — zero extras). CAMERA & 1.0x REAL-TIME BLOCKING: Tight over-the-shoulder shot past @Aneya2026 onto @Matharo2026's composed face (that's where the camera is). At 1.0x real-time speed, @Matharo2026 picks up his takeaway cup from the counter, gives @Aneya2026 a brief polite nod like a distant acquaintance, and turns briskly to leave. All body movement, footsteps, hand gestures, and head turns happen at crisp 1.0x real-life human speed with natural physics and solid ground contact. AUDIO & SPEECH: Live on-camera dialogue with accurate lip-sync — Matharo speaks English at normal brisk 1.0x real-life conversational speed (145 WPM, natural human emotion and lively pacing, never speaking at reduced tempo) and says: Long time no see, Aneya. Take care of yourself.. Ambient sound: Takeaway cup sleeve slide, cool measured footsteps. Strictly zero burned-in subtitles, zero on-screen text, zero watermarks, zero extra background people.
+```
+
+### 🎯 EP08_SH08 — MID-SEASON CLIFFHANGER — SHE RUNS AFTER HIM OUTSIDE (`8s` · `42s - 50s`)
+- **Attach Ingredients (`3/3`):** `@Aneya2026` (`CHAR_02D_aneya_2026_velvet_dress.png`) + `@Matharo2026` (`CHAR_01D_matharo_2026_black_knit.png`) + `@LOC09_GlassCafe` (`LOC_09_upscale_2026_cafe.png`)
+- **Optional Vehicle/Prop Slot:** `@VEH03_MatharoCoupe` (`references/vehicles/VEH_03_matharo_2026_matte_black_coupe.png`) — *QUEUED_BATCH_1*
+- **Recommended Model:** `Veo 3.1 - Fast` (`20` credits) · Set clip duration to **`8s`**
+- **Spoken Line (`1.0x` Normal Speed):** **Aneya:** *"Wait—don't walk away yet! Give me five minutes to apologize for that night, please!"*
+
+```text
+Vertical 9:16 photorealistic 35mm live-action K-drama cinema set in Phnom Penh (fictional original character, no celebrities, no prominent people). SUBJECT COUNT LOCK: Strictly TWO people total in frame (@Aneya2026 catching up on left, @Matharo2026 stopping half-turned on right — zero background pedestrians). CAMERA & 1.0x REAL-TIME BLOCKING: Urgent handheld medium two-shot just outside the rain-kissed glass café entrance (that's where the camera is). At 1.0x brisk speed outside @LOC09_GlassCafe, @Aneya2026 rushes two quick steps forward in her heels and catches the cuff of @Matharo2026's black knit sleeve before he steps to his car, eyes shining with two years of unspoken regret. All body movement, footsteps, hand gestures, and head turns happen at crisp 1.0x real-life human speed with natural physics and solid ground contact. AUDIO & SPEECH: Live on-camera dialogue with accurate lip-sync — Aneya speaks English at normal brisk 1.0x real-life conversational speed (145 WPM, natural human emotion and lively pacing, never speaking at reduced tempo) and says: Wait—don't walk away yet! Give me five minutes to apologize for that night, please!. Ambient sound: Quick heels clicking wet stone, sharp catch of knit fabric, light rain. Strictly zero burned-in subtitles, zero on-screen text, zero watermarks, zero extra background people.
+```

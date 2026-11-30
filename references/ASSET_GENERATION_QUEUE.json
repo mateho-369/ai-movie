@@ -1,0 +1,181 @@
+{
+  "note": "Queued clean studio/location plates ready to generate across the next turns (10-image per-turn platform cap).",
+  "turn_plus_1_batch_10": [
+    {
+      "id": "POSTER_01",
+      "path": "POSTER_SECOND_CHOICE_OFFICIAL.png",
+      "status": "QUEUED_BATCH_1_OFFER_OPTIONS_TRUE",
+      "offer_options": true,
+      "reference_images": [
+        "references/characters/CHAR_01D_matharo_2026_black_knit.png",
+        "references/characters/CHAR_02D_aneya_2026_velvet_dress.png",
+        "references/characters/CHAR_01A_matharo_2018_uniform.png"
+      ],
+      "generation_prompt": "Official prestige Korean-drama vertical theatrical series poster (9:16) for 'SECOND CHOICE', photorealistic 35mm cinema key art set in rainy golden-and-neon Phnom Penh. Dramatic split dual-era composition: in the upper foreground under moody night rain and glowing city bokeh, the handsome 24-year-old Asian man from CHAR_01D_matharo_2026_black_knit.png (wolf-cut hair, black knit sweater, calm powerful gaze) holds a matte-black umbrella half-turned beside the tearful, longing 23-year-old Asian woman from CHAR_02D_aneya_2026_velvet_dress.png (low bun with tendrils, pearl drop earrings, black velvet dress); softly blended in warm 5:00 PM golden-hour sunlight along the lower stairwell reflection is his younger 18-year-old self in glasses (CHAR_01A_matharo_2018_uniform.png) looking up the school stairs. Elegant metallic gold-and-ivory cinema title typography at the bottom reading 'SECOND CHOICE' with clean subtitle 'NEVER SOMEONE'S BACKUP TWICE'. Lush 35mm anamorphic bokeh, emotional prestige K-drama poster lighting."
+    },
+    {
+      "id": "CHAR_02E",
+      "flow_tag": "@Aneya2026Day",
+      "name": "Aneya (2026 · Cream Silk Day Blouse & Midi Skirt)",
+      "era": "2026",
+      "path": "references/characters/CHAR_02E_aneya_2026_day_blouse.png",
+      "status": "QUEUED_BATCH_1",
+      "fallback_ready_path": "references/characters/CHAR_02D_aneya_2026_velvet_dress.png",
+      "outfit": "Low bun with tendrils, pearl earrings, cream silk wrap blouse, black high-waisted midi skirt, black slingback heels",
+      "isolation": "Full-body head-to-shoes on solid warm-grey studio backdrop",
+      "generation_prompt": "Full-body head-to-toe studio character reference portrait (vertical 9:16) of the exact same elegant 23-year-old Asian woman from CHAR_02D_aneya_2026_velvet_dress.png, preserving her exact face, low bun with soft tendrils, and pearl drop earrings, on a plain solid warm-grey studio backdrop with visible floor. Outfit: cream silk long-sleeve wrap blouse tucked into a sleek black midi skirt, low black slingback heels, hands relaxed. Zero text or background objects."
+    },
+    {
+      "id": "LOC_11",
+      "flow_tag": "@LOC11_MatharoHouse",
+      "name": "Matharo's Humble Family Shophouse Courtyard & Gate",
+      "path": "references/locations/LOC_11_matharo_family_house_gate.png",
+      "fallback_ready_path": "references/locations/LOC_05_phnom_penh_shophouse_street.png",
+      "status": "QUEUED_BATCH_1",
+      "generation_prompt": "Empty unpopulated architectural location reference plate (vertical 9:16), photorealistic 35mm K-drama cinema set in Phnom Penh at golden dusk. Exterior front courtyard and open iron gate of a modest Cambodian two-story family shophouse home with tiled porch, potted bougainvillea, warm porch light, zero people, zero vehicles, zero text."
+    },
+    {
+      "id": "LOC_12",
+      "flow_tag": "@LOC12_AneyaVilla",
+      "name": "Aneya's Upscale Phnom Penh Villa Gate & Driveway",
+      "path": "references/locations/LOC_12_aneya_villa_house_driveway.png",
+      "fallback_ready_path": "references/locations/LOC_05_phnom_penh_shophouse_street.png",
+      "status": "QUEUED_BATCH_1",
+      "generation_prompt": "Empty unpopulated architectural location reference plate (vertical 9:16), photorealistic 35mm K-drama cinema set in Phnom Penh at rainy night. Exterior entrance gate and wet stone driveway of an upscale modern residential villa with warm wall sconces and tropical palms, zero people, zero cars, zero text."
+    },
+    {
+      "id": "LOC_13",
+      "flow_tag": "@LOC13_NightMarket",
+      "name": "Phnom Penh Glowing Night Market & Boba Street",
+      "path": "references/locations/LOC_13_phnom_penh_night_market.png",
+      "fallback_ready_path": "references/locations/LOC_05_phnom_penh_shophouse_street.png",
+      "status": "QUEUED_BATCH_1",
+      "generation_prompt": "Empty unpopulated architectural location reference plate (vertical 9:16), photorealistic 35mm K-drama cinema set in Phnom Penh at night. Atmospheric evening street-food and milk-tea market walkway lit by warm golden string bulbs, stainless drink stalls, colorful canopies, wet asphalt reflections, zero people, zero readable text."
+    },
+    {
+      "id": "LOC_14",
+      "flow_tag": "@LOC14_ConvenienceStore",
+      "name": "Rainy Night Convenience Store Neon Awning",
+      "path": "references/locations/LOC_14_rainy_convenience_store_front.png",
+      "fallback_ready_path": "references/locations/LOC_05_phnom_penh_shophouse_street.png",
+      "status": "QUEUED_BATCH_1",
+      "generation_prompt": "Empty unpopulated architectural location reference plate (vertical 9:16), photorealistic 35mm K-drama cinema. Modern glass-front convenience store warm glowing awning and sidewalk bench in gentle night rain, wet pavement reflections, zero people, zero readable brand signs or text."
+    },
+    {
+      "id": "VEH_01",
+      "flow_tag": "@VEH01_PisethSedan",
+      "name": "Piseth's Jet-Black Executive Luxury Sedan",
+      "path": "references/vehicles/VEH_01_piseth_black_luxury_sedan.png",
+      "status": "QUEUED_BATCH_1",
+      "generation_prompt": "Clean studio vehicle reference plate (vertical 9:16), photorealistic 35mm photography. Sleek jet-black modern executive luxury sedan (unbadged S-class silhouette, zero logos, blank dark plate) angled three-quarters on a clean dark charcoal studio floor, wet gloss finish, warm headlights on, zero people, zero text."
+    },
+    {
+      "id": "VEH_02",
+      "flow_tag": "@VEH02_StudentMoto",
+      "name": "Matharo's 2024 Matte-Navy Student Commuter Motorbike",
+      "path": "references/vehicles/VEH_02_matharo_2024_student_motorbike.png",
+      "status": "QUEUED_BATCH_1",
+      "generation_prompt": "Clean studio vehicle reference plate (vertical 9:16), photorealistic 35mm photography. Everyday matte-navy 125cc Southeast Asian urban commuter scooter motorbike parked cleanly on its kickstand on a plain neutral dark-grey studio floor, with two clean matte-black open-face helmets resting on the seat/mirror, zero brand stickers, zero people, zero text."
+    },
+    {
+      "id": "VEH_03",
+      "flow_tag": "@VEH03_MatharoCoupe",
+      "name": "Matharo's 2026 Matte-Black Champion Sport Coupe",
+      "path": "references/vehicles/VEH_03_matharo_2026_matte_black_coupe.png",
+      "status": "QUEUED_BATCH_1",
+      "generation_prompt": "Clean studio vehicle reference plate (vertical 9:16), photorealistic 35mm photography. Sleek 2026 matte-black luxury two-door grand-tourer sport coupe with sharp LED daytime running lights, unbadged clean grille, parked three-quarter angle on plain dark charcoal studio floor, zero people, zero text."
+    },
+    {
+      "id": "PROP_02",
+      "flow_tag": "@PROP02_Umbrella",
+      "name": "Classic Full-Size Matte-Black Rain Umbrella",
+      "path": "references/props/PROP_02_matte_black_umbrella.png",
+      "status": "QUEUED_BATCH_1",
+      "generation_prompt": "Clean isolated studio prop reference plate (vertical 9:16), photorealistic 35mm studio shot on plain neutral grey backdrop: an open classic full-size matte-black rain umbrella with fine water droplets on the canopy and a dark curved handle, zero logos or text."
+    }
+  ],
+  "turn_plus_2_batch_remaining": [
+    {
+      "id": "LOC_15",
+      "flow_tag": "@LOC15_TeamHouse",
+      "name": "Pro Esports Team Training Room",
+      "path": "references/locations/LOC_15_pro_esports_training_house.png",
+      "fallback_ready_path": "references/locations/LOC_07_esports_practice_arena.png",
+      "status": "QUEUED_BATCH_2",
+      "generation_prompt": "Empty unpopulated architectural location reference plate (vertical 9:16), photorealistic 35mm K-drama cinema. Sleek modern pro-esports gaming house practice room with five dual-monitor RGB gaming desks in a row, black ergonomic chairs, glass partition wall, zero people, zero text."
+    },
+    {
+      "id": "LOC_16",
+      "flow_tag": "@LOC16_RooftopDining",
+      "name": "Luxury Phnom Penh Skybar & Rooftop Restaurant",
+      "path": "references/locations/LOC_16_skybar_rooftop_restaurant.png",
+      "fallback_ready_path": "references/locations/LOC_09_upscale_2026_cafe.png",
+      "status": "QUEUED_BATCH_2",
+      "generation_prompt": "Empty unpopulated architectural location reference plate (vertical 9:16), photorealistic 35mm K-drama cinema. Upscale open-air Phnom Penh rooftop restaurant table for two with warm candle lamp overlooking glowing city skyline and river at night, zero people, zero text."
+    },
+    {
+      "id": "VEH_04",
+      "flow_tag": "@VEH04_LuxuryCarInterior",
+      "name": "Rainy Night Luxury Car Leather Cabin Interior",
+      "path": "references/vehicles/VEH_04_luxury_car_rainy_interior.png",
+      "status": "QUEUED_BATCH_2",
+      "generation_prompt": "Empty interior reference plate (vertical 9:16), photorealistic 35mm cinema. Sleek black leather luxury car front cabin at night with raindrops glistening on the windshield and blurred warm city bokeh outside, ambient dashboard glow, empty driver and passenger seats, zero people, zero text."
+    },
+    {
+      "id": "PROP_01",
+      "flow_tag": "@PROP01_Notebook",
+      "name": "Sky-Blue Study Book & Kraft Confession Notebook",
+      "path": "references/props/PROP_01_textbook_and_kraft_notebook.png",
+      "status": "QUEUED_BATCH_2",
+      "generation_prompt": "Clean isolated studio prop reference plate (vertical 9:16), photorealistic 35mm macro studio shot on plain neutral grey surface: a clean sky-blue hardcover study book stacked neatly with a warm brown kraft-paper notebook and black pen, zero text or letters on covers."
+    },
+    {
+      "id": "PROP_03",
+      "flow_tag": "@PROP03_BobaCups",
+      "name": "Two Iced Brown-Sugar Boba Milk Tea Cups",
+      "path": "references/props/PROP_03_iced_boba_milk_tea_pair.png",
+      "status": "QUEUED_BATCH_2",
+      "generation_prompt": "Clean isolated studio prop reference plate (vertical 9:16), photorealistic 35mm studio shot on clean wooden counter against plain dark backdrop: two clear cups of iced brown-sugar boba milk tea with dark tapioca pearls, ice cubes, cold condensation droplets, and black wide straws, zero brand logos or text."
+    },
+    {
+      "id": "PROP_04",
+      "flow_tag": "@PROP04_Smartphone",
+      "name": "Sleek Matte-Black Smartphone (Glowing Chat UI)",
+      "path": "references/props/PROP_04_black_smartphone.png",
+      "status": "QUEUED_BATCH_2",
+      "generation_prompt": "Clean isolated studio prop reference plate (vertical 9:16), photorealistic 35mm studio shot on dark matte surface: sleek modern black smartphone with soft glowing dark-mode chat bubbles (abstract clean rounded shapes, strictly zero readable letters or numbers)."
+    },
+    {
+      "id": "PROP_05",
+      "flow_tag": "@PROP05_GamingGear",
+      "name": "Pro Wireless Headset & RGB Mechanical Keyboard",
+      "path": "references/props/PROP_05_pro_gaming_gear.png",
+      "status": "QUEUED_BATCH_2",
+      "generation_prompt": "Clean isolated studio prop reference plate (vertical 9:16), photorealistic 35mm studio shot on dark charcoal desk surface: matte-black pro wireless over-ear gaming headset beside a compact RGB mechanical keyboard and ultralight black gaming mouse, zero brand text."
+    },
+    {
+      "id": "PROP_06",
+      "flow_tag": "@PROP06_GoldTrophy",
+      "name": "2026 Gold & Crystal Esports Championship Trophy",
+      "path": "references/props/PROP_06_gold_esports_trophy.png",
+      "status": "QUEUED_BATCH_2",
+      "generation_prompt": "Clean isolated studio prop reference plate (vertical 9:16), photorealistic 35mm studio shot on dark charcoal pedestal: tall gleaming brushed-gold andfaceted crystal esports championship cup trophy catching warm rim light, zero engraved text or letters."
+    },
+    {
+      "id": "PROP_07",
+      "flow_tag": "@PROP07_SunsetFrame",
+      "name": "Walnut Desk Frame with Sunset Silhouette Photo",
+      "path": "references/props/PROP_07_wooden_sunset_photo_frame.png",
+      "status": "QUEUED_BATCH_2",
+      "generation_prompt": "Clean isolated studio prop reference plate (vertical 9:16), photorealistic 35mm studio shot on neutral dark surface: minimalist warm walnut tabletop picture frame holding a warm golden-orange riverside sunset landscape print, zero people, zero text."
+    },
+    {
+      "id": "PROP_08",
+      "flow_tag": "@PROP08_RoseBouquet",
+      "name": "Piseth's Luxury Black-Wrapped Red Rose Bouquet",
+      "path": "references/props/PROP_08_red_rose_bouquet.png",
+      "status": "QUEUED_BATCH_2",
+      "generation_prompt": "Clean isolated studio prop reference plate (vertical 9:16), photorealistic 35mm studio shot on plain neutral charcoal backdrop: opulent bouquet of two dozen deep velvet-red roses wrapped in matte-black florist paper with a crimson satin ribbon, zero text."
+    }
+  ]
+}

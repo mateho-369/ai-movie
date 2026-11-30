@@ -1,138 +1,103 @@
-# EP02 EPISODE FILE — Six Years Later: The Request (៦ឆ្នាំក្រោយ៖ សំណើមិត្តភាព)
-- **Era:** `2024` · **Approved Shots:** `9/9` (`12/12 PASS`)
-- **Storyboard:** `series/EP02_six_years_later/EP02_STORYBOARD.png`
+# 🎬 EP02 — Six Years Later (ប្រាំមួយឆ្នាំក្រោយមក)
 
-## [SHOT ID] `EP02_SC01_SH01`
-- **[Location]:** `LOC_02` (`locations/LOC_02_matharo_gamer_room.png`)
-- **[Characters]:** `None (Architectural Establishing)`
-- **[Time & Light]:** Era `2024` · Mood `rgb_night_2024`
-- **[Camera]:** `EWS` · Wide Interior Establishing · Move: *Slow dolly into RGB desk glow* (`4.0s`)
-- **[Action & Emotion]:** Matharo's cozy small bedroom hums with purple-and-blue RGB PC fans, gaming monitor glow, dark loveseat, and wooden desk.
-- **[Spoken Dialogue — KM]:** **ON-SCREEN CARD / VO:** ឆ្នាំ២០២៤ — ប្រាំមួយឆ្នាំក្រោយមក។ និស្សិតឆ្នាំទី២ នៅភ្នំពេញ។
-- **[Spoken Dialogue — EN]:** **ON-SCREEN CARD / VO:** 2024 — Six years later. Second-year university night in Phnom Penh.
-- **[IMAGE PROMPT]:** EWS (Wide Interior Establishing) in LOC_02 (2024). Matharo's cozy small bedroom hums with purple-and-blue RGB PC fans, gaming monitor glow, dark loveseat, and wooden desk. Vertical 9:16 photorealistic 35mm cinema film frame, romantic Korean drama poster aesthetic set in modern Phnom Penh, Cambodia, natural skin texture, shallow depth of field, cinematic color grading, subtle 35mm film grain, zero camera stare, zero unwanted text or watermarks.
-- **[NEGATIVE PROMPT]:** anime, cartoon, CGI, 3D render, illustration, looking at camera, extra fingers, deformed hands, duplicate umbrella, wrong outfit, gibberish text, Hangul, watermarks, subtitles, collage, split-screen
-- **[References used]:** `locations/LOC_02_matharo_gamer_room.png`
-- **[Video motion note]:** Slow dolly into RGB desk glow (4.0s). Maintain strict face, hair, and prop lock.
-- **[Continuity notes]:** LOC_02 architectural lock: cool violet/blue RGB contrast after 2018 warm gold.
-- **[12-Point QC Gate]:** `12/12 PASS` (All 12 checks verified)
+- **Era:** 2024 (Midnight Reconnection & First Campus Coffee)
+- **Total Cuts:** `8` high-dopamine shots (`52s` crisp TikTok microdrama runtime)
+- **Google Flow Settings:** `Video` · `Ingredients to Video` · `Portrait (9:16)` · `x1` Output
+- **Credit Cost (`EP02`):** All `Lite` = **`80` credits** | Recommended `Hybrid` = **`140` credits** | All `Fast` = **`160` credits**
+- **Story Hook:** Aneya messages Matharo first at midnight remembering him as the 5:00 PM stairs boy; Vuthy hypes him up, and Matharo rides his student motorbike to meet Aneya face-to-face after six years.
 
-## [SHOT ID] `EP02_SC01_SH02`
-- **[Location]:** `LOC_02` (`locations/LOC_02_matharo_gamer_room.png`)
-- **[Characters]:** `CHAR_01B`
-- **[Time & Light]:** Era `2024` · Mood `rgb_night_2024`
-- **[Camera]:** `MS` · Front Medium Shot · Move: *Sudden buzz — snap focus onto Matharo* (`4.5s`)
-- **[Action & Emotion]:** 20-year-old Matharo in his heather-grey hoodie with black gaming headset around his neck freezes, blue phone light illuminating his face.
-- **[Spoken Dialogue — KM]:** **MATHARO (VO):** ម៉ោង១១យប់ បន្ទាប់ពីលេងហ្គេមចប់ ទូរស័ព្ទបងញ័រឡើង។ បងស្ទើរតែមិនជឿភ្នែកខ្លួនឯង។
-- **[Spoken Dialogue — EN]:** **MATHARO (VO):** 11:00 PM after a ranked match. My phone buzzed once—and my breath stopped.
-- **[IMAGE PROMPT]:** MS (Front Medium Shot) in LOC_02 (2024). 20-year-old Matharo in his heather-grey hoodie with black gaming headset around his neck freezes, blue phone light illuminating his face. Vertical 9:16 photorealistic 35mm cinema film frame, romantic Korean drama poster aesthetic set in modern Phnom Penh, Cambodia, natural skin texture, shallow depth of field, cinematic color grading, subtle 35mm film grain, zero camera stare, zero unwanted text or watermarks.
-- **[NEGATIVE PROMPT]:** anime, cartoon, CGI, 3D render, illustration, looking at camera, extra fingers, deformed hands, duplicate umbrella, wrong outfit, gibberish text, Hangul, watermarks, subtitles, collage, split-screen
-- **[References used]:** `locations/LOC_02_matharo_gamer_room.png`, `characters/matharo_2024_gamer.png`
-- **[Video motion note]:** Sudden buzz — snap focus onto Matharo (4.5s). Maintain strict face, hair, and prop lock.
-- **[Continuity notes]:** CHAR_01B lock: no glasses, softer curtain hair, silver chain bracelet, grey hoodie.
-- **[12-Point QC Gate]:** `12/12 PASS` (All 12 checks verified)
+---
 
-## [SHOT ID] `EP02_SC01_SH03`
-- **[Location]:** `LOC_02` (`locations/LOC_02_matharo_gamer_room.png`)
-- **[Characters]:** `CHAR_01B`
-- **[Time & Light]:** Era `2024` · Mood `rgb_night_2024`
-- **[Camera]:** `CU` · 85mm Tight Eye Close-Up · Move: *Subtle push-in on stunned eyes* (`4.0s`)
-- **[Action & Emotion]:** Close-up on Matharo's wide, disbelieving eyes reflecting cool cyan smartphone light in the dark RGB room.
-- **[Spoken Dialogue — KM]:** **MATHARO:** «...អានីយ៉ា? ពិតជានាងមែនឬ?»
-- **[Spoken Dialogue — EN]:** **MATHARO:** '...Aneya? Is that really her?'
-- **[IMAGE PROMPT]:** CU (85mm Tight Eye Close-Up) in LOC_02 (2024). Close-up on Matharo's wide, disbelieving eyes reflecting cool cyan smartphone light in the dark RGB room. Vertical 9:16 photorealistic 35mm cinema film frame, romantic Korean drama poster aesthetic set in modern Phnom Penh, Cambodia, natural skin texture, shallow depth of field, cinematic color grading, subtle 35mm film grain, zero camera stare, zero unwanted text or watermarks.
-- **[NEGATIVE PROMPT]:** anime, cartoon, CGI, 3D render, illustration, looking at camera, extra fingers, deformed hands, duplicate umbrella, wrong outfit, gibberish text, Hangul, watermarks, subtitles, collage, split-screen
-- **[References used]:** `locations/LOC_02_matharo_gamer_room.png`, `characters/matharo_2024_gamer.png`
-- **[Video motion note]:** Subtle push-in on stunned eyes (4.0s). Maintain strict face, hair, and prop lock.
-- **[Continuity notes]:** Six years of buried memory waking up in a single glance.
-- **[12-Point QC Gate]:** `12/12 PASS` (All 12 checks verified)
+## 📦 Step 0 — Upload Only These Clean Studio/Location References Into Your Flow Project
 
-## [SHOT ID] `EP02_SC01_SH04`
-- **[Location]:** `LOC_02` (`locations/LOC_02_matharo_gamer_room.png`)
-- **[Characters]:** `CHAR_01B`
-- **[Time & Light]:** Era `2024` · Mood `rgb_night_2024`
-- **[Camera]:** `MACRO` · Over-Hand Phone Insert · Move: *Thumb trembles above Accept button* (`4.5s`)
-- **[Action & Emotion]:** Macro close-up on his smartphone screen showing 'Aneya' with her smiling portrait and blue 'Accept' / grey 'Delete' buttons.
-- **[Spoken Dialogue — KM]:** **MATHARO (VO):** ឈ្មោះតែមួយ។ មុខមាត់ដដែលពីជណ្តើរឆ្នាំ២០១៨។ ម្រាមដៃបងញ័រ ពេលចុចពាក្យថា Accept។
-- **[Spoken Dialogue — EN]:** **MATHARO (VO):** The exact name. The exact girl from the 2018 stairs. My thumb shook as I tapped Accept.
-- **[IMAGE PROMPT]:** MACRO (Over-Hand Phone Insert) in LOC_02 (2024). Macro close-up on his smartphone screen showing 'Aneya' with her smiling portrait and blue 'Accept' / grey 'Delete' buttons. Vertical 9:16 photorealistic 35mm cinema film frame, romantic Korean drama poster aesthetic set in modern Phnom Penh, Cambodia, natural skin texture, shallow depth of field, cinematic color grading, subtle 35mm film grain, zero camera stare, zero unwanted text or watermarks.
-- **[NEGATIVE PROMPT]:** anime, cartoon, CGI, 3D render, illustration, looking at camera, extra fingers, deformed hands, duplicate umbrella, wrong outfit, gibberish text, Hangul, watermarks, subtitles, collage, split-screen
-- **[References used]:** `locations/LOC_02_matharo_gamer_room.png`, `characters/matharo_2024_gamer.png`
-- **[Video motion note]:** Thumb trembles above Accept button (4.5s). Maintain strict face, hair, and prop lock.
-- **[Continuity notes]:** PROP_05 smartphone screen clean English UI; exact CHAR_02B portrait.
-- **[12-Point QC Gate]:** `12/12 PASS` (All 12 checks verified)
+| Flow Tag | Reference File (Upload to Flow) | Why It Never Glitches |
+| :--- | :--- | :--- |
+| `@Matharo2024` | `references/characters/CHAR_01B_matharo_2024_hoodie.png` | Clean head-to-toe studio / empty 9:16 plate (0 extra people) |
+| `@LOC02_GamerRoom` | `references/locations/LOC_02_matharo_gamer_room.png` | Clean head-to-toe studio / empty 9:16 plate (0 extra people) |
+| `@Aneya2024` | `references/characters/CHAR_02B_aneya_2024_blue_dress.png` | Clean head-to-toe studio / empty 9:16 plate (0 extra people) |
+| `@LOC03_AneyaRoom` | `references/locations/LOC_03_aneya_bedroom.png` | Clean head-to-toe studio / empty 9:16 plate (0 extra people) |
+| `@Vuthy` | `references/characters/CHAR_05_vuthy_flannel.png` | Clean head-to-toe studio / empty 9:16 plate (0 extra people) |
+| `@LOC04_Campus` | `references/locations/LOC_04_university_library_campus.png` | Clean head-to-toe studio / empty 9:16 plate (0 extra people) |
+| `@Chariya` | `references/characters/CHAR_04_chariya_cardigan.png` | Clean head-to-toe studio / empty 9:16 plate (0 extra people) |
 
-## [SHOT ID] `EP02_SC02_SH05`
-- **[Location]:** `LOC_02` (`locations/LOC_02_matharo_gamer_room.png`)
-- **[Characters]:** `CHAR_01B`
-- **[Time & Light]:** Era `2024` · Mood `rgb_night_2024`
-- **[Camera]:** `MS` · Side Bed Angle · Move: *Gentle handheld drift* (`4.5s`)
-- **[Action & Emotion]:** Matharo lies back against his pillow holding his phone above his face in purple RGB light, biting his lip nervously.
-- **[Spoken Dialogue — KM]:** **MATHARO (VO):** បងសរសេរហើយលុបវិញជិតមួយរយដង។ ខ្លាចនាងមិនចាំបង ខ្លាចនាងគ្រាន់តែច្រឡំដៃ។
-- **[Spoken Dialogue — EN]:** **MATHARO (VO):** I typed and deleted 'Hi' a hundred times—terrified she didn't remember me, terrified it was a mistake.
-- **[IMAGE PROMPT]:** MS (Side Bed Angle) in LOC_02 (2024). Matharo lies back against his pillow holding his phone above his face in purple RGB light, biting his lip nervously. Vertical 9:16 photorealistic 35mm cinema film frame, romantic Korean drama poster aesthetic set in modern Phnom Penh, Cambodia, natural skin texture, shallow depth of field, cinematic color grading, subtle 35mm film grain, zero camera stare, zero unwanted text or watermarks.
-- **[NEGATIVE PROMPT]:** anime, cartoon, CGI, 3D render, illustration, looking at camera, extra fingers, deformed hands, duplicate umbrella, wrong outfit, gibberish text, Hangul, watermarks, subtitles, collage, split-screen
-- **[References used]:** `locations/LOC_02_matharo_gamer_room.png`, `characters/matharo_2024_gamer.png`
-- **[Video motion note]:** Gentle handheld drift (4.5s). Maintain strict face, hair, and prop lock.
-- **[Continuity notes]:** Silver link bracelet on right wrist; RGB PC tower glowing behind.
-- **[12-Point QC Gate]:** `12/12 PASS` (All 12 checks verified)
+---
 
-## [SHOT ID] `EP02_SC02_SH06`
-- **[Location]:** `LOC_02` (`locations/LOC_02_matharo_gamer_room.png`)
-- **[Characters]:** `CHAR_01B`
-- **[Time & Light]:** Era `2024` · Mood `rgb_night_2024`
-- **[Camera]:** `CU` · Hands & Face Close-Up · Move: *Thumb presses Send* (`4.0s`)
-- **[Action & Emotion]:** Tight close-up on Matharo's hands gripping the phone overhead and his hopeful, anxious face on the pillow as he finally hits Send.
-- **[Spoken Dialogue — KM]:** **MATHARO:** «សួស្តី... តើយើងធ្លាប់រៀនសាលាអង់គ្លេសជាមួយគ្នា កាលពីឆ្នាំ២០១៨ មែនទេ?»
-- **[Spoken Dialogue — EN]:** **MATHARO:** 'Hi... did we go to the same English school back in 2018?'
-- **[IMAGE PROMPT]:** CU (Hands & Face Close-Up) in LOC_02 (2024). Tight close-up on Matharo's hands gripping the phone overhead and his hopeful, anxious face on the pillow as he finally hits Send. Vertical 9:16 photorealistic 35mm cinema film frame, romantic Korean drama poster aesthetic set in modern Phnom Penh, Cambodia, natural skin texture, shallow depth of field, cinematic color grading, subtle 35mm film grain, zero camera stare, zero unwanted text or watermarks.
-- **[NEGATIVE PROMPT]:** anime, cartoon, CGI, 3D render, illustration, looking at camera, extra fingers, deformed hands, duplicate umbrella, wrong outfit, gibberish text, Hangul, watermarks, subtitles, collage, split-screen
-- **[References used]:** `locations/LOC_02_matharo_gamer_room.png`, `characters/matharo_2024_gamer.png`
-- **[Video motion note]:** Thumb presses Send (4.0s). Maintain strict face, hair, and prop lock.
-- **[Continuity notes]:** Six-year delayed 'Hello' finally sent as a text message.
-- **[12-Point QC Gate]:** `12/12 PASS` (All 12 checks verified)
+## 🚀 Step-by-Step One-by-One Shot Prompts (Copy & Paste Into Google Flow)
 
-## [SHOT ID] `EP02_SC03_SH07`
-- **[Location]:** `LOC_03` (`locations/LOC_03_aneya_bedroom.png`)
-- **[Characters]:** `None (Architectural Establishing)`
-- **[Time & Light]:** Era `2024` · Mood `rgb_night_2024`
-- **[Camera]:** `EWS` · Warm Interior Establishing · Move: *Soft pan across fairy lights* (`3.5s`)
-- **[Action & Emotion]:** Warm amber bedroom with sheer curtains, string fairy lights over the headboard, and neat study desk.
-- **[Spoken Dialogue — KM]:** **SFX / TRANSITION:** (សំឡេងសារលោតឡើងភ្លាមៗ នៅម្ខាងទៀតនៃទីក្រុងភ្នំពេញ)
-- **[Spoken Dialogue — EN]:** **SFX / TRANSITION:** (Across Phnom Penh, a soft message chime rings inside a warm fairy-lit bedroom)
-- **[IMAGE PROMPT]:** EWS (Warm Interior Establishing) in LOC_03 (2024). Warm amber bedroom with sheer curtains, string fairy lights over the headboard, and neat study desk. Vertical 9:16 photorealistic 35mm cinema film frame, romantic Korean drama poster aesthetic set in modern Phnom Penh, Cambodia, natural skin texture, shallow depth of field, cinematic color grading, subtle 35mm film grain, zero camera stare, zero unwanted text or watermarks.
-- **[NEGATIVE PROMPT]:** anime, cartoon, CGI, 3D render, illustration, looking at camera, extra fingers, deformed hands, duplicate umbrella, wrong outfit, gibberish text, Hangul, watermarks, subtitles, collage, split-screen
-- **[References used]:** `locations/LOC_03_aneya_bedroom.png`
-- **[Video motion note]:** Soft pan across fairy lights (3.5s). Maintain strict face, hair, and prop lock.
-- **[Continuity notes]:** LOC_03 architectural lock: cozy amber warmth contrasting Matharo's cool RGB blue.
-- **[12-Point QC Gate]:** `12/12 PASS` (All 12 checks verified)
+### 🎯 EP02_SH01 — COLD-OPEN MIDNIGHT CALL HOOK (`6s` · `00s - 06s`)
+- **Attach Ingredients (`2/3`):** `@Matharo2024` (`CHAR_01B_matharo_2024_hoodie.png`) + `@LOC02_GamerRoom` (`LOC_02_matharo_gamer_room.png`)
+- **Optional Vehicle/Prop Slot:** `@PROP04_Smartphone` (`references/props/PROP_04_black_smartphone.png`) — *QUEUED_BATCH_2*
+- **Recommended Model:** `Veo 3.1 - Fast` (`20` credits) · Set clip duration to **`6s`**
+- **Spoken Line (`1.0x` Normal Speed):** **Matharo:** *"Hello? Wait—Aneya, is this really you? How did you even find my account?"*
 
-## [SHOT ID] `EP02_SC03_SH08`
-- **[Location]:** `LOC_03` (`locations/LOC_03_aneya_bedroom.png`)
-- **[Characters]:** `CHAR_02B`
-- **[Time & Light]:** Era `2024` · Mood `rgb_night_2024`
-- **[Camera]:** `MS` · Warm Desk Medium Shot · Move: *Slow push-in as she smiles* (`4.5s`)
-- **[Action & Emotion]:** Aneya sits at her study desk surrounded by stacked books and warm lamp glow, smiling brightly down at her phone as she types right back.
-- **[Spoken Dialogue — KM]:** **ANEYA (TEXT / VOICE):** «ចាំតើ! ក្មេងប្រុសដែលឡើងជណ្តើររាល់ម៉ោង៥ល្ងាច មែនទេ? 🙂»
-- **[Spoken Dialogue — EN]:** **ANEYA (TEXT / VOICE):** 'Of course I remember! The boy climbing the stairs every day at 5:00 PM, right? 🙂'
-- **[IMAGE PROMPT]:** MS (Warm Desk Medium Shot) in LOC_03 (2024). Aneya sits at her study desk surrounded by stacked books and warm lamp glow, smiling brightly down at her phone as she types right back. Vertical 9:16 photorealistic 35mm cinema film frame, romantic Korean drama poster aesthetic set in modern Phnom Penh, Cambodia, natural skin texture, shallow depth of field, cinematic color grading, subtle 35mm film grain, zero camera stare, zero unwanted text or watermarks.
-- **[NEGATIVE PROMPT]:** anime, cartoon, CGI, 3D render, illustration, looking at camera, extra fingers, deformed hands, duplicate umbrella, wrong outfit, gibberish text, Hangul, watermarks, subtitles, collage, split-screen
-- **[References used]:** `locations/LOC_03_aneya_bedroom.png`, `characters/aneya_2024_student.png`
-- **[Video motion note]:** Slow push-in as she smiles (4.5s). Maintain strict face, hair, and prop lock.
-- **[Continuity notes]:** Immediate fast reply — showing genuine warmth and recognition.
-- **[12-Point QC Gate]:** `12/12 PASS` (All 12 checks verified)
+```text
+Vertical 9:16 photorealistic 35mm live-action K-drama cinema set in Phnom Penh (fictional original character, no celebrities, no prominent people). SUBJECT COUNT LOCK: Strictly ONE person total in frame (@Matharo2024 ONLY — zero extra people). CAMERA & 1.0x REAL-TIME BLOCKING: Tight medium close-up facing @Matharo2024 standing beside his RGB desk (that's where the camera is). At 1.0x real-time speed in @LOC02_GamerRoom, @Matharo2024 taps accept on an incoming voice call and presses his black smartphone to his ear, pacing one quick step forward with an excited grin. All body movement, footsteps, hand gestures, and head turns happen at crisp 1.0x real-life human speed with natural physics and solid ground contact. AUDIO & SPEECH: Live on-camera dialogue with accurate lip-sync — Matharo speaks English at normal brisk 1.0x real-life conversational speed (145 WPM, natural human emotion and lively pacing, never speaking at reduced tempo) and says: Hello? Wait—Aneya, is this really you? How did you even find my account?. Ambient sound: Crisp phone pickup beep, energetic real-time midnight voice. Strictly zero burned-in subtitles, zero on-screen text, zero watermarks, zero extra background people.
+```
 
-## [SHOT ID] `EP02_SC03_SH09`
-- **[Location]:** `LOC_03` (`locations/LOC_03_aneya_bedroom.png`)
-- **[Characters]:** `CHAR_02B`
-- **[Time & Light]:** Era `2024` · Mood `rgb_night_2024`
-- **[Camera]:** `CU` · 85mm Warm Portrait Close-Up · Move: *Hold on glowing eyes -> cut* (`4.0s`)
-- **[Action & Emotion]:** Intimate close-up on Aneya's smiling eyes and full bangs bathed in golden lamp light and fairy-light bokeh.
-- **[Spoken Dialogue — KM]:** **MATHARO (VO):** នាងឆ្លើយតបក្នុងរយៈពេលតែបីវិនាទី។ យប់នោះ បងគិតថាព្រហ្មលិខិតពិតជាមានមែន។
-- **[Spoken Dialogue — EN]:** **MATHARO (VO):** She replied in three seconds flat. That night, I truly believed fate had waited six years for us.
-- **[IMAGE PROMPT]:** CU (85mm Warm Portrait Close-Up) in LOC_03 (2024). Intimate close-up on Aneya's smiling eyes and full bangs bathed in golden lamp light and fairy-light bokeh. Vertical 9:16 photorealistic 35mm cinema film frame, romantic Korean drama poster aesthetic set in modern Phnom Penh, Cambodia, natural skin texture, shallow depth of field, cinematic color grading, subtle 35mm film grain, zero camera stare, zero unwanted text or watermarks.
-- **[NEGATIVE PROMPT]:** anime, cartoon, CGI, 3D render, illustration, looking at camera, extra fingers, deformed hands, duplicate umbrella, wrong outfit, gibberish text, Hangul, watermarks, subtitles, collage, split-screen
-- **[References used]:** `locations/LOC_03_aneya_bedroom.png`, `characters/aneya_2024_student.png`
-- **[Video motion note]:** Hold on glowing eyes -> cut (4.0s). Maintain strict face, hair, and prop lock.
-- **[Continuity notes]:** Sets up their real-life café reunion in EP03.
-- **[12-Point QC Gate]:** `12/12 PASS` (All 12 checks verified)
+### 🎯 EP02_SH02 — ANEYA IN HER BEDROOM — SHE REMEMBERED (`8s` · `06s - 14s`)
+- **Attach Ingredients (`2/3`):** `@Aneya2024` (`CHAR_02B_aneya_2024_blue_dress.png`) + `@LOC03_AneyaRoom` (`LOC_03_aneya_bedroom.png`)
+- **Optional Vehicle/Prop Slot:** `@PROP04_Smartphone` (`references/props/PROP_04_black_smartphone.png`) — *QUEUED_BATCH_2*
+- **Recommended Model:** `Veo 3.1 - Fast` (`20` credits) · Set clip duration to **`8s`**
+- **Spoken Line (`1.0x` Normal Speed):** **Aneya:** *"You wore wire glasses and nearly tackled my textbook on the five PM stairs! Of course I remember you."*
+
+```text
+Vertical 9:16 photorealistic 35mm live-action K-drama cinema set in Phnom Penh (fictional original character, no celebrities, no prominent people). SUBJECT COUNT LOCK: Strictly ONE person total in frame (@Aneya2024 ONLY — zero other people). CAMERA & 1.0x REAL-TIME BLOCKING: Warm eye-level medium close-up facing @Aneya2024 at her study desk (that's where the camera is). At 1.0x real-time speed in @LOC03_AneyaRoom lit by her warm desk lamp, @Aneya2024 holds her phone to her ear with a playful laugh, twirling a pen in her other hand as she leans forward onto her desk. All body movement, footsteps, hand gestures, and head turns happen at crisp 1.0x real-life human speed with natural physics and solid ground contact. AUDIO & SPEECH: Live on-camera dialogue with accurate lip-sync — Aneya speaks English at normal brisk 1.0x real-life conversational speed (145 WPM, natural human emotion and lively pacing, never speaking at reduced tempo) and says: You wore wire glasses and nearly tackled my textbook on the five PM stairs! Of course I remember you.. Ambient sound: Warm room tone, lively natural female laugh, pen tap on wooden desk. Strictly zero burned-in subtitles, zero on-screen text, zero watermarks, zero extra background people.
+```
+
+### 🎯 EP02_SH03 — SHE INVITES HIM TO MEET TOMORROW (`6s` · `14s - 20s`)
+- **Attach Ingredients (`2/3`):** `@Aneya2024` (`CHAR_02B_aneya_2024_blue_dress.png`) + `@LOC03_AneyaRoom` (`LOC_03_aneya_bedroom.png`)
+- **Recommended Model:** `Veo 3.1 - Fast` (`20` credits) · Set clip duration to **`6s`**
+- **Spoken Line (`1.0x` Normal Speed):** **Aneya:** *"I just started at Phnom Penh University too. Buy me iced milk tea outside the library tomorrow at four?"*
+
+```text
+Vertical 9:16 photorealistic 35mm live-action K-drama cinema set in Phnom Penh (fictional original character, no celebrities, no prominent people). SUBJECT COUNT LOCK: Strictly ONE person total in frame (@Aneya2024 ONLY — zero extras). CAMERA & 1.0x REAL-TIME BLOCKING: Tight close-up on @Aneya2024 smiling into her phone (that's where the camera is). At 1.0x natural speed, @Aneya2024 tucks a strand of straight black hair behind her ear and sits up brightly with spontaneous excitement. All body movement, footsteps, hand gestures, and head turns happen at crisp 1.0x real-life human speed with natural physics and solid ground contact. AUDIO & SPEECH: Live on-camera dialogue with accurate lip-sync — Aneya speaks English at normal brisk 1.0x real-life conversational speed (145 WPM, natural human emotion and lively pacing, never speaking at reduced tempo) and says: I just started at Phnom Penh University too. Buy me iced milk tea outside the library tomorrow at four?. Ambient sound: Crisp warm phone intimacy, rustle of sleeve. Strictly zero burned-in subtitles, zero on-screen text, zero watermarks, zero extra background people.
+```
+
+### 🎯 EP02_SH04 — VICTORY CELEBRATION IN GAMER ROOM (`6s` · `20s - 26s`)
+- **Attach Ingredients (`2/3`):** `@Matharo2024` (`CHAR_01B_matharo_2024_hoodie.png`) + `@LOC02_GamerRoom` (`LOC_02_matharo_gamer_room.png`)
+- **Recommended Model:** `Veo 3.1 - Lite` (`10` credits) · Set clip duration to **`6s`**
+- **Spoken Line (`1.0x` Normal Speed):** **Matharo:** *"Four PM tomorrow—okay, don't mess this up after six years, Matharo!"*
+
+```text
+Vertical 9:16 photorealistic 35mm live-action K-drama cinema set in Phnom Penh (fictional original character, no celebrities, no prominent people). SUBJECT COUNT LOCK: Strictly ONE person total in frame (@Matharo2024 ONLY — zero extras). CAMERA & 1.0x REAL-TIME BLOCKING: Medium full-torso shot from desk corner (that's where the camera is). At 1.0x real-time speed in @LOC02_GamerRoom, @Matharo2024 ends the call, pumps his fist sharply in pure disbelief, then rushes straight to his wardrobe mirror checking his curtain-fringe hair. All body movement, footsteps, hand gestures, and head turns happen at crisp 1.0x real-life human speed with natural physics and solid ground contact. AUDIO & SPEECH: Live on-camera dialogue with accurate lip-sync — Matharo speaks English at normal brisk 1.0x real-life conversational speed (145 WPM, natural human emotion and lively pacing, never speaking at reduced tempo) and says: Four PM tomorrow—okay, don't mess this up after six years, Matharo!. Ambient sound: Phone hangup tone, quick excited footsteps on bedroom floor. Strictly zero burned-in subtitles, zero on-screen text, zero watermarks, zero extra background people.
+```
+
+### 🎯 EP02_SH05 — VUTHY HYPES HIM UP AT CAMPUS (`6s` · `26s - 32s`)
+- **Attach Ingredients (`3/3`):** `@Matharo2024` (`CHAR_01B_matharo_2024_hoodie.png`) + `@Vuthy` (`CHAR_05_vuthy_flannel.png`) + `@LOC04_Campus` (`LOC_04_university_library_campus.png`)
+- **Optional Vehicle/Prop Slot:** `@VEH02_StudentMoto` (`references/vehicles/VEH_02_matharo_2024_student_motorbike.png`) — *QUEUED_BATCH_1*
+- **Recommended Model:** `Veo 3.1 - Fast` (`20` credits) · Set clip duration to **`6s`**
+- **Spoken Line (`1.0x` Normal Speed):** **Vuthy:** *"No glasses, clean haircut—you look sharp! Go talk to her like a normal human, bro!"*
+
+```text
+Vertical 9:16 photorealistic 35mm live-action K-drama cinema set in Phnom Penh (fictional original character, no celebrities, no prominent people). SUBJECT COUNT LOCK: Strictly TWO people total in frame (@Matharo2024 and @Vuthy ONLY — zero background pedestrians). CAMERA & 1.0x REAL-TIME BLOCKING: Medium two-shot on the sunny campus courtyard (that's where the camera is). At 1.0x brisk speed on @LOC04_Campus, @Vuthy straightens @Matharo2024's grey hoodie collar with both hands like a boxing coach before nudging him forward toward the courtyard walkway. All body movement, footsteps, hand gestures, and head turns happen at crisp 1.0x real-life human speed with natural physics and solid ground contact. AUDIO & SPEECH: Live on-camera dialogue with accurate lip-sync — Vuthy speaks English at normal brisk 1.0x real-life conversational speed (145 WPM, natural human emotion and lively pacing, never speaking at reduced tempo) and says: No glasses, clean haircut—you look sharp! Go talk to her like a normal human, bro!. Ambient sound: Daytime courtyard breeze, crisp fabric pat, energetic buddy banter. Strictly zero burned-in subtitles, zero on-screen text, zero watermarks, zero extra background people.
+```
+
+### 🎯 EP02_SH06 — ANEYA WAVES & WALKS OVER (`6s` · `32s - 38s`)
+- **Attach Ingredients (`2/3`):** `@Aneya2024` (`CHAR_02B_aneya_2024_blue_dress.png`) + `@LOC04_Campus` (`LOC_04_university_library_campus.png`)
+- **Optional Vehicle/Prop Slot:** `@PROP03_BobaCups` (`references/props/PROP_03_iced_boba_milk_tea_pair.png`) — *QUEUED_BATCH_2*
+- **Recommended Model:** `Veo 3.1 - Lite` (`10` credits) · Set clip duration to **`6s`**
+- **Spoken Line (`1.0x` Normal Speed):** **Aneya:** *"Matharo! Over here—wow, you ditched the glasses!"*
+
+```text
+Vertical 9:16 photorealistic 35mm live-action K-drama cinema set in Phnom Penh (fictional original character, no celebrities, no prominent people). SUBJECT COUNT LOCK: Strictly ONE person total in frame (@Aneya2024 ONLY — zero background students or duplicates). CAMERA & 1.0x REAL-TIME BLOCKING: Medium tracking shot facing @Aneya2024 as she approaches camera (that's where the camera is). At 1.0x real-life speed in golden afternoon sun on @LOC04_Campus, @Aneya2024 in her sky-blue dress spots Matharo, waves her right hand high with a radiant smile, and walks briskly STRAIGHT TOWARD the camera. All body movement, footsteps, hand gestures, and head turns happen at crisp 1.0x real-life human speed with natural physics and solid ground contact. AUDIO & SPEECH: Live on-camera dialogue with accurate lip-sync — Aneya speaks English at normal brisk 1.0x real-life conversational speed (145 WPM, natural human emotion and lively pacing, never speaking at reduced tempo) and says: Matharo! Over here—wow, you ditched the glasses!. Ambient sound: Brisk sneaker steps on stone courtyard, cheerful sunlit greeting. Strictly zero burned-in subtitles, zero on-screen text, zero watermarks, zero extra background people.
+```
+
+### 🎯 EP02_SH07 — FACE-TO-FACE CHEMISTRY & BOBA HANDOFF (`8s` · `38s - 46s`)
+- **Attach Ingredients (`3/3`):** `@Matharo2024` (`CHAR_01B_matharo_2024_hoodie.png`) + `@Aneya2024` (`CHAR_02B_aneya_2024_blue_dress.png`) + `@LOC04_Campus` (`LOC_04_university_library_campus.png`)
+- **Optional Vehicle/Prop Slot:** `@PROP03_BobaCups` (`references/props/PROP_03_iced_boba_milk_tea_pair.png`) — *QUEUED_BATCH_2*
+- **Recommended Model:** `Veo 3.1 - Fast` (`20` credits) · Set clip duration to **`8s`**
+- **Spoken Line (`1.0x` Normal Speed):** **Matharo:** *"Less sugar, extra pearls—I guessed your order on the way here. Did I nail it?"*
+
+```text
+Vertical 9:16 photorealistic 35mm live-action K-drama cinema set in Phnom Penh (fictional original character, no celebrities, no prominent people). SUBJECT COUNT LOCK: Strictly TWO people total in frame (@Matharo2024 left, @Aneya2024 right — zero background extras). CAMERA & 1.0x REAL-TIME BLOCKING: Eye-level medium two-shot framing both from waist up (that's where the camera is). At 1.0x natural speed on @LOC04_Campus, @Matharo2024 hands @Aneya2024 an iced brown-sugar boba cup with a confident warm grin; she takes it and pokes the straw in cleanly while looking straight up into his eyes. All body movement, footsteps, hand gestures, and head turns happen at crisp 1.0x real-life human speed with natural physics and solid ground contact. AUDIO & SPEECH: Live on-camera dialogue with accurate lip-sync — Matharo speaks English at normal brisk 1.0x real-life conversational speed (145 WPM, natural human emotion and lively pacing, never speaking at reduced tempo) and says: Less sugar, extra pearls—I guessed your order on the way here. Did I nail it?. Ambient sound: Plastic straw popping cup seal, ice cubes clinking, natural chemistry. Strictly zero burned-in subtitles, zero on-screen text, zero watermarks, zero extra background people.
+```
+
+### 🎯 EP02_SH08 — CHARIYA SPOTS A SECRET TEXT — SUBTLE FORESHADOW HOOK (`6s` · `46s - 52s`)
+- **Attach Ingredients (`3/3`):** `@Aneya2024` (`CHAR_02B_aneya_2024_blue_dress.png`) + `@Chariya` (`CHAR_04_chariya_cardigan.png`) + `@LOC04_Campus` (`LOC_04_university_library_campus.png`)
+- **Optional Vehicle/Prop Slot:** `@PROP04_Smartphone` (`references/props/PROP_04_black_smartphone.png`) — *QUEUED_BATCH_2*
+- **Recommended Model:** `Veo 3.1 - Fast` (`20` credits) · Set clip duration to **`6s`**
+- **Spoken Line (`1.0x` Normal Speed):** **Chariya:** *"Wait, Aneya—weren't you just crying over Piseth last week? Don't use this sweet guy as a rebound."*
+
+```text
+Vertical 9:16 photorealistic 35mm live-action K-drama cinema set in Phnom Penh (fictional original character, no celebrities, no prominent people). SUBJECT COUNT LOCK: Strictly TWO people total in frame (@Aneya2024 left, @Chariya right — zero background extras). CAMERA & 1.0x REAL-TIME BLOCKING: Tight medium two-shot as @Chariya walks up beside @Aneya2024 (that's where the camera is). Moments later as Matharo steps away, @Chariya glances at @Aneya2024's buzzing phone screen and raises a sharp questioning eyebrow while @Aneya2024 quickly locks the screen and slips it into her pocket. All body movement, footsteps, hand gestures, and head turns happen at crisp 1.0x real-life human speed with natural physics and solid ground contact. AUDIO & SPEECH: Live on-camera dialogue with accurate lip-sync — Chariya speaks English at normal brisk 1.0x real-life conversational speed (145 WPM, natural human emotion and lively pacing, never speaking at reduced tempo) and says: Wait, Aneya—weren't you just crying over Piseth last week? Don't use this sweet guy as a rebound.. Ambient sound: Sharp phone lock click, sudden dramatic shift in tone. Strictly zero burned-in subtitles, zero on-screen text, zero watermarks, zero extra background people.
+```

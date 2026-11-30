@@ -1,138 +1,100 @@
-# EP16 EPISODE FILE — Her Only Choice — Grand Finale (ជម្រើសតែមួយគត់ — ភាគបញ្ចប់)
-- **Era:** `2026` · **Approved Shots:** `9/9` (`12/12 PASS`)
-- **Storyboard:** `series/EP16_only_choice_finale/EP16_STORYBOARD.png`
+# 🎬 EP16 — Only Choice (Series Finale) (ជម្រើសតែមួយគត់ (ភាគបញ្ចប់))
 
-## [SHOT ID] `EP16_SC01_SH01`
-- **[Location]:** `LOC_02` (`locations/LOC_02_matharo_gamer_room.png`)
-- **[Characters]:** `CHAR_01C, CHAR_02C, CHAR_05, CHAR_06`
-- **[Time & Light]:** Era `2026` · Mood `finale_golden_2026`
-- **[Camera]:** `MFS` · Warm Cozy Four-Shot — Equals at Last · Move: *Joyful handheld group energy* (`4.5s`)
-- **[Action & Emotion]:** In cozy amber LOC_02, Matharo & Aneya laugh side-by-side with wireless controllers and TWO pearl milk teas while Vuthy & Sreymom cheer behind.
-- **[Spoken Dialogue — KM]:** **SREYMOM & VUTHY:** ស្រីមុំ៖ «ឥឡូវអានីយ៉ាលេងឈ្នះទាំងម៉ាថារ៉ូទៀត!» · ម៉ាថារ៉ូ៖ «នាងលួចហាត់ដល់យប់ជ្រៅរាល់ថ្ងៃហ្នឹងណា!»
-- **[Spoken Dialogue — EN]:** **SREYMOM & VUTHY:** SREYMOM: 'Wait, did Aneya just out-score the national champ?!' · MATHARO: 'She practiced behind my back!'
-- **[IMAGE PROMPT]:** MFS (Warm Cozy Four-Shot — Equals at Last) in LOC_02 (2026). In cozy amber LOC_02, Matharo & Aneya laugh side-by-side with wireless controllers and TWO pearl milk teas while Vuthy & Sreymom cheer behind. Vertical 9:16 photorealistic 35mm cinema film frame, romantic Korean drama poster aesthetic set in modern Phnom Penh, Cambodia, natural skin texture, shallow depth of field, cinematic color grading, subtle 35mm film grain, zero camera stare, zero unwanted text or watermarks.
-- **[NEGATIVE PROMPT]:** anime, cartoon, CGI, 3D render, illustration, looking at camera, extra fingers, deformed hands, duplicate umbrella, wrong outfit, gibberish text, Hangul, watermarks, subtitles, collage, split-screen
-- **[References used]:** `locations/LOC_02_matharo_gamer_room.png`, `characters/matharo_2026_master.png`, `characters/aneya_2026_master.png`, `characters/vuthy_master.png`, `characters/sreymom_master.png`
-- **[Video motion note]:** Joyful handheld group energy (4.5s). Maintain strict face, hair, and prop lock.
-- **[Continuity notes]:** PROP_08 couple frame upright on desk + TWO separate PROP_06 milk teas = healthy equals!
-- **[12-Point QC Gate]:** `12/12 PASS` (All 12 checks verified)
+- **Era:** 2026 (Grand Finale — Full Cast Celebration & Mekong Sunset Promise)
+- **Total Cuts:** `8` high-dopamine shots (`50s` crisp TikTok microdrama runtime)
+- **Google Flow Settings:** `Video` · `Ingredients to Video` · `Portrait (9:16)` · `x1` Output
+- **Credit Cost (`EP16`):** All `Lite` = **`80` credits** | Recommended `Hybrid` = **`140` credits** | All `Fast` = **`160` credits**
+- **Story Hook:** Vuthy, Chariya, and Sreymom toast Matharo and Aneya's hard-earned reunion; on the golden Phnom Penh sunset rooftop & riverside, Matharo places a silver promise ring on Aneya's finger—transforming a painful second choice into a lifetime's only choice.
 
-## [SHOT ID] `EP16_SC02_SH02`
-- **[Location]:** `LOC_01` (`locations/LOC_01_school_stairwell.png`)
-- **[Characters]:** `CHAR_02C, CHAR_01C`
-- **[Time & Light]:** Era `2026` · Mood `finale_golden_2026`
-- **[Camera]:** `MFS` · 2018 Callback — Opposite Lanes Healed · Move: *Both pause mid-step smiling* (`4.5s`)
-- **[Action & Emotion]:** On LOC_01 golden stairs, Aneya descending left and Matharo ascending right pause face-to-face—finally speaking the 'Hello' silenced in 2018.
-- **[Spoken Dialogue — KM]:** **ANEYA & MATHARO:** អានីយ៉ា៖ «សួស្តី កម្លោះម៉ោង៥ល្ងាច។» · ម៉ាថារ៉ូ៖ «...សួស្តី មនុស្សស្រីដែលបងចាំប្រាំបីឆ្នាំ។»
-- **[Spoken Dialogue — EN]:** **ANEYA & MATHARO:** ANEYA: 'Hello, 5:00 PM boy.' · MATHARO: '...Hello, girl on the stairs.'
-- **[IMAGE PROMPT]:** MFS (2018 Callback — Opposite Lanes Healed) in LOC_01 (2026). On LOC_01 golden stairs, Aneya descending left and Matharo ascending right pause face-to-face—finally speaking the 'Hello' silenced in 2018. Vertical 9:16 photorealistic 35mm cinema film frame, romantic Korean drama poster aesthetic set in modern Phnom Penh, Cambodia, natural skin texture, shallow depth of field, cinematic color grading, subtle 35mm film grain, zero camera stare, zero unwanted text or watermarks.
-- **[NEGATIVE PROMPT]:** anime, cartoon, CGI, 3D render, illustration, looking at camera, extra fingers, deformed hands, duplicate umbrella, wrong outfit, gibberish text, Hangul, watermarks, subtitles, collage, split-screen
-- **[References used]:** `locations/LOC_01_school_stairwell.png`, `characters/aneya_2026_master.png`, `characters/matharo_2026_master.png`
-- **[Video motion note]:** Both pause mid-step smiling (4.5s). Maintain strict face, hair, and prop lock.
-- **[Continuity notes]:** 100% clean 2026 CHAR_01C (zero glasses bleed!) + exact opposite stairwell lanes.
-- **[12-Point QC Gate]:** `12/12 PASS` (All 12 checks verified)
+---
 
-## [SHOT ID] `EP16_SC03_SH03`
-- **[Location]:** `LOC_04` (`locations/LOC_04_university_library_campus.png`)
-- **[Characters]:** `CHAR_04, CHAR_02C, CHAR_01C`
-- **[Time & Light]:** Era `2026` · Mood `finale_golden_2026`
-- **[Camera]:** `MFS` · Sunlit Campus Three-Shot Blessing · Move: *Warm golden afternoon drift* (`4.5s`)
-- **[Action & Emotion]:** On sunlit red-brick LOC_04 walkway, Chariya beams warmly at Aneya and Matharo holding hands.
-- **[Spoken Dialogue — KM]:** **CHARIYA:** «មើលថែគ្នាឱ្យល្អណា៎ អ្នកទាំងពីរ! ឃើញបងញញឹមបែបនេះ ខ្ញុំសប្បាយចិត្តពិតមែន។»
-- **[Spoken Dialogue — EN]:** **CHARIYA:** 'Take good care of each other, you two! Seeing you both smile like this makes me genuinely happy.'
-- **[IMAGE PROMPT]:** MFS (Sunlit Campus Three-Shot Blessing) in LOC_04 (2026). On sunlit red-brick LOC_04 walkway, Chariya beams warmly at Aneya and Matharo holding hands. Vertical 9:16 photorealistic 35mm cinema film frame, romantic Korean drama poster aesthetic set in modern Phnom Penh, Cambodia, natural skin texture, shallow depth of field, cinematic color grading, subtle 35mm film grain, zero camera stare, zero unwanted text or watermarks.
-- **[NEGATIVE PROMPT]:** anime, cartoon, CGI, 3D render, illustration, looking at camera, extra fingers, deformed hands, duplicate umbrella, wrong outfit, gibberish text, Hangul, watermarks, subtitles, collage, split-screen
-- **[References used]:** `locations/LOC_04_university_library_campus.png`, `characters/chariya_master.png`, `characters/aneya_2026_master.png`, `characters/matharo_2026_master.png`
-- **[Video motion note]:** Warm golden afternoon drift (4.5s). Maintain strict face, hair, and prop lock.
-- **[Continuity notes]:** Zero bitterness — graceful closure for CHAR_04.
-- **[12-Point QC Gate]:** `12/12 PASS` (All 12 checks verified)
+## 📦 Step 0 — Upload Only These Clean Studio/Location References Into Your Flow Project
 
-## [SHOT ID] `EP16_SC04_SH04`
-- **[Location]:** `LOC_09` (`locations/LOC_09_upscale_2026_cafe.png`)
-- **[Characters]:** `CHAR_03`
-- **[Time & Light]:** Era `2026` · Mood `finale_golden_2026`
-- **[Camera]:** `MS` · Cold Evening Contrast — Empty Foreground Chair · Move: *Static lonely pull-back* (`4.5s`)
-- **[Action & Emotion]:** Inside cold steel-teal LOC_09 at evening, Piseth sits completely alone behind an empty foreground chair, scrolling a silent phone.
-- **[Spoken Dialogue — KM]:** **MATHARO (VO):** អ្នកដែលទុកក្តីស្រលាញ់គ្រាន់តែជាល្បែង ចុងក្រោយនៅសល់តែតុទទេ និងទូរស័ព្ទដែលគ្មានអ្នកឆ្លើយតប។
-- **[Spoken Dialogue — EN]:** **MATHARO (VO):** And the man who treated real hearts like backups ended up with every luxury—except anyone sitting across from him.
-- **[IMAGE PROMPT]:** MS (Cold Evening Contrast — Empty Foreground Chair) in LOC_09 (2026). Inside cold steel-teal LOC_09 at evening, Piseth sits completely alone behind an empty foreground chair, scrolling a silent phone. Vertical 9:16 photorealistic 35mm cinema film frame, romantic Korean drama poster aesthetic set in modern Phnom Penh, Cambodia, natural skin texture, shallow depth of field, cinematic color grading, subtle 35mm film grain, zero camera stare, zero unwanted text or watermarks.
-- **[NEGATIVE PROMPT]:** anime, cartoon, CGI, 3D render, illustration, looking at camera, extra fingers, deformed hands, duplicate umbrella, wrong outfit, gibberish text, Hangul, watermarks, subtitles, collage, split-screen
-- **[References used]:** `locations/LOC_09_upscale_2026_cafe.png`, `characters/piseth_master.png`
-- **[Video motion note]:** Static lonely pull-back (4.5s). Maintain strict face, hair, and prop lock.
-- **[Continuity notes]:** Stark cold color grade contrasting warm golden finale.
-- **[12-Point QC Gate]:** `12/12 PASS` (All 12 checks verified)
+| Flow Tag | Reference File (Upload to Flow) | Why It Never Glitches |
+| :--- | :--- | :--- |
+| `@Vuthy` | `references/characters/CHAR_05_vuthy_flannel.png` | Clean head-to-toe studio / empty 9:16 plate (0 extra people) |
+| `@Chariya` | `references/characters/CHAR_04_chariya_cardigan.png` | Clean head-to-toe studio / empty 9:16 plate (0 extra people) |
+| `@LOC10_SunsetRoof` | `references/locations/LOC_10_campus_sunset_rooftop.png` | Clean head-to-toe studio / empty 9:16 plate (0 extra people) |
+| `@Matharo2026` | `references/characters/CHAR_01D_matharo_2026_black_knit.png` | Clean head-to-toe studio / empty 9:16 plate (0 extra people) |
+| `@Sreymom` | `references/characters/CHAR_06_sreymom_denim.png` | Clean head-to-toe studio / empty 9:16 plate (0 extra people) |
+| `@Aneya2026` | `references/characters/CHAR_02D_aneya_2026_velvet_dress.png` | Clean head-to-toe studio / empty 9:16 plate (0 extra people) |
+| `@LOC06_Riverside` | `references/locations/LOC_06_riverside_park_bench.png` | Clean head-to-toe studio / empty 9:16 plate (0 extra people) |
+| `@LOC08_Penthouse` | `references/locations/LOC_08_matharo_2026_penthouse.png` | Clean head-to-toe studio / empty 9:16 plate (0 extra people) |
 
-## [SHOT ID] `EP16_SC05_SH05`
-- **[Location]:** `LOC_04` (`locations/LOC_04_university_library_campus.png`)
-- **[Characters]:** `CHAR_04, CHAR_05, CHAR_02C, CHAR_01C`
-- **[Time & Light]:** Era `2026` · Mood `finale_golden_2026`
-- **[Camera]:** `MFS` · Layered Courtyard Comedy-Romance Epilogue · Move: *Playful rack focus from foreground to background matchmakers* (`5.0s`)
-- **[Action & Emotion]:** In golden red-brick courtyard, blushing Vuthy offers Chariya a pearl milk tea with both hands while Matharo & Aneya peek out grinning behind the archway!
-- **[Spoken Dialogue — KM]:** **VUTHY:** «អឺ... ចរិយា! ខ្ញុំទិញតែគុជជ្រុលមួយកែវ... មិនមែនទិញឱ្យចរិយាជាពិសេសអីទេណា៎! គ្រាន់តែ... ញ៉ាំទៅ!»
-- **[Spoken Dialogue — EN]:** **VUTHY:** 'Uh... Chariya! The shop accidentally made an extra brown-sugar pearl milk tea—I totally didn't wait in line twenty minutes just for you or anything!'
-- **[IMAGE PROMPT]:** MFS (Layered Courtyard Comedy-Romance Epilogue) in LOC_04 (2026). In golden red-brick courtyard, blushing Vuthy offers Chariya a pearl milk tea with both hands while Matharo & Aneya peek out grinning behind the archway! Vertical 9:16 photorealistic 35mm cinema film frame, romantic Korean drama poster aesthetic set in modern Phnom Penh, Cambodia, natural skin texture, shallow depth of field, cinematic color grading, subtle 35mm film grain, zero camera stare, zero unwanted text or watermarks.
-- **[NEGATIVE PROMPT]:** anime, cartoon, CGI, 3D render, illustration, looking at camera, extra fingers, deformed hands, duplicate umbrella, wrong outfit, gibberish text, Hangul, watermarks, subtitles, collage, split-screen
-- **[References used]:** `locations/LOC_04_university_library_campus.png`, `characters/chariya_master.png`, `characters/vuthy_master.png`, `characters/aneya_2026_master.png`, `characters/matharo_2026_master.png`
-- **[Video motion note]:** Playful rack focus from foreground to background matchmakers (5.0s). Maintain strict face, hair, and prop lock.
-- **[Continuity notes]:** NEW MASTER PLATE: Live-action bridge into Season 2 Vuthy x Chariya romance!
-- **[12-Point QC Gate]:** `12/12 PASS` (All 12 checks verified)
+---
 
-## [SHOT ID] `EP16_SC05_SH06`
-- **[Location]:** `LOC_04` (`locations/LOC_04_university_library_campus.png`)
-- **[Characters]:** `CHAR_04, CHAR_05, CHAR_02C, CHAR_01C`
-- **[Time & Light]:** Era `2026` · Mood `finale_golden_2026`
-- **[Camera]:** `MCU` · Warm Close-Up — Blushing Milk-Tea Exchange · Move: *Hold on Chariya's laugh & Vuthy's red ears* (`4.0s`)
-- **[Action & Emotion]:** Warm medium close-up on Chariya laughing behind her hand, Vuthy blushing bright red holding the boba cup, and Matharo & Aneya beaming between them.
-- **[Spoken Dialogue — KM]:** **CHARIYA:** «ហាងតែគុជច្រឡំដាក់ស្ករតិច តាមចំណូលចិត្តខ្ញុំទៀតមែនទេ បងវុទ្ធី? ហិហិ អរគុណណា៎!»
-- **[Spoken Dialogue — EN]:** **CHARIYA:** 'Oh really? And the shop accidentally guessed 50% sugar, less ice—my exact order too, Vuthy? Hehe, thank you!'
-- **[IMAGE PROMPT]:** MCU (Warm Close-Up — Blushing Milk-Tea Exchange) in LOC_04 (2026). Warm medium close-up on Chariya laughing behind her hand, Vuthy blushing bright red holding the boba cup, and Matharo & Aneya beaming between them. Vertical 9:16 photorealistic 35mm cinema film frame, romantic Korean drama poster aesthetic set in modern Phnom Penh, Cambodia, natural skin texture, shallow depth of field, cinematic color grading, subtle 35mm film grain, zero camera stare, zero unwanted text or watermarks.
-- **[NEGATIVE PROMPT]:** anime, cartoon, CGI, 3D render, illustration, looking at camera, extra fingers, deformed hands, duplicate umbrella, wrong outfit, gibberish text, Hangul, watermarks, subtitles, collage, split-screen
-- **[References used]:** `locations/LOC_04_university_library_campus.png`, `characters/chariya_master.png`, `characters/vuthy_master.png`, `characters/aneya_2026_master.png`, `characters/matharo_2026_master.png`
-- **[Video motion note]:** Hold on Chariya's laugh & Vuthy's red ears (4.0s). Maintain strict face, hair, and prop lock.
-- **[Continuity notes]:** Chariya finally becomes someone's unmistakable FIRST choice.
-- **[12-Point QC Gate]:** `12/12 PASS` (All 12 checks verified)
+## 🚀 Step-by-Step One-by-One Shot Prompts (Copy & Paste Into Google Flow)
 
-## [SHOT ID] `EP16_SC06_SH07`
-- **[Location]:** `LOC_01` (`locations/LOC_01_school_stairwell.png`)
-- **[Characters]:** `CHAR_02C, CHAR_01C`
-- **[Time & Light]:** Era `2026` · Mood `finale_golden_2026`
-- **[Camera]:** `WMS` · Eye-Level Golden Stairs Final VO · Move: *Slow cinema pull-back up the stairwell* (`5.5s`)
-- **[Action & Emotion]:** Sitting side-by-side on the golden concrete steps where 2018 began, Aneya rests her head peacefully on Matharo's shoulder holding his hand.
-- **[Spoken Dialogue — KM]:** **MATHARO (VO):** «ពេលដំបូង បងគ្រាន់តែជាជម្រើសទីពីររបស់នាង។ ប៉ុន្តែនៅចុងបញ្ចប់... បងគឺជាជម្រើសតែមួយគត់របស់នាង។»
-- **[Spoken Dialogue — EN]:** **MATHARO (VO):** 'At first, I was her second choice. In the end... I was her only choice.'
-- **[IMAGE PROMPT]:** WMS (Eye-Level Golden Stairs Final VO) in LOC_01 (2026). Sitting side-by-side on the golden concrete steps where 2018 began, Aneya rests her head peacefully on Matharo's shoulder holding his hand. Vertical 9:16 photorealistic 35mm cinema film frame, romantic Korean drama poster aesthetic set in modern Phnom Penh, Cambodia, natural skin texture, shallow depth of field, cinematic color grading, subtle 35mm film grain, zero camera stare, zero unwanted text or watermarks.
-- **[NEGATIVE PROMPT]:** anime, cartoon, CGI, 3D render, illustration, looking at camera, extra fingers, deformed hands, duplicate umbrella, wrong outfit, gibberish text, Hangul, watermarks, subtitles, collage, split-screen
-- **[References used]:** `locations/LOC_01_school_stairwell.png`, `characters/aneya_2026_master.png`, `characters/matharo_2026_master.png`
-- **[Video motion note]:** Slow cinema pull-back up the stairwell (5.5s). Maintain strict face, hair, and prop lock.
-- **[Continuity notes]:** Thesis statement of SECOND CHOICE fulfilled.
-- **[12-Point QC Gate]:** `12/12 PASS` (All 12 checks verified)
+### 🎯 EP16_SH01 — COLD-OPEN FRIENDS CELEBRATION HOOK (`6s` · `00s - 06s`)
+- **Attach Ingredients (`3/3`):** `@Vuthy` (`CHAR_05_vuthy_flannel.png`) + `@Chariya` (`CHAR_04_chariya_cardigan.png`) + `@LOC10_SunsetRoof` (`LOC_10_campus_sunset_rooftop.png`)
+- **Optional Vehicle/Prop Slot:** `@PROP03_BobaCups` (`references/props/PROP_03_iced_boba_milk_tea_pair.png`) — *QUEUED_BATCH_2*
+- **Recommended Model:** `Veo 3.1 - Fast` (`20` credits) · Set clip duration to **`6s`**
+- **Spoken Line (`1.0x` Normal Speed):** **Vuthy:** *"Look who finally walked down those five PM stairs together after eight whole years!"*
 
-## [SHOT ID] `EP16_SC06_SH08`
-- **[Location]:** `LOC_01` (`locations/LOC_01_school_stairwell.png`)
-- **[Characters]:** `CHAR_02C, CHAR_01C`
-- **[Time & Light]:** Era `2026` · Mood `finale_golden_2026`
-- **[Camera]:** `MCU` · Warm 35mm Candid Memory Close-Up · Move: *Genuine laugh -> warm golden film freeze* (`4.5s`)
-- **[Action & Emotion]:** In warm golden 35mm halation, Aneya and Matharo turn and burst into unguarded laughter looking only into each other's eyes.
-- **[Spoken Dialogue — KM]:** **ANEYA & MATHARO:** ម៉ាថារ៉ូ៖ «ម៉ោង៥ល្ងាចហើយ ទៅផ្ទះទេ?» · អានីយ៉ា៖ «នៅអង្គុយជាមួយបងប្រាំនាទីទៀតសិន!»
-- **[Spoken Dialogue — EN]:** **ANEYA & MATHARO:** MATHARO: 'It's past 5:00 PM—ready to go?' · ANEYA: 'Five more minutes right here with you!'
-- **[IMAGE PROMPT]:** MCU (Warm 35mm Candid Memory Close-Up) in LOC_01 (2026). In warm golden 35mm halation, Aneya and Matharo turn and burst into unguarded laughter looking only into each other's eyes. Vertical 9:16 photorealistic 35mm cinema film frame, romantic Korean drama poster aesthetic set in modern Phnom Penh, Cambodia, natural skin texture, shallow depth of field, cinematic color grading, subtle 35mm film grain, zero camera stare, zero unwanted text or watermarks.
-- **[NEGATIVE PROMPT]:** anime, cartoon, CGI, 3D render, illustration, looking at camera, extra fingers, deformed hands, duplicate umbrella, wrong outfit, gibberish text, Hangul, watermarks, subtitles, collage, split-screen
-- **[References used]:** `locations/LOC_01_school_stairwell.png`, `characters/aneya_2026_master.png`, `characters/matharo_2026_master.png`
-- **[Video motion note]:** Genuine laugh -> warm golden film freeze (4.5s). Maintain strict face, hair, and prop lock.
-- **[Continuity notes]:** Series live-action final frame.
-- **[12-Point QC Gate]:** `12/12 PASS` (All 12 checks verified)
+```text
+Vertical 9:16 photorealistic 35mm live-action K-drama cinema set in Phnom Penh (fictional original character, no celebrities, no prominent people). SUBJECT COUNT LOCK: Strictly TWO people total in frame (@Vuthy left raising cup, @Chariya right laughing — zero background extras). CAMERA & 1.0x REAL-TIME BLOCKING: Festive eye-level medium two-shot on @LOC10_SunsetRoof at golden hour (that's where the camera is). At 1.0x lively real-time speed on @LOC10_SunsetRoof bathed in golden Phnom Penh sunset, @Vuthy and @Chariya clink iced milk-tea cups high as Matharo and Aneya arrive! All body movement, footsteps, hand gestures, and head turns happen at crisp 1.0x real-life human speed with natural physics and solid ground contact. AUDIO & SPEECH: Live on-camera dialogue with accurate lip-sync — Vuthy speaks English at normal brisk 1.0x real-life conversational speed (145 WPM, natural human emotion and lively pacing, never speaking at reduced tempo) and says: Look who finally walked down those five PM stairs together after eight whole years!. Ambient sound: Cup clink, upbeat celebratory laughter in golden breeze. Strictly zero burned-in subtitles, zero on-screen text, zero watermarks, zero extra background people.
+```
 
-## [SHOT ID] `EP16_SC07_SH09`
-- **[Location]:** `GRAPHIC` (`locations/LOCATION_MASTER_SHEET.png`)
-- **[Characters]:** `CHAR_04, CHAR_05`
-- **[Time & Light]:** Era `2026` · Mood `finale_golden_2026`
-- **[Camera]:** `GRAPHIC` · Full-Screen 9:16 Smartphone Lock-Screen · Move: *5:01 chime -> notification pop -> Season 2 card* (`4.5s`)
-- **[Action & Emotion]:** Post-credits dark smartphone lock-screen chimes at 5:01 with Chariya's group-chat message and glowing gold 'SECOND CHOICE · SEASON 2 ?' title.
-- **[Spoken Dialogue — KM]:** **CHARIYA (GROUP CHAT):** 5:01 PM · Chariya: «អ្នកទាំងអស់គ្នា... មានអ្នកណាលួចស្រលាញ់បងវុទ្ធីដែរអត់ហ្នឹង?» — ជម្រើសទីពីរ · រដូវកាលទី២?
-- **[Spoken Dialogue — EN]:** **CHARIYA (GROUP CHAT):** 5:01 PM · Chariya: 'Guys... is anyone else secretly in love with Vuthy too?' — SECOND CHOICE · SEASON 2 ?
-- **[IMAGE PROMPT]:** GRAPHIC (Full-Screen 9:16 Smartphone Lock-Screen) in GRAPHIC (2026). Post-credits dark smartphone lock-screen chimes at 5:01 with Chariya's group-chat message and glowing gold 'SECOND CHOICE · SEASON 2 ?' title. Vertical 9:16 photorealistic 35mm cinema film frame, romantic Korean drama poster aesthetic set in modern Phnom Penh, Cambodia, natural skin texture, shallow depth of field, cinematic color grading, subtle 35mm film grain, zero camera stare, zero unwanted text or watermarks.
-- **[NEGATIVE PROMPT]:** anime, cartoon, CGI, 3D render, illustration, looking at camera, extra fingers, deformed hands, duplicate umbrella, wrong outfit, gibberish text, Hangul, watermarks, subtitles, collage, split-screen
-- **[References used]:** `locations/LOCATION_MASTER_SHEET.png`, `characters/chariya_master.png`, `characters/vuthy_master.png`
-- **[Video motion note]:** 5:01 chime -> notification pop -> Season 2 card (4.5s). Maintain strict face, hair, and prop lock.
-- **[Continuity notes]:** 5:01 PM = one minute past the old 5:00 PM era — a brand-new chapter begins!
-- **[12-Point QC Gate]:** `12/12 PASS` (All 12 checks verified)
+### 🎯 EP16_SH02 — SREYMOM TOASTS HER CAPTAIN & ANEYA (`6s` · `06s - 12s`)
+- **Attach Ingredients (`3/3`):** `@Matharo2026` (`CHAR_01D_matharo_2026_black_knit.png`) + `@Sreymom` (`CHAR_06_sreymom_denim.png`) + `@LOC10_SunsetRoof` (`LOC_10_campus_sunset_rooftop.png`)
+- **Recommended Model:** `Veo 3.1 - Fast` (`20` credits) · Set clip duration to **`6s`**
+- **Spoken Line (`1.0x` Normal Speed):** **Sreymom:** *"Trophy in the case, Piseth ruined, and your smile's actually back—don't mess it up now, Captain!"*
+
+```text
+Vertical 9:16 photorealistic 35mm live-action K-drama cinema set in Phnom Penh (fictional original character, no celebrities, no prominent people). SUBJECT COUNT LOCK: Strictly TWO people total in frame (@Matharo2026 left, @Sreymom right — zero extras). CAMERA & 1.0x REAL-TIME BLOCKING: Warm medium two-shot on @LOC10_SunsetRoof (that's where the camera is). At 1.0x natural speed on @LOC10_SunsetRoof, @Sreymom clinks her drink against @Matharo2026's cup with a warm proud salute. All body movement, footsteps, hand gestures, and head turns happen at crisp 1.0x real-life human speed with natural physics and solid ground contact. AUDIO & SPEECH: Live on-camera dialogue with accurate lip-sync — Sreymom speaks English at normal brisk 1.0x real-life conversational speed (145 WPM, natural human emotion and lively pacing, never speaking at reduced tempo) and says: Trophy in the case, Piseth ruined, and your smile's actually back—don't mess it up now, Captain!. Ambient sound: Crisp glass/cup clink, warm golden wind. Strictly zero burned-in subtitles, zero on-screen text, zero watermarks, zero extra background people.
+```
+
+### 🎯 EP16_SH03 — CHARIYA & ANEYA BEST-FRIEND HUG (`6s` · `12s - 18s`)
+- **Attach Ingredients (`3/3`):** `@Aneya2026` (`CHAR_02D_aneya_2026_velvet_dress.png`) + `@Chariya` (`CHAR_04_chariya_cardigan.png`) + `@LOC10_SunsetRoof` (`LOC_10_campus_sunset_rooftop.png`)
+- **Recommended Model:** `Veo 3.1 - Fast` (`20` credits) · Set clip duration to **`6s`**
+- **Spoken Line (`1.0x` Normal Speed):** **Chariya:** *"You fought for the right man this time, Aneya. Hold onto him tight!"*
+
+```text
+Vertical 9:16 photorealistic 35mm live-action K-drama cinema set in Phnom Penh (fictional original character, no celebrities, no prominent people). SUBJECT COUNT LOCK: Strictly TWO people total in frame (@Aneya2026 and @Chariya ONLY — zero extras). CAMERA & 1.0x REAL-TIME BLOCKING: Warm close two-shot of @Aneya2026 and @Chariya embracing on @LOC10_SunsetRoof (that's where the camera is). At 1.0x real-time speed, @Chariya hugs @Aneya2026 tightly by the shoulders, both smiling with genuine relief. All body movement, footsteps, hand gestures, and head turns happen at crisp 1.0x real-life human speed with natural physics and solid ground contact. AUDIO & SPEECH: Live on-camera dialogue with accurate lip-sync — Chariya speaks English at normal brisk 1.0x real-life conversational speed (145 WPM, natural human emotion and lively pacing, never speaking at reduced tempo) and says: You fought for the right man this time, Aneya. Hold onto him tight!. Ambient sound: Warm affectionate laugh, sunset breeze. Strictly zero burned-in subtitles, zero on-screen text, zero watermarks, zero extra background people.
+```
+
+### 🎯 EP16_SH04 — PRIVATE STROLL ALONG GOLDEN RIVERSIDE (`6s` · `18s - 24s`)
+- **Attach Ingredients (`3/3`):** `@Matharo2026` (`CHAR_01D_matharo_2026_black_knit.png`) + `@Aneya2026` (`CHAR_02D_aneya_2026_velvet_dress.png`) + `@LOC06_Riverside` (`LOC_06_riverside_park_bench.png`)
+- **Recommended Model:** `Veo 3.1 - Lite` (`10` credits) · Set clip duration to **`6s`**
+- **Spoken Line (`1.0x` Normal Speed):** **Matharo:** *"Same river, two years wiser. No ghosts standing between us anymore."*
+
+```text
+Vertical 9:16 photorealistic 35mm live-action K-drama cinema set in Phnom Penh (fictional original character, no celebrities, no prominent people). SUBJECT COUNT LOCK: Strictly TWO people total in frame (@Matharo2026 left, @Aneya2026 right — zero background pedestrians). CAMERA & 1.0x REAL-TIME BLOCKING: Cinematic front tracking medium two-shot moving smoothly backward ahead of them (that's where the camera is). At 1.0x relaxed natural walking speed along golden @LOC06_Riverside, @Matharo2026 and @Aneya2026 walk hand-in-hand STRAIGHT TOWARD the camera as amber sunlight shimmers across the Mekong water. All body movement, footsteps, hand gestures, and head turns happen at crisp 1.0x real-life human speed with natural physics and solid ground contact. AUDIO & SPEECH: Live on-camera dialogue with accurate lip-sync — Matharo speaks English at normal brisk 1.0x real-life conversational speed (145 WPM, natural human emotion and lively pacing, never speaking at reduced tempo) and says: Same river, two years wiser. No ghosts standing between us anymore.. Ambient sound: Gentle river waves, crisp footsteps in unison. Strictly zero burned-in subtitles, zero on-screen text, zero watermarks, zero extra background people.
+```
+
+### 🎯 EP16_SH05 — THE SILVER PROMISE RING SURPRISE (`8s` · `24s - 32s`)
+- **Attach Ingredients (`3/3`):** `@Matharo2026` (`CHAR_01D_matharo_2026_black_knit.png`) + `@Aneya2026` (`CHAR_02D_aneya_2026_velvet_dress.png`) + `@LOC06_Riverside` (`LOC_06_riverside_park_bench.png`)
+- **Recommended Model:** `Veo 3.1 - Fast` (`20` credits) · Set clip duration to **`8s`**
+- **Spoken Line (`1.0x` Normal Speed):** **Matharo:** *"Self-respect taught me how to walk away. Loving you right taught me when to stay—be my first and last choice, Aneya."*
+
+```text
+Vertical 9:16 photorealistic 35mm live-action K-drama cinema set in Phnom Penh (fictional original character, no celebrities, no prominent people). SUBJECT COUNT LOCK: Strictly TWO people total in frame (@Matharo2026 left opening velvet ring box, @Aneya2026 gasping right — zero extras). CAMERA & 1.0x REAL-TIME BLOCKING: Tight emotional medium two-shot at the golden river railing on @LOC06_Riverside (that's where the camera is). At 1.0x real-time speed on @LOC06_Riverside, @Matharo2026 stops, pulls a sleek matte-black ring box from his pocket, snaps it open with one thumb revealing a clean silver diamond band, and takes her left hand. All body movement, footsteps, hand gestures, and head turns happen at crisp 1.0x real-life human speed with natural physics and solid ground contact. AUDIO & SPEECH: Live on-camera dialogue with accurate lip-sync — Matharo speaks English at normal brisk 1.0x real-life conversational speed (145 WPM, natural human emotion and lively pacing, never speaking at reduced tempo) and says: Self-respect taught me how to walk away. Loving you right taught me when to stay—be my first and last choice, Aneya.. Ambient sound: Crisp velvet box click, Aneya's joyful gasp, river wind. Strictly zero burned-in subtitles, zero on-screen text, zero watermarks, zero extra background people.
+```
+
+### 🎯 EP16_SH06 — RING SLIDES ON — 'YES, ALWAYS!' (`6s` · `32s - 38s`)
+- **Attach Ingredients (`3/3`):** `@Aneya2026` (`CHAR_02D_aneya_2026_velvet_dress.png`) + `@Matharo2026` (`CHAR_01D_matharo_2026_black_knit.png`) + `@LOC06_Riverside` (`LOC_06_riverside_park_bench.png`)
+- **Recommended Model:** `Veo 3.1 - Fast` (`20` credits) · Set clip duration to **`6s`**
+- **Spoken Line (`1.0x` Normal Speed):** **Aneya:** *"Yes! First, last, and only choice—for the rest of our lives!"*
+
+```text
+Vertical 9:16 photorealistic 35mm live-action K-drama cinema set in Phnom Penh (fictional original character, no celebrities, no prominent people). SUBJECT COUNT LOCK: Strictly TWO people total in frame (@Matharo2026 left, @Aneya2026 sharp right — zero extras). CAMERA & 1.0x REAL-TIME BLOCKING: Close-up favoring @Aneya2026's radiant tear-streaked smile as he slips the ring onto her finger (that's where the camera is). At 1.0x real-time speed, @Matharo2026 slides the silver ring cleanly onto @Aneya2026's finger; she throws both arms around his neck laughing through happy tears. All body movement, footsteps, hand gestures, and head turns happen at crisp 1.0x real-life human speed with natural physics and solid ground contact. AUDIO & SPEECH: Live on-camera dialogue with accurate lip-sync — Aneya speaks English at normal brisk 1.0x real-life conversational speed (145 WPM, natural human emotion and lively pacing, never speaking at reduced tempo) and says: Yes! First, last, and only choice—for the rest of our lives!. Ambient sound: Joyful breathless laugh, warm embrace. Strictly zero burned-in subtitles, zero on-screen text, zero watermarks, zero extra background people.
+```
+
+### 🎯 EP16_SH07 — GOLDEN SUNSET KISS BY THE RIVER (`6s` · `38s - 44s`)
+- **Attach Ingredients (`3/3`):** `@Matharo2026` (`CHAR_01D_matharo_2026_black_knit.png`) + `@Aneya2026` (`CHAR_02D_aneya_2026_velvet_dress.png`) + `@LOC06_Riverside` (`LOC_06_riverside_park_bench.png`)
+- **Recommended Model:** `Veo 3.1 - Fast` (`20` credits) · Set clip duration to **`6s`**
+- **Spoken Line (`1.0x` Normal Speed):** **Matharo (VO):** *"Never beg to be someone's second choice—build yourself until true love meets you eye to eye."*
+
+```text
+Vertical 9:16 photorealistic 35mm live-action K-drama cinema set in Phnom Penh (fictional original character, no celebrities, no prominent people). SUBJECT COUNT LOCK: Strictly TWO people total in frame (@Matharo2026 and @Aneya2026 ONLY — zero extras). CAMERA & 1.0x REAL-TIME BLOCKING: Romantic 35mm close two-shot backlit by blazing amber Mekong sunset flare (that's where the camera is). At 1.0x natural romantic speed on @LOC06_Riverside, @Matharo2026 tilts @Aneya2026's chin up gently and kisses her in warm golden sunset light, before resting his forehead happily against hers. All body movement, footsteps, hand gestures, and head turns happen at crisp 1.0x real-life human speed with natural physics and solid ground contact. AUDIO & SPEECH: Off-screen voiceover by Matharo speaking English at normal lively 1.0x real-life conversational speed (145 WPM, crisp natural cadence, never sluggish) says: Never beg to be someone's second choice—build yourself until true love meets you eye to eye.. Ambient sound: Warm acoustic guitar swell, golden river breeze. Strictly zero burned-in subtitles, zero on-screen text, zero watermarks, zero extra background people.
+```
+
+### 🎯 EP16_SH08 — SERIES FINALE — NEW FRAMED PHOTO IN PENTHOUSE (`6s` · `44s - 50s`)
+- **Attach Ingredients (`3/3`):** `@Matharo2026` (`CHAR_01D_matharo_2026_black_knit.png`) + `@Aneya2026` (`CHAR_02D_aneya_2026_velvet_dress.png`) + `@LOC08_Penthouse` (`LOC_08_matharo_2026_penthouse.png`)
+- **Optional Vehicle/Prop Slot:** `@PROP07_SunsetFrame` (`references/props/PROP_07_wooden_sunset_photo_frame.png`) — *QUEUED_BATCH_2*
+- **Recommended Model:** `Veo 3.1 - Lite` (`10` credits) · Set clip duration to **`6s`**
+- **Spoken Line (`1.0x` Normal Speed):** **Aneya:** *"Five PM tomorrow—same coffee spot?"*
+
+```text
+Vertical 9:16 photorealistic 35mm live-action K-drama cinema set in Phnom Penh (fictional original character, no celebrities, no prominent people). SUBJECT COUNT LOCK: Strictly TWO people total in frame (@Matharo2026 arm around @Aneya2026 — zero extras). CAMERA & 1.0x REAL-TIME BLOCKING: Warm medium two-shot beside the skyline window desk in @LOC08_Penthouse at twilight (that's where the camera is). At 1.0x natural speed in @LOC08_Penthouse, @Aneya2026 sets a new walnut frame of their 2026 sunset photo right beside his gold championship trophy, and both turn smiling toward the glowing Phnom Penh skyline. All body movement, footsteps, hand gestures, and head turns happen at crisp 1.0x real-life human speed with natural physics and solid ground contact. AUDIO & SPEECH: Live on-camera dialogue with accurate lip-sync — Aneya speaks English at normal brisk 1.0x real-life conversational speed (145 WPM, natural human emotion and lively pacing, never speaking at reduced tempo) and says: Five PM tomorrow—same coffee spot?. Ambient sound: Wooden frame set cleanly on desk, warm final acoustic chord. Strictly zero burned-in subtitles, zero on-screen text, zero watermarks, zero extra background people.
+```

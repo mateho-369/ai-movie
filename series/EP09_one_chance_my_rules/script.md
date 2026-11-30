@@ -1,97 +1,55 @@
-# EP09 — One Chance, My Rules (ឱកាសតែមួយ តាមក្បួនរបស់បង)
-**Series:** SECOND CHOICE (ជម្រើសទីពីរ) · 16-Episode Director's Cut · Vertical `9:16`
-**Era:** `2026` · **Shots:** `9` Multi-Angle Keyframes · **Target Runtime:** `~40.0s` (Cinema Player `~75s`)
-**Storyboard Sheet:** [`EP09_STORYBOARD.png`](./EP09_STORYBOARD.png)
+# EP09: One Chance, My Rules (ឱកាសតែមួយ ច្បាប់របស់ខ្ញុំ) — Director's Script (High-Dopamine v2.0)
 
-## Story Summary
-Aneya tries every way to reach the man she broke, warned bluntly by her best friend Sreymom — until a pouring night rainstorm forces Matharo to turn around and name his terms.
+**Era:** 2026 (Power Reversal & The Boundary Deal)  
+**Runtime:** `54s` (`8` cuts, `1.0x` real-time pacing, `145 WPM` natural dialogue)  
+**Synopsis:** Aneya confesses she has stayed single for two years regretting her mistake; instead of melting easily, 2026 Matharo sets crystal-clear boundaries—one chance, zero lies, and the first sign of games ends everything forever.
 
-## Multi-Angle Shot Breakdown
-| Shot ID | Size | Camera Angle | Camera Move | Dur | Speaker | Keyframe |
-|---|---|---|---|---|---|---|
-| `EP09_SC01_SH01` | `MS` | Table Two-Shot — Asymmetric Power | Static cold tension | `4.5s` | **ANEYA** | [`EP09_SC01_SH01.png`](./shots/EP09_SC01_SH01.png) |
-| `EP09_SC01_SH02` | `CU` | Speaking Single — Cold Dismissal | Barely lifts eyes for 1 second | `4.0s` | **MATHARO** | [`EP09_SC01_SH02.png`](./shots/EP09_SC01_SH02.png) |
-| `EP09_SC02_SH03` | `MFS` | Sidewalk Two-Shot Confrontation | Subtle handheld realism | `4.5s` | **ANEYA & SREYMOM** | [`EP09_SC02_SH03.png`](./shots/EP09_SC02_SH03.png) |
-| `EP09_SC02_SH04` | `CU` | Speaking Close-Up — Sreymom's Warning | Sharp push-in | `4.5s` | **SREYMOM** | [`EP09_SC02_SH04.png`](./shots/EP09_SC02_SH04.png) |
-| `EP09_SC03_SH05` | `MS` | Cold Concrete Corridor Depth Shot | Matharo strides past lens left | `4.5s` | **MATHARO (VO)** | [`EP09_SC03_SH05.png`](./shots/EP09_SC03_SH05.png) |
-| `EP09_SC03_SH06` | `CU` | Isolated Corridor Close-Up — Aneya | Hold on quiet determination | `4.0s` | **ANEYA (WHISPER)** | [`EP09_SC03_SH06.png`](./shots/EP09_SC03_SH06.png) |
-| `EP09_SC04_SH07` | `MS` | Deep-Focus Neon Rain Street | Matharo stops mid-stride, glances back | `4.5s` | **MATHARO (VO)** | [`EP09_SC04_SH07.png`](./shots/EP09_SC04_SH07.png) |
-| `EP09_SC04_SH08` | `MCU` | Two-Umbrella Rain Confrontation | Slow push-in as umbrellas nearly touch | `5.0s` | **MATHARO** | [`EP09_SC04_SH08.png`](./shots/EP09_SC04_SH08.png) |
-| `EP09_SC04_SH09` | `CU` | Extreme Speaking Close-Up — Matharo | Thunder flash -> freeze | `4.5s` | **MATHARO** | [`EP09_SC04_SH09.png`](./shots/EP09_SC04_SH09.png) |
+---
 
-## Full Bilingual Dialogue & Action Screenplay
+### EP09_SH01 (00s - 08s · 8s) — COLD-OPEN SLEEVE-GRAB STANDOFF
+- **Refs:** @Matharo2026, @Aneya2026, @LOC09_GlassCafe
+- **Camera:** Tight eye-level medium two-shot outside @LOC09_GlassCafe (that's where the camera is)
+- **Action (1.0x):** At 1.0x real-time speed outside @LOC09_GlassCafe, @Matharo2026 glances calmly down at @Aneya2026's fingers gripping his black knit sleeve until she immediately lets go and steps back half a pace, flushing.
+- **Matharo:** "You said you wanted five minutes, Aneya. Clock's running—say what you came to say."
 
-### `EP09_SC01_SH01` — `MS` · Table Two-Shot — Asymmetric Power (`4.5s`)
-- **Keyframe:** `./shots/EP09_SC01_SH01.png` · **Location:** `LOC_09` · **Characters:** `CHAR_02C, CHAR_01C`
-- **Action & Performance:** Aneya stands beside his black marble table smiling nervously; Matharo keeps typing on his matte-black laptop beside his iced coffee.
-- **Spoken / VO (Khmer):** **ANEYA:** «ម៉ាថារ៉ូ... ខានជួបគ្នាយូរហើយ។ អូនអាចអង្គុយនិយាយជាមួយបងបន្តិចបានទេ?»
-- **Spoken / VO (English):** **ANEYA:** 'Matharo... it's been so long. Could I sit down and talk with you for just five minutes?'
-- **Micro-Detail & Continuity Lock:** Power reversal from 2024: she stands waiting while he stays seated and composed.
-- **Camera & I2V Motion:** Static cold tension (4.5s). Maintain strict face, hair, and prop lock.
+### EP09_SH02 (08s - 16s · 8s) — ANEYA OWNS HER GUILT WITHOUT EXCUSES
+- **Refs:** @Aneya2026, @Matharo2026, @LOC09_GlassCafe
+- **Camera:** Medium close-up favoring @Aneya2026 across the café patio table (that's where the camera is)
+- **Action (1.0x):** Seated across from him at @LOC09_GlassCafe at 1.0x natural speed, @Aneya2026 looks straight into @Matharo2026's eyes without hiding behind excuses, hands folded tightly on the table.
+- **Aneya:** "Two years ago I was shallow and blind. Piseth broke me a month later, and I realized I threw away the only man who truly loved me."
 
-### `EP09_SC01_SH02` — `CU` · Speaking Single — Cold Dismissal (`4.0s`)
-- **Keyframe:** `./shots/EP09_SC01_SH02.png` · **Location:** `LOC_09` · **Characters:** `CHAR_01C`
-- **Action & Performance:** Close-up on Matharo's calm, unreadable face lit by cool laptop glow, silver chain glinting at his collar.
-- **Spoken / VO (Khmer):** **MATHARO:** «សុំទោសផង បងកំពុងរវល់ពិនិត្យតារាងប្រកួត។ យើងគ្មានរឿងអ្វីត្រូវនិយាយគ្នាទៀតទេ។»
-- **Spoken / VO (English):** **MATHARO:** 'Sorry. I'm reviewing match vod schedules right now—and we have nothing left to talk about.'
-- **Micro-Detail & Continuity Lock:** No anger, no shouting — calm indifference hurts far more.
-- **Camera & I2V Motion:** Barely lifts eyes for 1 second (4.0s). Maintain strict face, hair, and prop lock.
+### EP09_SH03 (16s - 22s · 6s) — MATHARO QUESTIONS IF IT'S ONLY HIS FAME
+- **Refs:** @Matharo2026, @Aneya2026, @LOC09_GlassCafe
+- **Camera:** Sharp close-up facing @Matharo2026 leaning slightly forward across the table (that's where the camera is)
+- **Action (1.0x):** At 1.0x real-time speed, @Matharo2026 sets his coffee cup down with a crisp tap and locks a piercing, skeptical gaze on her.
+- **Matharo:** "Be honest—would you still be apologizing today if I were still broke on that secondhand scooter?"
 
-### `EP09_SC02_SH03` — `MFS` · Sidewalk Two-Shot Confrontation (`4.5s`)
-- **Keyframe:** `./shots/EP09_SC02_SH03.png` · **Location:** `LOC_05` · **Characters:** `CHAR_06, CHAR_02C`
-- **Action & Performance:** On a tree-lined Phnom Penh sidewalk at dusk, Sreymom (bob hair with pearl clip, cropped white denim jacket) crosses her arms facing downcast Aneya.
-- **Spoken / VO (Khmer):** **ANEYA & SREYMOM:** អានីយ៉ា៖ «គាត់សូម្បីតែមើលមុខគ្នា ក៏មិនមើលដែរ ស្រីមុំ...» · ស្រីមុំ៖ «ហើយឯងរំពឹងអី?!»
-- **Spoken / VO (English):** **ANEYA & SREYMOM:** ANEYA: 'He wouldn't even look up at me, Sreymom...' · SREYMOM: 'And what did you expect?!'
-- **Micro-Detail & Continuity Lock:** CHAR_06 lock: blunt truth-teller best friend.
-- **Camera & I2V Motion:** Subtle handheld realism (4.5s). Maintain strict face, hair, and prop lock.
+### EP09_SH04 (22s - 28s · 6s) — THE SAVED 2018 RECEIPT / NOTEBOOK PROOF
+- **Refs:** @Aneya2026, @LOC09_GlassCafe
+- **Camera:** Tight medium close-up on @Aneya2026 opening her handbag on the table (that's where the camera is)
+- **Action (1.0x):** At 1.0x brisk speed in @LOC09_GlassCafe, @Aneya2026 pulls out the worn kraft study notebook he wrote for her in 2024—edges taped carefully—and slides it across the table toward him.
+- **Aneya:** "I looked for you at your old house a year before you ever won a trophy. I kept every page you wrote me."
 
-### `EP09_SC02_SH04` — `CU` · Speaking Close-Up — Sreymom's Warning (`4.5s`)
-- **Keyframe:** `./shots/EP09_SC02_SH04.png` · **Location:** `LOC_05` · **Characters:** `CHAR_06`
-- **Action & Performance:** Tight close-up on Sreymom's sharp, honest expression, pearl hairclip above right ear and gold hoop earrings.
-- **Spoken / VO (Khmer):** **SREYMOM:** «ឯងជាអ្នកហៅគាត់ថាជម្រើសទីពីរផ្ទាល់មាត់! មនុស្សប្រុសដែលកសាងខ្លួនពីរបួសបែបនោះ មិនមែនជាហ្គេមដែលឯងចង់ចុច Restart ពេលណាក៏បាននោះទេ!»
-- **Spoken / VO (English):** **SREYMOM:** 'You called him your second choice to his face! A man who rebuilt himself from ashes isn't a game you can just hit Restart on!'
-- **Micro-Detail & Continuity Lock:** Voices the audience's exact moral standard: redemption must be earned.
-- **Camera & I2V Motion:** Sharp push-in (4.5s). Maintain strict face, hair, and prop lock.
+### EP09_SH05 (28s - 34s · 6s) — VUTHY & SREYMOM WARN HIM AT PENTHOUSE
+- **Refs:** @Matharo2026, @Vuthy, @LOC08_Penthouse
+- **Camera:** Sleek medium two-shot in @LOC08_Penthouse living area at dusk (that's where the camera is)
+- **Action (1.0x):** Later that evening in @LOC08_Penthouse at 1.0x natural speed, @Vuthy gestures sharply with both hands in disbelief while @Matharo2026 turns the worn kraft notebook calmly in his fingers.
+- **Vuthy:** "Bro, careful! She crushed you once in the rain—don't hand her your heart for free!"
 
-### `EP09_SC03_SH05` — `MS` · Cold Concrete Corridor Depth Shot (`4.5s`)
-- **Keyframe:** `./shots/EP09_SC03_SH05.png` · **Location:** `LOC_07` · **Characters:** `CHAR_01C, CHAR_02C`
-- **Action & Performance:** In a dim industrial corridor, Matharo walks past in sharp foreground profile while Aneya stands quietly beside a small table holding a takeaway coffee.
-- **Spoken / VO (Khmer):** **MATHARO (VO):** ប៉ុន្តែនាងមិនបានបោះបង់ទេ។ រាល់ថ្ងៃនាងយកកាហ្វេមកទុកមុខបន្ទប់ហ្វឹកហាត់ ទោះបងដើរកាត់នាងដូចខ្យល់ក៏ដោយ។
-- **Spoken / VO (English):** **MATHARO (VO):** Yet she didn't quit. Day after day she waited outside practice with warm coffee—even as I walked right past her.
-- **Micro-Detail & Continuity Lock:** Visual role reversal: now she waits in corridors without recognition.
-- **Camera & I2V Motion:** Matharo strides past lens left (4.5s). Maintain strict face, hair, and prop lock.
+### EP09_SH06 (34s - 40s · 6s) — SREYMOM'S COOL HEADED ADVICE
+- **Refs:** @Matharo2026, @Sreymom, @LOC08_Penthouse
+- **Camera:** Crisp medium two-shot inside @LOC08_Penthouse kitchen island (that's where the camera is)
+- **Action (1.0x):** At 1.0x real-time speed, @Sreymom leans on the counter with arms crossed and a sharp perceptive smile toward @Matharo2026.
+- **Sreymom:** "Words are cheap, Captain. If you still care, test her actions—not her tears."
 
-### `EP09_SC03_SH06` — `CU` · Isolated Corridor Close-Up — Aneya (`4.0s`)
-- **Keyframe:** `./shots/EP09_SC03_SH06.png` · **Location:** `LOC_07` · **Characters:** `CHAR_02C`
-- **Action & Performance:** Close-up on Aneya standing alone beside the paper coffee cup under cool overhead corridor lights, swallowing her pride.
-- **Spoken / VO (Khmer):** **ANEYA (WHISPER):** «មិនអីទេ... ថ្ងៃស្អែកអូននឹងមកម្តងទៀត។»
-- **Spoken / VO (English):** **ANEYA (WHISPER):** 'It's okay... I'll still be here tomorrow.'
-- **Micro-Detail & Continuity Lock:** First sign that her pride is gone and her remorse is real.
-- **Camera & I2V Motion:** Hold on quiet determination (4.0s). Maintain strict face, hair, and prop lock.
+### EP09_SH07 (40s - 46s · 6s) — MATHARO SENDS ONE MESSAGE AT 5:00 PM
+- **Refs:** @Matharo2026, @LOC08_Penthouse
+- **Camera:** Medium close-up on @Matharo2026 typing briskly on his phone by the skyline window (that's where the camera is)
+- **Action (1.0x):** At 1.0x real-time speed in @LOC08_Penthouse, @Matharo2026 types one short message, hits send decisively, and slips his phone into his black trouser pocket.
+- **Matharo:** "Riverside bench, five PM sharp. Let's set the rules straight."
 
-### `EP09_SC04_SH07` — `MS` · Deep-Focus Neon Rain Street (`4.5s`)
-- **Keyframe:** `./shots/EP09_SC04_SH07.png` · **Location:** `LOC_05` · **Characters:** `CHAR_01C, CHAR_02C`
-- **Action & Performance:** Foreground Matharo pauses under his black umbrella looking back over his shoulder at small Aneya standing in heavy rain under hers.
-- **Spoken / VO (Khmer):** **MATHARO (VO):** រហូតដល់យប់ភ្លៀងធំមួយ។ នាងនៅតែឈរចាំនៅលើចិញ្ចើមផ្លូវទទឹកជោក។ ជាលើកដំបូង... ជើងរបស់បងឈប់ដើរ។
-- **Spoken / VO (English):** **MATHARO (VO):** Until a pouring midnight storm. Seeing her still waiting down the wet neon street... my feet finally stopped.
-- **Micro-Detail & Continuity Lock:** Teal neon reflections on wet asphalt; PROP_04 black umbrella callback.
-- **Camera & I2V Motion:** Matharo stops mid-stride, glances back (4.5s). Maintain strict face, hair, and prop lock.
-
-### `EP09_SC04_SH08` — `MCU` · Two-Umbrella Rain Confrontation (`5.0s`)
-- **Keyframe:** `./shots/EP09_SC04_SH08.png` · **Location:** `LOC_05` · **Characters:** `CHAR_02C, CHAR_01C`
-- **Action & Performance:** Face-to-face in pouring rain under two separate black umbrellas (not one shared umbrella!), Aneya looks up breathless at Matharo.
-- **Spoken / VO (Khmer):** **MATHARO:** «អូនពិតជាចង់កែប្រែមែនទេ? បាន។ មានឱកាសតែមួយគត់។ ប៉ុន្តែលើកនេះ... តាមក្បួនរបស់បង។»
-- **Spoken / VO (English):** **MATHARO:** 'You really want to prove yourself? Fine. One chance. Only one—and this time, by my rules.'
-- **Micro-Detail & Continuity Lock:** TWO separate umbrellas symbolize the guarded boundary between them in 2026.
-- **Camera & I2V Motion:** Slow push-in as umbrellas nearly touch (5.0s). Maintain strict face, hair, and prop lock.
-
-### `EP09_SC04_SH09` — `CU` · Extreme Speaking Close-Up — Matharo (`4.5s`)
-- **Keyframe:** `./shots/EP09_SC04_SH09.png` · **Location:** `LOC_05` · **Characters:** `CHAR_01C`
-- **Action & Performance:** Tight rain-drenched profile close-up on Matharo gripping his umbrella handle, eyes cold and unwavering.
-- **Spoken / VO (Khmer):** **MATHARO:** «កុហកតែមួយម៉ាត់ លាក់បាំងតែម្តង... បងនឹងបាត់ពីជីវិតអូនជារៀងរហូត។ យល់ព្រមទេ?»
-- **Spoken / VO (English):** **MATHARO:** 'One lie. One hidden text. One excuse—and I disappear from your life forever. Understood?'
-- **Micro-Detail & Continuity Lock:** Sets up the 3 Trials across EP10–EP11.
-- **Camera & I2V Motion:** Thunder flash -> freeze (4.5s). Maintain strict face, hair, and prop lock.
-
-## Episode Cliffhanger
-> **'One chance. My rules. The first lie — I disappear forever.'**
+### EP09_SH08 (46s - 54s · 8s) — EPISODE 9 CLIFFHANGER — THE BOUNDARY CONTRACT
+- **Refs:** @Matharo2026, @Aneya2026, @LOC06_Riverside
+- **Camera:** Dramatic golden-hour medium two-shot facing both along @LOC06_Riverside railing (that's where the camera is)
+- **Action (1.0x):** At 1.0x real-time speed in golden sunset on @LOC06_Riverside, @Matharo2026 stands tall with hands in his pockets facing @Aneya2026, laying down his non-negotiable rule while she nods firmly.
+- **Matharo:** "One chance, my rules: zero secrets, zero backup games. Break my trust once and you never see me again."

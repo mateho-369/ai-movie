@@ -1,97 +1,55 @@
-# EP13 — Her 5:00 PM Ritual (ពិធីម៉ោង៥ល្ងាចរបស់នាង)
-**Series:** SECOND CHOICE (ជម្រើសទីពីរ) · 16-Episode Director's Cut · Vertical `9:16`
-**Era:** `2026` · **Shots:** `9` Multi-Angle Keyframes · **Target Runtime:** `~39.5s` (Cinema Player `~75s`)
-**Storyboard Sheet:** [`EP13_STORYBOARD.png`](./EP13_STORYBOARD.png)
+# EP13: Five PM Ritual (ទម្លាប់ម៉ោងប្រាំល្ងាច) — Director's Script (High-Dopamine v2.0)
 
-## Story Summary
-After Aneya vanishes thinking Matharo chose Chariya, Vuthy reveals where she has been going alone every single day at 5:00 PM — standing silently on their old 2018 stairs.
+**Era:** 2026 (Role-Reversed Rainy Umbrella Callback & Rising Storm)  
+**Runtime:** `50s` (`8` cuts, `1.0x` real-time pacing, `145 WPM` natural dialogue)  
+**Synopsis:** Every day at 5:00 PM Aneya waits for Matharo just as he once waited on the stairs for her—and when sudden monsoon rain strikes, SHE shields HIM under a black umbrella, right before Piseth's smear attack hits social media.
 
-## Multi-Angle Shot Breakdown
-| Shot ID | Size | Camera Angle | Camera Move | Dur | Speaker | Keyframe |
-|---|---|---|---|---|---|---|
-| `EP13_SC01_SH01` | `MCU` | Urgent Two-Shot Phone Reveal | Quick push-in on phone | `4.5s` | **VUTHY** | [`EP13_SC01_SH01.png`](./shots/EP13_SC01_SH01.png) |
-| `EP13_SC01_SH02` | `CU` | Close-Up — Recognition Hits | Sharp intake of breath -> smash cut | `4.0s` | **MATHARO** | [`EP13_SC01_SH02.png`](./shots/EP13_SC01_SH02.png) |
-| `EP13_SC02_SH03` | `WS` | Low-Angle Golden Stairwell Vigil | Slow reverent crane push | `5.0s` | **MATHARO (VO)** | [`EP13_SC02_SH03.png`](./shots/EP13_SC02_SH03.png) |
-| `EP13_SC02_SH04` | `CU` | 85mm Golden Portrait — Aneya's Vigil | Floating golden dust motes | `4.0s` | **ANEYA (WHISPER)** | [`EP13_SC02_SH04.png`](./shots/EP13_SC02_SH04.png) |
-| `EP13_SC02_SH05` | `OTS` | Foreground Over-Shoulder Watch | Stillness — he says nothing yet | `4.5s` | **MATHARO (VO)** | [`EP13_SC02_SH05.png`](./shots/EP13_SC02_SH05.png) |
-| `EP13_SC02_SH06` | `MACRO` | Foreground Milk-Tea Post Focus | Rack focus from boba cup to startled Aneya | `4.5s` | **MATHARO (VO)** | [`EP13_SC02_SH06.png`](./shots/EP13_SC02_SH06.png) |
-| `EP13_SC02_SH07` | `CU` | Over-Shoulder Surprise Close-Up — Aneya | Breathless hope in eyes | `4.0s` | **ANEYA** | [`EP13_SC02_SH07.png`](./shots/EP13_SC02_SH07.png) |
-| `EP13_SC03_SH08` | `MFS` | Symmetrical Landing Two-Shot | Slow push-in as they face off | `4.5s` | **MATHARO** | [`EP13_SC03_SH08.png`](./shots/EP13_SC03_SH08.png) |
-| `EP13_SC03_SH09` | `CU` | Speaking Cliffhanger Close-Up — Matharo | Hold on piercing, vulnerable question | `4.5s` | **MATHARO** | [`EP13_SC03_SH09.png`](./shots/EP13_SC03_SH09.png) |
+---
 
-## Full Bilingual Dialogue & Action Screenplay
+### EP13_SH01 (00s - 06s · 6s) — COLD-OPEN 5:00 PM RAINY UMBRELLA REVERSAL HOOK
+- **Refs:** @Aneya2026, @Matharo2026, @LOC05_RainyStreet
+- **Camera:** Dynamic eye-level medium two-shot outside in pouring afternoon rain (that's where the camera is)
+- **Action (1.0x):** At 1.0x real-time speed in pouring 5:00 PM rain on @LOC05_RainyStreet, @Aneya2026 steps briskly forward holding a large matte-black umbrella high over @Matharo2026's head—tilting it so her own left shoulder catches the rain instead of his.
+- **Aneya:** "Five PM sharp! Get under here—the champion's right arm isn't getting chilled before tomorrow's finals!"
 
-### `EP13_SC01_SH01` — `MCU` · Urgent Two-Shot Phone Reveal (`4.5s`)
-- **Keyframe:** `./shots/EP13_SC01_SH01.png` · **Location:** `LOC_07` · **Characters:** `CHAR_05, CHAR_01C`
-- **Action & Performance:** Inside LOC_07 cyan LED room, Vuthy urgently holds up his smartphone screen for Matharo to see.
-- **Spoken / VO (Khmer):** **VUTHY:** «ម៉ាថារ៉ូ! បីថ្ងៃហើយដែលអានីយ៉ាមិនមកបន្ទប់ហ្គេម តែមិត្តភក្តិខ្ញុំថតបាននាងនៅកន្លែងមួយ រាល់ម៉ោង៥ល្ងាចគត់!»
-- **Spoken / VO (English):** **VUTHY:** 'Matharo! Aneya hasn't come to the arena for three days—because someone spotted her at the exact same place every day at 5:00 PM!'
-- **Micro-Detail & Continuity Lock:** Explains where Aneya went after overhearing the rooftop scene.
-- **Camera & I2V Motion:** Quick push-in on phone (4.5s). Maintain strict face, hair, and prop lock.
+### EP13_SH02 (06s - 14s · 8s) — MATHARO SEES HER WET SHOULDER — DEEP EMOTIONAL CALLBACK
+- **Refs:** @Matharo2026, @Aneya2026, @LOC05_RainyStreet
+- **Camera:** Tight chest-up two-shot under the black umbrella canopy (that's where the camera is)
+- **Action (1.0x):** At 1.0x real-time speed, @Matharo2026 notices raindrops soaking @Aneya2026's velvet shoulder—the exact mirror of 2024—takes the umbrella handle gently over hers, and pulls her warm against his chest so neither gets wet.
+- **Matharo:** "You remembered... Come here, this umbrella's big enough for both of us if you stop standing ten inches away."
 
-### `EP13_SC01_SH02` — `CU` · Close-Up — Recognition Hits (`4.0s`)
-- **Keyframe:** `./shots/EP13_SC01_SH02.png` · **Location:** `LOC_07` · **Characters:** `CHAR_01C`
-- **Action & Performance:** Close-up on Matharo's eyes widening as his composure cracks into disbelief—turning immediately to run.
-- **Spoken / VO (Khmer):** **MATHARO:** «...ជណ្តើរសាលាភាសាអង់គ្លេសចាស់? នាងទៅទីនោះរាល់ថ្ងៃមែនទេ?»
-- **Spoken / VO (English):** **MATHARO:** '...The old English-school stairwell? She's been going there every day at five?'
-- **Micro-Detail & Continuity Lock:** Emotional bridge back to LOC_01.
-- **Camera & I2V Motion:** Sharp intake of breath -> smash cut (4.0s). Maintain strict face, hair, and prop lock.
+### EP13_SH03 (14s - 20s · 6s) — WALKING TOGETHER TO HIS MATTE-BLACK COUPE
+- **Refs:** @Matharo2026, @Aneya2026, @LOC05_RainyStreet
+- **Camera:** Front tracking medium two-shot moving briskly backward ahead of them (that's where the camera is)
+- **Action (1.0x):** At 1.0x natural walking speed along wet @LOC05_RainyStreet, both walk STRAIGHT TOWARD the camera in sync under one black umbrella, laughing naturally as neon lights shimmer in puddles.
+- **Aneya:** "Eight years it took us to figure out how to hold one umbrella down the middle!"
 
-### `EP13_SC02_SH03` — `WS` · Low-Angle Golden Stairwell Vigil (`5.0s`)
-- **Keyframe:** `./shots/EP13_SC02_SH03.png` · **Location:** `LOC_01` · **Characters:** `CHAR_02C`
-- **Action & Performance:** In LOC_01 golden louver sunbeams, Aneya in her black velvet dress stands quietly mid-flight, fingertips resting on the cream iron handrail.
-- **Spoken / VO (Khmer):** **MATHARO (VO):** ពេលបងទៅដល់ម៉ោង៥ល្ងាច នាងកំពុងឈរនៅពាក់កណ្តាលជណ្តើរតែម្នាក់ឯង។ ធ្វើតាមពិធីដែលបងធ្លាប់ធ្វើដើម្បីនាង កាលពីប្រាំបីឆ្នាំមុន។
-- **Spoken / VO (English):** **MATHARO (VO):** At 5:00 PM sharp, there she stood alone halfway up the sunlit steps—living the silent vigil I kept for her eight years ago.
-- **Micro-Detail & Continuity Lock:** Color palette warms back to 2018 nostalgic amber gold!
-- **Camera & I2V Motion:** Slow reverent crane push (5.0s). Maintain strict face, hair, and prop lock.
+### EP13_SH04 (20s - 26s · 6s) — CHARIYA CALLS IN A PANIC — VIRAL SMEAR POST DROPS
+- **Refs:** @Aneya2026, @Chariya, @LOC03_AneyaRoom
+- **Camera:** Urgent medium two-shot inside @LOC03_AneyaRoom that night (that's where the camera is)
+- **Action (1.0x):** At 1.0x urgent speed in @LOC03_AneyaRoom, @Chariya rushes over showing her glowing smartphone screen where edited old photos of Piseth's car are blowing up with nasty comments.
+- **Chariya:** "Aneya, Piseth leaked cropped photos online calling you a gold-digger distracting Matharo right before Grand Finals!"
 
-### `EP13_SC02_SH04` — `CU` · 85mm Golden Portrait — Aneya's Vigil (`4.0s`)
-- **Keyframe:** `./shots/EP13_SC02_SH04.png` · **Location:** `LOC_01` · **Characters:** `CHAR_02C`
-- **Action & Performance:** Close-up on Aneya's peaceful, aching expression looking toward the sunlit shutters without knowing anyone is watching—proving it isn't a performance.
-- **Spoken / VO (Khmer):** **ANEYA (WHISPER):** «អ៊ីចឹងតើ... ការឈរចាំអ្នកណាម្នាក់ដោយមិនដឹងថាគេមកឬអត់ គឺវាឯកាបែបនេះសោះ ម៉ាថារ៉ូ...»
-- **Spoken / VO (English):** **ANEYA (WHISPER):** 'So this is what it felt like, Matharo... waiting at 5:00 PM without knowing if you'd ever look my way...'
-- **Micro-Detail & Continuity Lock:** True empathy achieved: she finally understands his 2018 heart.
-- **Camera & I2V Motion:** Floating golden dust motes (4.0s). Maintain strict face, hair, and prop lock.
+### EP13_SH05 (26s - 32s · 6s) — SREYMOM CONFRONTS THE PR STORM WITH MATHARO
+- **Refs:** @Matharo2026, @Sreymom, @LOC08_Penthouse
+- **Camera:** Tense medium two-shot in @LOC08_Penthouse by the city window (that's where the camera is)
+- **Action (1.0x):** At 1.0x brisk pace in @LOC08_Penthouse, @Sreymom scrolls rapidly through sponsor messages while @Matharo2026 reads the post with steely calm.
+- **Sreymom:** "Sponsors are asking for a statement tonight, Matharo. If we deny knowing her, the heat on you disappears."
 
-### `EP13_SC02_SH05` — `OTS` · Foreground Over-Shoulder Watch (`4.5s`)
-- **Keyframe:** `./shots/EP13_SC02_SH05.png` · **Location:** `LOC_01` · **Characters:** `CHAR_01C, CHAR_02C`
-- **Action & Performance:** From behind Matharo's black-sweater shoulder at the bottom of the stairs, he watches Aneya standing bathed in 5:00 PM sunlight above.
-- **Spoken / VO (Khmer):** **MATHARO (VO):** នាងមិនបានផុសរូប មិនបានប្រាប់បង។ នាងគ្រាន់តែឈរនៅទីនោះដោយស្ងៀមស្ងាត់។ ថ្ងៃនោះ បងមិនបានហៅនាងទេ...
-- **Spoken / VO (English):** **MATHARO (VO):** No social posts. No asking for credit. Just quiet penance in golden light. That first afternoon, I couldn't speak...
-- **Micro-Detail & Continuity Lock:** Clean mid-back OTS framing extending naturally to bottom frame edge.
-- **Camera & I2V Motion:** Stillness — he says nothing yet (4.5s). Maintain strict face, hair, and prop lock.
+### EP13_SH06 (32s - 38s · 6s) — MATHARO REFUSES TO THROW HER UNDER THE BUS
+- **Refs:** @Matharo2026, @Sreymom, @LOC08_Penthouse
+- **Camera:** Sharp close-up on @Matharo2026 shaking his head once with iron resolve (that's where the camera is)
+- **Action (1.0x):** At 1.0x real-time speed, @Matharo2026 grabs his car keys off the marble counter without hesitation.
+- **Matharo:** "Zero chance I throw her to wolves to save PR. Keep the cameras ready tomorrow—I'll settle Piseth myself."
 
-### `EP13_SC02_SH06` — `MACRO` · Foreground Milk-Tea Post Focus (`4.5s`)
-- **Keyframe:** `./shots/EP13_SC02_SH06.png` · **Location:** `LOC_01` · **Characters:** `CHAR_02C`
-- **Action & Performance:** Sharp foreground focus on a condensation-beaded iced pearl milk tea cup sitting on the concrete newel post while Aneya turns back in shock.
-- **Spoken / VO (Khmer):** **MATHARO (VO):** ...បងគ្រាន់តែទុកតែគុជត្រជាក់មួយកែវ នៅលើបង្កាន់ដៃជណ្តើរ ឱ្យនាងដឹងថា នាងមិនបានឈរម្នាក់ឯងឡើយ។
-- **Spoken / VO (English):** **MATHARO (VO):** ...I only left one cold pearl milk tea on the concrete post so she'd know she wasn't invisible.
-- **Micro-Detail & Continuity Lock:** PROP_06 milestone #3: silent message in a cup.
-- **Camera & I2V Motion:** Rack focus from boba cup to startled Aneya (4.5s). Maintain strict face, hair, and prop lock.
+### EP13_SH07 (38s - 44s · 6s) — PISETH CALLS ANEYA TO BLACKMAIL HER INTO LEAVING
+- **Refs:** @Aneya2026, @LOC03_AneyaRoom
+- **Camera:** Tight medium close-up on @Aneya2026 answering her ringing phone furiously (that's where the camera is)
+- **Action (1.0x):** At 1.0x real-time speed in @LOC03_AneyaRoom, @Aneya2026 stands up gripping her phone with fierce anger instead of fear.
+- **Aneya:** "You think blackmailing me will make me run away again, Piseth? Keep dreaming!"
 
-### `EP13_SC02_SH07` — `CU` · Over-Shoulder Surprise Close-Up — Aneya (`4.0s`)
-- **Keyframe:** `./shots/EP13_SC02_SH07.png` · **Location:** `LOC_01` · **Characters:** `CHAR_02C`
-- **Action & Performance:** Close-up on Aneya looking back over her velvet shoulder down the empty stairwell, eyes shining with sudden hope.
-- **Spoken / VO (Khmer):** **ANEYA:** «...ម៉ាថារ៉ូ? គាត់បានមកទីនេះមែនទេ?»
-- **Spoken / VO (English):** **ANEYA:** '...Matharo? Was he really just standing right here?'
-- **Micro-Detail & Continuity Lock:** Bridges directly into next day's 5:00 PM meeting.
-- **Camera & I2V Motion:** Breathless hope in eyes (4.0s). Maintain strict face, hair, and prop lock.
-
-### `EP13_SC03_SH08` — `MFS` · Symmetrical Landing Two-Shot (`4.5s`)
-- **Keyframe:** `./shots/EP13_SC03_SH08.png` · **Location:** `LOC_01` · **Characters:** `CHAR_02C, CHAR_01C`
-- **Action & Performance:** On the sunlit terrazzo landing of LOC_01, Aneya (left) and Matharo (right) stand face-to-face in golden 5:00 PM stripes.
-- **Spoken / VO (Khmer):** **MATHARO:** «ថ្ងៃនេះបងមិនលាក់ខ្លួនទៀតទេ អានីយ៉ា។ បងសល់សំណួរចុងក្រោយតែមួយគត់។»
-- **Spoken / VO (English):** **MATHARO:** 'Today I'm not walking away in silence, Aneya. I have one last question left.'
-- **Micro-Detail & Continuity Lock:** Height hierarchy 163cm (in heels) vs 180cm; 180-degree axis locked.
-- **Camera & I2V Motion:** Slow push-in as they face off (4.5s). Maintain strict face, hair, and prop lock.
-
-### `EP13_SC03_SH09` — `CU` · Speaking Cliffhanger Close-Up — Matharo (`4.5s`)
-- **Keyframe:** `./shots/EP13_SC03_SH09.png` · **Location:** `LOC_01` · **Characters:** `CHAR_01C`
-- **Action & Performance:** Tight close-up on Matharo asking the deepest fear of every man who glowed up after heartbreak.
-- **Spoken / VO (Khmer):** **MATHARO:** «ហេតុអ្វីជាបង? ហើយហេតុអ្វីពេលនេះ? បើថ្ងៃនេះបងនៅតែជាក្មេងក្រីក្រពាក់អាវយឺតពណ៌ប្រផេះ តើអូននៅតែឈរលើជណ្តើរនេះទេ?»
-- **Spoken / VO (English):** **MATHARO:** 'Why me—and why now? If I were still that broke gamer in a grey hoodie... would you still be standing on these stairs?'
-- **Micro-Detail & Continuity Lock:** Ultimate emotional cliffhanger into EP14.
-- **Camera & I2V Motion:** Hold on piercing, vulnerable question (4.5s). Maintain strict face, hair, and prop lock.
-
-## Episode Cliffhanger
-> **Standing face-to-face on the golden landing, Matharo asks his final test: 'Why me — and why now?'**
+### EP13_SH08 (44s - 50s · 6s) — EPISODE 13 CLIFFHANGER — ANEYA SETS A RECORDING TRAP
+- **Refs:** @Aneya2026, @Chariya, @LOC03_AneyaRoom
+- **Camera:** Tight two-shot as @Aneya2026 taps voice-recorder ready with @Chariya nodding (that's where the camera is)
+- **Action (1.0x):** At 1.0x brisk speed in @LOC03_AneyaRoom, @Aneya2026 grabs her purse and taps the red voice-memo record button on a second phone with razor focus.
+- **Aneya:** "Piseth wants me to meet him at the café before finals to delete the post—come with me, we're recording every word!"

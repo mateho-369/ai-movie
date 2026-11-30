@@ -1,97 +1,55 @@
-# EP03 — Under One Umbrella (ក្រោមឆ័ត្រតែមួយ)
-**Series:** SECOND CHOICE (ជម្រើសទីពីរ) · 16-Episode Director's Cut · Vertical `9:16`
-**Era:** `2024` · **Shots:** `9` Multi-Angle Keyframes · **Target Runtime:** `~38.0s` (Cinema Player `~75s`)
-**Storyboard Sheet:** [`EP03_STORYBOARD.png`](./EP03_STORYBOARD.png)
+# EP03: Under One Umbrella (ក្រោមឆ័ត្រតែមួយ) — Director's Script (High-Dopamine v2.0)
 
-## Story Summary
-From two pearl milk teas to one shared black umbrella in the rain and a sunset confession on the old stairs, Aneya becomes his girlfriend — until a secret name flashes on her phone.
+**Era:** 2024 (Phnom Penh Monsoon Night)  
+**Runtime:** `52s` (`8` cuts, `1.0x` real-time pacing, `145 WPM` natural dialogue)  
+**Synopsis:** Caught in a sudden Phnom Penh downpour after evening study, Matharo shields Aneya from a splashing car under one matte-black umbrella, soaking his entire right shoulder so she stays dry.
 
-## Multi-Angle Shot Breakdown
-| Shot ID | Size | Camera Angle | Camera Move | Dur | Speaker | Keyframe |
-|---|---|---|---|---|---|---|
-| `EP03_SC01_SH01` | `MS` | Eye-Level Table Two-Shot | Warm lateral drift | `4.5s` | **MATHARO (VO)** | [`EP03_SC01_SH01.png`](./shots/EP03_SC01_SH01.png) |
-| `EP03_SC01_SH02` | `CU` | Speaking Single — Matharo | Subtle push-in | `4.0s` | **MATHARO** | [`EP03_SC01_SH02.png`](./shots/EP03_SC01_SH02.png) |
-| `EP03_SC01_SH03` | `CU` | Speaking Reverse — Aneya | Subtle push-in | `4.0s` | **ANEYA** | [`EP03_SC01_SH03.png`](./shots/EP03_SC01_SH03.png) |
-| `EP03_SC02_SH04` | `EWS` | Street-Level Rain Establishing | Slow tilt down wet reflections | `3.5s` | **SFX / AMBIENCE** | [`EP03_SC02_SH04.png`](./shots/EP03_SC02_SH04.png) |
-| `EP03_SC02_SH05` | `MFS` | Low-Angle Tracking Two-Shot | Smooth backward dolly ahead of couple | `4.5s` | **MATHARO (VO)** | [`EP03_SC02_SH05.png`](./shots/EP03_SC02_SH05.png) |
-| `EP03_SC02_SH06` | `MCU` | Intimate Under-Umbrella Two-Shot | Slow push-in as eyes lock | `4.0s` | **ANEYA** | [`EP03_SC02_SH06.png`](./shots/EP03_SC02_SH06.png) |
-| `EP03_SC03_SH07` | `MFS` | Three-Quarter Stairwell Two-Shot | Slow push-in through golden dust | `4.5s` | **MATHARO** | [`EP03_SC03_SH07.png`](./shots/EP03_SC03_SH07.png) |
-| `EP03_SC03_SH08` | `CU` | Speaking Close-Up — Aneya | Warm golden flare bloom | `4.0s` | **ANEYA** | [`EP03_SC03_SH08.png`](./shots/EP03_SC03_SH08.png) |
-| `EP03_SC04_SH09` | `OTS` | Over-Shoulder Macro Phone Cliffhanger | Rack focus from smiling Matharo to phone screen | `5.0s` | **MATHARO (VO)** | [`EP03_SC04_SH09.png`](./shots/EP03_SC04_SH09.png) |
+---
 
-## Full Bilingual Dialogue & Action Screenplay
+### EP03_SH01 (00s - 06s · 6s) — COLD-OPEN MONSOON CLOUD-BURST HOOK
+- **Refs:** @Matharo2024, @Aneya2024Cardigan, @LOC05_RainyStreet
+- **Camera:** Energetic eye-level medium two-shot on the rain-swept sidewalk (that's where the camera is)
+- **Action (1.0x):** At 1.0x real-time speed as heavy monsoon rain suddenly pours onto @LOC05_RainyStreet, @Aneya2024Cardigan gasps and shields her head with her hands while @Matharo2024 snaps open a matte-black umbrella in one crisp motion right over her.
+- **Matharo:** "Whoa—get in close! Phnom Penh rain doesn't give a two-second warning!"
 
-### `EP03_SC01_SH01` — `MS` · Eye-Level Table Two-Shot (`4.5s`)
-- **Keyframe:** `./shots/EP03_SC01_SH01.png` · **Location:** `LOC_09` · **Characters:** `CHAR_01B, CHAR_02B`
-- **Action & Performance:** Matharo (left, grey hoodie) and Aneya (right, pale sky-blue student dress) smile across a sunlit wooden café table with two pearl milk teas between them.
-- **Spoken / VO (Khmer):** **MATHARO (VO):** ថ្ងៃដែលយើងជួបគ្នាដំបូង យើងអង្គុយនិយាយគ្នាអស់បួនម៉ោង ជាមួយតែគុជពីរកែវ។
-- **Spoken / VO (English):** **MATHARO (VO):** On our first date, four hours vanished like four minutes over two cups of brown-sugar pearl milk tea.
-- **Micro-Detail & Continuity Lock:** 100% continuity-fixed CHAR_02B sky-blue dress + TWO separate PROP_06 milk tea cups.
-- **Camera & I2V Motion:** Warm lateral drift (4.5s). Maintain strict face, hair, and prop lock.
+### EP03_SH02 (06s - 14s · 8s) — SPLASH SHIELD ACTION — PULLING HER CLOSE
+- **Refs:** @Matharo2024, @Aneya2024Cardigan, @LOC05_RainyStreet
+- **Camera:** Dynamic handheld medium two-shot tracking backward ahead of them (that's where the camera is)
+- **Action (1.0x):** As they walk briskly TOWARD camera on @LOC05_RainyStreet, headlight glare sweeps past the curb; @Matharo2024 reacts fast at 1.0x speed, pulling @Aneya2024Cardigan safely inward by her shoulder and angling the black umbrella down to block the street spray.
+- **Aneya:** "Ah—careful! Wait, Matharo, you took that whole splash on your back!"
 
-### `EP03_SC01_SH02` — `CU` · Speaking Single — Matharo (`4.0s`)
-- **Keyframe:** `./shots/EP03_SC01_SH02.png` · **Location:** `LOC_09` · **Characters:** `CHAR_01B`
-- **Action & Performance:** Close-up on Matharo resting his forearms by his pearl milk tea, confessing shyly with an honest grin.
-- **Spoken / VO (Khmer):** **MATHARO:** «ការពិតទៅ... កាលពីឆ្នាំ២០១៨ បងឡើងជណ្តើរនោះរាល់ថ្ងៃ គឺគ្រាន់តែចង់ជួបអូនប៉ុណ្ណោះ។»
-- **Spoken / VO (English):** **MATHARO:** 'Truth is... back in 2018, the only reason I took those stairs at 5:00 PM was to see you.'
-- **Micro-Detail & Continuity Lock:** Black headset on neck, silver chain bracelet on wrist, warm sunlit bokeh.
-- **Camera & I2V Motion:** Subtle push-in (4.0s). Maintain strict face, hair, and prop lock.
+### EP03_SH03 (14s - 20s · 6s) — THE SOAKED RIGHT SHOULDER REVEAL
+- **Refs:** @Matharo2024, @Aneya2024Cardigan, @LOC05_RainyStreet
+- **Camera:** Tight chest-up two-shot under the black umbrella rim (that's where the camera is)
+- **Action (1.0x):** At 1.0x real-time speed under warm shophouse neon reflections on @LOC05_RainyStreet, @Aneya2024Cardigan touches @Matharo2024's drenched grey hoodie sleeve in concern while he tilts the umbrella even further over her dry hair with an easy grin.
+- **Matharo:** "It's a hoodie, it dries in an hour. If you catch a fever before midterms, you'll blame me."
 
-### `EP03_SC01_SH03` — `CU` · Speaking Reverse — Aneya (`4.0s`)
-- **Keyframe:** `./shots/EP03_SC01_SH03.png` · **Location:** `LOC_09` · **Characters:** `CHAR_02B`
-- **Action & Performance:** Reverse close-up on Aneya in her sky-blue short-sleeve dress holding her boba cup with both hands, laughing warmly into his eyes.
-- **Spoken / VO (Khmer):** **ANEYA:** «ហើយបងមិនហ៊ាននិយាយសូម្បីពាក្យ សួស្តី មួយម៉ាត់? បងឯងឆ្កួតមែនទែនហើយ!»
-- **Spoken / VO (English):** **ANEYA:** 'And you couldn't even say a single Hello for six months? You really were hopeless!'
-- **Micro-Detail & Continuity Lock:** 180-degree dialogue axis preserved: Matharo looks right, Aneya looks left.
-- **Camera & I2V Motion:** Subtle push-in (4.0s). Maintain strict face, hair, and prop lock.
+### EP03_SH04 (20s - 26s · 6s) — WALKING SIDE BY SIDE DOWN WET SHOPHOUSE STREET
+- **Refs:** @Matharo2024, @Aneya2024Cardigan, @LOC05_RainyStreet
+- **Camera:** Clean front tracking wide-medium shot moving backward at walking pace (that's where the camera is)
+- **Action (1.0x):** At 1.0x natural brisk stride along @LOC05_RainyStreet, both walk STRAIGHT TOWARD the camera sharing the black umbrella; @Aneya2024Cardigan reaches up with her left hand to grip the umbrella handle right above his fingers so it covers them both.
+- **Aneya:** "Hold it in the middle, dummy—otherwise I'm walking right back into the rain too."
 
-### `EP03_SC02_SH04` — `EWS` · Street-Level Rain Establishing (`3.5s`)
-- **Keyframe:** `./shots/EP03_SC02_SH04.png` · **Location:** `LOC_05` · **Characters:** `Establishing`
-- **Action & Performance:** Rain-slicked Phnom Penh street shimmers with warm golden shopfront bulbs and blue-hour twilight sky.
-- **Spoken / VO (Khmer):** **SFX / AMBIENCE:** (ភ្លៀងល្ងាចធ្លាក់ស្រិចៗ លើផ្លូវទីក្រុងភ្នំពេញដែលភ្លឺដោយភ្លើងពណ៌មាស)
-- **Spoken / VO (English):** **SFX / AMBIENCE:** (Sudden evening rain patters onto warm amber-lit Phnom Penh shophouse sidewalks)
-- **Micro-Detail & Continuity Lock:** LOC_05 architectural lock established before couple enters frame.
-- **Camera & I2V Motion:** Slow tilt down wet reflections (3.5s). Maintain strict face, hair, and prop lock.
+### EP03_SH05 (26s - 32s · 6s) — MOTORBIKE HELMET WIPE AT CURB
+- **Refs:** @Matharo2024, @Aneya2024Cardigan, @LOC05_RainyStreet
+- **Camera:** Medium shot beside the shophouse awning as the rain eases (that's where the camera is)
+- **Action (1.0x):** Under the dry shophouse eaves on @LOC05_RainyStreet as the rain lightens, @Matharo2024 briskly wipes raindrops off a spare black commuter helmet with his sleeve and clips it gently under @Aneya2024Cardigan's chin.
+- **Matharo:** "Rain stopped—hop on, I'll have you at your front gate in ten minutes flat."
 
-### `EP03_SC02_SH05` — `MFS` · Low-Angle Tracking Two-Shot (`4.5s`)
-- **Keyframe:** `./shots/EP03_SC02_SH05.png` · **Location:** `LOC_05` · **Characters:** `CHAR_02B, CHAR_01B`
-- **Action & Performance:** Aneya (left, sky-blue knee-length dress & white sneakers) and Matharo (right, grey hoodie) walk closely under one black umbrella.
-- **Spoken / VO (Khmer):** **MATHARO (VO):** ពេលភ្លៀងធ្លាក់ យើងមានឆ័ត្រតែមួយ។ បងផ្អៀងឆ័ត្រទៅខាងនាង រហូតដល់ស្មារបស់បងទទឹកជោក។
-- **Spoken / VO (English):** **MATHARO (VO):** When rain caught us, we only had one umbrella. I tilted it over her until my own shoulder was soaked.
-- **Micro-Detail & Continuity Lock:** PROP_04 single black umbrella motif introduced — echoed later in EP09 cold rain.
-- **Camera & I2V Motion:** Smooth backward dolly ahead of couple (4.5s). Maintain strict face, hair, and prop lock.
+### EP03_SH06 (32s - 40s · 8s) — DROPPING HER OFF — LINGERING GOODNIGHT SPARK
+- **Refs:** @Matharo2024, @Aneya2024Cardigan, @LOC05_RainyStreet
+- **Camera:** Eye-level medium close two-shot under warm gate light (that's where the camera is)
+- **Action (1.0x):** At 1.0x real-time speed outside her gate, @Aneya2024Cardigan hands the helmet back to @Matharo2024, then unexpectedly steps forward and presses a warm canned coffee from her bag into his cold wet hands.
+- **Aneya:** "Text me the second you get home, okay? Don't ride fast on wet roads."
 
-### `EP03_SC02_SH06` — `MCU` · Intimate Under-Umbrella Two-Shot (`4.0s`)
-- **Keyframe:** `./shots/EP03_SC02_SH06.png` · **Location:** `LOC_05` · **Characters:** `CHAR_02B, CHAR_01B`
-- **Action & Performance:** Tight two-shot under the black umbrella canopy: Aneya holds his arm gently, looking up into his shy, adoring smile.
-- **Spoken / VO (Khmer):** **ANEYA:** «ស្មាបងទទឹកអស់ហើយ ម៉ាថារ៉ូ... ខិតមកជិតអូនបន្តិចមក។»
-- **Spoken / VO (English):** **ANEYA:** 'Your shoulder is getting soaked, Matharo... step closer to me.'
-- **Micro-Detail & Continuity Lock:** Height lock 163cm vs 179cm clearly visible under single umbrella.
-- **Camera & I2V Motion:** Slow push-in as eyes lock (4.0s). Maintain strict face, hair, and prop lock.
+### EP03_SH07 (40s - 46s · 6s) — MATHARO SMILING HOME IN HIS ROOM
+- **Refs:** @Matharo2024, @LOC02_GamerRoom
+- **Camera:** Medium shot facing @Matharo2024 toweling his wet hair by his desk (that's where the camera is)
+- **Action (1.0x):** At 1.0x real-time speed in @LOC02_GamerRoom, @Matharo2024 briskly rubs a dry towel over his damp hair with one hand while setting the unopened coffee can like a trophy beside his monitor, grinning ear to ear.
+- **Matharo:** "Worth getting soaked a hundred times over."
 
-### `EP03_SC03_SH07` — `MFS` · Three-Quarter Stairwell Two-Shot (`4.5s`)
-- **Keyframe:** `./shots/EP03_SC03_SH07.png` · **Location:** `LOC_01` · **Characters:** `CHAR_02B, CHAR_01B`
-- **Action & Performance:** Inside LOC_01 cream stairwell at 5:00 PM golden hour, Matharo holds a small folded note in both hands, asking earnestly.
-- **Spoken / VO (Khmer):** **MATHARO:** «អានីយ៉ា... បងនាំអូនមកជណ្តើរចាស់នេះ ព្រោះបងមិនចង់លាក់ក្នុងចិត្តទៀតទេ។ ធ្វើជាសង្សារបងបានទេ?»
-- **Spoken / VO (English):** **MATHARO:** 'Aneya... I brought you back to these stairs because I don't want to stay silent anymore. Will you be my girlfriend?'
-- **Micro-Detail & Continuity Lock:** 100% continuity-fixed LOC_01 stairwell + CHAR_02B sky-blue dress.
-- **Camera & I2V Motion:** Slow push-in through golden dust (4.5s). Maintain strict face, hair, and prop lock.
-
-### `EP03_SC03_SH08` — `CU` · Speaking Close-Up — Aneya (`4.0s`)
-- **Keyframe:** `./shots/EP03_SC03_SH08.png` · **Location:** `LOC_01` · **Characters:** `CHAR_02B`
-- **Action & Performance:** Close-up on Aneya beaming brightly in golden louver sunlight, nodding wholeheartedly.
-- **Spoken / VO (Khmer):** **ANEYA:** «ចាស៎! អូនព្រម!» (នាងឆ្លើយភ្លាមៗ ដោយគ្មានការស្ទាក់ស្ទើរសូម្បីមួយវិនាទី)
-- **Spoken / VO (English):** **ANEYA:** 'Yes! I will!' — She said yes instantly, without a single second of hesitation.
-- **Micro-Detail & Continuity Lock:** Too-good-to-be-true joy right before the cliffhanger shadow.
-- **Camera & I2V Motion:** Warm golden flare bloom (4.0s). Maintain strict face, hair, and prop lock.
-
-### `EP03_SC04_SH09` — `OTS` · Over-Shoulder Macro Phone Cliffhanger (`5.0s`)
-- **Keyframe:** `./shots/EP03_SC04_SH09.png` · **Location:** `LOC_05` · **Characters:** `CHAR_02B, CHAR_01B`
-- **Action & Performance:** Over Aneya's sky-blue shoulder under warm string lights: Matharo laughs happily across the table while her phone displays 'Piseth: Miss me yet?'.
-- **Spoken / VO (Khmer):** **MATHARO (VO):** យប់នោះបងសប្បាយចិត្តដូចនៅឋានសួគ៌។ បងមិនបានឃើញទេ ថាឈ្មោះបុរសម្នាក់ទៀត បានលោតឡើងលើអេក្រង់ទូរស័ព្ទនាង...
-- **Spoken / VO (English):** **MATHARO (VO):** That night I thought I was the luckiest boy alive. I never saw another man's name light up her screen...
-- **Micro-Detail & Continuity Lock:** 100% sharp notification banner 'Piseth: Miss me yet?' planting the seed of betrayal.
-- **Camera & I2V Motion:** Rack focus from smiling Matharo to phone screen (5.0s). Maintain strict face, hair, and prop lock.
-
-## Episode Cliffhanger
-> **Her phone lights up on the table: 'Piseth: Miss me yet?'**
+### EP03_SH08 (46s - 52s · 6s) — EPISODE 3 HOOK — ANEYA'S UNREAD MISSED CALL FROM PISETH
+- **Refs:** @Aneya2024Cardigan, @LOC03_AneyaRoom
+- **Camera:** Tight medium close-up on @Aneya2024Cardigan sitting on her bed edge (that's where the camera is)
+- **Action (1.0x):** At 1.0x real-time speed in @LOC03_AneyaRoom, @Aneya2024Cardigan smiles reading Matharo's 'Made it home' text—until a second notification banner flashes at the top of her phone and her smile drops into conflicted hesitation.
+- **Aneya:** "Piseth...? Why is he texting me 'I miss you' after ignoring me for a month?"

@@ -1,44 +1,54 @@
-# 🎬 SECOND CHOICE (ជម្រើសទីពីរ) — 16-Episode Director's Cut (AI Video & Talking Ready)
-**Vertical `9:16` Photorealistic 35mm K-Drama Movie Series · Khmer + English · 16 Episodes × 9 Multi-Angle Shots (`144` Keyframes) · Phnom Penh**
+# 🎬 SECOND CHOICE (ជម្រើសទីពីរ)
+### **16-Episode Vertical (`9:16`) K-Drama Microdrama · Pure-Reference `Veo 3.1` Architecture v2.0**
 
-A true-story inspired K-Drama cinema series: in 2018 a shy boy climbed an English-school stairwell at 5:00 PM every day just to pass the girl he loved. Six years later he finally won her heart — only to discover he was her **second choice** while she chased a rich rival. Broken in the rain, he rebuilt himself into a national esports champion. When she returned in 2026, she had to earn him back by his rules — proving at last that he is her **only choice**.
+> **"Never beg to be someone's second choice — build yourself until true love meets you eye to eye."**
 
----
-
-## 🤖 Turn All 144 Scene Pictures into Moving-Character AI Video + Talking Dialogue
-This repository is structured specifically so you can connect any **AI Video Agent** (using **Veo 3**, **Kling 2.6/3.0**, **Seedance 2.0**, **Sora 2**, **Runway Gen-4**, **Hailuo**, or **ElevenLabs + Lip-Sync**) and automatically convert all **144 scene keyframes** into real moving-character cinema clips with synchronized talking!
-
-1. **Copy-Paste Prompt for Your Video AI Agent:** Open **[`PROMPT_FOR_VIDEO_AI_AGENT.md`](./PROMPT_FOR_VIDEO_AI_AGENT.md)** and paste it to your AI Video Agent.
-2. **Agent Protocol & Lip-Sync Rules:** **[`AGENTS.md`](./AGENTS.md)** (`CLAUDE.md`) + **[`VOICE_AND_LIPSYNC_BIBLE.md`](./VOICE_AND_LIPSYNC_BIBLE.md)** (`VOICE_01`–`VOICE_06` voice profiles, `ON_CAMERA_SPEAKING` vs `VOICEOVER_LIPS_CLOSED` mouth rules).
-3. **Ready-to-Execute Batch Queues (`144` Shots):**
-   - `video_pipeline/batch_jobs/veo3_all_144_shots.jsonl` — Single-pass Image-to-Video + Moving Characters + Native Talking + Foley (`Veo 3` / `Sora 2` / `Kling Audio`)
-   - `video_pipeline/batch_jobs/kling_seedance_all_144_shots.jsonl` — Image-to-Video Character Motion + Camera Vectors + Lip-Sync flags (`Kling` / `Seedance` / `Runway` / `Hailuo`)
-   - `video_pipeline/batch_jobs/tts_dialogue_all_144_shots.jsonl` — Complete 144-shot Khmer + English TTS voice script
-4. **Automated FFmpeg Episode Stitcher & Subtitle Burner:**
-   ```bash
-   python3 video_pipeline/assemble_episodes_ffmpeg.py --all --burn-subs
-   ```
+**SECOND CHOICE (`ជម្រើសទីពីរ`)** is a complete **16-episode (`128`-cut, `~13.7`-minute)** photorealistic `35mm` live-action vertical drama set in **Phnom Penh, Cambodia (`2018` → `2024` → `2026`)**, engineered from the ground up for **Google Flow (`Veo 3.1` — `Ingredients to Video`)** with **ZERO static scene pictures**, **ZERO duplicate-character (`"person 2"`) glitches**, **`1.0x` real-life human movement speed**, and **normal `145 WPM` conversational lip-sync dialogue**.
 
 ---
 
-## ▶️ Watch Live in the `9:16` Cinema Screening Player
-Run the zero-dependency screening server:
-```bash
-python3 cinema_player/server.py
+## 🚀 What's New in Pure-Reference Architecture v2.0
+
+1. **🗑️ 100% Static Scene Pictures Removed:** Deleted all 144 static `shots/*.png` keyframes & old multi-person collage sheets. Every shot is generated dynamically in **Google Flow (`Ingredients to Video`)** from clean, reusable asset cards (`≤ 3` ingredients per shot).
+2. **👤 Head-to-Toe Solid-Studio Character & Outfit Cards (`references/characters/`):**
+   - `13` QC-verified head-to-toe studio reference plates (`Matharo` across `2018`, `2024`, `2025`, `2026 Knit`, `2026 Pro Jersey`; `Aneya` across `2018`, `2024 Blue Dress`, `2024 Cardigan`, `2026 Velvet Dress`; `Piseth`; `Chariya`; `Vuthy` hands-free; `Sreymom`) on solid neutral backdrops — **eliminating background pedestrian spawns (`"person 2"`) and broken leg/walk physics permanently**.
+3. **🏛️ Clean Empty `9:16` World Plates (`references/locations/`, `vehicles/`, `props/`):**
+   - `10` ready empty `9:16` architectural plates (`LOC_01`–`LOC_10`) + `20` queued expansion plates (`Houses`, `Phnom Penh Night Market`, `Cars`, `Student Motorbike`, `Story Props`, and the **Official Series Poster** in `references/ASSET_GENERATION_QUEUE.json`).
+4. **⚡ High-Dopamine Storyline & `1.0x` Real-Life Pacing (`EP01`–`EP16`):**
+   - `8` tight cuts per episode (`50s–54s` viral TikTok runtime).
+   - Opens `EP01` at `0:00s` with the **2024 Rainstorm Betrayal Hook** before whip-cutting to `2018`.
+   - **Zero banned slow words** (`0` occurrences of `"slow"`, `"dreamy"`, `"unhurried"`, or `"whisper"` across all 128 prompts).
+   - **Normal `145 WPM` live conversational dialogue** in Veo 3.1 colon syntax + `"fictional original character, no celebrities, no prominent people"` face-filter lock.
+
+---
+
+## 📂 Repository Structure
+
+```text
+ai-movie/
+├── GOOGLE_FLOW_MASTER_BIBLE.md         # Step-by-step Flow UI settings + @Tag naming cheat sheet
+├── PRODUCTION_ESTIMATE_AND_BUDGET.md   # Forensic glitch report + 16-EP credit & USD cost table
+├── MASTER_SHOT_LIST.json / .md         # All 128 anti-glitch Veo 3.1 prompts across 16 episodes
+├── STORY_BIBLE.md                      # Character arcs, wardrobe rules & 3-Act timeline
+├── VOICE_AND_LIPSYNC_BIBLE.md          # 145 WPM normal-speed vocal direction & lip-sync locks
+├── references/
+│   ├── REFERENCE_CATALOG.json          # Master index of all 43 world assets (Characters, Rooms, Cars, Props)
+│   ├── ASSET_GENERATION_QUEUE.json     # Queued next-turn batch prompts (Poster, Vehicles, Props, Houses)
+│   ├── characters/                     # Head-to-toe solid-studio character & outfit cards (CHAR_01A..CHAR_06)
+│   ├── locations/                      # Empty 9:16 architectural plates (LOC_01..LOC_10 + queued LOC_11..16)
+│   ├── vehicles/                       # Cars & commuter motorbike reference plates
+│   └── props/                          # Isolated story props (Umbrella, Boba, Trophy, Notebook, Phone, Roses)
+├── series/
+│   ├── EP01_five_pm_stairs/            # EP01_flow_prompts.md, EP01_episode_file.json, EP01_subtitles.srt, script.md
+│   └── ... (EP02 through EP16)
+├── cinema_player/                      # Live Web Studio: 1-Click Copy Flow Prompts + Reference Gallery + Estimator
+└── video_pipeline/                     # Compiler, CLI shot query tool & FFmpeg 1080x1920 episode assembler
 ```
-Features:
-- Full **16-Episode (`144`-Shot)** continuous vertical `9:16` playback with 60fps camera moves, atmospheric particles, **Spoken Dialogue Voice Preview (`🗣️ Voice On`)**, and **1-Click Copy Veo 3 / Kling Prompts**.
 
 ---
 
-## 📁 Complete Repository Structure
-- `AGENTS.md` / `CLAUDE.md` / `PROMPT_FOR_VIDEO_AI_AGENT.md` — Direct instructions & master prompt for AI Video Agents reading this repo.
-- `STORY_BIBLE.md` & `VOICE_AND_LIPSYNC_BIBLE.md` — Locked faces, outfits, props, 180° axes, and vocal cast specs across `2018` / `2024` / `2026`.
-- `MASTER_SHOT_LIST.json` & `MASTER_SHOT_LIST.md` — Chronological **144-shot** manifest with `character_movement_arc`, `lip_sync_mode`, `veo3_native_talking_prompt`, `i2v_visual_prompt`, and `kling_seedance_params`.
-- `characters/` & `locations/` — Master cast sheets (`10` PNGs) + unpopulated `9:16` Phnom Penh architectural plates (`LOC_01`–`LOC_10`).
-- `series/EP01_five_pm_stairs/` … `series/EP16_only_choice_finale/` — 16 complete episode packages, each containing:
-  - `shots/EPXX_SCXX_SH01.png` … `SH09.png` (`9` `768×1376` start keyframes)
-  - `EPXX_video_prompts.json` & `EPXX_video_prompts.md` (Per-shot Moving-Character I2V + Talking prompts)
-  - `EPXX_subtitles.srt` (Pre-timed bilingual Khmer + English subtitles)
-  - `EPXX_STORYBOARD.png`, `script.md`, `EPXX_episode_file.md` & `EPXX_episode_file.json`
-- `video_pipeline/` — CLI query/exporter (`query_shot_payload.py`), pre-built `.jsonl` batch queues (`batch_jobs/`), and FFmpeg episode assembler (`assemble_episodes_ffmpeg.py`).
+## ⚡ Quick Start — Generate One Shot at a Time in Google Flow
+
+1. Open **`GOOGLE_FLOW_MASTER_BIBLE.md`** and upload the clean studio/location plates from `references/` into your Google Flow project (`Video` → `Ingredients to Video` → `Portrait 9:16` → `x1` output).
+2. Open **`series/EP01_five_pm_stairs/EP01_flow_prompts.md`** (or launch the interactive web studio via `python3 cinema_player/server.py`).
+3. For **`EP01_SH01`** → **`EP01_SH08`**, attach the `2` or `3` listed `@Tag` ingredients, set clip duration (`6s` or `8s`), paste the prompt block, and generate!

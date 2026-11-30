@@ -1,97 +1,55 @@
-# EP01 — 5:00 PM on the Stairs (ជណ្តើរម៉ោង៥ល្ងាច)
-**Series:** SECOND CHOICE (ជម្រើសទីពីរ) · 16-Episode Director's Cut · Vertical `9:16`
-**Era:** `2018` · **Shots:** `9` Multi-Angle Keyframes · **Target Runtime:** `~39.0s` (Cinema Player `~75s`)
-**Storyboard Sheet:** [`EP01_STORYBOARD.png`](./EP01_STORYBOARD.png)
+# EP01: Five PM Stairs (ជណ្តើរម៉ោងប្រាំល្ងាច) — Director's Script (High-Dopamine v2.0)
 
-## Story Summary
-In 2018, shy nerd Matharo climbs the English-school stairs every afternoon at 5:00 PM just to pass Aneya walking down — practicing a 'Hello' he never dares to speak.
+**Era:** 2024 Flash-Forward Hook → 2018 → 2024 Cliffhanger  
+**Runtime:** `52s` (`8` cuts, `1.0x` real-time pacing, `145 WPM` natural dialogue)  
+**Synopsis:** Opens on the rainy 2024 breakup ('You were only my second choice'), whip-cuts 6 years back to 18-year-old Matharo sprinting up the 5:00 PM stairs, catching Aneya's falling book, losing her overnight, and getting her midnight friend request in 2024.
 
-## Multi-Angle Shot Breakdown
-| Shot ID | Size | Camera Angle | Camera Move | Dur | Speaker | Keyframe |
-|---|---|---|---|---|---|---|
-| `EP01_SC01_SH01` | `EWS` | Eye-Level Establishing | Slow push-in through golden dust | `4.0s` | **MATHARO (VO)** | [`EP01_SC01_SH01.png`](./shots/EP01_SC01_SH01.png) |
-| `EP01_SC01_SH02` | `WS` | Slight Low-Angle POV | Slow dreamy push-in (subtle slow-mo) | `4.5s` | **MATHARO (VO)** | [`EP01_SC01_SH02.png`](./shots/EP01_SC01_SH02.png) |
-| `EP01_SC01_SH03` | `CU` | 85mm Portrait Close-Up | Gentle rack focus onto eyes & textbook | `4.0s` | **MATHARO (VO)** | [`EP01_SC01_SH03.png`](./shots/EP01_SC01_SH03.png) |
-| `EP01_SC01_SH04` | `MS` | Side-Profile Tracking | Upward tracking climb | `4.5s` | **MATHARO (VO)** | [`EP01_SC01_SH04.png`](./shots/EP01_SC01_SH04.png) |
-| `EP01_SC01_SH05` | `WS` | Three-Quarter Two-Shot | Micro-pause as their steps align | `4.5s` | **MATHARO (VO)** | [`EP01_SC01_SH05.png`](./shots/EP01_SC01_SH05.png) |
-| `EP01_SC01_SH06` | `CU` | Tight Reaction Close-Up | Static breath-held tension | `4.0s` | **MATHARO (THOUGHT)** | [`EP01_SC01_SH06.png`](./shots/EP01_SC01_SH06.png) |
-| `EP01_SC01_SH07` | `OTS` | Over-Shoulder Depth Shot | Rack focus from his shy smile to her silhouette | `4.5s` | **MATHARO (VO)** | [`EP01_SC01_SH07.png`](./shots/EP01_SC01_SH07.png) |
-| `EP01_SC02_SH08` | `WS` | High-Window Downward Angle | Slow lean toward open wooden shutter | `4.5s` | **MATHARO** | [`EP01_SC02_SH08.png`](./shots/EP01_SC02_SH08.png) |
-| `EP01_SC02_SH09` | `MS` | Side-Profile Climb | Slow fade toward 6-year time jump | `4.5s` | **MATHARO (VO)** | [`EP01_SC02_SH09.png`](./shots/EP01_SC02_SH09.png) |
+---
 
-## Full Bilingual Dialogue & Action Screenplay
+### EP01_SH01 (00s - 06s · 6s) — COLD-OPEN BETRAYAL HOOK (2024)
+- **Refs:** @Matharo2024, @Aneya2024Cardigan, @LOC05_RainyStreet
+- **Camera:** Tight medium two-shot at eye level in the rain (that's where the camera is), handheld 35mm urgency
+- **Action (1.0x):** At 1.0x real-time natural speed in pouring night rain on @LOC05_RainyStreet, @Aneya2024Cardigan steps back from @Matharo2024's outstretched hand, clutching her cardigan tight with guilty eyes as rain splashes off his shoulders.
+- **Aneya:** "I'm sorry Matharo, you were good to me, but you were only my second choice."
 
-### `EP01_SC01_SH01` — `EWS` · Eye-Level Establishing (`4.0s`)
-- **Keyframe:** `./shots/EP01_SC01_SH01.png` · **Location:** `LOC_01` · **Characters:** `Establishing`
-- **Action & Performance:** Empty cream-concrete stairwell glows with warm 5:00 PM sunbeams slanting through wooden louver shutters; dust motes drift in golden air.
-- **Spoken / VO (Khmer):** **MATHARO (VO):** ឆ្នាំ២០១៨ ម៉ោង៥ល្ងាចគត់។ រឿងរ៉ាវស្នេហារបស់បង ចាប់ផ្តើមនៅលើជណ្តើរសាលាភាសាអង់គ្លេសដ៏ចាស់មួយនេះ។
-- **Spoken / VO (English):** **MATHARO (VO):** 2018. Exactly 5:00 PM. My whole love story began on this old English-school staircase.
-- **Micro-Detail & Continuity Lock:** LOC_01 architectural lock: cream walls, left louver shutters, grey terrazzo steps, right cream iron handrail.
-- **Camera & I2V Motion:** Slow push-in through golden dust (4.0s). Maintain strict face, hair, and prop lock.
+### EP01_SH02 (06s - 12s · 6s) — SMASH-CUT TO 2018 STAIRWELL SPRINT
+- **Refs:** @Matharo2018, @LOC01_Stairs
+- **Camera:** Dynamic low-angle tracking front shot halfway up the stairs looking down at him (that's where the camera is)
+- **Action (1.0x):** Smash-cut to bright 5:00 PM golden sunlight in @LOC01_Stairs: @Matharo2018 in glasses and white uniform shirt jogs briskly UP the concrete steps STRAIGHT TOWARD the camera at 1.0x real-life speed, glancing quickly at his wristwatch at 4:59 PM before looking eagerly up the stairwell.
+- **Matharo (VO):** "Six years before she broke me, I sprinted up these stairs every day at five just to see her."
 
-### `EP01_SC01_SH02` — `WS` · Slight Low-Angle POV (`4.5s`)
-- **Keyframe:** `./shots/EP01_SC01_SH02.png` · **Location:** `LOC_01` · **Characters:** `CHAR_02A`
-- **Action & Performance:** 17-year-old Aneya descends the left lane in her white uniform blouse and navy pleated skirt, holding her English textbook gently against her chest.
-- **Spoken / VO (Khmer):** **MATHARO (VO):** រៀងរាល់ថ្ងៃម៉ោង៥ នាងដើរចុះមកក្រោម។ ពន្លឺថ្ងៃលិចចាំងមកលើនាង ហាក់ដូចជាពិភពលោកទាំងមូលឈប់វិល។
-- **Spoken / VO (English):** **MATHARO (VO):** Every day at five, she walked down. Golden sunlight hit her hair like the whole world had stopped.
-- **Micro-Detail & Continuity Lock:** CHAR_02A lock: full straight bangs, Mary-Jane shoes with white ankle socks, PROP_01 textbook.
-- **Camera & I2V Motion:** Slow dreamy push-in (subtle slow-mo) (4.5s). Maintain strict face, hair, and prop lock.
+### EP01_SH03 (12s - 20s · 8s) — THE BOOK-CATCH SPARK ON THE STAIRS
+- **Refs:** @Matharo2018, @Aneya2018, @LOC01_Stairs
+- **Camera:** Medium vertical two-shot on the sunlit stair landing at chest height (that's where the camera is)
+- **Action (1.0x):** At 1.0x real-time speed on @LOC01_Stairs, @Aneya2018 walks briskly DOWN the steps TOWARD camera when a blue study book slips from her arm; @Matharo2018 lunges half a step forward, catches the book cleanly with both hands, and holds it out to her as she stops with a bright surprised smile.
+- **Aneya:** "Oh! You caught it—thank you! You're always on these stairs right at five, aren't you?"
 
-### `EP01_SC01_SH03` — `CU` · 85mm Portrait Close-Up (`4.0s`)
-- **Keyframe:** `./shots/EP01_SC01_SH03.png` · **Location:** `LOC_01` · **Characters:** `CHAR_02A`
-- **Action & Performance:** Tight 85mm close-up on Aneya's serene eyes, soft bangs, and hands clutching her blue English workbook as golden shutter light warms her cheek.
-- **Spoken / VO (Khmer):** **MATHARO (VO):** នាងមិនដែលដឹងទេ ថាមានក្មេងប្រុសម្នាក់ចាំមើលនាងរាល់ល្ងាច ដោយគ្រាន់តែចង់ឃើញស្នាមញញឹមស្ងប់ស្ងាត់របស់នាង។
-- **Spoken / VO (English):** **MATHARO (VO):** She never knew a boy timed his whole day just to catch two seconds of her quiet expression.
-- **Micro-Detail & Continuity Lock:** Zero jewelry in 2018 era; natural teen innocence; warm golden halation.
-- **Camera & I2V Motion:** Gentle rack focus onto eyes & textbook (4.0s). Maintain strict face, hair, and prop lock.
+### EP01_SH04 (20s - 26s · 6s) — TONGUE-TIED REACTION
+- **Refs:** @Matharo2018, @Aneya2018, @LOC01_Stairs
+- **Camera:** Tight over-the-shoulder close-up past @Aneya2018's shoulder onto @Matharo2018's flustered face (that's where the camera is)
+- **Action (1.0x):** At 1.0x real-time speed, @Matharo2018 pushes his wire glasses up his nose nervously, ears turning red as @Aneya2018 takes her book back with a quick friendly wave and steps briskly past camera DOWN the stairs.
+- **Matharo:** "Uh—yeah! My class just ends right here. See you tomorrow!"
 
-### `EP01_SC01_SH04` — `MS` · Side-Profile Tracking (`4.5s`)
-- **Keyframe:** `./shots/EP01_SC01_SH04.png` · **Location:** `LOC_01` · **Characters:** `CHAR_01A`
-- **Action & Performance:** 17-year-old Matharo climbs the right lane beside the iron handrail, olive canvas backpack over his white uniform shirt, gripping the rail nervously.
-- **Spoken / VO (Khmer):** **MATHARO (VO):** ហើយបង គឺជាក្មេងប្រុសពាក់វ៉ែនតាស្ងៀមស្ងាត់ម្នាក់ ដែលដើរឡើងទៅលើ រៀងរាល់ម៉ោង៥ល្ងាចដូចគ្នា។
-- **Spoken / VO (English):** **MATHARO (VO):** And I was just a quiet kid in glasses climbing up at 5:00 PM on the opposite side.
-- **Micro-Detail & Continuity Lock:** CHAR_01A lock: thin rectangular nerd glasses, olive backpack PROP_03, shy posture.
-- **Camera & I2V Motion:** Upward tracking climb (4.5s). Maintain strict face, hair, and prop lock.
+### EP01_SH05 (26s - 32s · 6s) — BEST FRIEND ROAST OUTSIDE CAMPUS
+- **Refs:** @Matharo2018, @Vuthy, @LOC04_Campus
+- **Camera:** Energetic medium tracking two-shot walking forward toward camera (that's where the camera is)
+- **Action (1.0x):** At 1.0x real-life walking speed along @LOC04_Campus sunlit walkway, both boys walk briskly STRAIGHT TOWARD the camera; @Vuthy claps @Matharo2018 on the shoulder laughing and gesturing animatedly while @Matharo2018 groans and rubs his neck.
+- **Vuthy:** "Six whole months and you still didn't ask for her number?! Bro, ask her tomorrow at five!"
 
-### `EP01_SC01_SH05` — `WS` · Three-Quarter Two-Shot (`4.5s`)
-- **Keyframe:** `./shots/EP01_SC01_SH05.png` · **Location:** `LOC_01` · **Characters:** `CHAR_02A, CHAR_01A`
-- **Action & Performance:** Aneya descends frame-left while Matharo climbs frame-right; they pass within arm's reach in golden light, neither speaking.
-- **Spoken / VO (Khmer):** **MATHARO (VO):** វិនាទីដែលយើងដើរកាត់គ្នា បេះដូងបងលោតញាប់ស្ទើរផ្ទុះ។ បងហាត់និយាយពាក្យថា «សួស្តី» ក្នុងចិត្តរាប់រយដង។
-- **Spoken / VO (English):** **MATHARO (VO):** The second we crossed paths on the middle step, my heart hammered. I practiced 'Hello' a hundred times.
-- **Micro-Detail & Continuity Lock:** 180-degree stairwell axis locked: Aneya left lane descending, Matharo right lane ascending.
-- **Camera & I2V Motion:** Micro-pause as their steps align (4.5s). Maintain strict face, hair, and prop lock.
+### EP01_SH06 (32s - 38s · 6s) — THE CONFESSION RUN — EMPTY STAIRWELL TWIST
+- **Refs:** @Matharo2018, @LOC01_Stairs
+- **Camera:** Handheld medium shot from the upper landing looking slightly down as he arrives (that's where the camera is)
+- **Action (1.0x):** At 1.0x brisk speed, @Matharo2018 charges UP the last three steps of @LOC01_Stairs TOWARD the camera clutching a folded note in his hand, stops abruptly at the top landing, and whips his head left and right across the completely deserted golden hallway.
+- **Matharo:** "Five-oh-five... wait, why are all the doors locked? Where did her class go?!"
 
-### `EP01_SC01_SH06` — `CU` · Tight Reaction Close-Up (`4.0s`)
-- **Keyframe:** `./shots/EP01_SC01_SH06.png` · **Location:** `LOC_01` · **Characters:** `CHAR_01A`
-- **Action & Performance:** Close-up on Matharo's nervous eyes behind thin glasses, throat swallowing hard as golden light glints across his frames.
-- **Spoken / VO (Khmer):** **MATHARO (THOUGHT):** «គ្រាន់តែនិយាយថា សួស្តី... និយាយទៅម៉ាថារ៉ូ...» — ប៉ុន្តែបបូរមាត់បងបែរជារឹងកំព្រឹស។
-- **Spoken / VO (English):** **MATHARO (THOUGHT):** 'Just say hello... say it, Matharo...' — Yet my lips froze completely shut.
-- **Micro-Detail & Continuity Lock:** Micro-expression of teenage self-doubt; thin metal glasses clean and sharp.
-- **Camera & I2V Motion:** Static breath-held tension (4.0s). Maintain strict face, hair, and prop lock.
+### EP01_SH07 (38s - 44s · 6s) — SIX-YEAR SMASH CUT TO 2024 GAMER ROOM
+- **Refs:** @Matharo2024, @LOC02_GamerRoom
+- **Camera:** Crisp medium shot angled three-quarters from beside the RGB desk (that's where the camera is)
+- **Action (1.0x):** Match-cut at 1.0x real-time speed to night in @LOC02_GamerRoom: 20-year-old @Matharo2024 slides his black gaming headset down onto his neck after finishing a match, reaches for water, then freezes as his black smartphone buzzes and lights up brightly on the desk.
+- **Matharo (VO):** "She transferred schools that exact week. Six years of silence—until midnight tonight."
 
-### `EP01_SC01_SH07` — `OTS` · Over-Shoulder Depth Shot (`4.5s`)
-- **Keyframe:** `./shots/EP01_SC01_SH07.png` · **Location:** `LOC_01` · **Characters:** `CHAR_01A, CHAR_02A`
-- **Action & Performance:** Foreground Matharo glances back shyly over his shoulder with a wistful half-smile while Aneya walks out into golden glow below.
-- **Spoken / VO (Khmer):** **MATHARO (VO):** រាល់ដង បងបានត្រឹមតែឈប់ងាកមើលផែនខ្នងរបស់នាង ដើរចេញទៅឆ្ងាយ។
-- **Spoken / VO (English):** **MATHARO (VO):** Every single time, all I could do was stop and watch her back disappear down the sunlit landing.
-- **Micro-Detail & Continuity Lock:** Depth separation reinforces emotional distance in 2018.
-- **Camera & I2V Motion:** Rack focus from his shy smile to her silhouette (4.5s). Maintain strict face, hair, and prop lock.
-
-### `EP01_SC02_SH08` — `WS` · High-Window Downward Angle (`4.5s`)
-- **Keyframe:** `./shots/EP01_SC02_SH08.png` · **Location:** `LOC_01` · **Characters:** `CHAR_01A, CHAR_02A`
-- **Action & Performance:** From the upper stairwell window, Matharo rests his hand on the wooden louver sill looking down at tiny Aneya crossing the courtyard below.
-- **Spoken / VO (Khmer):** **MATHARO:** «...សួស្តី។» (ខ្សឹបតិចៗម្នាក់ឯង ពេលនាងដើរចេញផុតទៅហើយ)
-- **Spoken / VO (English):** **MATHARO:** '...Hello.' (whispered softly to empty air once she is already far across the courtyard)
-- **Micro-Detail & Continuity Lock:** First spoken word of the series — whispered when she cannot hear him.
-- **Camera & I2V Motion:** Slow lean toward open wooden shutter (4.5s). Maintain strict face, hair, and prop lock.
-
-### `EP01_SC02_SH09` — `MS` · Side-Profile Climb (`4.5s`)
-- **Keyframe:** `./shots/EP01_SC02_SH09.png` · **Location:** `LOC_01` · **Characters:** `CHAR_01A`
-- **Action & Performance:** Matharo climbs the golden steps carrying a kraft spiral notebook under his arm, looking up toward the empty landing as the memory fades.
-- **Spoken / VO (Khmer):** **MATHARO (VO):** ប្រាំមួយខែពេញ។ មិនដែលនិយាយសូម្បីមួយម៉ាត់។ រហូតដល់វគ្គសិក្សាចប់ ហើយនាងក៏បាត់ស្រមោលពីជីវិតបង...
-- **Spoken / VO (English):** **MATHARO (VO):** Six full months. Not a single word spoken. Then the term ended, and she vanished from my life...
-- **Micro-Detail & Continuity Lock:** PROP_02 kraft notebook introduced; sets up the 6-year jump to EP02.
-- **Camera & I2V Motion:** Slow fade toward 6-year time jump (4.5s). Maintain strict face, hair, and prop lock.
-
-## Episode Cliffhanger
-> **For six whole months he climbs at 5:00 PM — and never once speaks her name.**
+### EP01_SH08 (44s - 52s · 8s) — EPISODE 1 CLIFFHANGER
+- **Refs:** @Matharo2024, @LOC02_GamerRoom
+- **Camera:** Tight chest-up close-up facing @Matharo2024 directly at desk level (that's where the camera is)
+- **Action (1.0x):** At 1.0x real-time speed, @Matharo2024 snatches his glowing smartphone off the desk in @LOC02_GamerRoom, eyes widening in pure shock as cool screen light hits his face; he pushes his gaming chair back fast and stands up.
+- **Matharo:** "No way... Aneya?! She actually just sent me a friend request—and she's typing right now!"

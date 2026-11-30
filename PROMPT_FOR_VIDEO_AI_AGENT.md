@@ -1,27 +1,20 @@
-# 📋 COPY-PASTE MASTER PROMPT FOR YOUR AI VIDEO AGENT
+# 🤖 PROMPT FOR AI VIDEO AGENT / GOOGLE FLOW PRODUCER (v2.0)
 
-Copy the prompt below and send it directly to your AI Video Agent alongside your GitHub repository (`https://github.com/mateho-369/ai-movie`):
-
----
+Copy and paste the instructions below into any browser-capable AI Video Agent (or follow manually in **Google Flow**):
 
 ```text
-Connect to and read my GitHub repository: https://github.com/mateho-369/ai-movie
-(Branch: arena/b6f8769c-ai-movie — or main after merging PR #1).
+You are producing the 16-episode 9:16 vertical K-drama series "SECOND CHOICE" inside Google Flow (labs.google/fx/tools/flow) using the Pure-Reference v2.0 architecture in this repository:
 
-Your mission is to generate the complete 16-Episode vertical 9:16 live-action K-drama movie series "SECOND CHOICE (ជម្រើសទីពីរ)" by converting ALL 144 scene keyframe pictures into real moving-character cinema video clips with spoken dialogue, lip-sync, and sound.
+1. NEVER use static scene keyframes ("Frames to Video"). Always select:
+   - Video -> Ingredients to Video -> Portrait (9:16) -> Outputs: x1
+   - Model: Use "Veo 3.1 - Fast" (20 credits) or "Veo 3.1 - Lite" (10 credits) as specified per shot in series/EPXX_.../EPXX_flow_prompts.md.
 
-Follow this exact execution order inside the repository:
-1. Read `AGENTS.md`, `STORY_BIBLE.md`, and `VOICE_AND_LIPSYNC_BIBLE.md` first.
-2. Read `MASTER_SHOT_LIST.json` (or per-episode `series/EP01_.../EP01_video_prompts.json` through `EP16_video_prompts.json`).
-3. For EVERY shot (#001 to #144 across EP01–EP16):
-   - ALWAYS run Image-to-Video (I2V) using `keyframe_file` (`series/EPXX_.../shots/EPXX_SCXX_SHXX.png`) as the exact starting frame (`image_start`), plus `references_used` (`/characters/...` and `/locations/...`) if multi-reference subject locking is supported.
-   - Make the characters genuinely MOVE in real live-action following `character_movement_arc` and `i2v_visual_prompt` (natural walking, head turns, hand/prop interactions, raindrops, hair/fabric breeze, chest breathing, eye blinks — NEVER a static frozen photo zoom).
-   - Strictly obey `lip_sync_mode`:
-     * If `ON_CAMERA_SPEAKING`: synthesize or generate spoken dialogue using `voice_id` + `voice_delivery` and lip-sync ONLY `on_screen_speaker` to the line (`dialogue_km` for Khmer original or `dialogue_en` for English dub).
-     * If `VOICEOVER_LIPS_CLOSED`: keep all on-screen characters' mouths CLOSED while they move and emote naturally, and layer the narrator voiceover track (`voice_id`) over the audio.
-     * If `NO_SPEECH_AMBIENT`: generate pure moving visual action + ambient foley/music from `sfx_and_bgm_cue`.
-   - Use Veo 3 / Sora 2 / Kling Audio with `veo3_native_talking_prompt`, OR Kling / Seedance / Runway with `i2v_visual_prompt` + `kling_seedance_params` (`motion_intensity_1_to_10`, `cfg_scale: 0.50`, `negative_motion_prompt`).
-4. Save each rendered clip to `renders/EPXX/EPXX_SCXX_SHXX.mp4` and run:
-   `python3 video_pipeline/assemble_episodes_ffmpeg.py --all --burn-subs`
-   to output all 16 finished 1080x1920 9:16 episodes with bilingual Khmer + English subtitles from `EPXX_subtitles.srt`.
+2. Upload the clean head-to-toe studio character cards (references/characters/) and empty 9:16 location plates (references/locations/) named with their exact @Tags from GOOGLE_FLOW_MASTER_BIBLE.md (@Matharo2018, @Matharo2024, @Matharo2026, @Aneya2018, @Aneya2024, @Aneya2024Cardigan, @Aneya2026, @Piseth, @Chariya, @Vuthy, @Sreymom, @LOC01_Stairs .. @LOC10_SunsetRoof).
+
+3. Work ONE SHOT AT A TIME (Shot 1 -> Shot 8):
+   - Attach ONLY the 2 or 3 ingredients listed on that shot (never >3).
+   - Set clip duration to 6s or 8s as specified.
+   - Paste the exact fenced Veo 3.1 prompt from EPXX_flow_prompts.md.
+   - Verify: (a) exact subject count (no extra background "person 2"), (b) brisk 1.0x real-life movement in the right camera direction, (c) crisp normal-speed 145 WPM dialogue with zero burned-in text.
+   - Click free 1080p Upscale and save as renders/EPXX/EPXX_SHYY.mp4.
 ```

@@ -1,138 +1,99 @@
-# EP09 EPISODE FILE — One Chance, My Rules (ឱកាសតែមួយ តាមក្បួនរបស់បង)
-- **Era:** `2026` · **Approved Shots:** `9/9` (`12/12 PASS`)
-- **Storyboard:** `series/EP09_one_chance_my_rules/EP09_STORYBOARD.png`
+# 🎬 EP09 — One Chance, My Rules (ឱកាសតែមួយ ច្បាប់របស់ខ្ញុំ)
 
-## [SHOT ID] `EP09_SC01_SH01`
-- **[Location]:** `LOC_09` (`locations/LOC_09_upscale_2026_cafe.png`)
-- **[Characters]:** `CHAR_02C, CHAR_01C`
-- **[Time & Light]:** Era `2026` · Mood `cold_rain_2026`
-- **[Camera]:** `MS` · Table Two-Shot — Asymmetric Power · Move: *Static cold tension* (`4.5s`)
-- **[Action & Emotion]:** Aneya stands beside his black marble table smiling nervously; Matharo keeps typing on his matte-black laptop beside his iced coffee.
-- **[Spoken Dialogue — KM]:** **ANEYA:** «ម៉ាថារ៉ូ... ខានជួបគ្នាយូរហើយ។ អូនអាចអង្គុយនិយាយជាមួយបងបន្តិចបានទេ?»
-- **[Spoken Dialogue — EN]:** **ANEYA:** 'Matharo... it's been so long. Could I sit down and talk with you for just five minutes?'
-- **[IMAGE PROMPT]:** MS (Table Two-Shot — Asymmetric Power) in LOC_09 (2026). Aneya stands beside his black marble table smiling nervously; Matharo keeps typing on his matte-black laptop beside his iced coffee. Vertical 9:16 photorealistic 35mm cinema film frame, romantic Korean drama poster aesthetic set in modern Phnom Penh, Cambodia, natural skin texture, shallow depth of field, cinematic color grading, subtle 35mm film grain, zero camera stare, zero unwanted text or watermarks.
-- **[NEGATIVE PROMPT]:** anime, cartoon, CGI, 3D render, illustration, looking at camera, extra fingers, deformed hands, duplicate umbrella, wrong outfit, gibberish text, Hangul, watermarks, subtitles, collage, split-screen
-- **[References used]:** `locations/LOC_09_upscale_2026_cafe.png`, `characters/aneya_2026_master.png`, `characters/matharo_2026_master.png`
-- **[Video motion note]:** Static cold tension (4.5s). Maintain strict face, hair, and prop lock.
-- **[Continuity notes]:** Power reversal from 2024: she stands waiting while he stays seated and composed.
-- **[12-Point QC Gate]:** `12/12 PASS` (All 12 checks verified)
+- **Era:** 2026 (Power Reversal & The Boundary Deal)
+- **Total Cuts:** `8` high-dopamine shots (`54s` crisp TikTok microdrama runtime)
+- **Google Flow Settings:** `Video` · `Ingredients to Video` · `Portrait (9:16)` · `x1` Output
+- **Credit Cost (`EP09`):** All `Lite` = **`80` credits** | Recommended `Hybrid` = **`150` credits** | All `Fast` = **`160` credits**
+- **Story Hook:** Aneya confesses she has stayed single for two years regretting her mistake; instead of melting easily, 2026 Matharo sets crystal-clear boundaries—one chance, zero lies, and the first sign of games ends everything forever.
 
-## [SHOT ID] `EP09_SC01_SH02`
-- **[Location]:** `LOC_09` (`locations/LOC_09_upscale_2026_cafe.png`)
-- **[Characters]:** `CHAR_01C`
-- **[Time & Light]:** Era `2026` · Mood `cold_rain_2026`
-- **[Camera]:** `CU` · Speaking Single — Cold Dismissal · Move: *Barely lifts eyes for 1 second* (`4.0s`)
-- **[Action & Emotion]:** Close-up on Matharo's calm, unreadable face lit by cool laptop glow, silver chain glinting at his collar.
-- **[Spoken Dialogue — KM]:** **MATHARO:** «សុំទោសផង បងកំពុងរវល់ពិនិត្យតារាងប្រកួត។ យើងគ្មានរឿងអ្វីត្រូវនិយាយគ្នាទៀតទេ។»
-- **[Spoken Dialogue — EN]:** **MATHARO:** 'Sorry. I'm reviewing match vod schedules right now—and we have nothing left to talk about.'
-- **[IMAGE PROMPT]:** CU (Speaking Single — Cold Dismissal) in LOC_09 (2026). Close-up on Matharo's calm, unreadable face lit by cool laptop glow, silver chain glinting at his collar. Vertical 9:16 photorealistic 35mm cinema film frame, romantic Korean drama poster aesthetic set in modern Phnom Penh, Cambodia, natural skin texture, shallow depth of field, cinematic color grading, subtle 35mm film grain, zero camera stare, zero unwanted text or watermarks.
-- **[NEGATIVE PROMPT]:** anime, cartoon, CGI, 3D render, illustration, looking at camera, extra fingers, deformed hands, duplicate umbrella, wrong outfit, gibberish text, Hangul, watermarks, subtitles, collage, split-screen
-- **[References used]:** `locations/LOC_09_upscale_2026_cafe.png`, `characters/matharo_2026_master.png`
-- **[Video motion note]:** Barely lifts eyes for 1 second (4.0s). Maintain strict face, hair, and prop lock.
-- **[Continuity notes]:** No anger, no shouting — calm indifference hurts far more.
-- **[12-Point QC Gate]:** `12/12 PASS` (All 12 checks verified)
+---
 
-## [SHOT ID] `EP09_SC02_SH03`
-- **[Location]:** `LOC_05` (`locations/LOC_05_phnom_penh_shophouse_street.png`)
-- **[Characters]:** `CHAR_06, CHAR_02C`
-- **[Time & Light]:** Era `2026` · Mood `cold_rain_2026`
-- **[Camera]:** `MFS` · Sidewalk Two-Shot Confrontation · Move: *Subtle handheld realism* (`4.5s`)
-- **[Action & Emotion]:** On a tree-lined Phnom Penh sidewalk at dusk, Sreymom (bob hair with pearl clip, cropped white denim jacket) crosses her arms facing downcast Aneya.
-- **[Spoken Dialogue — KM]:** **ANEYA & SREYMOM:** អានីយ៉ា៖ «គាត់សូម្បីតែមើលមុខគ្នា ក៏មិនមើលដែរ ស្រីមុំ...» · ស្រីមុំ៖ «ហើយឯងរំពឹងអី?!»
-- **[Spoken Dialogue — EN]:** **ANEYA & SREYMOM:** ANEYA: 'He wouldn't even look up at me, Sreymom...' · SREYMOM: 'And what did you expect?!'
-- **[IMAGE PROMPT]:** MFS (Sidewalk Two-Shot Confrontation) in LOC_05 (2026). On a tree-lined Phnom Penh sidewalk at dusk, Sreymom (bob hair with pearl clip, cropped white denim jacket) crosses her arms facing downcast Aneya. Vertical 9:16 photorealistic 35mm cinema film frame, romantic Korean drama poster aesthetic set in modern Phnom Penh, Cambodia, natural skin texture, shallow depth of field, cinematic color grading, subtle 35mm film grain, zero camera stare, zero unwanted text or watermarks.
-- **[NEGATIVE PROMPT]:** anime, cartoon, CGI, 3D render, illustration, looking at camera, extra fingers, deformed hands, duplicate umbrella, wrong outfit, gibberish text, Hangul, watermarks, subtitles, collage, split-screen
-- **[References used]:** `locations/LOC_05_phnom_penh_shophouse_street.png`, `characters/sreymom_master.png`, `characters/aneya_2026_master.png`
-- **[Video motion note]:** Subtle handheld realism (4.5s). Maintain strict face, hair, and prop lock.
-- **[Continuity notes]:** CHAR_06 lock: blunt truth-teller best friend.
-- **[12-Point QC Gate]:** `12/12 PASS` (All 12 checks verified)
+## 📦 Step 0 — Upload Only These Clean Studio/Location References Into Your Flow Project
 
-## [SHOT ID] `EP09_SC02_SH04`
-- **[Location]:** `LOC_05` (`locations/LOC_05_phnom_penh_shophouse_street.png`)
-- **[Characters]:** `CHAR_06`
-- **[Time & Light]:** Era `2026` · Mood `cold_rain_2026`
-- **[Camera]:** `CU` · Speaking Close-Up — Sreymom's Warning · Move: *Sharp push-in* (`4.5s`)
-- **[Action & Emotion]:** Tight close-up on Sreymom's sharp, honest expression, pearl hairclip above right ear and gold hoop earrings.
-- **[Spoken Dialogue — KM]:** **SREYMOM:** «ឯងជាអ្នកហៅគាត់ថាជម្រើសទីពីរផ្ទាល់មាត់! មនុស្សប្រុសដែលកសាងខ្លួនពីរបួសបែបនោះ មិនមែនជាហ្គេមដែលឯងចង់ចុច Restart ពេលណាក៏បាននោះទេ!»
-- **[Spoken Dialogue — EN]:** **SREYMOM:** 'You called him your second choice to his face! A man who rebuilt himself from ashes isn't a game you can just hit Restart on!'
-- **[IMAGE PROMPT]:** CU (Speaking Close-Up — Sreymom's Warning) in LOC_05 (2026). Tight close-up on Sreymom's sharp, honest expression, pearl hairclip above right ear and gold hoop earrings. Vertical 9:16 photorealistic 35mm cinema film frame, romantic Korean drama poster aesthetic set in modern Phnom Penh, Cambodia, natural skin texture, shallow depth of field, cinematic color grading, subtle 35mm film grain, zero camera stare, zero unwanted text or watermarks.
-- **[NEGATIVE PROMPT]:** anime, cartoon, CGI, 3D render, illustration, looking at camera, extra fingers, deformed hands, duplicate umbrella, wrong outfit, gibberish text, Hangul, watermarks, subtitles, collage, split-screen
-- **[References used]:** `locations/LOC_05_phnom_penh_shophouse_street.png`, `characters/sreymom_master.png`
-- **[Video motion note]:** Sharp push-in (4.5s). Maintain strict face, hair, and prop lock.
-- **[Continuity notes]:** Voices the audience's exact moral standard: redemption must be earned.
-- **[12-Point QC Gate]:** `12/12 PASS` (All 12 checks verified)
+| Flow Tag | Reference File (Upload to Flow) | Why It Never Glitches |
+| :--- | :--- | :--- |
+| `@Matharo2026` | `references/characters/CHAR_01D_matharo_2026_black_knit.png` | Clean head-to-toe studio / empty 9:16 plate (0 extra people) |
+| `@Aneya2026` | `references/characters/CHAR_02D_aneya_2026_velvet_dress.png` | Clean head-to-toe studio / empty 9:16 plate (0 extra people) |
+| `@LOC09_GlassCafe` | `references/locations/LOC_09_upscale_2026_cafe.png` | Clean head-to-toe studio / empty 9:16 plate (0 extra people) |
+| `@Vuthy` | `references/characters/CHAR_05_vuthy_flannel.png` | Clean head-to-toe studio / empty 9:16 plate (0 extra people) |
+| `@LOC08_Penthouse` | `references/locations/LOC_08_matharo_2026_penthouse.png` | Clean head-to-toe studio / empty 9:16 plate (0 extra people) |
+| `@Sreymom` | `references/characters/CHAR_06_sreymom_denim.png` | Clean head-to-toe studio / empty 9:16 plate (0 extra people) |
+| `@LOC06_Riverside` | `references/locations/LOC_06_riverside_park_bench.png` | Clean head-to-toe studio / empty 9:16 plate (0 extra people) |
 
-## [SHOT ID] `EP09_SC03_SH05`
-- **[Location]:** `LOC_07` (`locations/LOC_07_esports_practice_arena.png`)
-- **[Characters]:** `CHAR_01C, CHAR_02C`
-- **[Time & Light]:** Era `2026` · Mood `cold_rain_2026`
-- **[Camera]:** `MS` · Cold Concrete Corridor Depth Shot · Move: *Matharo strides past lens left* (`4.5s`)
-- **[Action & Emotion]:** In a dim industrial corridor, Matharo walks past in sharp foreground profile while Aneya stands quietly beside a small table holding a takeaway coffee.
-- **[Spoken Dialogue — KM]:** **MATHARO (VO):** ប៉ុន្តែនាងមិនបានបោះបង់ទេ។ រាល់ថ្ងៃនាងយកកាហ្វេមកទុកមុខបន្ទប់ហ្វឹកហាត់ ទោះបងដើរកាត់នាងដូចខ្យល់ក៏ដោយ។
-- **[Spoken Dialogue — EN]:** **MATHARO (VO):** Yet she didn't quit. Day after day she waited outside practice with warm coffee—even as I walked right past her.
-- **[IMAGE PROMPT]:** MS (Cold Concrete Corridor Depth Shot) in LOC_07 (2026). In a dim industrial corridor, Matharo walks past in sharp foreground profile while Aneya stands quietly beside a small table holding a takeaway coffee. Vertical 9:16 photorealistic 35mm cinema film frame, romantic Korean drama poster aesthetic set in modern Phnom Penh, Cambodia, natural skin texture, shallow depth of field, cinematic color grading, subtle 35mm film grain, zero camera stare, zero unwanted text or watermarks.
-- **[NEGATIVE PROMPT]:** anime, cartoon, CGI, 3D render, illustration, looking at camera, extra fingers, deformed hands, duplicate umbrella, wrong outfit, gibberish text, Hangul, watermarks, subtitles, collage, split-screen
-- **[References used]:** `locations/LOC_07_esports_practice_arena.png`, `characters/matharo_2026_master.png`, `characters/aneya_2026_master.png`
-- **[Video motion note]:** Matharo strides past lens left (4.5s). Maintain strict face, hair, and prop lock.
-- **[Continuity notes]:** Visual role reversal: now she waits in corridors without recognition.
-- **[12-Point QC Gate]:** `12/12 PASS` (All 12 checks verified)
+---
 
-## [SHOT ID] `EP09_SC03_SH06`
-- **[Location]:** `LOC_07` (`locations/LOC_07_esports_practice_arena.png`)
-- **[Characters]:** `CHAR_02C`
-- **[Time & Light]:** Era `2026` · Mood `cold_rain_2026`
-- **[Camera]:** `CU` · Isolated Corridor Close-Up — Aneya · Move: *Hold on quiet determination* (`4.0s`)
-- **[Action & Emotion]:** Close-up on Aneya standing alone beside the paper coffee cup under cool overhead corridor lights, swallowing her pride.
-- **[Spoken Dialogue — KM]:** **ANEYA (WHISPER):** «មិនអីទេ... ថ្ងៃស្អែកអូននឹងមកម្តងទៀត។»
-- **[Spoken Dialogue — EN]:** **ANEYA (WHISPER):** 'It's okay... I'll still be here tomorrow.'
-- **[IMAGE PROMPT]:** CU (Isolated Corridor Close-Up — Aneya) in LOC_07 (2026). Close-up on Aneya standing alone beside the paper coffee cup under cool overhead corridor lights, swallowing her pride. Vertical 9:16 photorealistic 35mm cinema film frame, romantic Korean drama poster aesthetic set in modern Phnom Penh, Cambodia, natural skin texture, shallow depth of field, cinematic color grading, subtle 35mm film grain, zero camera stare, zero unwanted text or watermarks.
-- **[NEGATIVE PROMPT]:** anime, cartoon, CGI, 3D render, illustration, looking at camera, extra fingers, deformed hands, duplicate umbrella, wrong outfit, gibberish text, Hangul, watermarks, subtitles, collage, split-screen
-- **[References used]:** `locations/LOC_07_esports_practice_arena.png`, `characters/aneya_2026_master.png`
-- **[Video motion note]:** Hold on quiet determination (4.0s). Maintain strict face, hair, and prop lock.
-- **[Continuity notes]:** First sign that her pride is gone and her remorse is real.
-- **[12-Point QC Gate]:** `12/12 PASS` (All 12 checks verified)
+## 🚀 Step-by-Step One-by-One Shot Prompts (Copy & Paste Into Google Flow)
 
-## [SHOT ID] `EP09_SC04_SH07`
-- **[Location]:** `LOC_05` (`locations/LOC_05_phnom_penh_shophouse_street.png`)
-- **[Characters]:** `CHAR_01C, CHAR_02C`
-- **[Time & Light]:** Era `2026` · Mood `cold_rain_2026`
-- **[Camera]:** `MS` · Deep-Focus Neon Rain Street · Move: *Matharo stops mid-stride, glances back* (`4.5s`)
-- **[Action & Emotion]:** Foreground Matharo pauses under his black umbrella looking back over his shoulder at small Aneya standing in heavy rain under hers.
-- **[Spoken Dialogue — KM]:** **MATHARO (VO):** រហូតដល់យប់ភ្លៀងធំមួយ។ នាងនៅតែឈរចាំនៅលើចិញ្ចើមផ្លូវទទឹកជោក។ ជាលើកដំបូង... ជើងរបស់បងឈប់ដើរ។
-- **[Spoken Dialogue — EN]:** **MATHARO (VO):** Until a pouring midnight storm. Seeing her still waiting down the wet neon street... my feet finally stopped.
-- **[IMAGE PROMPT]:** MS (Deep-Focus Neon Rain Street) in LOC_05 (2026). Foreground Matharo pauses under his black umbrella looking back over his shoulder at small Aneya standing in heavy rain under hers. Vertical 9:16 photorealistic 35mm cinema film frame, romantic Korean drama poster aesthetic set in modern Phnom Penh, Cambodia, natural skin texture, shallow depth of field, cinematic color grading, subtle 35mm film grain, zero camera stare, zero unwanted text or watermarks.
-- **[NEGATIVE PROMPT]:** anime, cartoon, CGI, 3D render, illustration, looking at camera, extra fingers, deformed hands, duplicate umbrella, wrong outfit, gibberish text, Hangul, watermarks, subtitles, collage, split-screen
-- **[References used]:** `locations/LOC_05_phnom_penh_shophouse_street.png`, `characters/matharo_2026_master.png`, `characters/aneya_2026_master.png`
-- **[Video motion note]:** Matharo stops mid-stride, glances back (4.5s). Maintain strict face, hair, and prop lock.
-- **[Continuity notes]:** Teal neon reflections on wet asphalt; PROP_04 black umbrella callback.
-- **[12-Point QC Gate]:** `12/12 PASS` (All 12 checks verified)
+### 🎯 EP09_SH01 — COLD-OPEN SLEEVE-GRAB STANDOFF (`8s` · `00s - 08s`)
+- **Attach Ingredients (`3/3`):** `@Matharo2026` (`CHAR_01D_matharo_2026_black_knit.png`) + `@Aneya2026` (`CHAR_02D_aneya_2026_velvet_dress.png`) + `@LOC09_GlassCafe` (`LOC_09_upscale_2026_cafe.png`)
+- **Recommended Model:** `Veo 3.1 - Fast` (`20` credits) · Set clip duration to **`8s`**
+- **Spoken Line (`1.0x` Normal Speed):** **Matharo:** *"You said you wanted five minutes, Aneya. Clock's running—say what you came to say."*
 
-## [SHOT ID] `EP09_SC04_SH08`
-- **[Location]:** `LOC_05` (`locations/LOC_05_phnom_penh_shophouse_street.png`)
-- **[Characters]:** `CHAR_02C, CHAR_01C`
-- **[Time & Light]:** Era `2026` · Mood `cold_rain_2026`
-- **[Camera]:** `MCU` · Two-Umbrella Rain Confrontation · Move: *Slow push-in as umbrellas nearly touch* (`5.0s`)
-- **[Action & Emotion]:** Face-to-face in pouring rain under two separate black umbrellas (not one shared umbrella!), Aneya looks up breathless at Matharo.
-- **[Spoken Dialogue — KM]:** **MATHARO:** «អូនពិតជាចង់កែប្រែមែនទេ? បាន។ មានឱកាសតែមួយគត់។ ប៉ុន្តែលើកនេះ... តាមក្បួនរបស់បង។»
-- **[Spoken Dialogue — EN]:** **MATHARO:** 'You really want to prove yourself? Fine. One chance. Only one—and this time, by my rules.'
-- **[IMAGE PROMPT]:** MCU (Two-Umbrella Rain Confrontation) in LOC_05 (2026). Face-to-face in pouring rain under two separate black umbrellas (not one shared umbrella!), Aneya looks up breathless at Matharo. Vertical 9:16 photorealistic 35mm cinema film frame, romantic Korean drama poster aesthetic set in modern Phnom Penh, Cambodia, natural skin texture, shallow depth of field, cinematic color grading, subtle 35mm film grain, zero camera stare, zero unwanted text or watermarks.
-- **[NEGATIVE PROMPT]:** anime, cartoon, CGI, 3D render, illustration, looking at camera, extra fingers, deformed hands, duplicate umbrella, wrong outfit, gibberish text, Hangul, watermarks, subtitles, collage, split-screen
-- **[References used]:** `locations/LOC_05_phnom_penh_shophouse_street.png`, `characters/aneya_2026_master.png`, `characters/matharo_2026_master.png`
-- **[Video motion note]:** Slow push-in as umbrellas nearly touch (5.0s). Maintain strict face, hair, and prop lock.
-- **[Continuity notes]:** TWO separate umbrellas symbolize the guarded boundary between them in 2026.
-- **[12-Point QC Gate]:** `12/12 PASS` (All 12 checks verified)
+```text
+Vertical 9:16 photorealistic 35mm live-action K-drama cinema set in Phnom Penh (fictional original character, no celebrities, no prominent people). SUBJECT COUNT LOCK: Strictly TWO people total in frame (@Aneya2026 left holding his cuff, @Matharo2026 right — zero background pedestrians). CAMERA & 1.0x REAL-TIME BLOCKING: Tight eye-level medium two-shot outside @LOC09_GlassCafe (that's where the camera is). At 1.0x real-time speed outside @LOC09_GlassCafe, @Matharo2026 glances calmly down at @Aneya2026's fingers gripping his black knit sleeve until she immediately lets go and steps back half a pace, flushing. All body movement, footsteps, hand gestures, and head turns happen at crisp 1.0x real-life human speed with natural physics and solid ground contact. AUDIO & SPEECH: Live on-camera dialogue with accurate lip-sync — Matharo speaks English at normal brisk 1.0x real-life conversational speed (145 WPM, natural human emotion and lively pacing, never speaking at reduced tempo) and says: You said you wanted five minutes, Aneya. Clock's running—say what you came to say.. Ambient sound: Light rain patter, crisp traffic hum, calm commanding baritone. Strictly zero burned-in subtitles, zero on-screen text, zero watermarks, zero extra background people.
+```
 
-## [SHOT ID] `EP09_SC04_SH09`
-- **[Location]:** `LOC_05` (`locations/LOC_05_phnom_penh_shophouse_street.png`)
-- **[Characters]:** `CHAR_01C`
-- **[Time & Light]:** Era `2026` · Mood `cold_rain_2026`
-- **[Camera]:** `CU` · Extreme Speaking Close-Up — Matharo · Move: *Thunder flash -> freeze* (`4.5s`)
-- **[Action & Emotion]:** Tight rain-drenched profile close-up on Matharo gripping his umbrella handle, eyes cold and unwavering.
-- **[Spoken Dialogue — KM]:** **MATHARO:** «កុហកតែមួយម៉ាត់ លាក់បាំងតែម្តង... បងនឹងបាត់ពីជីវិតអូនជារៀងរហូត។ យល់ព្រមទេ?»
-- **[Spoken Dialogue — EN]:** **MATHARO:** 'One lie. One hidden text. One excuse—and I disappear from your life forever. Understood?'
-- **[IMAGE PROMPT]:** CU (Extreme Speaking Close-Up — Matharo) in LOC_05 (2026). Tight rain-drenched profile close-up on Matharo gripping his umbrella handle, eyes cold and unwavering. Vertical 9:16 photorealistic 35mm cinema film frame, romantic Korean drama poster aesthetic set in modern Phnom Penh, Cambodia, natural skin texture, shallow depth of field, cinematic color grading, subtle 35mm film grain, zero camera stare, zero unwanted text or watermarks.
-- **[NEGATIVE PROMPT]:** anime, cartoon, CGI, 3D render, illustration, looking at camera, extra fingers, deformed hands, duplicate umbrella, wrong outfit, gibberish text, Hangul, watermarks, subtitles, collage, split-screen
-- **[References used]:** `locations/LOC_05_phnom_penh_shophouse_street.png`, `characters/matharo_2026_master.png`
-- **[Video motion note]:** Thunder flash -> freeze (4.5s). Maintain strict face, hair, and prop lock.
-- **[Continuity notes]:** Sets up the 3 Trials across EP10–EP11.
-- **[12-Point QC Gate]:** `12/12 PASS` (All 12 checks verified)
+### 🎯 EP09_SH02 — ANEYA OWNS HER GUILT WITHOUT EXCUSES (`8s` · `08s - 16s`)
+- **Attach Ingredients (`3/3`):** `@Aneya2026` (`CHAR_02D_aneya_2026_velvet_dress.png`) + `@Matharo2026` (`CHAR_01D_matharo_2026_black_knit.png`) + `@LOC09_GlassCafe` (`LOC_09_upscale_2026_cafe.png`)
+- **Recommended Model:** `Veo 3.1 - Fast` (`20` credits) · Set clip duration to **`8s`**
+- **Spoken Line (`1.0x` Normal Speed):** **Aneya:** *"Two years ago I was shallow and blind. Piseth broke me a month later, and I realized I threw away the only man who truly loved me."*
+
+```text
+Vertical 9:16 photorealistic 35mm live-action K-drama cinema set in Phnom Penh (fictional original character, no celebrities, no prominent people). SUBJECT COUNT LOCK: Strictly TWO people total in frame (@Matharo2026 shoulder left, @Aneya2026 sharp right — zero extras). CAMERA & 1.0x REAL-TIME BLOCKING: Medium close-up favoring @Aneya2026 across the café patio table (that's where the camera is). Seated across from him at @LOC09_GlassCafe at 1.0x natural speed, @Aneya2026 looks straight into @Matharo2026's eyes without hiding behind excuses, hands folded tightly on the table. All body movement, footsteps, hand gestures, and head turns happen at crisp 1.0x real-life human speed with natural physics and solid ground contact. AUDIO & SPEECH: Live on-camera dialogue with accurate lip-sync — Aneya speaks English at normal brisk 1.0x real-life conversational speed (145 WPM, natural human emotion and lively pacing, never speaking at reduced tempo) and says: Two years ago I was shallow and blind. Piseth broke me a month later, and I realized I threw away the only man who truly loved me.. Ambient sound: Rain tapping café glass, clear sincere emotional cadence. Strictly zero burned-in subtitles, zero on-screen text, zero watermarks, zero extra background people.
+```
+
+### 🎯 EP09_SH03 — MATHARO QUESTIONS IF IT'S ONLY HIS FAME (`6s` · `16s - 22s`)
+- **Attach Ingredients (`3/3`):** `@Matharo2026` (`CHAR_01D_matharo_2026_black_knit.png`) + `@Aneya2026` (`CHAR_02D_aneya_2026_velvet_dress.png`) + `@LOC09_GlassCafe` (`LOC_09_upscale_2026_cafe.png`)
+- **Recommended Model:** `Veo 3.1 - Fast` (`20` credits) · Set clip duration to **`6s`**
+- **Spoken Line (`1.0x` Normal Speed):** **Matharo:** *"Be honest—would you still be apologizing today if I were still broke on that secondhand scooter?"*
+
+```text
+Vertical 9:16 photorealistic 35mm live-action K-drama cinema set in Phnom Penh (fictional original character, no celebrities, no prominent people). SUBJECT COUNT LOCK: Strictly TWO people total in frame (@Matharo2026 center-left, @Aneya2026 edge right — zero extras). CAMERA & 1.0x REAL-TIME BLOCKING: Sharp close-up facing @Matharo2026 leaning slightly forward across the table (that's where the camera is). At 1.0x real-time speed, @Matharo2026 sets his coffee cup down with a crisp tap and locks a piercing, skeptical gaze on her. All body movement, footsteps, hand gestures, and head turns happen at crisp 1.0x real-life human speed with natural physics and solid ground contact. AUDIO & SPEECH: Live on-camera dialogue with accurate lip-sync — Matharo speaks English at normal brisk 1.0x real-life conversational speed (145 WPM, natural human emotion and lively pacing, never speaking at reduced tempo) and says: Be honest—would you still be apologizing today if I were still broke on that secondhand scooter?. Ambient sound: Sharp porcelain cup tap on marble table, tense silence. Strictly zero burned-in subtitles, zero on-screen text, zero watermarks, zero extra background people.
+```
+
+### 🎯 EP09_SH04 — THE SAVED 2018 RECEIPT / NOTEBOOK PROOF (`6s` · `22s - 28s`)
+- **Attach Ingredients (`2/3`):** `@Aneya2026` (`CHAR_02D_aneya_2026_velvet_dress.png`) + `@LOC09_GlassCafe` (`LOC_09_upscale_2026_cafe.png`)
+- **Optional Vehicle/Prop Slot:** `@PROP01_Notebook` (`references/props/PROP_01_textbook_and_kraft_notebook.png`) — *QUEUED_BATCH_2*
+- **Recommended Model:** `Veo 3.1 - Fast` (`20` credits) · Set clip duration to **`6s`**
+- **Spoken Line (`1.0x` Normal Speed):** **Aneya:** *"I looked for you at your old house a year before you ever won a trophy. I kept every page you wrote me."*
+
+```text
+Vertical 9:16 photorealistic 35mm live-action K-drama cinema set in Phnom Penh (fictional original character, no celebrities, no prominent people). SUBJECT COUNT LOCK: Strictly ONE person total in frame (@Aneya2026 ONLY — zero background patrons). CAMERA & 1.0x REAL-TIME BLOCKING: Tight medium close-up on @Aneya2026 opening her handbag on the table (that's where the camera is). At 1.0x brisk speed in @LOC09_GlassCafe, @Aneya2026 pulls out the worn kraft study notebook he wrote for her in 2024—edges taped carefully—and slides it across the table toward him. All body movement, footsteps, hand gestures, and head turns happen at crisp 1.0x real-life human speed with natural physics and solid ground contact. AUDIO & SPEECH: Live on-camera dialogue with accurate lip-sync — Aneya speaks English at normal brisk 1.0x real-life conversational speed (145 WPM, natural human emotion and lively pacing, never speaking at reduced tempo) and says: I looked for you at your old house a year before you ever won a trophy. I kept every page you wrote me.. Ambient sound: Crisp paper notebook sliding across smooth table. Strictly zero burned-in subtitles, zero on-screen text, zero watermarks, zero extra background people.
+```
+
+### 🎯 EP09_SH05 — VUTHY & SREYMOM WARN HIM AT PENTHOUSE (`6s` · `28s - 34s`)
+- **Attach Ingredients (`3/3`):** `@Matharo2026` (`CHAR_01D_matharo_2026_black_knit.png`) + `@Vuthy` (`CHAR_05_vuthy_flannel.png`) + `@LOC08_Penthouse` (`LOC_08_matharo_2026_penthouse.png`)
+- **Recommended Model:** `Veo 3.1 - Fast` (`20` credits) · Set clip duration to **`6s`**
+- **Spoken Line (`1.0x` Normal Speed):** **Vuthy:** *"Bro, careful! She crushed you once in the rain—don't hand her your heart for free!"*
+
+```text
+Vertical 9:16 photorealistic 35mm live-action K-drama cinema set in Phnom Penh (fictional original character, no celebrities, no prominent people). SUBJECT COUNT LOCK: Strictly TWO people total in frame (@Matharo2026 standing by glass, @Vuthy beside sofa — zero extras). CAMERA & 1.0x REAL-TIME BLOCKING: Sleek medium two-shot in @LOC08_Penthouse living area at dusk (that's where the camera is). Later that evening in @LOC08_Penthouse at 1.0x natural speed, @Vuthy gestures sharply with both hands in disbelief while @Matharo2026 turns the worn kraft notebook calmly in his fingers. All body movement, footsteps, hand gestures, and head turns happen at crisp 1.0x real-life human speed with natural physics and solid ground contact. AUDIO & SPEECH: Live on-camera dialogue with accurate lip-sync — Vuthy speaks English at normal brisk 1.0x real-life conversational speed (145 WPM, natural human emotion and lively pacing, never speaking at reduced tempo) and says: Bro, careful! She crushed you once in the rain—don't hand her your heart for free!. Ambient sound: Upscale apartment ambience, lively protective best-friend warning. Strictly zero burned-in subtitles, zero on-screen text, zero watermarks, zero extra background people.
+```
+
+### 🎯 EP09_SH06 — SREYMOM'S COOL HEADED ADVICE (`6s` · `34s - 40s`)
+- **Attach Ingredients (`3/3`):** `@Matharo2026` (`CHAR_01D_matharo_2026_black_knit.png`) + `@Sreymom` (`CHAR_06_sreymom_denim.png`) + `@LOC08_Penthouse` (`LOC_08_matharo_2026_penthouse.png`)
+- **Recommended Model:** `Veo 3.1 - Fast` (`20` credits) · Set clip duration to **`6s`**
+- **Spoken Line (`1.0x` Normal Speed):** **Sreymom:** *"Words are cheap, Captain. If you still care, test her actions—not her tears."*
+
+```text
+Vertical 9:16 photorealistic 35mm live-action K-drama cinema set in Phnom Penh (fictional original character, no celebrities, no prominent people). SUBJECT COUNT LOCK: Strictly TWO people total in frame (@Matharo2026 left, @Sreymom right — zero extras). CAMERA & 1.0x REAL-TIME BLOCKING: Crisp medium two-shot inside @LOC08_Penthouse kitchen island (that's where the camera is). At 1.0x real-time speed, @Sreymom leans on the counter with arms crossed and a sharp perceptive smile toward @Matharo2026. All body movement, footsteps, hand gestures, and head turns happen at crisp 1.0x real-life human speed with natural physics and solid ground contact. AUDIO & SPEECH: Live on-camera dialogue with accurate lip-sync — Sreymom speaks English at normal brisk 1.0x real-life conversational speed (145 WPM, natural human emotion and lively pacing, never speaking at reduced tempo) and says: Words are cheap, Captain. If you still care, test her actions—not her tears.. Ambient sound: Clean room tone, sharp confident dialogue. Strictly zero burned-in subtitles, zero on-screen text, zero watermarks, zero extra background people.
+```
+
+### 🎯 EP09_SH07 — MATHARO SENDS ONE MESSAGE AT 5:00 PM (`6s` · `40s - 46s`)
+- **Attach Ingredients (`2/3`):** `@Matharo2026` (`CHAR_01D_matharo_2026_black_knit.png`) + `@LOC08_Penthouse` (`LOC_08_matharo_2026_penthouse.png`)
+- **Optional Vehicle/Prop Slot:** `@PROP04_Smartphone` (`references/props/PROP_04_black_smartphone.png`) — *QUEUED_BATCH_2*
+- **Recommended Model:** `Veo 3.1 - Lite` (`10` credits) · Set clip duration to **`6s`**
+- **Spoken Line (`1.0x` Normal Speed):** **Matharo:** *"Riverside bench, five PM sharp. Let's set the rules straight."*
+
+```text
+Vertical 9:16 photorealistic 35mm live-action K-drama cinema set in Phnom Penh (fictional original character, no celebrities, no prominent people). SUBJECT COUNT LOCK: Strictly ONE person total in frame (@Matharo2026 ONLY — zero extras). CAMERA & 1.0x REAL-TIME BLOCKING: Medium close-up on @Matharo2026 typing briskly on his phone by the skyline window (that's where the camera is). At 1.0x real-time speed in @LOC08_Penthouse, @Matharo2026 types one short message, hits send decisively, and slips his phone into his black trouser pocket. All body movement, footsteps, hand gestures, and head turns happen at crisp 1.0x real-life human speed with natural physics and solid ground contact. AUDIO & SPEECH: Live on-camera dialogue with accurate lip-sync — Matharo speaks English at normal brisk 1.0x real-life conversational speed (145 WPM, natural human emotion and lively pacing, never speaking at reduced tempo) and says: Riverside bench, five PM sharp. Let's set the rules straight.. Ambient sound: Crisp message send swoosh, decisive movement. Strictly zero burned-in subtitles, zero on-screen text, zero watermarks, zero extra background people.
+```
+
+### 🎯 EP09_SH08 — EPISODE 9 CLIFFHANGER — THE BOUNDARY CONTRACT (`8s` · `46s - 54s`)
+- **Attach Ingredients (`3/3`):** `@Matharo2026` (`CHAR_01D_matharo_2026_black_knit.png`) + `@Aneya2026` (`CHAR_02D_aneya_2026_velvet_dress.png`) + `@LOC06_Riverside` (`LOC_06_riverside_park_bench.png`)
+- **Recommended Model:** `Veo 3.1 - Fast` (`20` credits) · Set clip duration to **`8s`**
+- **Spoken Line (`1.0x` Normal Speed):** **Matharo:** *"One chance, my rules: zero secrets, zero backup games. Break my trust once and you never see me again."*
+
+```text
+Vertical 9:16 photorealistic 35mm live-action K-drama cinema set in Phnom Penh (fictional original character, no celebrities, no prominent people). SUBJECT COUNT LOCK: Strictly TWO people total in frame (@Matharo2026 left, @Aneya2026 right — zero background pedestrians). CAMERA & 1.0x REAL-TIME BLOCKING: Dramatic golden-hour medium two-shot facing both along @LOC06_Riverside railing (that's where the camera is). At 1.0x real-time speed in golden sunset on @LOC06_Riverside, @Matharo2026 stands tall with hands in his pockets facing @Aneya2026, laying down his non-negotiable rule while she nods firmly. All body movement, footsteps, hand gestures, and head turns happen at crisp 1.0x real-life human speed with natural physics and solid ground contact. AUDIO & SPEECH: Live on-camera dialogue with accurate lip-sync — Matharo speaks English at normal brisk 1.0x real-life conversational speed (145 WPM, natural human emotion and lively pacing, never speaking at reduced tempo) and says: One chance, my rules: zero secrets, zero backup games. Break my trust once and you never see me again.. Ambient sound: Evening river breeze, firm resonant baritone. Strictly zero burned-in subtitles, zero on-screen text, zero watermarks, zero extra background people.
+```

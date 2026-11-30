@@ -1,97 +1,55 @@
-# EP02 — Six Years Later: The Request (៦ឆ្នាំក្រោយ៖ សំណើមិត្តភាព)
-**Series:** SECOND CHOICE (ជម្រើសទីពីរ) · 16-Episode Director's Cut · Vertical `9:16`
-**Era:** `2024` · **Shots:** `9` Multi-Angle Keyframes · **Target Runtime:** `~37.5s` (Cinema Player `~75s`)
-**Storyboard Sheet:** [`EP02_STORYBOARD.png`](./EP02_STORYBOARD.png)
+# EP02: Six Years Later (ប្រាំមួយឆ្នាំក្រោយមក) — Director's Script (High-Dopamine v2.0)
 
-## Story Summary
-Six years later in 2024, university gamer Matharo gets a midnight friend request from Aneya — typing and deleting his first message a hundred times before she replies in seconds.
+**Era:** 2024 (Midnight Reconnection & First Campus Coffee)  
+**Runtime:** `52s` (`8` cuts, `1.0x` real-time pacing, `145 WPM` natural dialogue)  
+**Synopsis:** Aneya messages Matharo first at midnight remembering him as the 5:00 PM stairs boy; Vuthy hypes him up, and Matharo rides his student motorbike to meet Aneya face-to-face after six years.
 
-## Multi-Angle Shot Breakdown
-| Shot ID | Size | Camera Angle | Camera Move | Dur | Speaker | Keyframe |
-|---|---|---|---|---|---|---|
-| `EP02_SC01_SH01` | `EWS` | Wide Interior Establishing | Slow dolly into RGB desk glow | `4.0s` | **ON-SCREEN CARD / VO** | [`EP02_SC01_SH01.png`](./shots/EP02_SC01_SH01.png) |
-| `EP02_SC01_SH02` | `MS` | Front Medium Shot | Sudden buzz — snap focus onto Matharo | `4.5s` | **MATHARO (VO)** | [`EP02_SC01_SH02.png`](./shots/EP02_SC01_SH02.png) |
-| `EP02_SC01_SH03` | `CU` | 85mm Tight Eye Close-Up | Subtle push-in on stunned eyes | `4.0s` | **MATHARO** | [`EP02_SC01_SH03.png`](./shots/EP02_SC01_SH03.png) |
-| `EP02_SC01_SH04` | `MACRO` | Over-Hand Phone Insert | Thumb trembles above Accept button | `4.5s` | **MATHARO (VO)** | [`EP02_SC01_SH04.png`](./shots/EP02_SC01_SH04.png) |
-| `EP02_SC02_SH05` | `MS` | Side Bed Angle | Gentle handheld drift | `4.5s` | **MATHARO (VO)** | [`EP02_SC02_SH05.png`](./shots/EP02_SC02_SH05.png) |
-| `EP02_SC02_SH06` | `CU` | Hands & Face Close-Up | Thumb presses Send | `4.0s` | **MATHARO** | [`EP02_SC02_SH06.png`](./shots/EP02_SC02_SH06.png) |
-| `EP02_SC03_SH07` | `EWS` | Warm Interior Establishing | Soft pan across fairy lights | `3.5s` | **SFX / TRANSITION** | [`EP02_SC03_SH07.png`](./shots/EP02_SC03_SH07.png) |
-| `EP02_SC03_SH08` | `MS` | Warm Desk Medium Shot | Slow push-in as she smiles | `4.5s` | **ANEYA (TEXT / VOICE)** | [`EP02_SC03_SH08.png`](./shots/EP02_SC03_SH08.png) |
-| `EP02_SC03_SH09` | `CU` | 85mm Warm Portrait Close-Up | Hold on glowing eyes -> cut | `4.0s` | **MATHARO (VO)** | [`EP02_SC03_SH09.png`](./shots/EP02_SC03_SH09.png) |
+---
 
-## Full Bilingual Dialogue & Action Screenplay
+### EP02_SH01 (00s - 06s · 6s) — COLD-OPEN MIDNIGHT CALL HOOK
+- **Refs:** @Matharo2024, @LOC02_GamerRoom
+- **Camera:** Tight medium close-up facing @Matharo2024 standing beside his RGB desk (that's where the camera is)
+- **Action (1.0x):** At 1.0x real-time speed in @LOC02_GamerRoom, @Matharo2024 taps accept on an incoming voice call and presses his black smartphone to his ear, pacing one quick step forward with an excited grin.
+- **Matharo:** "Hello? Wait—Aneya, is this really you? How did you even find my account?"
 
-### `EP02_SC01_SH01` — `EWS` · Wide Interior Establishing (`4.0s`)
-- **Keyframe:** `./shots/EP02_SC01_SH01.png` · **Location:** `LOC_02` · **Characters:** `Establishing`
-- **Action & Performance:** Matharo's cozy small bedroom hums with purple-and-blue RGB PC fans, gaming monitor glow, dark loveseat, and wooden desk.
-- **Spoken / VO (Khmer):** **ON-SCREEN CARD / VO:** ឆ្នាំ២០២៤ — ប្រាំមួយឆ្នាំក្រោយមក។ និស្សិតឆ្នាំទី២ នៅភ្នំពេញ។
-- **Spoken / VO (English):** **ON-SCREEN CARD / VO:** 2024 — Six years later. Second-year university night in Phnom Penh.
-- **Micro-Detail & Continuity Lock:** LOC_02 architectural lock: cool violet/blue RGB contrast after 2018 warm gold.
-- **Camera & I2V Motion:** Slow dolly into RGB desk glow (4.0s). Maintain strict face, hair, and prop lock.
+### EP02_SH02 (06s - 14s · 8s) — ANEYA IN HER BEDROOM — SHE REMEMBERED
+- **Refs:** @Aneya2024, @LOC03_AneyaRoom
+- **Camera:** Warm eye-level medium close-up facing @Aneya2024 at her study desk (that's where the camera is)
+- **Action (1.0x):** At 1.0x real-time speed in @LOC03_AneyaRoom lit by her warm desk lamp, @Aneya2024 holds her phone to her ear with a playful laugh, twirling a pen in her other hand as she leans forward onto her desk.
+- **Aneya:** "You wore wire glasses and nearly tackled my textbook on the five PM stairs! Of course I remember you."
 
-### `EP02_SC01_SH02` — `MS` · Front Medium Shot (`4.5s`)
-- **Keyframe:** `./shots/EP02_SC01_SH02.png` · **Location:** `LOC_02` · **Characters:** `CHAR_01B`
-- **Action & Performance:** 20-year-old Matharo in his heather-grey hoodie with black gaming headset around his neck freezes, blue phone light illuminating his face.
-- **Spoken / VO (Khmer):** **MATHARO (VO):** ម៉ោង១១យប់ បន្ទាប់ពីលេងហ្គេមចប់ ទូរស័ព្ទបងញ័រឡើង។ បងស្ទើរតែមិនជឿភ្នែកខ្លួនឯង។
-- **Spoken / VO (English):** **MATHARO (VO):** 11:00 PM after a ranked match. My phone buzzed once—and my breath stopped.
-- **Micro-Detail & Continuity Lock:** CHAR_01B lock: no glasses, softer curtain hair, silver chain bracelet, grey hoodie.
-- **Camera & I2V Motion:** Sudden buzz — snap focus onto Matharo (4.5s). Maintain strict face, hair, and prop lock.
+### EP02_SH03 (14s - 20s · 6s) — SHE INVITES HIM TO MEET TOMORROW
+- **Refs:** @Aneya2024, @LOC03_AneyaRoom
+- **Camera:** Tight close-up on @Aneya2024 smiling into her phone (that's where the camera is)
+- **Action (1.0x):** At 1.0x natural speed, @Aneya2024 tucks a strand of straight black hair behind her ear and sits up brightly with spontaneous excitement.
+- **Aneya:** "I just started at Phnom Penh University too. Buy me iced milk tea outside the library tomorrow at four?"
 
-### `EP02_SC01_SH03` — `CU` · 85mm Tight Eye Close-Up (`4.0s`)
-- **Keyframe:** `./shots/EP02_SC01_SH03.png` · **Location:** `LOC_02` · **Characters:** `CHAR_01B`
-- **Action & Performance:** Close-up on Matharo's wide, disbelieving eyes reflecting cool cyan smartphone light in the dark RGB room.
-- **Spoken / VO (Khmer):** **MATHARO:** «...អានីយ៉ា? ពិតជានាងមែនឬ?»
-- **Spoken / VO (English):** **MATHARO:** '...Aneya? Is that really her?'
-- **Micro-Detail & Continuity Lock:** Six years of buried memory waking up in a single glance.
-- **Camera & I2V Motion:** Subtle push-in on stunned eyes (4.0s). Maintain strict face, hair, and prop lock.
+### EP02_SH04 (20s - 26s · 6s) — VICTORY CELEBRATION IN GAMER ROOM
+- **Refs:** @Matharo2024, @LOC02_GamerRoom
+- **Camera:** Medium full-torso shot from desk corner (that's where the camera is)
+- **Action (1.0x):** At 1.0x real-time speed in @LOC02_GamerRoom, @Matharo2024 ends the call, pumps his fist sharply in pure disbelief, then rushes straight to his wardrobe mirror checking his curtain-fringe hair.
+- **Matharo:** "Four PM tomorrow—okay, don't mess this up after six years, Matharo!"
 
-### `EP02_SC01_SH04` — `MACRO` · Over-Hand Phone Insert (`4.5s`)
-- **Keyframe:** `./shots/EP02_SC01_SH04.png` · **Location:** `LOC_02` · **Characters:** `CHAR_01B`
-- **Action & Performance:** Macro close-up on his smartphone screen showing 'Aneya' with her smiling portrait and blue 'Accept' / grey 'Delete' buttons.
-- **Spoken / VO (Khmer):** **MATHARO (VO):** ឈ្មោះតែមួយ។ មុខមាត់ដដែលពីជណ្តើរឆ្នាំ២០១៨។ ម្រាមដៃបងញ័រ ពេលចុចពាក្យថា Accept។
-- **Spoken / VO (English):** **MATHARO (VO):** The exact name. The exact girl from the 2018 stairs. My thumb shook as I tapped Accept.
-- **Micro-Detail & Continuity Lock:** PROP_05 smartphone screen clean English UI; exact CHAR_02B portrait.
-- **Camera & I2V Motion:** Thumb trembles above Accept button (4.5s). Maintain strict face, hair, and prop lock.
+### EP02_SH05 (26s - 32s · 6s) — VUTHY HYPES HIM UP AT CAMPUS
+- **Refs:** @Matharo2024, @Vuthy, @LOC04_Campus
+- **Camera:** Medium two-shot on the sunny campus courtyard (that's where the camera is)
+- **Action (1.0x):** At 1.0x brisk speed on @LOC04_Campus, @Vuthy straightens @Matharo2024's grey hoodie collar with both hands like a boxing coach before nudging him forward toward the courtyard walkway.
+- **Vuthy:** "No glasses, clean haircut—you look sharp! Go talk to her like a normal human, bro!"
 
-### `EP02_SC02_SH05` — `MS` · Side Bed Angle (`4.5s`)
-- **Keyframe:** `./shots/EP02_SC02_SH05.png` · **Location:** `LOC_02` · **Characters:** `CHAR_01B`
-- **Action & Performance:** Matharo lies back against his pillow holding his phone above his face in purple RGB light, biting his lip nervously.
-- **Spoken / VO (Khmer):** **MATHARO (VO):** បងសរសេរហើយលុបវិញជិតមួយរយដង។ ខ្លាចនាងមិនចាំបង ខ្លាចនាងគ្រាន់តែច្រឡំដៃ។
-- **Spoken / VO (English):** **MATHARO (VO):** I typed and deleted 'Hi' a hundred times—terrified she didn't remember me, terrified it was a mistake.
-- **Micro-Detail & Continuity Lock:** Silver link bracelet on right wrist; RGB PC tower glowing behind.
-- **Camera & I2V Motion:** Gentle handheld drift (4.5s). Maintain strict face, hair, and prop lock.
+### EP02_SH06 (32s - 38s · 6s) — ANEYA WAVES & WALKS OVER
+- **Refs:** @Aneya2024, @LOC04_Campus
+- **Camera:** Medium tracking shot facing @Aneya2024 as she approaches camera (that's where the camera is)
+- **Action (1.0x):** At 1.0x real-life speed in golden afternoon sun on @LOC04_Campus, @Aneya2024 in her sky-blue dress spots Matharo, waves her right hand high with a radiant smile, and walks briskly STRAIGHT TOWARD the camera.
+- **Aneya:** "Matharo! Over here—wow, you ditched the glasses!"
 
-### `EP02_SC02_SH06` — `CU` · Hands & Face Close-Up (`4.0s`)
-- **Keyframe:** `./shots/EP02_SC02_SH06.png` · **Location:** `LOC_02` · **Characters:** `CHAR_01B`
-- **Action & Performance:** Tight close-up on Matharo's hands gripping the phone overhead and his hopeful, anxious face on the pillow as he finally hits Send.
-- **Spoken / VO (Khmer):** **MATHARO:** «សួស្តី... តើយើងធ្លាប់រៀនសាលាអង់គ្លេសជាមួយគ្នា កាលពីឆ្នាំ២០១៨ មែនទេ?»
-- **Spoken / VO (English):** **MATHARO:** 'Hi... did we go to the same English school back in 2018?'
-- **Micro-Detail & Continuity Lock:** Six-year delayed 'Hello' finally sent as a text message.
-- **Camera & I2V Motion:** Thumb presses Send (4.0s). Maintain strict face, hair, and prop lock.
+### EP02_SH07 (38s - 46s · 8s) — FACE-TO-FACE CHEMISTRY & BOBA HANDOFF
+- **Refs:** @Matharo2024, @Aneya2024, @LOC04_Campus
+- **Camera:** Eye-level medium two-shot framing both from waist up (that's where the camera is)
+- **Action (1.0x):** At 1.0x natural speed on @LOC04_Campus, @Matharo2024 hands @Aneya2024 an iced brown-sugar boba cup with a confident warm grin; she takes it and pokes the straw in cleanly while looking straight up into his eyes.
+- **Matharo:** "Less sugar, extra pearls—I guessed your order on the way here. Did I nail it?"
 
-### `EP02_SC03_SH07` — `EWS` · Warm Interior Establishing (`3.5s`)
-- **Keyframe:** `./shots/EP02_SC03_SH07.png` · **Location:** `LOC_03` · **Characters:** `Establishing`
-- **Action & Performance:** Warm amber bedroom with sheer curtains, string fairy lights over the headboard, and neat study desk.
-- **Spoken / VO (Khmer):** **SFX / TRANSITION:** (សំឡេងសារលោតឡើងភ្លាមៗ នៅម្ខាងទៀតនៃទីក្រុងភ្នំពេញ)
-- **Spoken / VO (English):** **SFX / TRANSITION:** (Across Phnom Penh, a soft message chime rings inside a warm fairy-lit bedroom)
-- **Micro-Detail & Continuity Lock:** LOC_03 architectural lock: cozy amber warmth contrasting Matharo's cool RGB blue.
-- **Camera & I2V Motion:** Soft pan across fairy lights (3.5s). Maintain strict face, hair, and prop lock.
-
-### `EP02_SC03_SH08` — `MS` · Warm Desk Medium Shot (`4.5s`)
-- **Keyframe:** `./shots/EP02_SC03_SH08.png` · **Location:** `LOC_03` · **Characters:** `CHAR_02B`
-- **Action & Performance:** Aneya sits at her study desk surrounded by stacked books and warm lamp glow, smiling brightly down at her phone as she types right back.
-- **Spoken / VO (Khmer):** **ANEYA (TEXT / VOICE):** «ចាំតើ! ក្មេងប្រុសដែលឡើងជណ្តើររាល់ម៉ោង៥ល្ងាច មែនទេ? 🙂»
-- **Spoken / VO (English):** **ANEYA (TEXT / VOICE):** 'Of course I remember! The boy climbing the stairs every day at 5:00 PM, right? 🙂'
-- **Micro-Detail & Continuity Lock:** Immediate fast reply — showing genuine warmth and recognition.
-- **Camera & I2V Motion:** Slow push-in as she smiles (4.5s). Maintain strict face, hair, and prop lock.
-
-### `EP02_SC03_SH09` — `CU` · 85mm Warm Portrait Close-Up (`4.0s`)
-- **Keyframe:** `./shots/EP02_SC03_SH09.png` · **Location:** `LOC_03` · **Characters:** `CHAR_02B`
-- **Action & Performance:** Intimate close-up on Aneya's smiling eyes and full bangs bathed in golden lamp light and fairy-light bokeh.
-- **Spoken / VO (Khmer):** **MATHARO (VO):** នាងឆ្លើយតបក្នុងរយៈពេលតែបីវិនាទី។ យប់នោះ បងគិតថាព្រហ្មលិខិតពិតជាមានមែន។
-- **Spoken / VO (English):** **MATHARO (VO):** She replied in three seconds flat. That night, I truly believed fate had waited six years for us.
-- **Micro-Detail & Continuity Lock:** Sets up their real-life café reunion in EP03.
-- **Camera & I2V Motion:** Hold on glowing eyes -> cut (4.0s). Maintain strict face, hair, and prop lock.
-
-## Episode Cliffhanger
-> **She replies faster than his heartbeat — as if six years of silence just melted overnight.**
+### EP02_SH08 (46s - 52s · 6s) — CHARIYA SPOTS A SECRET TEXT — SUBTLE FORESHADOW HOOK
+- **Refs:** @Aneya2024, @Chariya, @LOC04_Campus
+- **Camera:** Tight medium two-shot as @Chariya walks up beside @Aneya2024 (that's where the camera is)
+- **Action (1.0x):** Moments later as Matharo steps away, @Chariya glances at @Aneya2024's buzzing phone screen and raises a sharp questioning eyebrow while @Aneya2024 quickly locks the screen and slips it into her pocket.
+- **Chariya:** "Wait, Aneya—weren't you just crying over Piseth last week? Don't use this sweet guy as a rebound."

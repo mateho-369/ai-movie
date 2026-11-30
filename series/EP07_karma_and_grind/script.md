@@ -1,97 +1,55 @@
-# EP07 — Instant Karma & The Grind (កម្មផល និងការតស៊ូ)
-**Series:** SECOND CHOICE (ជម្រើសទីពីរ) · 16-Episode Director's Cut · Vertical `9:16`
-**Era:** `2024–2025` · **Shots:** `9` Multi-Angle Keyframes · **Target Runtime:** `~38.5s` (Cinema Player `~75s`)
-**Storyboard Sheet:** [`EP07_STORYBOARD.png`](./EP07_STORYBOARD.png)
+# EP07: Karma and Grind (កម្មផល និងការតស៊ូ) — Director's Script (High-Dopamine v2.0)
 
-## Story Summary
-While Matharo deletes the past and pours every drop of pain into dawn runs and study with loyal friend Vuthy and kind classmate Chariya, Aneya discovers the brutal truth about Piseth through a rain-streaked window.
+**Era:** 2025 (Parallel Cut: Piseth Betrays Aneya vs Matharo's Relentless Rise)  
+**Runtime:** `52s` (`8` cuts, `1.0x` real-time pacing, `145 WPM` natural dialogue)  
+**Synopsis:** Instant karma strikes: Piseth grows cold, cheats on Aneya, and dumps her in the rain—while across Phnom Penh, Matharo transforms his body, signs with pro manager Sreymom, and dominates the rankings.
 
-## Multi-Angle Shot Breakdown
-| Shot ID | Size | Camera Angle | Camera Move | Dur | Speaker | Keyframe |
-|---|---|---|---|---|---|---|
-| `EP07_SC01_SH01` | `OTS` | Over-Shoulder Phone Delete | Thumb presses red Delete firmly | `4.0s` | **MATHARO (VO)** | [`EP07_SC01_SH01.png`](./shots/EP07_SC01_SH01.png) |
-| `EP07_SC02_SH02` | `MS` | Split Rain-Glass Exterior/Interior | Slow push-in toward rain-streaked glass | `5.0s` | **MATHARO (VO)** | [`EP07_SC02_SH02.png`](./shots/EP07_SC02_SH02.png) |
-| `EP07_SC02_SH03` | `CU` | Through-Glass POV on Piseth | Focus through rain streaks | `4.0s` | **MATHARO (VO)** | [`EP07_SC02_SH03.png`](./shots/EP07_SC02_SH03.png) |
-| `EP07_SC02_SH04` | `CU` | Tight Tearful Regret Close-Up | Single tear rolls down cheek | `4.5s` | **ANEYA (THOUGHT)** | [`EP07_SC02_SH04.png`](./shots/EP07_SC02_SH04.png) |
-| `EP07_SC03_SH05` | `MS` | Dynamic Tracking Dawn Run | Side-by-side tracking at sunrise | `4.5s` | **VUTHY** | [`EP07_SC03_SH05.png`](./shots/EP07_SC03_SH05.png) |
-| `EP07_SC03_SH06` | `CU` | Profile Discipline Close-Up | Locked-on steady tracking | `4.0s` | **MATHARO (VO)** | [`EP07_SC03_SH06.png`](./shots/EP07_SC03_SH06.png) |
-| `EP07_SC04_SH07` | `MS` | Warm Library Two-Shot | Gentle lateral slide | `4.5s` | **CHARIYA** | [`EP07_SC04_SH07.png`](./shots/EP07_SC04_SH07.png) |
-| `EP07_SC04_SH08` | `CU` | Warm Portrait Close-Up — Chariya | Soft golden window bloom | `4.0s` | **MATHARO (VO)** | [`EP07_SC04_SH08.png`](./shots/EP07_SC04_SH08.png) |
-| `EP07_SC04_SH09` | `CU` | Reaction Close-Up — Quiet Gratitude | Hold on calm half-smile | `4.0s` | **MATHARO** | [`EP07_SC04_SH09.png`](./shots/EP07_SC04_SH09.png) |
+---
 
-## Full Bilingual Dialogue & Action Screenplay
+### EP07_SH01 (00s - 08s · 8s) — COLD-OPEN KARMA HOOK — PISETH SNAPS AT ANEYA
+- **Refs:** @Piseth, @Aneya2024Cardigan, @LOC09_GlassCafe
+- **Camera:** Tense medium two-shot across a sleek café table (that's where the camera is)
+- **Action (1.0x):** At 1.0x real-time speed inside @LOC09_GlassCafe, @Aneya2024Cardigan reaches across the table anxiously as @Piseth yanks his wrist back, checks a text smirkily, and stands up buttoning his navy blazer.
+- **Piseth:** "Stop acting so clingy, Aneya! I'm meeting new people tonight—go find a cab home yourself."
 
-### `EP07_SC01_SH01` — `OTS` · Over-Shoulder Phone Delete (`4.0s`)
-- **Keyframe:** `./shots/EP07_SC01_SH01.png` · **Location:** `LOC_02` · **Characters:** `CHAR_01B`
-- **Action & Performance:** Over Matharo's shoulder in dark blue room light, his thumb firmly taps the red 'Delete' button beneath Aneya's photo.
-- **Spoken / VO (Khmer):** **MATHARO (VO):** ជំហានទីមួយនៃការកសាងខ្លួនឯង គឺលុបរាល់អ្វីដែលធ្វើឱ្យបងទន់ជ្រាយ។
-- **Spoken / VO (English):** **MATHARO (VO):** Step one of rebuilding myself: delete every memory that kept me weak.
-- **Micro-Detail & Continuity Lock:** Direct visual mirror of EP02_SH04 'Accept' button.
-- **Camera & I2V Motion:** Thumb presses red Delete firmly (4.0s). Maintain strict face, hair, and prop lock.
+### EP07_SH02 (08s - 14s · 6s) — SMASH-CUT: MATHARO'S 5:30 AM RIVERSIDE SPRINT
+- **Refs:** @Matharo2025, @LOC06_Riverside
+- **Camera:** Dynamic front tracking medium shot moving fast ahead of him (that's where the camera is)
+- **Action (1.0x):** Hard smash-cut at 1.0x athletic speed to crisp dawn on @LOC06_Riverside: leaner, broader-shouldered @Matharo2025 in his black zip training jacket runs briskly STRAIGHT TOWARD the camera, breathing strong and steady.
+- **Matharo (VO):** "Six AM five-K run, ten hours of scrims, zero distractions—every single day for a year."
 
-### `EP07_SC02_SH02` — `MS` · Split Rain-Glass Exterior/Interior (`5.0s`)
-- **Keyframe:** `./shots/EP07_SC02_SH02.png` · **Location:** `LOC_09` · **Characters:** `CHAR_02B, CHAR_03`
-- **Action & Performance:** Outside LOC_09 glass window in cold night rain, Aneya stands frozen in her sky-blue dress watching Piseth inside laughing with his arm around a woman in red.
-- **Spoken / VO (Khmer):** **MATHARO (VO):** ចំណែកនាងវិញ... មិនដល់មួយខែផង «ជម្រើសទីមួយ» របស់នាង បានបង្ហាញមុខមាត់ពិតឱ្យនាងឃើញផ្ទាល់ភ្នែក។
-- **Spoken / VO (English):** **MATHARO (VO):** As for her... it took less than a month for her 'first choice' to show her who he really was.
-- **Micro-Detail & Continuity Lock:** NEW MASTER PLATE: Cold blue rain outside vs warm amber luxury inside.
-- **Camera & I2V Motion:** Slow push-in toward rain-streaked glass (5.0s). Maintain strict face, hair, and prop lock.
+### EP07_SH03 (14s - 20s · 6s) — SREYMOM SIGNS MATHARO AS STARTING CAPTAIN
+- **Refs:** @Matharo2025, @Sreymom, @LOC07_EsportsArena
+- **Camera:** Crisp eye-level medium two-shot inside the pro arena corridor/stage (that's where the camera is)
+- **Action (1.0x):** At 1.0x brisk professional pace in @LOC07_EsportsArena, team manager @Sreymom in her cropped denim jacket hands @Matharo2025 a contract clipboard and shakes his hand firmly with sharp respect.
+- **Sreymom:** "Top MVP stats three months straight, Matharo. Starting today, you're team captain—and brand face."
 
-### `EP07_SC02_SH03` — `CU` · Through-Glass POV on Piseth (`4.0s`)
-- **Keyframe:** `./shots/EP07_SC02_SH03.png` · **Location:** `LOC_09` · **Characters:** `CHAR_03`
-- **Action & Performance:** Through raindrop-beaded glass, Piseth grins carelessly at the marble table with his arm draped over another glamorous girl.
-- **Spoken / VO (Khmer):** **MATHARO (VO):** សម្រាប់ពិសិដ្ឋ មនុស្សស្រីគ្រាន់តែជារបស់លេងកំដរអារម្មណ៍ប៉ុណ្ណោះ។ នាងគ្រាន់តែជាម្នាក់ក្នុងចំណោមមនុស្សជាច្រើន។
-- **Spoken / VO (English):** **MATHARO (VO):** To Piseth, chasing a girl was just a game—and the moment he won her away, he moved on to the next.
-- **Micro-Detail & Continuity Lock:** Exact LOC_09 black marble table & gold watch continuity.
-- **Camera & I2V Motion:** Focus through rain streaks (4.0s). Maintain strict face, hair, and prop lock.
+### EP07_SH04 (20s - 28s · 8s) — KARMA STRIKES — ANEYA CATCHES PISETH'S TRUE COLORS
+- **Refs:** @Piseth, @Aneya2024Cardigan, @LOC05_RainyStreet
+- **Camera:** Dramatic handheld medium two-shot in pouring night rain (that's where the camera is)
+- **Action (1.0x):** At 1.0x real-time speed in heavy rain on @LOC05_RainyStreet, @Aneya2024Cardigan grabs @Piseth's blazer sleeve crying in shock, and @Piseth coldly brushes her hand off without tilting his umbrella an inch toward her.
+- **Piseth:** "We're done, Aneya! Honestly, I only came back last year because I hated seeing another guy have you."
 
-### `EP07_SC02_SH04` — `CU` · Tight Tearful Regret Close-Up (`4.5s`)
-- **Keyframe:** `./shots/EP07_SC02_SH04.png` · **Location:** `LOC_09` · **Characters:** `CHAR_02B`
-- **Action & Performance:** Close-up on Aneya standing in cold blue rain without an umbrella, silent tears streaming down her pale cheek.
-- **Spoken / VO (Khmer):** **ANEYA (THOUGHT):** «ម៉ាថារ៉ូ... អូនបានបោះបង់មនុស្សតែម្នាក់គត់ដែលស្រលាញ់អូនស្មោះ ទៅប្តូរយកការកុហកបែបនេះឬ?»
-- **Spoken / VO (English):** **ANEYA (THOUGHT):** 'Matharo... did I really throw away the one person who protected me from the rain for a lie like this?'
-- **Micro-Detail & Continuity Lock:** Poetic irony: standing alone in the rain with nobody holding an umbrella over her.
-- **Camera & I2V Motion:** Single tear rolls down cheek (4.5s). Maintain strict face, hair, and prop lock.
+### EP07_SH05 (28s - 34s · 6s) — ANEYA REALIZES NOBODY SHIELDS HER LIKE MATHARO DID
+- **Refs:** @Aneya2024Cardigan, @LOC05_RainyStreet
+- **Camera:** Tight emotional close-up on @Aneya2024Cardigan shivering alone in the rain (that's where the camera is)
+- **Action (1.0x):** At 1.0x real-time speed on @LOC05_RainyStreet as rain soaks her right shoulder, @Aneya2024Cardigan grabs her freezing wet arm, suddenly remembering Matharo's soaked hoodie shielding her under one umbrella, and breaks down.
+- **Aneya:** "Matharo soaked his whole back just so a single drop wouldn't touch me... what did I do?!"
 
-### `EP07_SC03_SH05` — `MS` · Dynamic Tracking Dawn Run (`4.5s`)
-- **Keyframe:** `./shots/EP07_SC03_SH05.png` · **Location:** `LOC_06` · **Characters:** `CHAR_01B, CHAR_05`
-- **Action & Performance:** At golden Mekong sunrise beneath palm trees, Matharo runs hard with sweat on his brow as Vuthy claps his shoulder encouragingly.
-- **Spoken / VO (Khmer):** **VUTHY:** «តោះម៉ាថារ៉ូ! មួយជុំទៀត! កុំមើលក្រោយ ថ្ងៃមុខឯងត្រូវតែខ្ពស់ជាងមុនដប់ដង!»
-- **Spoken / VO (English):** **VUTHY:** 'One more lap, Matharo! Eyes forward—we turn every ounce of pain into power!'
-- **Micro-Detail & Continuity Lock:** Brotherhood loyalty powering Matharo's physical transformation.
-- **Camera & I2V Motion:** Side-by-side tracking at sunrise (4.5s). Maintain strict face, hair, and prop lock.
+### EP07_SH06 (34s - 40s · 6s) — BLOCKED NUMBER — TOO LATE TO CALL BACK
+- **Refs:** @Aneya2024Cardigan, @Chariya, @LOC03_AneyaRoom
+- **Camera:** Medium two-shot on the bed edge in @LOC03_AneyaRoom (that's where the camera is)
+- **Action (1.0x):** At 1.0x real-time speed in @LOC03_AneyaRoom, @Aneya2024Cardigan dials Matharo's number frantically with trembling fingers and hears the instant disconnect tone while @Chariya sighs sympathetically.
+- **Chariya:** "His number's disconnected, Aneya. He left campus, signed pro, and vanished from your life completely."
 
-### `EP07_SC03_SH06` — `CU` · Profile Discipline Close-Up (`4.0s`)
-- **Keyframe:** `./shots/EP07_SC03_SH06.png` · **Location:** `LOC_06` · **Characters:** `CHAR_01B`
-- **Action & Performance:** Close-up on Matharo's sharper jawline and fierce, focused eyes squinting into morning sunlight.
-- **Spoken / VO (Khmer):** **MATHARO (VO):** ម៉ោង៥ព្រឹករត់ហាត់ប្រាណ។ ថ្ងៃរៀន។ យប់ហ្វឹកហាត់ហ្គេមអាជីព។ បងគ្មានពេលសម្រាប់ទឹកភ្នែកទៀតទេ។
-- **Spoken / VO (English):** **MATHARO (VO):** 5:00 AM runs. Classes all day. Pro esports scrims till midnight. I left zero room for tears.
-- **Micro-Detail & Continuity Lock:** Visible transition from soft 2024 boy toward 2026 lean athleticism.
-- **Camera & I2V Motion:** Locked-on steady tracking (4.0s). Maintain strict face, hair, and prop lock.
+### EP07_SH07 (40s - 46s · 6s) — PRO TRAINING CLUTCH WIN WITH VUTHY
+- **Refs:** @Matharo2026Jersey, @Vuthy, @LOC07_EsportsArena
+- **Camera:** Energetic medium two-shot on the lit tournament stage booth (that's where the camera is)
+- **Action (1.0x):** Smash-cut to bright stage lights in @LOC07_EsportsArena: @Matharo2026Jersey hits a final crisp keystroke, pulls off his headset cleanly, and stands up to slap a high-five chest-bump with ecstatic @Vuthy.
+- **Vuthy:** "Three-zero sweep! We're going straight to the National Grand Finals, Captain!"
 
-### `EP07_SC04_SH07` — `MS` · Warm Library Two-Shot (`4.5s`)
-- **Keyframe:** `./shots/EP07_SC04_SH07.png` · **Location:** `LOC_04` · **Characters:** `CHAR_04, CHAR_01B`
-- **Action & Performance:** In sunlit LOC_04 wooden library, sweet classmate Chariya hands two neat notebooks across the study table to Matharo.
-- **Spoken / VO (Khmer):** **CHARIYA:** «ម៉ាថារ៉ូ នេះសៀវភៅកត់ត្រាមេរៀនម្សិលមិញ ពេលបងទៅប្រកួត។ កុំភ្លេចញ៉ាំបាយផងណា៎!»
-- **Spoken / VO (English):** **CHARIYA:** 'Matharo, here are the lecture notes from yesterday while you were competing. Don't forget to eat properly!'
-- **Micro-Detail & Continuity Lock:** CHAR_04 lock introduced: high ponytail, cream waffle cardigan, beige canvas tote.
-- **Camera & I2V Motion:** Gentle lateral slide (4.5s). Maintain strict face, hair, and prop lock.
-
-### `EP07_SC04_SH08` — `CU` · Warm Portrait Close-Up — Chariya (`4.0s`)
-- **Keyframe:** `./shots/EP07_SC04_SH08.png` · **Location:** `LOC_04` · **Characters:** `CHAR_04`
-- **Action & Performance:** Close-up on Chariya's pure, unguarded smile in warm afternoon library sunlight.
-- **Spoken / VO (Khmer):** **MATHARO (VO):** ចរិយា គឺជាមនុស្សស្រីដែលតែងតែល្អនឹងបងដោយស្ងៀមស្ងាត់ តាំងពីពេលដែលបងមិនទាន់មានអ្វីសោះ។
-- **Spoken / VO (English):** **MATHARO (VO):** Chariya was kind to me quietly—long before the trophies, the fame, or the glow-up.
-- **Micro-Detail & Continuity Lock:** Plants the emotional weight for her rooftop confession in EP11–EP12.
-- **Camera & I2V Motion:** Soft golden window bloom (4.0s). Maintain strict face, hair, and prop lock.
-
-### `EP07_SC04_SH09` — `CU` · Reaction Close-Up — Quiet Gratitude (`4.0s`)
-- **Keyframe:** `./shots/EP07_SC04_SH09.png` · **Location:** `LOC_04` · **Characters:** `CHAR_01B`
-- **Action & Performance:** Close-up on Matharo looking up from the wooden desk, accepting the notebooks with calm, genuine warmth.
-- **Spoken / VO (Khmer):** **MATHARO:** «អរគុណច្រើន ចរិយា។ បើគ្មានឯងជួយ បងប្រហែលរៀនមិនទាន់គេទេ។»
-- **Spoken / VO (English):** **MATHARO:** 'Thank you, Chariya. Honestly, I wouldn't have kept up with finals without you.'
-- **Micro-Detail & Continuity Lock:** Shows his heart healing without jumping into a rebound.
-- **Camera & I2V Motion:** Hold on calm half-smile (4.0s). Maintain strict face, hair, and prop lock.
-
-## Episode Cliffhanger
-> **In the cold rain outside a luxury café, Aneya watches Piseth laugh with another girl — realizing too late what she threw away.**
+### EP07_SH08 (46s - 52s · 6s) — EPISODE 7 CLIFFHANGER — THE 2026 CHAMPION GAZE
+- **Refs:** @Matharo2026Jersey, @LOC07_EsportsArena
+- **Camera:** Heroic low-angle medium close-up pushing toward @Matharo2026Jersey under golden stage beams (that's where the camera is)
+- **Action (1.0x):** At 1.0x real-time speed under golden championship spotlights in @LOC07_EsportsArena, @Matharo2026Jersey looks straight into the camera—sharper jaw, wolf-cut hair, calm untouchable confidence.
+- **Matharo (VO):** "Two years later, all of Phnom Penh knew my name—and she was about to walk right back into my world."
